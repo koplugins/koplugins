@@ -89,3 +89,18 @@ def test_browse_noindex_without_doc(site):
     assert 'content="noindex"' in site.build().read("plugins.html")
     write_doc(site.settings.content_dir, "page", "plugins", "en", page_doc("plugins"))
     assert 'content="noindex"' not in site.build().read("plugins.html")
+
+
+def test_unapproved_launch_pages_and_home_text_not_published(site):
+    write_doc(site.settings.content_dir, "page", "privacy", "en", page_doc("privacy", approved=False))
+    write_doc(site.settings.content_dir, "page", "home", "en", page_doc("home", approved=False, body_md="DRAFT HOME TEXT"))
+    out = site.build()
+    assert not out.exists("privacy.html") and "DRAFT HOME TEXT" not in out.read("index.html")
+    assert site.build(include_drafts=True).exists("privacy.html")
+
+
+def test_build_refuses_without_a_catalog(site):
+    import pytest
+    (site.settings.data_dir / "catalog.json").unlink()
+    with pytest.raises(FileNotFoundError):
+        site.build()

@@ -144,6 +144,8 @@ def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist:
             errs.append(f"only {n} words; needs at least {MIN_WORDS[kind]}")
 
     everything = _text(doc, with_title=True).lower()
+    if "{{" in everything and (lang != "en" or doc.get("approved") is True):
+        errs.append("placeholder left in the text (like {{HANDLE}}); fill it in before approving")
     errs += [f"banned text: '{b}'" for b in banned_in(everything)]
     errs += [f"links to a denied site: {d}" for d in denylist.get("domains", []) if d.lower() in everything]
 

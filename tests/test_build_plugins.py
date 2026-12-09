@@ -77,3 +77,23 @@ def test_indexable_json_lists_only_indexable(site):
 def test_sparkline():
     assert sparkline_svg([]) == "" and sparkline_svg([0, 0]) == ""
     assert sparkline_svg([1, 3, 2]).startswith("<svg")
+
+
+def test_unapproved_doc_facts_stay_off_pages_and_catalog(site):
+    import json
+    site.with_en_doc(approved=False, koreader_min="2026.03", tagline="Secret draft tagline")
+    out = site.build()
+    html = out.read("plugin/alice/simpleui.html") + out.read("plugins.html")
+    assert "2026.03" not in html and "Secret draft tagline" not in html
+    p = json.loads(out.read("api/v1/catalog.json"))["plugins"][0]
+    assert p["koreader_min"] is None and p["description"] == {"en": "A simpler home screen"}
+
+
+def test_github_text_does_not_trip_the_banned_word_check(site):
+    from kop.site.check import check_site
+    site.add_plugin(node_id="E", owner="bob", name="eclipse.koplugin", description="An Eclipse colour theme")
+    from tests.content_helpers import page_doc, write_doc
+    for name in ("catalog", "privacy", "terms", "contact"):
+        write_doc(site.settings.content_dir, "page", name, "en", page_doc(name))
+    out = site.build()
+    assert not [p for p in check_site(out.out) if "banned" in p]

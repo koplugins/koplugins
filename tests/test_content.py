@@ -78,3 +78,9 @@ def test_unofficial_is_not_official():
     assert validate(doc, "plugin", "en", None, DENY) == []
     doc = EN_DOC | {"approved": True, "summary_md": EN_DOC["summary_md"] + " The official KOReader plugin directory."}
     assert any("banned" in e for e in validate(doc, "plugin", "en", None, DENY))
+
+
+def test_placeholders_block_approval():
+    doc = EN_DOC | {"summary_md": EN_DOC["summary_md"] + " Run by {{HANDLE}}."}
+    assert validate(doc | {"approved": False}, "plugin", "en", None, DENY) == []
+    assert any("placeholder" in e for e in validate(doc | {"approved": True}, "plugin", "en", None, DENY))

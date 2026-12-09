@@ -62,3 +62,18 @@ def test_keeps_three_builds(deploy_env):
     for h in range(5):
         update(deploy_env.settings, NOW + timedelta(hours=h), deploy_env.http, FakeGit())
     assert len(list(deploy_env.settings.site_dir.glob("build-*"))) == 3
+
+
+def test_missing_catalog_never_goes_live(deploy_env):
+    assert update(deploy_env.settings, NOW, deploy_env.http, FakeGit()).switched
+    (deploy_env.settings.data_dir / "catalog.json").unlink()
+    res = update(deploy_env.settings, NOW + timedelta(hours=1), deploy_env.http, FakeGit())
+    assert not res.switched and "catalog" in res.problems[0]
+
+
+def test_site_that_lost_most_plugin_pages_never_goes_live(deploy_env):
+    seed_catalog(deploy_env.settings, [make_plugin(node_id=f"N{i}", name=f"p{i}.koplugin") for i in range(20)])
+    assert update(deploy_env.settings, NOW, deploy_env.http, FakeGit()).switched
+    seed_catalog(deploy_env.settings, [make_plugin(node_id="N0", name="p0.koplugin")])
+    res = update(deploy_env.settings, NOW + timedelta(hours=1), deploy_env.http, FakeGit())
+    assert not res.switched and "plugin pages fell" in res.problems[0]

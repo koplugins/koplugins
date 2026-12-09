@@ -144,7 +144,7 @@ class Builder:
         builds = d.builds.get(p.id, [])
         served = d.rules.served_version(p)
         current = next((b for b in builds if b["version"] == served), None)
-        en_doc = d.content.plugin(p.id, "en") or {}
+        en_doc = self.doc_for("plugin", p.id, "en") or {}  # facts only from approved docs
         doc = self.doc_for("plugin", p.id, lang)
         rating = d.ratings.get(p.id)
         det = p.details
@@ -221,7 +221,7 @@ class Builder:
         doc = self.doc_for("page", name, lang)
         if doc is not None:
             return doc, False
-        return (self.d.content.page(name, "en") or {}), True
+        return (self.doc_for("page", name, "en") or {}), True  # approved English, else nothing
 
     def counts(self) -> Counter:
         return Counter(p.category for p in self.d.plugins)
@@ -292,6 +292,8 @@ class Builder:
                 continue
             for lang in d.langs:
                 doc, noindex = self.page_text(name, lang)
+                if not doc:
+                    continue  # unapproved drafts are never published
                 page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
                         "alternates": {} if noindex else self.alternates("page", name, en["path"]),
                         "jsonld": self.jsonld([], doc.get("faq"))}
@@ -343,6 +345,8 @@ class Builder:
 
 
 def load_data(settings: Settings, now: datetime, include_drafts: bool) -> Data:
+    if not (settings.data_dir / "catalog.json").exists():
+        raise FileNotFoundError("data/catalog.json is missing; run `kop crawl` first")
     rules = HostingRules.load(settings.data_dir / "hosting.json")
     catalog = read_catalog(settings.data_dir / "catalog.json")
     content = load_content(settings.content_dir)
@@ -378,4 +382,5 @@ def build_site(settings: Settings, out: Path, now: datetime, *, include_drafts: 
     if settings.indexnow_key:
         (out / f"{settings.indexnow_key}.txt").write_text(settings.indexnow_key)
     (out / "indexable.json").write_text(json.dumps(b.result.indexable, indent=1) + "\n")
+    (out / "build.json").write_text(json.dumps({"plugin_pages": len(b.d.plugins)}) + "\n")
     return b.result

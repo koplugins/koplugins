@@ -30,4 +30,6 @@ def backup(settings: Settings, now: datetime, run=subprocess.run) -> Path:
         old.unlink()
     if settings.backup_remote:
         run(["rclone", "copy", str(target), settings.backup_remote], check=True)
+        # the remote keeps the same 14 days, so deleted accounts are gone from every copy (privacy page)
+        run(["rclone", "delete", "--min-age", f"{KEEP_BACKUPS + 1}d", settings.backup_remote], check=True)
     return target

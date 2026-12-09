@@ -4,10 +4,10 @@
   <header class="plugin-head">
     <span class="icon big" aria-hidden="true">{{ p.name[:1]|upper }}</span>
     <div class="head-main">
-      <h1>{{ p.name }}</h1>
-      <p class="tagline">{{ p.tagline }}</p>
+      <h1 data-external>{{ p.name }}</h1>
+      <p class="tagline" data-external>{{ p.tagline }}</p>
       <p class="meta">
-        {{ t.by_author }} <a href="{{ p.author_url }}" rel="noopener">{{ p.author_login }}</a>
+        {{ t.by_author }} <a href="{{ p.author_url }}" rel="noopener" data-external>{{ p.author_login }}</a>
         {% if p.rating %}· <span class="stars">★{{ p.rating.avg }}</span> ({{ t.reviews_count.format(n=p.rating.count) }}){% endif %}
         {% if p.downloads %}· {{ p.downloads }} {{ t.downloads_label }}{% endif %}
         · {{ t.updated_label }} {{ p.updated }} · {{ t.version_label }} {{ p.version }}
@@ -39,7 +39,7 @@
     </div>
 
     <aside class="sidebar">
-      <section class="install-box">
+      <section class="install-box" data-external>
         <h2>{{ t.install_heading }}</h2>
         <a class="btn" href="{{ p.download_url }}" rel="nofollow">{{ t.download }}</a>
         {% if p.mode == "github" %}<p class="note">{{ t.github_file_note.format(folder=p.folder) }}</p>
@@ -67,11 +67,11 @@
         <dt>{{ t.category }}</dt><dd><a href="{{ p.category_url }}">{{ p.category_label }}</a></dd>
       </dl>
       <p class="links"><a href="{{ p.github_url }}" rel="noopener">{{ t.github }}</a> · <a href="{{ p.issues_url }}" rel="noopener">{{ t.issues }}</a></p>
-      <p class="provenance"><a href="{{ p.release_url }}" rel="noopener">{{ p.provenance }}</a></p>
+      <p class="provenance"><a href="{{ p.release_url }}" rel="noopener" data-external>{{ p.provenance }}</a></p>
       <p class="credit"><a href="https://github.com/omer-faruq/appstore.koplugin" rel="noopener">{{ t.credit }}</a></p>
       {% if similar %}<section>
         <h2>{{ t.similar_plugins }}</h2>
-        <ul class="similar">{% for s in similar %}<li><a href="{{ s.url }}">{{ s.name }}</a> <span>{{ s.tagline }}</span></li>{% endfor %}</ul>
+        <ul class="similar">{% for s in similar %}<li><a href="{{ s.url }}" data-external>{{ s.name }}</a> <span data-external>{{ s.tagline }}</span></li>{% endfor %}</ul>
       </section>{% endif %}
     </aside>
   </div>

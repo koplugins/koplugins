@@ -20,4 +20,5 @@ def test_backup_copies_off_server_when_remote_set(tmp_settings):
     calls = []
     tmp_settings.backup_remote = "b2:koplugins-backups"
     path = backup(tmp_settings, NOW, run=lambda cmd, **k: calls.append(cmd))
-    assert calls == [["rclone", "copy", str(path), "b2:koplugins-backups"]]
+    assert calls == [["rclone", "copy", str(path), "b2:koplugins-backups"],
+                     ["rclone", "delete", "--min-age", "15d", "b2:koplugins-backups"]]

@@ -37,7 +37,7 @@ def public_catalog(plugins: list[Plugin], builds: dict[str, list[dict]], ratings
     for p in plugins:
         served = rules.served_version(p)
         build = next((b for b in builds.get(p.id, []) if b["version"] == served), None)
-        en_doc = content.plugin(p.id, "en") or {}
+        en_doc = (content.plugin(p.id, "en") or {}) if indexable(content, "plugin", p.id, "en") else {}
         desc = {}
         for lang in LANGS:
             if indexable(content, "plugin", p.id, lang):

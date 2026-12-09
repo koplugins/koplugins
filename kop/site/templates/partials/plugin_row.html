@@ -3,8 +3,8 @@
     data-downloads="{{ v.downloads }}" data-stars="{{ v.stars }}" data-updated="{{ v.updated }}" data-created="{{ v.created }}">
   <span class="icon" aria-hidden="true">{{ v.name[:1]|upper }}</span>
   <span class="row-main">
-    <a class="row-name" href="{{ v.url }}">{{ v.name }}</a>
-    <span class="row-tagline">{{ v.tagline }}</span>
+    <a class="row-name" href="{{ v.url }}" data-external>{{ v.name }}</a>
+    <span class="row-tagline" data-external>{{ v.tagline }}</span>
   </span>
   <span class="row-meta">
     <a class="chip" href="{{ v.category_url }}">{{ v.category_label }}</a>
