@@ -1,0 +1,13 @@
+# koplugins jobs, installed with: crontab -u koplugins deploy/crontab.txt
+# All times UTC.
+CRON_TZ=UTC
+SHELL=/bin/sh
+
+# Daily database backup (kept 14 days, copied off the server when BACKUP_REMOTE is set)
+47 2 * * * cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop backup >> logs/backup.log 2>&1
+
+# Weekly crawl on Mondays, then rebuild the site
+17 3 * * 1 cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop crawl >> logs/crawl.log 2>&1; .venv/bin/python -m kop update >> logs/update.log 2>&1
+
+# Daily: package new releases of featured plugins, then rebuild the site (also picks up pushed content)
+7 4 * * * cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop releases >> logs/releases.log 2>&1; .venv/bin/python -m kop update >> logs/update.log 2>&1

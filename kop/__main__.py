@@ -257,6 +257,27 @@ def cmd_publish(args) -> int:
     return 1 if problems else 0
 
 
+def cmd_backup(_args) -> int:
+    from datetime import datetime, timezone
+
+    import httpx
+
+    from kop.backup import backup
+    from kop.health import ping
+
+    s = _settings()
+    with httpx.Client() as http:
+        try:
+            path = backup(s, datetime.now(timezone.utc))
+        except Exception as e:
+            logging.exception("backup failed")
+            ping(http, s.hc_backup, "fail", f"{type(e).__name__}: {e}")
+            return 1
+        print(f"backup written: {path}")
+        ping(http, s.hc_backup, "success")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -291,6 +312,7 @@ def build_parser() -> argparse.ArgumentParser:
     pb = sub.add_parser("publish", help="check all content, then commit and push content/")
     pb.add_argument("-m", "--message", default="content: weekly batch")
     pb.set_defaults(func=cmd_publish)
+    sub.add_parser("backup", help="back up the database (daily), copy off the server if BACKUP_REMOTE is set").set_defaults(func=cmd_backup)
     dv = sub.add_parser("dev", help="local preview of the site and API, drafts included")
     dv.add_argument("--port", type=int, default=8000)
     dv.set_defaults(func=cmd_dev)

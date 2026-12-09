@@ -1,0 +1,64 @@
+# koplugins.com on the RackNerd VPS, behind Cloudflare (proxied, SSL mode Full (strict)).
+# The certificate is a Cloudflare Origin Certificate saved on the server.
+
+koplugins.com {
+	tls /etc/caddy/cf-origin.pem /etc/caddy/cf-origin.key
+	encode zstd gzip
+
+	log {
+		output file /var/log/caddy/koplugins.log {
+			roll_size 50MiB
+			roll_keep_for 336h
+		}
+	}
+
+	@catalog path /api/v1/catalog.json /api/v1/known.json
+	handle @catalog {
+		root * /opt/koplugins/var/site/current
+		header Cache-Control "public, max-age=3600"
+		header Access-Control-Allow-Origin "*"
+		file_server
+	}
+
+	handle /api/* {
+		reverse_proxy 127.0.0.1:8081
+	}
+
+	handle /download/* {
+		reverse_proxy 127.0.0.1:8081
+	}
+
+	handle /files/* {
+		root * /opt/koplugins/var
+		header Cache-Control "public, max-age=31536000, immutable"
+		header Content-Disposition "attachment"
+		file_server
+	}
+
+	handle /static/* {
+		root * /opt/koplugins/var/site/current
+		header Cache-Control "public, max-age=31536000, immutable"
+		file_server
+	}
+
+	handle {
+		root * /opt/koplugins/var/site/current
+		try_files {path} {path}.html {path}/index.html
+		header Cache-Control "public, max-age=600"
+		file_server
+	}
+
+	handle_errors {
+		@notfound expression {err.status_code} == 404
+		handle @notfound {
+			root * /opt/koplugins/var/site/current
+			rewrite * /404.html
+			file_server
+		}
+	}
+}
+
+www.koplugins.com {
+	tls /etc/caddy/cf-origin.pem /etc/caddy/cf-origin.key
+	redir https://koplugins.com{uri} permanent
+}

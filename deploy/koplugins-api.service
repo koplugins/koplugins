@@ -1,0 +1,22 @@
+[Unit]
+Description=koplugins API (downloads, sign-in, reviews)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=koplugins
+Group=koplugins
+WorkingDirectory=/opt/koplugins
+EnvironmentFile=/opt/koplugins/.env
+# One worker: on-demand builds are coordinated by in-process locks.
+ExecStart=/opt/koplugins/.venv/bin/uvicorn --factory kop.api.app:app_from_env --host 127.0.0.1 --port 8081 --workers 1
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/koplugins
+
+[Install]
+WantedBy=multi-user.target
