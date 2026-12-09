@@ -1,0 +1,21 @@
+{
+  "repos": [
+    "ZlibraryKO/zlibrary.koplugin"
+  ],
+  "domains": [
+    "z-lib.org",
+    "z-lib.gs",
+    "z-lib.fm",
+    "z-library.sk",
+    "z-library.se",
+    "singlelogin.re",
+    "annas-archive.org",
+    "annas-archive.li",
+    "annas-archive.se",
+    "libgen.is",
+    "libgen.rs",
+    "libgen.li",
+    "libgen.st",
+    "library.lol"
+  ]
+}
