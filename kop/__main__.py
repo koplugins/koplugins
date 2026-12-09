@@ -42,10 +42,24 @@ def cmd_crawl(_args) -> int:
     return 0
 
 
+def cmd_hosting(args) -> int:
+    from kop.gitops import Git
+    from kop.hosting import run_hosting
+
+    s = _settings()
+    return run_hosting(s, args.action, args.plugin, args.version, Git(s.repo_dir))
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("crawl", help="crawl GitHub and rewrite data/catalog.json (weekly)").set_defaults(func=cmd_crawl)
+    h = sub.add_parser("hosting", help="stop/resume hosting, hide/unhide, pin/unpin a plugin")
+    from kop.hosting import ACTIONS
+    h.add_argument("action", choices=ACTIONS)
+    h.add_argument("plugin", help="owner/name")
+    h.add_argument("version", nargs="?")
+    h.set_defaults(func=cmd_hosting)
     return parser
 
 

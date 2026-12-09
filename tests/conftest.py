@@ -15,3 +15,10 @@ def tmp_settings(tmp_path):
     (repo / "data" / "meta.json").write_text("{}")
     (repo / "data" / "ids.json").write_text("{}")
     return Settings(repo_dir=repo, var_dir=var)
+
+
+@pytest.fixture
+def db(tmp_path):
+    from kop.db import DB
+
+    return DB(str(tmp_path / "t.sqlite"))

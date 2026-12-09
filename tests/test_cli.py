@@ -8,3 +8,7 @@ def commands() -> set[str]:
 
 def test_crawl_command_exists():
     assert "crawl" in commands()
+
+
+def test_hosting_command_exists():
+    assert "hosting" in commands()
