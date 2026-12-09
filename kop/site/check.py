@@ -7,7 +7,7 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from kop.content import BANNED
+from kop.content import banned_in
 from kop.i18n import HTML_LANG, TEXT_LIMITS, strings
 
 LANG_OF = {v: k for k, v in HTML_LANG.items()}
@@ -44,7 +44,7 @@ def check_site(out: Path) -> list[str]:
         if h1 != 1:
             errs.append(f"{rel}: has {h1} h1 headings, needs exactly 1")
         lowered = text.lower()
-        errs += [f"{rel}: banned text '{b}'" for b in BANNED if b in lowered]
+        errs += [f"{rel}: banned text '{b}'" for b in banned_in(lowered)]
         for body in README_RE.findall(page):
             if body.strip():
                 errs.append(f"{rel}: README text in the page HTML")

@@ -1,0 +1,13 @@
+{
+ "title": "KOReader sleep screen plugins: covers, images and widgets",
+ "description": "KOReader sleep screen plugins change what your e-reader shows when it sleeps: book covers, custom images, quotes and widgets. Compare and download.",
+ "h1": "KOReader sleep screen plugins",
+ "intro_md": "Sleep screen plugins decide what stays on the e-ink display while the device sleeps. Because e-ink keeps an image without using power, the sleep screen is always on, and many readers like it to show the current book's cover, a favourite image, a quote, a calendar or reading progress.\n\n**What to look for.** Sleep screen behaviour depends a lot on the device. On some Kobo and Kindle models the system draws its own sleep screen, and a plugin can only replace it when KOReader handles sleep itself. Check the device notes on each plugin page. Images look best at your screen's exact resolution, and colour e-ink screens may show colours that greyscale screens turn into shades of grey. Plugins that fetch images or quotes from the internet need Wi-Fi before the device sleeps.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Why doesn't my sleep screen change?",
+   "a": "On some devices the system draws its own sleep screen. The plugin can only replace it when KOReader handles sleep, so check the device notes on the plugin's page."
+  }
+ ],
+ "approved": false
+}

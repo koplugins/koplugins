@@ -53,3 +53,8 @@ def test_banned_words_and_redirect_stubs(tmp_path):
     (tmp_path / "old.html").write_text('<html><head><meta name="kop-redirect"></head><body></body></html>')
     problems = check_site(tmp_path)
     assert any("banned" in p for p in problems) and not any("old.html" in p for p in problems)
+
+
+def test_unofficial_wording_not_banned(tmp_path):
+    write_page(tmp_path / "a.html", body=strings("en")["unofficial"] + " An unofficial KOReader plugin directory.")
+    assert check_site(tmp_path) == []

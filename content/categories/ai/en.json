@@ -1,0 +1,13 @@
+{
+ "title": "KOReader AI plugins: assistants, summaries and questions",
+ "description": "KOReader AI plugins add AI assistants to your e-reader: ask about a passage, explain words, summarise chapters or translate. Compare and download.",
+ "h1": "KOReader AI plugins",
+ "intro_md": "AI plugins connect KOReader to large language models. You select a word or passage and ask a question about it, get an explanation or a translation, summarise a chapter you have read, or keep a conversation going about the book. Some support several AI providers, others are built for one.\n\n**What to look for.** Almost all AI plugins need Wi-Fi and an API key from an AI provider, which you paste into the plugin's settings. Using the provider usually costs money per request, billed by the provider, not by the plugin. Check which providers a plugin supports and whether it lets you choose the model. Remember that the text you select is sent to that provider. Answers about a book can be wrong, so treat them as a reading aid, not a source.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Do AI plugins cost money?",
+   "a": "The plugins are usually free, but most need an API key from an AI provider, and the provider may charge for each request."
+  }
+ ],
+ "approved": false
+}

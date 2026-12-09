@@ -46,6 +46,11 @@ TOKEN_RE = re.compile(
 )
 
 
+def banned_in(text: str) -> list[str]:
+    """Banned phrases in lowercased text; a phrase must start a word ('unofficial' is not 'official')."""
+    return [b for b in BANNED if re.search(r"(?<![a-z])" + re.escape(b), text)]
+
+
 def words(text: str) -> list[str]:
     return re.findall(r"[a-z0-9']+", text.lower())
 
@@ -139,7 +144,7 @@ def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist:
             errs.append(f"only {n} words; needs at least {MIN_WORDS[kind]}")
 
     everything = _text(doc, with_title=True).lower()
-    errs += [f"banned text: '{b}'" for b in BANNED if b in everything]
+    errs += [f"banned text: '{b}'" for b in banned_in(everything)]
     errs += [f"links to a denied site: {d}" for d in denylist.get("domains", []) if d.lower() in everything]
 
     if readme_text and kind == "plugin" and lang == "en":

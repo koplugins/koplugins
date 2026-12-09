@@ -1,0 +1,13 @@
+{
+ "title": "KOReader dictionary and learning plugins: words and cards",
+ "description": "KOReader dictionary and learning plugins help with new words: dictionary lookups, translation, vocabulary lists and flashcards. Compare and download.",
+ "h1": "KOReader dictionary and learning plugins",
+ "intro_md": "These plugins help when you read in a language you are learning, or meet a word you don't know. Some improve dictionary lookups or add online translation, others collect the words you look up into vocabulary lists, and others send them to flashcard apps such as Anki so you can review them later.\n\n**What to look for.** Check whether a plugin works offline or needs Wi-Fi: dictionary lookups usually work offline with installed dictionaries, while translation and flashcard sync usually need a connection and sometimes an account. KOReader already has a strong built-in dictionary and a vocabulary builder, so look at what a plugin adds on top of those. For languages written in Chinese or Japanese characters, look for notes about vertical text and word segmentation on each page.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Does KOReader need a plugin for dictionaries?",
+   "a": "No. KOReader has a built-in dictionary lookup and vocabulary builder. These plugins add things like online translation, flashcard export or extra word lists."
+  }
+ ],
+ "approved": false
+}

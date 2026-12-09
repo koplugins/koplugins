@@ -1,0 +1,13 @@
+{
+ "title": "KOReader interface plugins: home screens, bars and menus",
+ "description": "KOReader interface plugins change how KOReader looks and feels: home screens, navigation and status bars, menus, gestures and fonts. Compare and download.",
+ "h1": "KOReader interface plugins",
+ "intro_md": "Interface plugins change the screens around your books rather than the books themselves. The most popular ones replace KOReader's file browser with a home screen, add a navigation bar along the bottom, or rework the status bar and the header and footer you see while reading. Others add gestures, tweak menus, or make it easier to switch fonts and themes.\n\n**What to look for.** Interface plugins often touch the same parts of KOReader, so two of them can conflict. If you install more than one home screen, pick one as your start screen. Check the KOReader version each plugin needs: interface plugins tend to follow KOReader's own changes closely and often need a recent release. Look for a reset or backup option, which makes it safe to experiment with layouts on a small e-ink screen.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Can I use two home screen plugins at once?",
+   "a": "You can install both, but only one should open when KOReader starts. Choose one as the start screen in its settings."
+  }
+ ],
+ "approved": false
+}

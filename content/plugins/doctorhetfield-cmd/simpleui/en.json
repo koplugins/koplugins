@@ -1,0 +1,54 @@
+{
+ "id": "doctorhetfield-cmd/simpleui",
+ "title": "SimpleUI KOReader Plugin: Home Screen and Navigation Bar",
+ "description": "SimpleUI gives KOReader a home screen built from modules, a bottom navigation bar and a top status bar. What it does, what it needs, and how to install it.",
+ "tagline": "A home screen built from modules, plus a navigation bar and status bar",
+ "summary_md": "## What SimpleUI does\n\nThe home screen is the heart of it. You build it from blocks: the book you are reading now, recently added and recently opened books, a to-be-read pile, a row of covers, your collections, a reading goal, reading statistics and a heatmap of the days you read, plus buttons for actions you use a lot. You choose which blocks appear and in what order, so a minimal setup can be just your current book and a goal, while a busy one can fill the screen.\n\nAlong the bottom, a navigation bar gives one-tap access to the parts of KOReader you visit most, such as the library, history and collections. Along the top, a status bar shows things like the time and battery without taking much room. SimpleUI also reworks the title bar of the library view and adds a quick settings bar for the switches you flip often, like front light and Wi-Fi.\n\nThere are style options for fonts, spacing and icons, and the plugin supports icon packs if you want a different look. A small animated companion can live on the home screen for those who like it, and can be turned off for those who don't.\n\nBecause it changes a lot of KOReader at once, SimpleUI has a backup and restore option for its own settings, and a factory reset that puts everything back to its defaults. That makes it safe to experiment with layouts.\n\n## Who it suits\n\nSimpleUI is a good fit if you keep many books on the device, read several at once, or like to see your reading statistics without digging through menus. If you prefer KOReader's plain file browser, or you only ever read one book at a time, you may find it more than you need. It doesn't change how pages are displayed while you read; it changes everything around reading.\n\nIt works alongside most other plugins. If you also use another plugin that replaces the home screen, such as Bookshelf, pick one of them as your start screen to avoid confusion.\n\n## What it needs\n\nSimpleUI needs a recent KOReader: version 2026.03 or newer. Check yours under Help, then Version, in KOReader's menu, and update KOReader first if it is older. The plugin is translated into several languages, and its author welcomes new translations.\n\n## Settings to try first\n\nStart with the home screen: remove the blocks you won't use, then add the reading goal if you track how much you read. Next, trim the navigation bar to the four or five places you really visit. Small changes make the biggest difference on a small e-ink screen.",
+ "install_md": "SimpleUI needs KOReader 2026.03 or newer, so check your version under Help, then Version, before you copy the `simpleui.koplugin` folder across.",
+ "faq": [
+  {
+   "q": "Does SimpleUI change how books look while reading?",
+   "a": "No. It changes the screens around reading: the home screen, navigation bar, status bar and library title bar."
+  },
+  {
+   "q": "Which KOReader version does SimpleUI need?",
+   "a": "KOReader 2026.03 or newer. Older versions should be updated first."
+  },
+  {
+   "q": "Can I undo SimpleUI's changes?",
+   "a": "Yes. It has a factory reset for its own settings, and you can switch the plugin off under Tools, More tools, Plugin management."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.03",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Needs KOReader 2026.03 or newer",
+   "source": "simpleui README, Requirements: 'KOReader v2026.03 or newer'"
+  },
+  {
+   "claim": "Adds a home screen, navigation bar, top status bar and reworked library title bar",
+   "source": "simpleui README intro"
+  },
+  {
+   "claim": "Home screen modules include currently reading, recent/new books, to-be-read, cover deck, collections, reading goals, stats, heatmap, quick actions",
+   "source": "simpleui README, Home Screen section"
+  },
+  {
+   "claim": "Has quick settings bar, style options, icon packs, a small companion (Tiny Critter), backup/restore and factory reset",
+   "source": "simpleui README section headings"
+  },
+  {
+   "claim": "Translated into several languages",
+   "source": "simpleui README, Translations section"
+  },
+  {
+   "claim": "Plugin folder is simpleui.koplugin",
+   "source": "simpleui release asset simpleui.koplugin.zip (GitHub release 3.1.1)"
+  }
+ ],
+ "readme_sha": "",
+ "approved": false
+}

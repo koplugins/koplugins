@@ -1,0 +1,13 @@
+{
+ "title": "KOReader sync plugins: progress, highlights and trackers",
+ "description": "KOReader sync plugins connect your reading to other services: progress sync, highlight export, reading trackers and note apps. Compare and download.",
+ "h1": "KOReader sync plugins",
+ "intro_md": "Sync plugins move your reading data out of the e-reader. Some keep reading progress in step across devices, others export highlights and notes to apps like Obsidian, Notion, Readwise or Zotero, and others update reading trackers and social reading sites with what you are reading and how far you have got.\n\n**What to look for.** Almost all sync plugins need Wi-Fi on the device and an account with the service they talk to, and many need an API key or token that you paste into the plugin's settings once. Check how each plugin handles that key and where it stores it. Read the plugin page for what it sends and when: some sync automatically on every page turn or sleep, others only when you ask. If a service changes its API, sync plugins are the first to break, so a recent update matters more here than anywhere.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Do sync plugins need Wi-Fi?",
+   "a": "Yes. They talk to an online service, so the e-reader needs Wi-Fi while syncing. Most also need an account or API key for that service."
+  }
+ ],
+ "approved": false
+}

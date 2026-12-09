@@ -1,0 +1,66 @@
+{
+ "id": "omer-faruq/appstore",
+ "title": "AppStore KOReader Plugin: Install Plugins On Your E-reader",
+ "description": "AppStore lets you browse, install and update KOReader plugins and user patches on the e-reader itself. What it does, the GitHub token, and how to install.",
+ "tagline": "Browse, install and update plugins and user patches on the device",
+ "summary_md": "## What AppStore does\n\nAppStore has one browser for two kinds of add-ons: plugins and user patches. You can filter by name, owner, topic and minimum stars, sort by stars, last update or name, and page through results. Filters stay set between visits.\n\nFor any entry you can open its README right in KOReader's own document viewer, which is handy for checking what a plugin does before installing it. Installing handles the plugin's archive, checks that it really is a KOReader plugin, and copies it to the right folder. User patches go to the patches folder instead.\n\nOnce plugins are installed, AppStore keeps track of them. It compares what you have with the latest version on GitHub and offers one-tap updates. You can ignore a particular release if you don't want it yet, switch an installed plugin or patch off, or delete it. Like any plugin change in KOReader, these take effect after a restart.\n\nResults are cached on the device, so the list stays usable when you are offline, and a refresh can be incremental, looking only at repositories that changed since last time.\n\n## The GitHub token question\n\nAppStore talks to GitHub's search directly from your e-reader. GitHub allows only a small number of anonymous searches per minute, so big refreshes can be slow. To raise that limit, AppStore lets you add a GitHub personal access token in its settings. It needs a classic token with the public_repo scope, because GitHub's search doesn't accept the newer fine-grained tokens. The token is optional: without it, AppStore still works, just more slowly.\n\nIf your e-reader can't reach GitHub's download servers well, AppStore can route downloads through a mirror. Searches still go to GitHub directly, so your token is never sent to a third party.\n\n## Who it suits\n\nAppStore suits readers who try new plugins often, or who want updates without plugging the device into a computer. If you only use one or two plugins, installing them by hand once is just as easy.\n\nOn the web, this site lists the same kind of plugins with reader reviews and install notes, which can help you decide what to install with AppStore.\n\n## What it needs\n\nAppStore needs KOReader 2024.12 or newer, or a recent nightly build. It uses network and archive features that are bundled in KOReader's normal releases, and it needs Wi-Fi on the device to browse and install.\n\n## A tip for first use\n\nThe first full refresh is the slowest, because AppStore reads every matching repository once. Run it while the e-reader is charging and on good Wi-Fi. Later refreshes only look at what changed, so they finish much faster.",
+ "install_md": "Copy the `appstore.koplugin` folder into KOReader's `plugins` folder once over USB. After that, AppStore can install and update other plugins over Wi-Fi.",
+ "faq": [
+  {
+   "q": "Do I need a GitHub token for AppStore?",
+   "a": "No, it is optional. A classic token with the public_repo scope raises GitHub's search limit so refreshes are faster. Fine-grained tokens don't work with GitHub's search."
+  },
+  {
+   "q": "Does AppStore work offline?",
+   "a": "Partly. It keeps a cache of earlier results on the device, so you can browse them offline, but installing and updating need Wi-Fi."
+  },
+  {
+   "q": "Can AppStore install user patches too?",
+   "a": "Yes. It browses and installs both plugins and user patches, and tracks updates for both."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2024.12",
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Unified browser for plugins and user patches, persistent filters, paging",
+   "source": "appstore README, Key Capabilities"
+  },
+  {
+   "claim": "Filters: owner, topic/name, minimum stars; sort by stars, updated, name",
+   "source": "appstore README, browsing section"
+  },
+  {
+   "claim": "README viewer opens README in KOReader's document renderer",
+   "source": "appstore README, Key Capabilities"
+  },
+  {
+   "claim": "Install pipeline verifies metadata, copies to plugins or patches",
+   "source": "appstore README, Key Capabilities"
+  },
+  {
+   "claim": "Update tracking with SHA comparisons; ignore release; disable/enable/delete need restart",
+   "source": "appstore README, Managing Installed Plugins"
+  },
+  {
+   "claim": "Offline cache; full vs incremental refresh",
+   "source": "appstore README, Cache & Offline Behavior; Full vs. Incremental Refresh"
+  },
+  {
+   "claim": "Optional classic PAT with public_repo; fine-grained tokens don't work with search",
+   "source": "appstore README, Configuration (GitHub PAT)"
+  },
+  {
+   "claim": "Download mirror for downloads only; API calls go to GitHub directly so the token isn't sent to the proxy",
+   "source": "appstore README, Download Source (mirror / proxy)"
+  },
+  {
+   "claim": "Requires KOReader nightly or 2024.12+",
+   "source": "appstore README, Requirements"
+  }
+ ],
+ "readme_sha": "",
+ "approved": false
+}

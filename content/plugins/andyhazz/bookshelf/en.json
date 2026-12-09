@@ -1,0 +1,66 @@
+{
+ "id": "andyhazz/bookshelf",
+ "title": "Bookshelf KOReader Plugin: Browse Your Library on a Shelf",
+ "description": "Bookshelf turns KOReader's start screen into shelves of covers and spines, by series, author, genre or collection. What it does, what it needs, how to install.",
+ "tagline": "Shelves of covers and spines for your library, by series, author or genre",
+ "summary_md": "## What Bookshelf does\n\nEach shelf is a row of books drawn from any source you like: recently read, a series, everything by one author, a genre, a KOReader collection or a folder. Shelves can show books in different styles, such as spines side by side, stacked covers, a simple list or a grid of covers, and you can switch to a full-screen grid when you want to see more at once.\n\nTapping a book shows a card with its cover, blurb, rating and how far you have read, so you can decide what to read next without opening several files. Filters and sort orders let you narrow a big library down quickly.\n\nTheme packs change the look of the shelves, for example to warmer colours or a seasonal style, and the plugin's author publishes a detailed user guide with videos covering every feature and setting.\n\nBookshelf can update itself from inside KOReader, through its own Updates menu, so after the first install you rarely need a computer again.\n\n## Who it suits\n\nBookshelf shines when your books have good metadata: series, authors and genres filled in, ideally managed with Calibre. The better the metadata, the richer the shelves. If your library is a folder of files with messy names, you will still get covers and folders, but fewer useful shelves.\n\nIf you already use SimpleUI or another home screen plugin, choose one of them as your start screen. Both can be installed, but only one should open when KOReader starts.\n\n## What it needs\n\nBookshelf needs KOReader 2025.08 or newer, and its author recommends 2026.03 or newer for the best results. It relies on KOReader's built-in Cover browser plugin, which is switched on in a normal KOReader install. If shelves show no covers, check that Cover browser is enabled under Tools, More tools, Plugin management.\n\nTo make Bookshelf open every time KOReader starts, go to the file browser's menu, first tab, and set Start with to Bookshelf.\n\nThe Download button on this page gives you the plugin's release, which unzips to a `bookshelf.koplugin` folder. If you download from GitHub yourself, use the release file `bookshelf.koplugin.zip` rather than the green Code button, because the code download has a different folder layout.\n\n## Getting the most from it\n\nSpend ten minutes on metadata before you judge the plugin. In Calibre, fill in series and series numbers, check that authors are spelled the same way across books, and add a genre or two. Send the books to your e-reader again, open Bookshelf, and the series and author shelves will fill in properly. A tidy library and this plugin work well together.",
+ "install_md": "After copying `bookshelf.koplugin` and restarting KOReader, set Start with to Bookshelf in the file browser's menu (first tab) if you want it to open every time.",
+ "faq": [
+  {
+   "q": "Why does Bookshelf show no covers?",
+   "a": "It relies on KOReader's Cover browser plugin. Make sure Cover browser is switched on under Tools, More tools, Plugin management."
+  },
+  {
+   "q": "How do I make Bookshelf open when KOReader starts?",
+   "a": "In the file browser's menu, first tab, set Start with to Bookshelf."
+  },
+  {
+   "q": "Can Bookshelf update itself?",
+   "a": "Yes. After the first install it can update from inside KOReader through its own Updates menu."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.08",
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Needs KOReader v2025.08 or newer, works best on v2026.03 or newer",
+   "source": "bookshelf README, Install"
+  },
+  {
+   "claim": "Browse by series, author, genre, collection; book card shows cover, blurb, rating, progress",
+   "source": "bookshelf README intro"
+  },
+  {
+   "claim": "Shelf styles: spines, list, stacks, cover grid, full-screen covers",
+   "source": "bookshelf README screenshot captions"
+  },
+  {
+   "claim": "Theme packs and a user guide with videos",
+   "source": "bookshelf README: Theme packs section; 'Read the user guide ... with videos'"
+  },
+  {
+   "claim": "Needs the Cover browser plugin",
+   "source": "bookshelf README: 'Bookshelf needs KOReader's Cover browser plugin'"
+  },
+  {
+   "claim": "Updates from inside KOReader via Bookshelf > Updates",
+   "source": "bookshelf README"
+  },
+  {
+   "claim": "Set Start with to bookshelf in file browser menu, first tab",
+   "source": "bookshelf README, Install step 4"
+  },
+  {
+   "claim": "Download bookshelf.koplugin.zip from Releases, not the green Code button",
+   "source": "bookshelf README, Install step 1"
+  },
+  {
+   "claim": "Install table lists Kindle, Kobo, PocketBook, Android",
+   "source": "bookshelf README, Install table"
+  }
+ ],
+ "readme_sha": "",
+ "approved": false
+}

@@ -1,0 +1,13 @@
+{
+ "title": "KOReader reading plugins: statistics, TTS and page tools",
+ "description": "KOReader reading plugins improve the reading itself: statistics and goals, time left, text to speech, chapter tools and page tweaks. Compare and download.",
+ "h1": "KOReader reading plugins",
+ "intro_md": "Reading plugins work while a book is open. Some show how much time is left in a chapter or a book, set reading goals, or keep richer statistics than KOReader's own. Others read text aloud, add focus aids, change how pages turn, or add tools for chapters, footnotes and progress bars.\n\n**What to look for.** Reading plugins run on every page turn, so on older e-readers a heavy one can make page turns slower. Try one at a time and keep the ones you notice yourself using. Text-to-speech plugins often depend on the device: what works on Android may not be available on a Kobo or Kindle, so check the device notes on each page. Statistics plugins read KOReader's own reading data, so they work best after you have read with KOReader for a while.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Will a reading plugin slow down page turns?",
+   "a": "A heavy one can, especially on older e-readers. Install one at a time and switch off any you don't use under Tools, More tools, Plugin management."
+  }
+ ],
+ "approved": false
+}

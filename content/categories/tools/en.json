@@ -1,0 +1,13 @@
+{
+ "title": "KOReader tool plugins: Wi-Fi, file transfer and more",
+ "description": "KOReader tool plugins add utilities: file transfer, remote control, backups, terminals, clocks, weather and plugin updates. Compare and download.",
+ "h1": "KOReader tool plugins",
+ "intro_md": "Tool plugins add utilities that aren't about a single book. Some move files to the e-reader over Wi-Fi or from a phone, others control the device remotely, back up KOReader's settings, or open a terminal. Others add small everyday helpers like a clock, a calendar or the weather, or install and update other plugins from the device itself.\n\n**What to look for.** Many tools need Wi-Fi, and some open a network service on the device while they run, such as a file transfer server or SSH. Switch those off when you aren't using them, especially on shared networks. Tools that reach deep into the system can depend on the device, so check the device notes on each page. Plugin managers install code onto your device, so the same advice applies to them as to any plugin: install from authors you trust.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Can I install plugins without a computer?",
+   "a": "Yes, with a plugin manager plugin such as AppStore. You still need to copy the manager itself onto the device once over USB."
+  }
+ ],
+ "approved": false
+}

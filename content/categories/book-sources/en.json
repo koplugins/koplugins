@@ -1,0 +1,13 @@
+{
+ "title": "KOReader book source plugins: OPDS, feeds and stores",
+ "description": "KOReader book source plugins bring books and articles to your e-reader: OPDS catalogs, feeds, read-later apps and media servers. Compare and download.",
+ "h1": "KOReader book source plugins",
+ "intro_md": "Book source plugins bring reading material to your e-reader without a computer. Some browse OPDS catalogs, such as your own Calibre library or public catalogs of free books. Others fetch articles from read-later apps and feeds, or connect to self-hosted media servers. Some focus on serialised web fiction and comics.\n\n**What to look for.** These plugins need Wi-Fi, and many need the address of a server or an account. Check whether a plugin works with a service you already use. We don't list plugins built to download books from shadow libraries, and plugin pages never point to pirate sources. General tools such as OPDS browsers are listed, and what you connect them to is up to you. KOReader also has a built-in OPDS catalog browser, so look at what a plugin adds beyond it.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Does KOReader already support OPDS?",
+   "a": "Yes, KOReader has a built-in OPDS catalog browser. Plugins in this category add other sources, or extra features on top of OPDS."
+  }
+ ],
+ "approved": false
+}

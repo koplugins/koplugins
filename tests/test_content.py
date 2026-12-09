@@ -71,3 +71,10 @@ def test_check_content_reports_problems(tmp_settings):
     problems = check_content(tmp_settings)
     assert any("en.json" in p and "title" in p for p in problems)
     assert any("ja.json" in p and "out of date" in p for p in problems)
+
+
+def test_unofficial_is_not_official():
+    doc = EN_DOC | {"approved": True, "summary_md": EN_DOC["summary_md"] + " An unofficial KOReader plugin directory."}
+    assert validate(doc, "plugin", "en", None, DENY) == []
+    doc = EN_DOC | {"approved": True, "summary_md": EN_DOC["summary_md"] + " The official KOReader plugin directory."}
+    assert any("banned" in e for e in validate(doc, "plugin", "en", None, DENY))

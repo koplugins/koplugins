@@ -1,0 +1,13 @@
+{
+ "title": "KOReader library plugins: shelves, covers and collections",
+ "description": "KOReader library plugins help you browse and organise books: shelves of covers, series and author views, collections and metadata. Compare and download.",
+ "h1": "KOReader library plugins",
+ "intro_md": "Library plugins help you find the next book to read. Some turn your books into shelves of covers or spines, grouped by series, author, genre or collection. Others improve how KOReader reads and shows metadata, add better sorting and filtering, or manage collections across a large library.\n\n**What to look for.** Most library plugins depend on good metadata. If your books carry series, author and genre information, usually managed with Calibre, these plugins have much more to work with; a folder of files with messy names gives them little. Some rely on KOReader's built-in Cover browser plugin to draw covers, so keep it switched on. If a library plugin also replaces the start screen, choose it or a home screen plugin, not both.\n\nEvery plugin below has a Download button on its page that gives a ready-to-install zip: one folder with the right name, packaged unchanged from the author's latest version on GitHub. Plugins are sorted by GitHub stars; reader reviews and download counts on each page help you compare them.",
+ "faq": [
+  {
+   "q": "Why does a library plugin show no covers?",
+   "a": "Many rely on KOReader's built-in Cover browser plugin. Check that it is switched on under Tools, More tools, Plugin management."
+  }
+ ],
+ "approved": false
+}
