@@ -1,0 +1,17 @@
+{
+ "title": "KOReader 外掛目錄：免費 JSON，不需權杖",
+ "description": "以 JSON 提供的免費 KOReader 外掛目錄：每個列入外掛的版本、校驗碼、下載連結、評分等資料。不需註冊、金鑰或 GitHub 權杖。",
+ "h1": "KOReader 外掛目錄",
+ "body_md": "每個列入的 KOReader 外掛都以純 JSON 公開在這裡，可以自由用在外掛商店、腳本、試算表或你自己的網站。不需要註冊，也不需要金鑰。\n\n## 為什麼公開\n\n裝置上的外掛商店會從每台電子書閱讀器各自搜尋 GitHub。GitHub 限制匿名訪客的搜尋次數，所以這些商店常常要讀者建立個人存取權杖。現成的目錄只要一次小小的下載，就能取代大量搜尋，完全不需要權杖。\n\n搜尋規則和 omer-faruq 的 [AppStore 外掛](https://github.com/omer-faruq/appstore.koplugin) 相同：標有 `koreader-plugin` 標籤的儲存庫，加上名稱包含 `koplugin` 的儲存庫。我們在這裡和資料中都註明了出處。\n\n## 從哪裡取得\n\n- **列入的外掛：** `https://koplugins.com/api/v1/catalog.json`\n- **未達門檻的外掛：** `https://koplugins.com/api/v1/known.json`\n- **單一外掛及其所有版本：** `https://koplugins.com/api/v1/plugin/<owner>/<name>`\n\n目錄中的下載連結是相對於 `https://koplugins.com` 的路徑（檔案中的 `base_url` 也有寫明）。\n\n## 每筆外掛資料包含什麼\n\n- `id`：擁有者與名稱，例如 `doctorhetfield-cmd/simpleui`，也是頁面網址的一部分。\n- `name`、`author`、`category` 和 `description`（我們有的每種語言的簡短說明）。\n- `folder`：zip 解壓後的資料夾名稱，例如 `simpleui.koplugin`。\n- `version`、`download_url`、`sha256` 和 `size`：目前版本與下載方式。校驗碼和大小會在 zip 打包完成後出現。\n- `hosted`：下載是來自本站，還是直接來自 GitHub。\n- `github_url`、`license`、`works_on` 和 `koreader_min`。\n- `rating`（讀者評論的平均分數與數量）、`downloads`、`updated`、`maintained` 和 `page_url`。\n\n## 多久更新一次\n\n每次我們檢查 GitHub 上是否有新外掛和新發行版時，就會重建目錄；檔案中的 `generated_at` 會標明時間。如果某次檢查看起來出了問題，例如 GitHub 中途失敗、外掛數量大幅減少，我們會保留先前的資料，而不是公開一份殘缺的清單。\n\n## 使用這些資料\n\n目錄可以自由再利用。歡迎附上 koplugins.com 的連結，但不強制。請做快取，一天最多抓取幾次。每個外掛的程式碼和授權都屬於它的作者。如果你需要我們沒有提供的欄位，請透過 [聯絡頁面](/contact) 告訴我們。",
+ "faq": [
+  {
+   "q": "使用目錄需要 GitHub 權杖嗎？",
+   "a": "不需要。目錄是本站上的純 JSON，不需要帳號或金鑰。"
+  },
+  {
+   "q": "我的外掛商店可以使用這份目錄嗎？",
+   "a": "可以，這正是它的用途。請做快取，一天最多抓取幾次。"
+  }
+ ],
+ "source_sha": "6e348719b50214e0a5012880b10d50971fe7bfbdc077496ba564e7bd27774ec3"
+}

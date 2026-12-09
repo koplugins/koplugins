@@ -1,0 +1,30 @@
+{
+ "title": "KOReader 外掛：下載、安裝與評論",
+ "description": "為 Kobo、Kindle、PocketBook 與 Android 找 KOReader 外掛。下載可直接安裝的 zip，照著簡單步驟安裝，再看看讀者的評論。",
+ "h1": "KOReader 外掛",
+ "body_md": "## KOReader 外掛能做什麼\n\nKOReader 本身就能讀 EPUB、PDF、DjVu、CBZ 等格式，也內建了一批外掛。社群製作的外掛則更進一步。有些改變閱讀器的外觀，例如首頁、用封面排列書庫的書架，或自訂頁首與頁尾。有些把 KOReader 連上你已經在用的服務：進度與畫線同步、閱讀紀錄、OPDS 書目、字典和單字卡。還有越來越多外掛加入 AI 助理、遊戲和各種小工具。\n\n每個外掛都是一個名稱以 `.koplugin` 結尾的資料夾。把這個資料夾複製到 KOReader 的 `plugins` 資料夾，下次啟動 KOReader 時就會載入。不需要帳號，也沒有安裝程式，就只是一個資料夾。\n\n## 下載後就能安裝\n\n外掛作者在 GitHub 上發布的方式各不相同。有些會附上整理好的發行版 zip，有些完全不發布版本；直接下載原始碼時，常常會解壓出名稱不對的資料夾，例如 `simpleui-main`，KOReader 不會載入它。\n\n本站每個外掛頁面上的下載按鈕，給你的 zip 解壓後只有一個名稱正確的資料夾，直接複製到 `plugins` 就好。裡面是作者的外掛，未經修改，依 GitHub 上的最新版本打包，並附上作者的授權檔案。每個頁面都會標明 zip 來自哪個 GitHub 發行版，以及它的 SHA-256 校驗碼。\n\n## 外掛如何列入清單\n\n我們在 GitHub 上尋找標有 `koreader-plugin` 標籤的儲存庫，以及名稱包含 `koplugin` 的儲存庫。這是 [AppStore 外掛](https://github.com/omer-faruq/appstore.koplugin) 在裝置上使用的搜尋規則，這個點子要歸功於它。\n\n外掛只要達到一個簡單的門檻就會列入：它是真正的 KOReader 外掛，不是分叉也沒有封存，作者在過去 12 個月內更新過，而且有 README、在 GitHub 上至少有兩顆星。每個列入的外掛都有自己的頁面。我們依熱門程度，分批為外掛撰寫本站專屬的介紹。專門用來從盜版電子書網站下載書籍的外掛不會列入。\n\n## 如何安裝外掛\n\n1. **下載**：在外掛頁面按下載按鈕，然後解壓縮。你會得到一個名稱以 `.koplugin` 結尾的資料夾。\n2. **複製資料夾**：透過 USB 複製到 KOReader 的 plugins 資料夾。Kobo 上是 `.adds/koreader/plugins`（`.adds` 是隱藏資料夾，請先顯示隱藏檔案）。Kindle 上是 `koreader/plugins`，PocketBook 上是 `applications/koreader/plugins`，Android 則是內部儲存空間中的 `koreader/plugins`。\n3. **重新啟動 KOReader**：大多數外掛會出現在上方選單，通常在工具圖示底下。任何外掛都可以在「工具 → 更多工具 → 外掛管理」中開啟或關閉。\n\n[完整安裝指南](/install) 詳細說明每種裝置，也包括如何更新和移除外掛。\n\n## 讀者評論\n\nGitHub 星數告訴你有多少開發者注意到一個外掛；這裡的評論則告訴你讀者在電子書閱讀器上實際用過之後的感想。任何人都能閱讀評論。撰寫評論需要用 Google 登入，所以每個人對每個外掛只能評論一次；你可以隨時編輯或刪除自己的評論。下載次數是本站實際的下載次數。\n\n## 這是 KOReader 官方網站嗎？\n\n不是。這是非官方的社群目錄，與 KOReader 專案無關。KOReader 本身在 koreader.rocks 與 GitHub 上，要下載 KOReader、回報 KOReader 的錯誤或閱讀官方使用手冊，請到那裡。外掛的問題最好到該外掛的 GitHub Issues 詢問，關於本站的問題請透過 [聯絡頁面](/contact)。\n\n完整的外掛目錄可以自由再利用，詳見 [目錄頁面](/catalog)。",
+ "faq": [
+  {
+   "q": "KOReader 外掛是免費的嗎？",
+   "a": "幾乎都是開放原始碼而且免費。請在各外掛頁面確認它的授權。本站不販售外掛。"
+  },
+  {
+   "q": "安裝 KOReader 外掛安全嗎？",
+   "a": "外掛在 KOReader 內執行，能存取你的書和設定，權限與 KOReader 本身相同。請安裝你信任的作者的外掛，先讀 README，也看看 GitHub 上最近的 Issues。列在這裡並不代表經過安全審查。"
+  },
+  {
+   "q": "外掛能在 Kindle 上用嗎？",
+   "a": "可以，前提是你的 Kindle 能執行 KOReader，而這需要先越獄。大多數外掛與裝置無關，若有依賴特定裝置的，外掛頁面會註明。"
+  },
+  {
+   "q": "KOReader 的 plugins 資料夾在哪裡？",
+   "a": "Kobo 是 .adds/koreader/plugins，Kindle 是 koreader/plugins，PocketBook 是 applications/koreader/plugins，Android 則是內部儲存空間中的 koreader/plugins。"
+  },
+  {
+   "q": "怎樣讓我的外掛列入清單？",
+   "a": "在 GitHub 儲存庫加上 koreader-plugin 主題，或在名稱中加入 koplugin。我們會定期檢查 GitHub。外掛需要有 README、至少兩顆星，而且在過去一年內有更新。"
+  }
+ ],
+ "checked": false,
+ "source_sha": "34cd86cf1905e882b45966b1cd81fbcdf8c1f1c4183e2ef78ef10bbe9edf64aa"
+}

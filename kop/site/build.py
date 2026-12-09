@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 from collections import Counter
 from dataclasses import dataclass, field
@@ -57,8 +58,18 @@ class Data:
     include_drafts: bool
 
 
-def md(text: str | None) -> str:
-    return markdown.markdown(text or "", extensions=["fenced_code", "tables", "sane_lists"])
+NOT_PAGES = ("/api/", "/download/", "/static/", "/auth/")
+
+
+def md(text: str | None, lang: str = "en") -> str:
+    """Markdown to HTML. Links to our own pages ('/install') get the page's language prefix ('/ja/install')."""
+    html = markdown.markdown(text or "", extensions=["fenced_code", "tables", "sane_lists"])
+    if lang == "en":
+        return html
+    def localize(m: re.Match) -> str:
+        path = m.group(1)
+        return m.group(0) if path.startswith(NOT_PAGES) else f'href="{lang_path(lang, path)}"'
+    return re.sub(r'href="(/(?!/)[^"]*)"', localize, html)
 
 
 def sparkline_svg(weeks: list[int]) -> str:
@@ -224,7 +235,7 @@ class Builder:
                         (doc or {}).get("faq")),
                 }
                 self.write("plugin.html", path, lang, page, p=v, doc=doc,
-                           summary_html=md((doc or {}).get("summary_md")), install_html=md((doc or {}).get("install_md")),
+                           summary_html=md((doc or {}).get("summary_md"), lang), install_html=md((doc or {}).get("install_md"), lang),
                            similar=[self.view(q, lang) for q in similar])
 
     def redirects(self) -> None:
@@ -272,7 +283,7 @@ class Builder:
             }
             shelf_key = next(iter(rows))
             self.write("home.html", "/", lang, page, doc=doc, h1=doc.get("h1") or t["home_h1_fallback"],
-                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang), shelf_key=shelf_key,
+                       body_html=md(doc.get("body_md"), lang), tiles=self.tiles(lang), shelf_key=shelf_key,
                        shelf=[self.view(p, lang) for p in rows[shelf_key][:6]],
                        rows=[(key, [self.view(p, lang) for p in plugins]) for key, plugins in rows.items()
                              if plugins and key != shelf_key])
@@ -288,7 +299,7 @@ class Builder:
                     "noindex": noindex,
                     "alternates": {} if noindex else self.alternates("page", "plugins", "/plugins")}
             self.write("browse.html", "/plugins", lang, page, h1=doc.get("h1") or t["browse_h1"],
-                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang),
+                       body_html=md(doc.get("body_md"), lang), tiles=self.tiles(lang),
                        views=[self.view(p, lang) for p in ordered])
 
     def category_pages(self) -> None:
@@ -310,7 +321,7 @@ class Builder:
                         "jsonld": self.jsonld([(t["breadcrumb_home"], SITE + lang_path(lang, "/")),
                                                (label, SITE + lang_path(lang, path))], (doc or {}).get("faq"))}
                 self.write("category.html", path, lang, page, doc=doc, h1=(doc or {}).get("h1") or label,
-                           intro_html=md((doc or {}).get("intro_md")), views=[self.view(p, lang) for p in members])
+                           intro_html=md((doc or {}).get("intro_md"), lang), views=[self.view(p, lang) for p in members])
 
     def launch_pages(self) -> None:
         d = self.d
@@ -326,7 +337,7 @@ class Builder:
                         "alternates": {} if noindex else self.alternates("page", name, en["path"]),
                         "jsonld": self.jsonld([], doc.get("faq"))}
                 self.write("page.html", en["path"], lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
-                           body_html=md(doc.get("body_md")))
+                           body_html=md(doc.get("body_md"), lang))
 
     def not_found(self) -> None:
         t = strings("en")

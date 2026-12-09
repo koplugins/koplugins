@@ -133,3 +133,13 @@ def test_home_json_is_checked(tmp_settings):
     tmp_settings.content_dir.mkdir(parents=True, exist_ok=True)
     (tmp_settings.content_dir / "home.json").write_text('{"not_on_home": "alice/simpleui"}')
     assert any(p.startswith("home.json:") for p in check_content(tmp_settings))
+
+
+def test_links_inside_page_text_stay_in_the_page_language(site):
+    body = "See [how to install](/install), [the API](/api/v1/catalog.json) and [GitHub](https://github.com). " + "Word " * 400
+    write_doc(site.settings.content_dir, "page", "about", "en", page_doc("about", body_md=body))
+    out = site.enable("ja").build()
+    ja = out.read("ja/about.html")
+    assert '<a href="/ja/install">how to install</a>' in ja
+    assert '<a href="/api/v1/catalog.json">the API</a>' in ja and '<a href="https://github.com">GitHub</a>' in ja
+    assert '<a href="/install">how to install</a>' in out.read("about.html")

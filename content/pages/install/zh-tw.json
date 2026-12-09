@@ -1,0 +1,26 @@
+{
+ "title": "在 Kobo、Kindle 等裝置安裝 KOReader 外掛",
+ "description": "如何在 Kobo、Kindle、PocketBook 與 Android 上安裝 KOReader 外掛，如何更新、關閉或移除，以及外掛無法載入時該檢查什麼。",
+ "h1": "如何安裝 KOReader 外掛",
+ "body_md": "KOReader 外掛是一個名稱以 `.koplugin` 結尾的資料夾。安裝外掛，就是把這個資料夾放進 KOReader 的 `plugins` 資料夾，然後重新啟動 KOReader。本指南說明這個資料夾在各裝置上的位置、如何更新或移除外掛，以及外掛沒有出現時該檢查什麼。\n\n你的電子書閱讀器或手機上需要已經裝好 KOReader。如果還沒有，請先參考 koreader.rocks 上 KOReader 官方的安裝說明。\n\n## 開始之前\n\n1. **下載外掛**：在本站的外掛頁面按下載按鈕。你會得到一個依作者 GitHub 上最新版本打包的 zip。\n2. **解壓縮**：你會得到剛好一個資料夾，名稱類似 `simpleui.koplugin`，裡面有一個叫 `_meta.lua` 的檔案。要複製的就是這個資料夾。如果你改從 GitHub 自己下載，請檢查資料夾名稱：下載原始碼時，常會解壓出 `simpleui-main` 這類資料夾，或是資料夾裡又包一層資料夾，修正之前 KOReader 不會載入。\n3. **看看外掛的注意事項**：有些外掛需要較新的 KOReader、某種字型、其他服務的帳號或特定設定。我們知道的都列在各外掛頁面上。\n\n## 在 Kobo 上安裝\n\n1. 用 USB 傳輸線把 Kobo 接上電腦，在閱讀器上點選「連線」。\n2. 打開 Kobo 的磁碟。KOReader 放在名為 `.adds` 的隱藏資料夾裡，所以要先顯示隱藏檔案：Mac 在 Finder 按 Cmd+Shift+.，Windows 選「檢視」再勾選「隱藏的項目」。\n3. 打開 `.adds/koreader/plugins`，把 `.koplugin` 資料夾複製進去。\n4. 安全退出 Kobo，打開 KOReader 並重新啟動一次。\n\n## 在 Kindle 上安裝\n\nKindle 必須先越獄才能執行 KOReader，以下假設你的 Kindle 上 KOReader 已經可以正常使用。\n\n1. 用 USB 傳輸線把 Kindle 接上電腦。\n2. 打開 Kindle 的磁碟，進入 `koreader/plugins`。\n3. 把 `.koplugin` 資料夾複製進去。\n4. 退出 Kindle，打開 KOReader 並重新啟動。\n\n## 在 PocketBook 上安裝\n\n1. 用 USB 連接 PocketBook，在裝置上選擇 PC 連線。\n2. 打開磁碟中的 `applications/koreader/plugins`。\n3. 把 `.koplugin` 資料夾複製進去，退出後重新啟動 KOReader。\n\n## 在 Android 上安裝\n\n1. 在 Android 上，KOReader 的檔案放在內部儲存空間的 `koreader` 資料夾。\n2. 用手機上的檔案管理員，或從電腦透過 USB 傳輸線，把 `.koplugin` 資料夾複製到 `koreader/plugins`。\n3. 完全關閉 KOReader，再重新打開。\n\n## 開啟或關閉外掛\n\n重新啟動後，大多數外掛會在 KOReader 的上方選單加入項目，通常在工具圖示底下。如果找不到，請打開「工具 → 更多工具 → 外掛管理」。那裡列出 KOReader 找到的每個外掛，可以逐一開啟或關閉。關閉的外掛仍然安裝著，只是不會載入。\n\n## 更新外掛\n\n從外掛頁面下載新版本，用新資料夾取代舊資料夾，資料夾名稱保持不變，然後重新啟動 KOReader。大多數外掛把設定存在 KOReader 自己的設定檔中，所以取代資料夾通常會保留你的設定；不過還是請看看外掛的版本說明，確認有沒有變動。\n\n如果你裝了很多外掛，AppStore 外掛可以直接在裝置上檢查更新。\n\n## 移除外掛\n\n從 `plugins` 資料夾刪除該外掛的資料夾，然後重新啟動 KOReader。如果只是想暫停一陣子，在外掛管理中關閉就夠了。\n\n## 外掛沒有出現時\n\n- **檢查資料夾名稱**：名稱必須以 `.koplugin` 結尾，例如 `bookshelf.koplugin`，而不是 `bookshelf-main`。\n- **檢查是否多包了一層資料夾**：`_meta.lua` 必須直接放在 `.koplugin` 資料夾裡。\n- **檢查外掛管理**：外掛可能已經安裝，只是被關閉了。\n- **檢查 KOReader 版本**：有些外掛需要較新的 KOReader。如果外掛頁面這樣寫，請更新 KOReader。\n- **完整重新啟動**：在某些裝置上，你得完全關閉 KOReader，而不只是讓它休眠。\n- **看看外掛在 GitHub 上的 Issues**：也許有人在同一款裝置上遇過同樣的問題。如果沒有，請開一個 Issue，寫明裝置型號、KOReader 版本和你看到的情況。\n\n如果加入外掛後 KOReader 當掉，請刪除該外掛的資料夾並重新啟動。KOReader 會在自己的資料夾裡寫入 `crash.log` 檔案，能幫助外掛作者找出原因。",
+ "faq": [
+  {
+   "q": "安裝 KOReader 外掛需要電腦嗎？",
+   "a": "在 Kobo、Kindle 和 PocketBook 上，通常要從電腦透過 USB 複製資料夾。在 Android 上則可以改用手機上的檔案管理員。"
+  },
+  {
+   "q": "為什麼我的 Kobo 上找不到 .adds 資料夾？",
+   "a": "它是隱藏資料夾。在電腦的檔案管理員中顯示隱藏檔案後，它就會出現在 Kobo 磁碟的最上層。"
+  },
+  {
+   "q": "可以不重新啟動 KOReader 就安裝外掛嗎？",
+   "a": "不行。KOReader 在啟動時載入外掛，所以新增、更新或移除外掛之後都要重新啟動。"
+  },
+  {
+   "q": "外掛在每種裝置上都能用嗎？",
+   "a": "大多數外掛在能執行 KOReader 的地方都能用。有些依賴特定裝置，或需要 Wi-Fi、觸控螢幕等功能，它們的頁面會註明。"
+  }
+ ],
+ "checked": false,
+ "source_sha": "ee25c9ee5f4ba3363c157b52741aa0fb44bd83b65e7d49b91949ef0b31f54e79"
+}
