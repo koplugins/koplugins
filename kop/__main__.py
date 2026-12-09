@@ -82,11 +82,45 @@ def cmd_releases(_args) -> int:
     return 0
 
 
+def cmd_reviews(args) -> int:
+    from kop.db import DB
+    from kop.moderation import format_review, list_new
+
+    db = DB(_settings().db_path)
+    if args.action == "new":
+        rows = list_new(db, args.days, None)
+        for r in rows:
+            print(format_review(r))
+        print(f"{len(rows)} reviews in the last {args.days} days")
+        return 0
+    if db.review(args.id) is None:
+        print(f"no review #{args.id}")
+        return 1
+    if args.action in ("hide", "unhide"):
+        db.set_hidden(args.id, args.action == "hide")
+    else:
+        db.reply(args.id, " ".join(args.text))
+    print(format_review(db.review(args.id)))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("crawl", help="crawl GitHub and rewrite data/catalog.json (weekly)").set_defaults(func=cmd_crawl)
     sub.add_parser("releases", help="package new releases of featured plugins (daily)").set_defaults(func=cmd_releases)
+    rv = sub.add_parser("reviews", help="moderate reviews").add_subparsers(dest="action", required=True)
+    n = rv.add_parser("new", help="list recent reviews")
+    n.add_argument("--days", type=int, default=7)
+    n.set_defaults(func=cmd_reviews)
+    for action in ("hide", "unhide"):
+        a = rv.add_parser(action)
+        a.add_argument("id", type=int)
+        a.set_defaults(func=cmd_reviews)
+    rp = rv.add_parser("reply", help="add or replace the owner's reply")
+    rp.add_argument("id", type=int)
+    rp.add_argument("text", nargs="+")
+    rp.set_defaults(func=cmd_reviews)
     h = sub.add_parser("hosting", help="stop/resume hosting, hide/unhide, pin/unpin a plugin")
     from kop.hosting import ACTIONS
     h.add_argument("action", choices=ACTIONS)

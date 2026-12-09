@@ -16,3 +16,7 @@ def test_hosting_command_exists():
 
 def test_releases_command_exists():
     assert "releases" in commands()
+
+
+def test_reviews_command_exists():
+    assert "reviews" in commands()

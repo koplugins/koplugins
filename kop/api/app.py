@@ -10,7 +10,7 @@ from typing import Callable
 
 from fastapi import FastAPI
 
-from kop.api import auth, downloads
+from kop.api import auth, downloads, reviews
 from kop.api.common import RateLimiter
 from kop.api.live import Live
 from kop.config import Settings
@@ -46,6 +46,7 @@ def create_app(settings: Settings, *, gh=None, providers=None, builder: Callable
     st.providers = providers
     app.include_router(downloads.router)
     app.include_router(auth.router)
+    app.include_router(reviews.router)
     return app
 
 
