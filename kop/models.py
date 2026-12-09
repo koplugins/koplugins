@@ -72,6 +72,11 @@ class Plugin:
     category: str
 
     @property
+    def name(self) -> str:
+        n = self.details.name
+        return n[: -len(".koplugin")] if n.lower().endswith(".koplugin") else n
+
+    @property
     def version(self) -> str:
         d = self.details
         if d.latest_release:
