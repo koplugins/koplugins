@@ -232,3 +232,13 @@ h3 { font-size: 19px; margin: 28px 0 8px; }
   .row-name { font-size: 18px; }
   .row-tag { font-size: 15px; }
 }
+
+/* reviews tab: feedback from elsewhere, then reviews on this site */
+.elsewhere { margin: 0 0 36px; }
+.elsewhere h3, .reader-reviews-h { margin-top: 8px; }
+.elsewhere .note, .review-prompt { color: var(--graphite); font-size: 15px; margin: 0 0 14px; }
+.elsewhere ul { list-style: none; padding: 0; margin: 0; }
+.elsewhere li { padding: 12px 0; border-top: 1px solid var(--rule); }
+.elsewhere li:last-child { border-bottom: 1px solid var(--rule); }
+.elsewhere li a { color: var(--graphite); font-size: 14px; white-space: nowrap; overflow-wrap: anywhere; }
+@media (max-width: 700px) { .elsewhere li a { white-space: normal; } }

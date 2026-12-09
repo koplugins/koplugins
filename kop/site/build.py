@@ -25,14 +25,14 @@ from kop.i18n import HREFLANG, HTML_LANG, SITE, prefix, strings
 from kop.ids import IdRegistry
 from kop.models import Plugin
 from kop.site.covers import cover
-from kop.site.data import home_rows, pick_name, pick_tagline, public_catalog, public_known
+from kop.site.data import home_rows, pick_feedback, pick_name, pick_tagline, public_catalog, public_known
 
 HERE = Path(__file__).parent
 SIMILAR = 5
 JS_KEYS = ["readme_loading", "read_on_github", "changes_loading", "changes_none", "reviews_none", "review_write",
            "review_edit", "review_delete", "review_your_rating", "review_placeholder", "review_submit",
            "review_display_name", "review_owner_reply", "review_error", "review_delete_account", "reviews_count",
-           "sign_in_google", "sign_out", "no_results", "known_heading", "known_note"]
+           "sign_in_google", "sign_out", "no_results", "known_heading", "known_note", "review_prompt"]
 
 
 @dataclass
@@ -91,6 +91,12 @@ def fmt_date(iso: str, lang: str) -> str:
         return iso or ""
     y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
     return f"{d} {MONTHS[m - 1]} {y}" if lang == "en" else f"{y}年{m}月{d}日"
+
+
+def fmt_month(ym: str, lang: str) -> str:
+    """'2026-03' -> 'Mar 2026' in English, '2026年3月' in Japanese and Chinese."""
+    y, m = int(ym[:4]), int(ym[5:7])
+    return f"{MONTHS[m - 1]} {y}" if lang == "en" else f"{y}年{m}月"
 
 
 def lang_path(lang: str, path: str) -> str:
@@ -236,7 +242,9 @@ class Builder:
                 }
                 self.write("plugin.html", path, lang, page, p=v, doc=doc,
                            summary_html=md((doc or {}).get("summary_md"), lang), install_html=md((doc or {}).get("install_md"), lang),
-                           similar=[self.view(q, lang) for q in similar])
+                           similar=[self.view(q, lang) for q in similar],
+                           feedback=[{**pt, "date_text": fmt_month(pt["date"], lang)}
+                                     for pt in pick_feedback(d.content, p.id, lang)])
 
     def redirects(self) -> None:
         live = {p.id for p in self.d.plugins}

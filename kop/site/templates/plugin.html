@@ -38,7 +38,20 @@
         <div class="readme" data-readme data-github="{{ p.github_url }}"></div>
       </section>
       <section id="changes" data-panel="changes" hidden><div data-changes></div></section>
-      <section id="reviews" data-panel="reviews" hidden><div data-reviews></div></section>
+      <section id="reviews" data-panel="reviews" hidden>
+        {% if feedback %}
+        <div class="elsewhere">
+          <h3>{{ t.elsewhere_h }}</h3>
+          <p class="note">{{ t.elsewhere_note }}</p>
+          <ul>
+            {% for f in feedback %}<li>{{ f.text }} <a href="{{ f.url }}" rel="noopener nofollow">{{ f.where }}, {{ f.date_text }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+        <h3 class="reader-reviews-h">{{ t.reader_reviews_h }}</h3>
+        <div data-reviews></div>
+      </section>
     </div>
 
     <aside class="sidebar">

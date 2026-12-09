@@ -33,6 +33,17 @@ def pick_tagline(content: Content, plugin: Plugin, lang: str, include_drafts: bo
     return desc.strip() if lang == "en" and is_latin(desc) else ""
 
 
+def pick_feedback(content: Content, plugin_id: str, lang: str) -> list[dict]:
+    """Readers' feedback points in this language, with their English sources; [] unless fully translated."""
+    points = content.feedback.get("en", {}).get(plugin_id) or []
+    if lang == "en" or not points:
+        return [dict(pt) for pt in points]
+    texts = content.feedback.get(lang, {}).get(plugin_id) or []
+    if len(texts) != len(points):
+        return []
+    return [{**pt, "text": text} for pt, text in zip(points, texts)]
+
+
 def home_rows(plugins: list[Plugin], ratings: dict[str, Rating], downloads: dict[str, int],
               not_on_home: set[str] = frozenset()) -> dict[str, list[Plugin]]:
     plugins = [p for p in plugins if p.id not in not_on_home]

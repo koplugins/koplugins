@@ -118,5 +118,9 @@
  "updated_on": "{date} 更新",
  "all_plugins_link": "查看全部 {n} 個外掛",
  "stars_suffix": "GitHub 星數",
- "skip_link": "跳到內容"
+ "skip_link": "跳到內容",
+ "elsewhere_h": "讀者在其他地方怎麼說",
+ "elsewhere_note": "我們對公開討論的摘要，每則都連到出處。不計入評分。",
+ "reader_reviews_h": "koplugins 上的評論",
+ "review_prompt": "在電子書閱讀器上用過這個外掛嗎？告訴其他讀者用起來如何。登入是為了讓每人只評論一次，我們不會保存你的電子郵件。"
 }

@@ -37,3 +37,33 @@ def test_feedback_rules():
 def test_check_content_reports_feedback(tmp_settings):
     write_feedback(tmp_settings.content_dir, "en", {"a/b": [{**GOOD, "text": ""}]})
     assert any(p.startswith("feedback/en.json: a/b: empty") for p in check_content(tmp_settings))
+
+
+def test_block_shows_in_reviews_with_source(site):
+    write_feedback(site.settings.content_dir, "en", {"alice/simpleui": [GOOD]})
+    write_feedback(site.settings.content_dir, "ja", {"alice/simpleui": ["読者に好評。"]})
+    out = site.enable("ja").build()
+    en = out.read("plugin/alice/simpleui.html")
+    assert "What readers say elsewhere" in en and "Readers like it." in en
+    assert 'href="https://www.mobileread.com/forums/showthread.php?t=1"' in en and "MobileRead, Mar 2026" in en
+    assert en.index('id="reviews"') < en.index("Readers like it.") < en.index("Reviews on koplugins") < en.index("data-reviews>")
+    ja = out.read("ja/plugin/alice/simpleui.html")
+    assert "読者に好評。" in ja and "MobileRead, 2026年3月" in ja and "Readers like it." not in ja
+
+
+def test_no_translation_means_no_block_not_english(site):
+    from kop.i18n import strings
+    write_feedback(site.settings.content_dir, "en", {"alice/simpleui": [GOOD]})
+    ja = site.enable("ja").build().read("ja/plugin/alice/simpleui.html")
+    assert "Readers like it." not in ja and strings("ja")["elsewhere_h"] not in ja
+
+
+def test_no_feedback_no_block_but_reader_reviews_still_introduced(site):
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert "What readers say elsewhere" not in html and "Reviews on koplugins" in html
+    assert '"review_prompt"' in html
+
+
+def test_feedback_text_is_escaped(site):
+    write_feedback(site.settings.content_dir, "en", {"alice/simpleui": [{**GOOD, "text": "x <b>y</b>"}]})
+    assert "<b>y</b>" not in site.build().read("plugin/alice/simpleui.html")

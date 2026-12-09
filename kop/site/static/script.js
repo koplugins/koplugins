@@ -162,6 +162,7 @@
     function reviewForm(me, mine) {
       var wrap = el("div", { "class": "review-form" });
       if (!me.signed_in) {
+        wrap.appendChild(el("p", { "class": "review-prompt" }, I.review_prompt));
         var google = (me.providers || []).filter(function (p) { return p.key === "google"; }).length;
         var key = google ? "google" : ((me.providers || [])[0] || {}).key;
         if (key) {
