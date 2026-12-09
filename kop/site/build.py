@@ -23,7 +23,7 @@ from kop.hosting import HostingRules
 from kop.i18n import HREFLANG, HTML_LANG, SITE, prefix, strings
 from kop.ids import IdRegistry
 from kop.models import Plugin
-from kop.site.data import home_rows, public_catalog, public_known
+from kop.site.data import home_rows, pick_tagline, public_catalog, public_known
 
 HERE = Path(__file__).parent
 SIMILAR = 5
@@ -158,7 +158,7 @@ class Builder:
             provenance = t["provenance_pending"].format(version=served)
         return {
             "id": p.id, "name": p.name, "url": prefix(lang) + f"/plugin/{p.id}",
-            "tagline": (doc or {}).get("tagline") or (en_doc.get("tagline") if lang == "en" else None) or det.description or "",
+            "tagline": pick_tagline(d.content, p, lang, d.include_drafts),
             "author_login": det.owner, "author_url": f"https://github.com/{det.owner}",
             "folder": current["folder"] if current else p.folder, "version": served,
             "versions": [{"version": b["version"], "date": b["built_at"][:10], "sha256": b["sha256"], "size": b["size"],

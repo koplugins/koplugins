@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from kop.catalog import CREDIT, CREDIT_URL
-from kop.content import Content, indexable
+from kop.content import Content, indexable, is_latin
 from kop.db import Rating
 from kop.hosting import HostingRules
 from kop.i18n import LANGS, SITE
@@ -14,6 +14,19 @@ from kop.models import Plugin
 TOP_RATED_MIN_REVIEWS = 3
 MIN_DOWNLOADS_FOR_RANKING = 500
 ROW_SIZE = 8
+
+
+def pick_tagline(content: Content, plugin: Plugin, lang: str, include_drafts: bool = False) -> str:
+    """Our own line in this language; English may fall back to GitHub's text if it is English. Never another language."""
+    if indexable(content, "plugin", plugin.id, lang, include_drafts):
+        line = (content.plugin(plugin.id, lang) or {}).get("tagline")
+        if line:
+            return line
+    line = content.taglines.get(lang, {}).get(plugin.id)
+    if line:
+        return line
+    desc = plugin.details.description or ""
+    return desc.strip() if lang == "en" and is_latin(desc) else ""
 
 
 def home_rows(plugins: list[Plugin], ratings: dict[str, Rating], downloads: dict[str, int]) -> dict[str, list[Plugin]]:
@@ -38,12 +51,7 @@ def public_catalog(plugins: list[Plugin], builds: dict[str, list[dict]], ratings
         served = rules.served_version(p)
         build = next((b for b in builds.get(p.id, []) if b["version"] == served), None)
         en_doc = (content.plugin(p.id, "en") or {}) if indexable(content, "plugin", p.id, "en") else {}
-        desc = {}
-        for lang in LANGS:
-            if indexable(content, "plugin", p.id, lang):
-                desc[lang] = content.plugin(p.id, lang).get("tagline")
-        if not desc.get("en") and p.details.description:
-            desc["en"] = p.details.description
+        desc = {lang: pick_tagline(content, p, lang) for lang in LANGS}
         rating = ratings.get(p.id)
         rows.append({
             "id": p.id, "name": p.name, "author": p.details.owner, "category": p.category,

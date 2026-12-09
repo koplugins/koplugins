@@ -9,8 +9,9 @@ from collections import defaultdict, deque
 
 from fastapi import HTTPException, Request
 
+from kop.content import LINK_RE  # noqa: F401  (re-exported for the API)
+
 BOT_RE = re.compile(r"bot|crawler|spider|slurp|facebookexternalhit|preview", re.I)
-LINK_RE = re.compile(r"https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|ru|cn|xyz|info|top|me|app|dev|site|online|shop|biz)\b", re.I)
 
 
 def client_ip(request: Request) -> str:

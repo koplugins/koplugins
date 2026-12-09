@@ -16,6 +16,8 @@ from kop.categories import CATEGORIES
 from kop.i18n import KEY_PAGES, LANGS, TEXT_LIMITS
 
 COPY_RUN = 12  # words in a row shared with the README = copying
+TAGLINE_MAX = {"en": 120, "ja": 60, "zh-tw": 50}
+LINK_RE = re.compile(r"https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|ru|cn|xyz|info|top|me|app|dev|site|online|shop|biz)\b", re.I)
 MIN_WORDS = {"plugin": 400, "page": 150, "category": 150}
 TEXT_FIELDS = ["title", "description", "h1", "tagline", "summary_md", "install_md", "body_md", "intro_md", "faq"]
 BANNED = [
@@ -83,6 +85,7 @@ def _copied_run(text: str, readme: str) -> str | None:
 class Content:
     docs: dict[tuple[str, str, str], dict] = field(default_factory=dict)  # (kind, key, lang) -> doc
     files: dict[tuple[str, str, str], Path] = field(default_factory=dict)
+    taglines: dict[str, dict[str, str]] = field(default_factory=dict)  # lang -> {plugin id: one-line description}
 
     def get(self, kind: str, key: str, lang: str) -> dict | None:
         return self.docs.get((kind, key, lang))
@@ -119,7 +122,33 @@ def load_content(content_dir: str | Path) -> Content:
         if key:
             c.docs[key] = json.loads(path.read_text())
             c.files[key] = path
+    for lang in LANGS:
+        p = content_dir / "taglines" / f"{lang}.json"
+        if p.exists():
+            c.taglines[lang] = json.loads(p.read_text() or "{}")
     return c
+
+
+def is_latin(text: str) -> bool:
+    letters = [ch for ch in text or "" if ch.isalpha()]
+    return bool(letters) and sum(ch.isascii() for ch in letters) / len(letters) >= 0.8
+
+
+def validate_taglines(mapping: dict, lang: str, denylist: dict) -> list[str]:
+    errs = []
+    for pid, line in mapping.items():
+        if not isinstance(line, str) or not line.strip():
+            errs.append(f"{pid}: empty")
+            continue
+        if len(line) > TAGLINE_MAX[lang]:
+            errs.append(f"{pid}: {len(line)} characters; at most {TAGLINE_MAX[lang]}")
+        if LINK_RE.search(line):
+            errs.append(f"{pid}: contains a link")
+        if "<" in line or ">" in line:
+            errs.append(f"{pid}: contains < or >")
+        errs += [f"{pid}: banned text '{b}'" for b in banned_in(line.lower())]
+        errs += [f"{pid}: names a denied site {d}" for d in denylist.get("domains", []) if d.lower() in line.lower()]
+    return errs
 
 
 def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist: dict) -> list[str]:
@@ -220,4 +249,7 @@ def check_content(settings, paths: list[Path] | None = None) -> list[str]:
             en = content.get(kind, key, "en")
             errs += ["no English original"] if en is None else consistency(en, doc)
         problems += [f"{rel}: {e}" for e in errs]
+    if wanted is None:
+        for lang, mapping in sorted(content.taglines.items()):
+            problems += [f"taglines/{lang}.json: {e}" for e in validate_taglines(mapping, lang, denylist)]
     return problems
