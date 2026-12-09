@@ -16,13 +16,13 @@ class FileCache:
     def _path(self, key: str) -> Path:
         return self.dir / (hashlib.sha256(key.encode()).hexdigest() + ".json")
 
-    def get(self, key: str) -> dict | None:
+    def get(self, key: str, allow_stale: bool = False) -> dict | None:
         p = self._path(key)
         try:
             body = json.loads(p.read_text())
         except (FileNotFoundError, ValueError):
             return None
-        return body["value"] if time.time() - body["at"] < self.ttl else None
+        return body["value"] if allow_stale or time.time() - body["at"] < self.ttl else None
 
     def set(self, key: str, value: dict) -> None:
         self.dir.mkdir(parents=True, exist_ok=True)

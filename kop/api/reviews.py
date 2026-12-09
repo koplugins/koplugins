@@ -8,7 +8,7 @@ from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel, Field
 
 from kop.api.auth import get_user
-from kop.api.common import LINK_RE, client_ip, ip_hash, require_origin
+from kop.api.common import LINK_RE, client_ip, ip_hash, raise_if_moved, require_origin
 from kop.i18n import LANGS
 
 MAX_REVIEW_CHARS = 2000
@@ -25,6 +25,8 @@ class ReviewBody(BaseModel):
 
 def _plugin(request: Request, owner: str, name: str):
     plugin = request.app.state.live.plugins().get(f"{owner}/{name}")
+    if plugin is None:
+        raise_if_moved(request, f"{owner}/{name}")
     if plugin is None or request.app.state.live.rules().mode(plugin) == "hidden":
         raise HTTPException(status_code=404, detail="no such plugin")
     return plugin

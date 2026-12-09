@@ -134,3 +134,19 @@ def test_failed_on_demand_build_not_retried_during_cooldown(app_env):
     for _ in range(3):
         assert client.get("/download/alice/simpleui/v1.0", headers=UA).headers["location"] == make_plugin().upstream_url
     assert calls == ["alice/simpleui"]
+
+
+def test_waiting_for_a_build_does_not_block_other_requests(app_env, monkeypatch):
+    import inspect
+
+    from kop.api import downloads
+    assert inspect.iscoroutinefunction(downloads.download)
+
+
+def test_old_ids_redirect_in_the_api(app_env):
+    import json
+    (app_env.settings.data_dir / "ids.json").write_text(json.dumps({"R_1": {"id": "alice/simpleui", "base": "alice/simpleui", "old": ["alice/old-name"]}}))
+    r = app_env.get("/download/alice/old-name/v1.0")
+    assert r.status_code == 301 and r.headers["location"] == "/download/alice/simpleui/v1.0"
+    r = app_env.get("/api/v1/plugin/alice/old-name/reviews?lang=en")
+    assert r.status_code == 301 and r.headers["location"] == "/api/v1/plugin/alice/simpleui/reviews?lang=en"

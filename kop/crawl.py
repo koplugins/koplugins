@@ -11,6 +11,7 @@ from pathlib import Path
 from kop.catalog import build_catalog, read_catalog, write_catalog
 from kop.config import Settings
 from kop.ids import IdRegistry
+from kop.migrate import migrate_ids, remap_meta
 
 log = logging.getLogger("kop.crawl")
 
@@ -35,8 +36,11 @@ def run_crawl(settings: Settings, gh, now: datetime, git) -> CrawlResult:
     git.pull()
     previous = read_catalog(data / "catalog.json")
     ids = IdRegistry(data / "ids.json")
-    plugins = build_catalog(gh.discover(), now.date(), _read_json(data / "denylist.json", {}), ids,
-                            _read_json(data / "meta.json", {}), previous)
+    repos = gh.discover()
+    for d in repos:  # assign ids first, so renames are known before category overrides are looked up
+        ids.id_for(d)
+    plugins = build_catalog(repos, now.date(), _read_json(data / "denylist.json", {}), ids,
+                            remap_meta(_read_json(data / "meta.json", {}), ids.moves), previous)
 
     listed = [p for p in plugins if p.level == "listed"]
     res = CrawlResult(listed=len(listed), featured=sum(p.featured for p in plugins),
@@ -49,7 +53,8 @@ def run_crawl(settings: Settings, gh, now: datetime, git) -> CrawlResult:
 
     prev_ids = {p.id for p in previous if p.level == "listed"}
     res.new_ids = [p.id for p in listed if p.id not in prev_ids]
+    moved = migrate_ids(settings, ids.moves)
     write_catalog(data / "catalog.json", plugins, now)
     ids.save()
-    git.commit_and_push(["data/catalog.json", "data/ids.json"], f"data: catalog {now.date().isoformat()}")
+    git.commit_and_push(["data/catalog.json", "data/ids.json", *moved], f"data: catalog {now.date().isoformat()}")
     return res

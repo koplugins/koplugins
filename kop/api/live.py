@@ -6,6 +6,7 @@ from pathlib import Path
 
 from kop.catalog import read_catalog
 from kop.hosting import HostingRules
+from kop.ids import IdRegistry
 from kop.models import Plugin
 
 
@@ -30,9 +31,14 @@ class Live:
         self._plugins = _Watched(settings.data_dir / "catalog.json",
                                  lambda p: {x.id: x for x in read_catalog(p) if x.level == "listed"})
         self._rules = _Watched(settings.data_dir / "hosting.json", HostingRules.load)
+        self._ids = _Watched(settings.data_dir / "ids.json",
+                             lambda p: IdRegistry(p).old_ids() if p.exists() else {})
 
     def plugins(self) -> dict[str, Plugin]:
         return self._plugins.get()
 
     def rules(self) -> HostingRules:
         return self._rules.get()
+
+    def old_ids(self) -> dict[str, str]:
+        return self._ids.get()

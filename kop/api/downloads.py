@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import logging
 import threading
 import time
@@ -12,7 +13,7 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import RedirectResponse
 
-from kop.api.common import client_ip, ip_hash, is_bot
+from kop.api.common import client_ip, ip_hash, is_bot, raise_if_moved
 from kop.models import Plugin
 
 log = logging.getLogger("kop.downloads")
@@ -36,7 +37,7 @@ class BuildTracker:
         with self.lock:
             if self.futures.get(key) is fut:
                 self.futures.pop(key, None)
-            if fut.exception() is not None or not fut.result():
+            if fut.cancelled() or fut.exception() is not None or not fut.result():
                 self.failed[key] = time.monotonic()
 
     def cooling_down(self, key: tuple[str, str]) -> bool:
@@ -65,11 +66,13 @@ def _redirect(url: str, build: dict | None = None) -> RedirectResponse:
 
 
 @router.get("/download/{owner}/{name}/{version}")
-def download(owner: str, name: str, version: str, request: Request):
+async def download(owner: str, name: str, version: str, request: Request):
     st = request.app.state
     pid = f"{owner}/{name}"
     plugin = st.live.plugins().get(pid)
     rules = st.live.rules()
+    if plugin is None:
+        raise_if_moved(request, pid)
     if plugin is None or rules.mode(plugin) == "hidden":
         raise HTTPException(status_code=404, detail="no such plugin")
     served = rules.served_version(plugin)
@@ -89,8 +92,10 @@ def download(owner: str, name: str, version: str, request: Request):
         if st.builds.cooling_down((plugin.id, plugin.version)):
             return _redirect(plugin.upstream_url)
         try:
-            build = st.builds.start(st.builder, plugin).result(timeout=ON_DEMAND_TIMEOUT)
-        except FutureTimeout:
+            fut = st.builds.start(st.builder, plugin)
+            # Waiting is async so a slow build never holds a worker thread; shield keeps the build running.
+            build = await asyncio.wait_for(asyncio.shield(asyncio.wrap_future(fut)), ON_DEMAND_TIMEOUT)
+        except (FutureTimeout, asyncio.TimeoutError):
             log.warning("on-demand build of %s timed out; sending GitHub's file", pid)
             return _redirect(plugin.upstream_url)
         except Exception as e:

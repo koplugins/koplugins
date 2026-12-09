@@ -43,3 +43,19 @@ class RateLimiter:
             return False
         q.append(now)
         return True
+
+
+class Moved(Exception):
+    """The plugin id in this URL is an old id; answered with a 301 to the same URL under the new id."""
+
+    def __init__(self, url: str):
+        self.url = url
+
+
+def raise_if_moved(request: Request, pid: str) -> None:
+    new = request.app.state.live.old_ids().get(pid)
+    if new:
+        path = request.url.path
+        i = path.index(pid)
+        url = path[:i] + new + path[i + len(pid):]
+        raise Moved(url + (f"?{request.url.query}" if request.url.query else ""))

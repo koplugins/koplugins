@@ -79,3 +79,17 @@ def test_details_lists_versions_with_checksums(api_env):
 
 def test_unknown_plugin_404(api_env):
     assert api_env.get("/api/v1/plugin/nobody/nothing").status_code == 404
+
+
+def test_stale_readme_served_when_github_is_down(api_env, monkeypatch):
+    api_env.get("/api/v1/plugin/alice/simpleui/readme")
+    monkeypatch.setattr("kop.api.plugins.README_TTL", 0)
+    api_env.gh.fail = True
+    r = api_env.get("/api/v1/plugin/alice/simpleui/readme")
+    assert r.status_code == 200 and "docs/shot.png" in r.json()["html"]
+
+
+def test_api_github_client_fails_fast(tmp_settings):
+    from kop.api.app import create_app
+    app = create_app(tmp_settings, builder=lambda p: None)
+    assert app.state.gh.retries == 1 and app.state.gh.http.timeout.read <= 5

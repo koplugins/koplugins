@@ -197,6 +197,13 @@ class DB:
             f"SELECT {REVIEW_COLS} FROM reviews r JOIN users u ON u.id = r.user_id "
             "WHERE r.updated_at >= ? ORDER BY r.updated_at DESC, r.id DESC", (ts,)))
 
+    def rename_plugin(self, old: str, new: str) -> None:
+        """Move everything stored under a plugin id to its new id (the repo was renamed or transferred)."""
+        with self.lock:
+            for table in ("reviews", "downloads", "builds"):
+                self.conn.execute(f"UPDATE OR IGNORE {table} SET plugin_id=? WHERE plugin_id=?", (new, old))
+                self.conn.execute(f"DELETE FROM {table} WHERE plugin_id=?", (old,))
+
     # downloads -------------------------------------------------------------
 
     def count_download(self, plugin_id: str, day: str, ip_hash: str) -> bool:

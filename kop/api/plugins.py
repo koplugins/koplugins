@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 from fastapi import APIRouter, HTTPException, Request
+
+from kop.api.common import raise_if_moved
 from fastapi.responses import JSONResponse
 
 from kop.cache import FileCache
@@ -16,6 +18,8 @@ router = APIRouter()
 
 def _plugin(request: Request, owner: str, name: str):
     plugin = request.app.state.live.plugins().get(f"{owner}/{name}")
+    if plugin is None:
+        raise_if_moved(request, f"{owner}/{name}")
     if plugin is None or request.app.state.live.rules().mode(plugin) == "hidden":
         raise HTTPException(status_code=404, detail="no such plugin")
     return plugin
@@ -61,7 +65,8 @@ def readme(owner: str, name: str, request: Request):
     try:
         md = request.app.state.gh.readme(d.owner, d.name)
     except GitHubError:
-        return JSONResponse({"error": "github"}, status_code=502)
+        stale = cache.get(key, allow_stale=True)
+        return stale if stale is not None else JSONResponse({"error": "github"}, status_code=502)
     value = {"html": render_markdown(md or "", d.owner, d.name, d.default_branch)}
     cache.set(key, value)
     return value
@@ -78,7 +83,8 @@ def changes(owner: str, name: str, request: Request):
     try:
         notes = request.app.state.gh.releases(d.owner, d.name)
     except GitHubError:
-        return JSONResponse({"error": "github"}, status_code=502)
+        stale = cache.get(key, allow_stale=True)
+        return stale if stale is not None else JSONResponse({"error": "github"}, status_code=502)
     value = {"releases": [{"tag": n.tag, "date": n.published_at[:10],
                            "html": render_markdown(n.body_md, d.owner, d.name, n.tag)} for n in notes]}
     cache.set(key, value)

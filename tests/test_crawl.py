@@ -56,3 +56,43 @@ def test_ping_urls():
     ping(H(), "", "fail", "ignored")
     assert calls == [("GET", "https://hc.example/abc/start"), ("GET", "https://hc.example/abc"),
                      ("POST", "https://hc.example/abc/fail", "boom")]
+
+
+def test_rename_moves_everything_keyed_by_the_old_id(tmp_settings):
+    import json
+
+    from kop.db import DB
+    from kop.hosting import HostingRules
+    from kop.packaging import Package
+    from kop.store import FileStore
+    from tests.content_helpers import EN_DOC, write_doc
+    from tests.helpers import make_plugin
+
+    seed_catalog(tmp_settings, [make_plugin()])
+    (tmp_settings.data_dir / "ids.json").write_text(json.dumps({"R_1": {"id": "alice/simpleui", "base": "alice/simpleui", "old": []}}))
+    db = DB(tmp_settings.db_path)
+    uid, _ = db.upsert_user("google", "s1")
+    db.put_review(uid, "alice/simpleui", 5, "great", "en", "v1.0")
+    db.count_download("alice/simpleui", "2026-12-09", "h")
+    pkg = Package("simpleui.koplugin-v1.0.zip", "simpleui.koplugin", b"z", "a" * 64, 1)
+    FileStore(tmp_settings.files_dir).save("alice/simpleui", pkg)
+    db.add_build("alice/simpleui", "v1.0", pkg, "2026-12-09T00:00:00+00:00")
+    rules = HostingRules.load(tmp_settings.data_dir / "hosting.json")
+    rules.opt_out("alice/simpleui")
+    rules.save()
+    (tmp_settings.data_dir / "meta.json").write_text(json.dumps({"alice/simpleui": {"category": "sync"}}))
+    write_doc(tmp_settings.content_dir, "plugin", "alice/simpleui", "en", EN_DOC | {"approved": True})
+
+    git = FakeGit()
+    run_crawl(tmp_settings, FakeGH([make_repo(name="simple-ui.koplugin")]), NOW, git)
+
+    new = "alice/simple-ui"
+    assert [r["text"] for r in db.reviews_for(new)] == ["great"] and db.download_totals() == {new: 1}
+    assert db.get_build(new, "v1.0") and FileStore(tmp_settings.files_dir).path_for(new, pkg.filename).exists()
+    assert HostingRules.load(tmp_settings.data_dir / "hosting.json").data["opted_out"] == [new]
+    assert json.loads((tmp_settings.data_dir / "meta.json").read_text()) == {new: {"category": "sync"}}
+    moved = tmp_settings.content_dir / "plugins" / "alice" / "simple-ui" / "en.json"
+    assert json.loads(moved.read_text())["id"] == new
+    assert not (tmp_settings.content_dir / "plugins" / "alice" / "simpleui").exists()
+    assert read_catalog(tmp_settings.data_dir / "catalog.json")[0].category == "sync"
+    assert set(git.committed[0]) >= {"data/catalog.json", "data/ids.json", "data/hosting.json", "data/meta.json", "content"}

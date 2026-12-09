@@ -78,6 +78,12 @@ def run_hosting(settings, action: str, plugin_id: str, version: str | None, git)
     else:
         {"stop": rules.opt_out, "resume": rules.resume, "hide": rules.hide,
          "unhide": rules.unhide, "unpin": rules.unpin}[action](plugin_id)
+    if action in ("stop", "hide"):
+        from kop.store import FileStore
+        db, store = DB(settings.db_path), FileStore(settings.files_dir)
+        for b in db.builds_for(plugin_id):  # stop serving our copies at once (Cloudflare purge: see deploy/README.md)
+            store.remove(plugin_id, b["filename"])
+            db.remove_build(plugin_id, b["version"])
     rules.save()
     git.commit_and_push(["data/hosting.json"], f"hosting: {action} {plugin_id}" + (f" {version}" if version else ""))
     print(f"{action} {plugin_id}: done")

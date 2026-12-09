@@ -8,10 +8,11 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from typing import Callable
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.responses import RedirectResponse
 
 from kop.api import auth, downloads, plugins, reviews
-from kop.api.common import RateLimiter
+from kop.api.common import Moved, RateLimiter
 from kop.api.live import Live
 from kop.config import Settings
 from kop.db import DB
@@ -29,8 +30,11 @@ def create_app(settings: Settings, *, gh=None, providers=None, builder: Callable
     st.limiter = RateLimiter()
     st.builds = downloads.BuildTracker()
     if gh is None:
-        from kop.github import GitHubClient
-        gh = GitHubClient(settings.github_token)
+        import httpx
+
+        from kop.github import API, GitHubClient
+        # Page views wait on these calls: fail fast and fall back to cached copies rather than queue up.
+        gh = GitHubClient(settings.github_token, http=httpx.Client(base_url=API, timeout=5), retries=1)
     st.gh = gh
     if builder is None:
         from kop.prepare import build_one
@@ -45,6 +49,10 @@ def create_app(settings: Settings, *, gh=None, providers=None, builder: Callable
             providers["google"] = OIDCProviderClient(auth.DISCOVERY["google"], settings.google_client_id,
                                                      settings.google_client_secret)
     st.providers = providers
+    @app.exception_handler(Moved)
+    async def moved(request: Request, exc: Moved):
+        return RedirectResponse(exc.url, status_code=301)
+
     app.include_router(downloads.router)
     app.include_router(auth.router)
     app.include_router(reviews.router)

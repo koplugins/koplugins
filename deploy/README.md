@@ -94,8 +94,8 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 | Rebuild the site now (after pushing content) | `.venv/bin/python -m kop update` |
 | New reviews from the last week | `.venv/bin/python -m kop reviews new` |
 | Hide a review / reply to one | `kop reviews hide ID` · `kop reviews reply ID "text"` |
-| An author asks us to stop hosting | `kop hosting stop owner/name` then `kop update` |
+| An author asks us to stop hosting | `kop hosting stop owner/name` (deletes our zips at once), then `kop update`, then in Cloudflare: Caching → Configuration → Custom purge → prefix `https://koplugins.com/files/owner/name/` |
 | Pin a plugin to its previous version | `kop hosting pin owner/name v1.3` |
-| Hide a plugin completely | `kop hosting hide owner/name` then `kop update` |
+| Hide a plugin completely | `kop hosting hide owner/name` then `kop update`, then the same Cloudflare purge |
 
 A failed job is harmless: the data is a day older and the previous site stays live. No job deletes pages, reviews or accounts.
