@@ -45,3 +45,18 @@ def test_check_content_reports_tagline_problems(tmp_settings):
 
 def test_is_latin():
     assert is_latin("A simpler home screen") and not is_latin("一款轻量的插件") and not is_latin("")
+
+
+def test_display_names_used_everywhere(site):
+    p = site.settings.content_dir / "names.json"
+    p.write_text(json.dumps({"alice/simpleui": "SimpleUI"}))
+    out = site.build()
+    assert "<h1 data-external>SimpleUI</h1>" in out.read("plugin/alice/simpleui.html")
+    assert ">SimpleUI</a>" in out.read("plugins.html")
+    assert json.loads(out.read("api/v1/catalog.json"))["plugins"][0]["name"] == "SimpleUI"
+
+
+def test_display_name_validation(tmp_settings):
+    p = tmp_settings.content_dir / "names.json"
+    p.write_text(json.dumps({"a/b": "x" * 41, "c/d": "<b>"}))
+    assert len([x for x in check_content(tmp_settings) if "names.json" in x]) == 2

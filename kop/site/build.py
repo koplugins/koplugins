@@ -24,7 +24,7 @@ from kop.i18n import HREFLANG, HTML_LANG, SITE, prefix, strings
 from kop.ids import IdRegistry
 from kop.models import Plugin
 from kop.site.covers import cover
-from kop.site.data import home_rows, pick_tagline, public_catalog, public_known
+from kop.site.data import home_rows, pick_name, pick_tagline, public_catalog, public_known
 
 HERE = Path(__file__).parent
 SIMILAR = 5
@@ -176,8 +176,9 @@ class Builder:
             provenance = t[key].format(version=served, date=current["built_at"][:10], sha=current["sha256"][:12] + "…")
         else:
             provenance = t["provenance_pending"].format(version=served) if is_release else t["provenance_branch_pending"]
+        name = pick_name(d.content, p)
         return {
-            "id": p.id, "name": p.name, "url": prefix(lang) + f"/plugin/{p.id}",
+            "id": p.id, "name": name, "url": prefix(lang) + f"/plugin/{p.id}",
             "tagline": pick_tagline(d.content, p, lang, d.include_drafts),
             "author_login": det.owner, "author_url": f"https://github.com/{det.owner}",
             "folder": current["folder"] if current else p.folder, "version": served,
@@ -192,7 +193,7 @@ class Builder:
             "mode": d.rules.mode(p), "download_url": f"/download/{p.id}/{served}",
             "github_url": det.url, "issues_url": f"{det.url}/issues", "release_url": release_url,
             "provenance": provenance, "maintained": p.maintained, "stars": det.stars,
-            "stars_text": f"{det.stars:,}", "cover": cover(p.id, p.name),
+            "stars_text": f"{det.stars:,}", "cover": cover(p.id, name),
             "updated": det.pushed_at[:10], "created": det.created_at[:10],
         }
 
@@ -213,13 +214,13 @@ class Builder:
                                  key=lambda q: (-d.downloads.get(q.id, 0), -q.details.stars))[:SIMILAR]
                 page = {
                     "lastmod": max(p.details.pushed_at[:10], v["updated"]),
-                    "title": (doc or {}).get("title") or t["plugin_title_fallback"].format(name=p.name),
-                    "description": (doc or {}).get("description") or t["plugin_description_fallback"].format(name=p.name),
+                    "title": (doc or {}).get("title") or t["plugin_title_fallback"].format(name=v["name"]),
+                    "description": (doc or {}).get("description") or t["plugin_description_fallback"].format(name=v["name"]),
                     "noindex": doc is None,
                     "alternates": self.alternates("plugin", p.id, path) if doc else {},
                     "jsonld": self.jsonld(
                         [(t["breadcrumb_home"], SITE + lang_path(lang, "/")),
-                         (v["category_label"], SITE + v["category_url"]), (p.name, SITE + v["url"])],
+                         (v["category_label"], SITE + v["category_url"]), (v["name"], SITE + v["url"])],
                         (doc or {}).get("faq")),
                 }
                 self.write("plugin.html", path, lang, page, p=v, doc=doc,

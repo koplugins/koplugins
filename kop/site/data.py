@@ -16,6 +16,10 @@ MIN_DOWNLOADS_FOR_RANKING = 500
 ROW_SIZE = 8
 
 
+def pick_name(content: Content, plugin: Plugin) -> str:
+    return content.names.get(plugin.id) or plugin.name
+
+
 def pick_tagline(content: Content, plugin: Plugin, lang: str, include_drafts: bool = False) -> str:
     """Our own line in this language; English may fall back to GitHub's text if it is English. Never another language."""
     if indexable(content, "plugin", plugin.id, lang, include_drafts):
@@ -55,7 +59,7 @@ def public_catalog(plugins: list[Plugin], builds: dict[str, list[dict]], ratings
         desc = {lang: pick_tagline(content, p, lang) for lang in LANGS}
         rating = ratings.get(p.id)
         rows.append({
-            "id": p.id, "name": p.name, "author": p.details.owner, "category": p.category,
+            "id": p.id, "name": pick_name(content, p), "author": p.details.owner, "category": p.category,
             "description": {k: v for k, v in desc.items() if v},
             "folder": build["folder"] if build else p.folder, "version": served,
             "sha256": build["sha256"] if build else None, "size": build["size"] if build else None,

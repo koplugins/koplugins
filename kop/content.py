@@ -86,6 +86,7 @@ class Content:
     docs: dict[tuple[str, str, str], dict] = field(default_factory=dict)  # (kind, key, lang) -> doc
     files: dict[tuple[str, str, str], Path] = field(default_factory=dict)
     taglines: dict[str, dict[str, str]] = field(default_factory=dict)  # lang -> {plugin id: one-line description}
+    names: dict[str, str] = field(default_factory=dict)  # plugin id -> display name, e.g. "SimpleUI"
 
     def get(self, kind: str, key: str, lang: str) -> dict | None:
         return self.docs.get((kind, key, lang))
@@ -122,6 +123,9 @@ def load_content(content_dir: str | Path) -> Content:
         if key:
             c.docs[key] = json.loads(path.read_text())
             c.files[key] = path
+    names = content_dir / "names.json"
+    if names.exists():
+        c.names = json.loads(names.read_text() or "{}")
     for lang in LANGS:
         p = content_dir / "taglines" / f"{lang}.json"
         if p.exists():
@@ -132,6 +136,19 @@ def load_content(content_dir: str | Path) -> Content:
 def is_latin(text: str) -> bool:
     letters = [ch for ch in text or "" if ch.isalpha()]
     return bool(letters) and sum(ch.isascii() for ch in letters) / len(letters) >= 0.8
+
+
+NAME_MAX = 40
+
+
+def validate_names(mapping: dict) -> list[str]:
+    errs = []
+    for pid, name in mapping.items():
+        if not isinstance(name, str) or not name.strip() or len(name) > NAME_MAX:
+            errs.append(f"{pid}: display name must be 1-{NAME_MAX} characters")
+        elif LINK_RE.search(name) or "<" in name or ">" in name:
+            errs.append(f"{pid}: display name contains a link or < >")
+    return errs
 
 
 def validate_taglines(mapping: dict, lang: str, denylist: dict) -> list[str]:
@@ -250,6 +267,7 @@ def check_content(settings, paths: list[Path] | None = None) -> list[str]:
             errs += ["no English original"] if en is None else consistency(en, doc)
         problems += [f"{rel}: {e}" for e in errs]
     if wanted is None:
+        problems += [f"names.json: {e}" for e in validate_names(content.names)]
         for lang, mapping in sorted(content.taglines.items()):
             problems += [f"taglines/{lang}.json: {e}" for e in validate_taglines(mapping, lang, denylist)]
     return problems
