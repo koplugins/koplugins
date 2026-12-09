@@ -1,0 +1,91 @@
+import json
+
+from kop.i18n import strings
+from tests.content_helpers import page_doc, write_doc
+from tests.helpers import make_plugin
+
+
+def test_home_has_rows_tiles_and_website_jsonld(site):
+    html = site.build().read("index.html")
+    assert strings("en")["row_most_downloaded"] in html and '"WebSite"' in html
+    assert 'href="/category/interface"' in html and 'href="/plugin/alice/simpleui"' in html
+
+
+def test_browse_lists_every_listed_plugin(site):
+    html = site.with_plugins(30).build().read("plugins.html")
+    assert all(f"/plugin/owner{i}/plugin-number-{i}" in html for i in range(30))
+    assert 'data-category="interface"' in html
+
+
+def test_known_plugins_not_listed_but_in_known_json(site):
+    site.add_plugin(node_id="K", owner="kim", name="tiny.koplugin", stars=1)
+    from dataclasses import replace
+    site.plugins = [replace(p, level="known") if p.id == "kim/tiny" else p for p in site.plugins]
+    from tests.helpers import seed_catalog
+    seed_catalog(site.settings, site.plugins)
+    out = site.build()
+    assert "/plugin/kim/tiny" not in out.read("plugins.html") and not out.exists("plugin/kim/tiny.html")
+    known = json.loads(out.read("api/v1/known.json"))["plugins"]
+    assert [k["id"] for k in known] == ["kim/tiny"] and known[0]["repo"] == "kim/tiny.koplugin"
+
+
+def test_sitemap_only_indexable_with_alternates(site):
+    site.add_plugin(node_id="B", owner="bob", name="other.koplugin")
+    out = site.with_en_doc(approved=True).with_ja_doc(current=True).enable("ja").build()
+    en = out.read("sitemap-en.xml")
+    assert "https://koplugins.com/plugin/alice/simpleui" in en and "/plugin/bob/other" not in en
+    assert 'hreflang="ja" href="https://koplugins.com/ja/plugin/alice/simpleui"' in en
+    index = out.read("sitemap.xml")
+    assert "sitemap-en.xml" in index and "sitemap-ja.xml" in index and "sitemap-zh-tw.xml" not in index
+
+
+def test_catalog_fields(site):
+    p = json.loads(site.build().read("api/v1/catalog.json"))["plugins"][0]
+    assert set(p) >= {"id", "name", "author", "category", "description", "folder", "version", "sha256", "size",
+                      "download_url", "hosted", "github_url", "license", "works_on", "koreader_min", "rating",
+                      "downloads", "updated", "maintained", "page_url"}
+    assert p["sha256"] is None and p["download_url"] == "/download/alice/simpleui/v1.0" and p["hosted"] is True
+    assert p["description"] == {"en": "A simpler home screen"}
+
+
+def test_catalog_has_checksum_once_built_and_credit(site):
+    body = json.loads(site.seed_build("alice/simpleui", "v1.0").build().read("api/v1/catalog.json"))
+    assert body["plugins"][0]["sha256"] == "c" * 64 and body["credit"].startswith("Discovery rule adapted")
+
+
+def test_robots_llms_and_static(site):
+    out = site.with_en_doc(approved=True).build()
+    assert "Sitemap: https://koplugins.com/sitemap.xml" in out.read("robots.txt")
+    assert "Disallow: /download/" in out.read("robots.txt")
+    assert "https://koplugins.com/plugin/alice/simpleui" in out.read("llms.txt")
+    assert out.exists("404.html")
+
+
+def test_category_page_counts(site):
+    out = site.with_plugins(3).build()
+    cat = out.read("category/interface.html")
+    assert all(f"/plugin/owner{i}/plugin-number-{i}" in cat for i in range(3))
+    assert 'data-count="3"' in out.read("index.html")
+
+
+def test_launch_pages_rendered_and_untranslated_fall_back_noindex(site):
+    write_doc(site.settings.content_dir, "page", "privacy", "en", page_doc("privacy"))
+    out = site.enable("ja").build()
+    assert out.exists("privacy.html") and out.exists("install.html") and out.exists("ja/install.html")
+    ja_privacy = out.read("ja/privacy.html")
+    assert 'content="noindex"' in ja_privacy and '<html lang="ja">' in ja_privacy
+    assert 'content="noindex"' not in out.read("install.html")
+
+
+def test_home_noindex_until_doc_approved(site):
+    write_doc(site.settings.content_dir, "page", "home", "en", page_doc("home", approved=False))
+    assert 'content="noindex"' in site.build().read("index.html")
+    write_doc(site.settings.content_dir, "page", "home", "en", page_doc("home", approved=True))
+    html = site.build().read("index.html")
+    assert 'content="noindex"' not in html and 'hreflang="en"' in html
+
+
+def test_browse_noindex_without_doc(site):
+    assert 'content="noindex"' in site.build().read("plugins.html")
+    write_doc(site.settings.content_dir, "page", "plugins", "en", page_doc("plugins"))
+    assert 'content="noindex"' not in site.build().read("plugins.html")

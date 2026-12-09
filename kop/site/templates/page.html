@@ -1,0 +1,8 @@
+{% extends "layout.html" %}
+{% block main %}
+<article class="prose">
+  <h1>{{ h1 }}</h1>
+  {{ body_html|safe }}
+  {% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
+</article>
+{% endblock %}

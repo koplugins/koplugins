@@ -98,5 +98,14 @@
  "plugin_title_fallback": "{name}：KOReader 外掛下載與評論",
  "plugin_description_fallback": "下載可直接安裝的 {name} KOReader 外掛 zip 檔，並提供 Kobo、Kindle、PocketBook 與 Android 的安裝步驟和讀者評論。",
  "breadcrumb_home": "KOReader 外掛",
- "language_label": "語言"
+ "language_label": "語言",
+ "browse_title": "所有 KOReader 外掛：搜尋、排序與下載",
+ "browse_description": "本站收錄的所有 KOReader 外掛，附評分、下載次數與分類。可依名稱搜尋、依分類篩選，並下載可直接安裝的 zip 檔。",
+ "browse_h1": "所有 KOReader 外掛",
+ "category_title_fallback": "KOReader {category}外掛：評分與下載",
+ "category_description_fallback": "KOReader 的{category}外掛，附讀者評分與下載次數，每個都能下載可直接安裝的 zip 檔，方便比較後挑選。",
+ "home_title_fallback": "KOReader 外掛：下載、安裝與評論",
+ "home_description_fallback": "非官方的 KOReader 外掛目錄。搜尋外掛、下載可直接安裝的 zip 檔，並閱讀其他讀者的評論。",
+ "home_h1_fallback": "KOReader 外掛",
+ "categories_heading": "分類"
 }

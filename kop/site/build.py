@@ -5,14 +5,17 @@ from __future__ import annotations
 import hashlib
 import json
 import shutil
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
 
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from xml.sax.saxutils import escape
 
 from kop.catalog import read_catalog
+from kop.categories import CATEGORIES
 from kop.config import Settings
 from kop.content import Content, enabled_langs, indexable, load_content
 from kop.db import DB, Rating
@@ -20,6 +23,7 @@ from kop.hosting import HostingRules
 from kop.i18n import HREFLANG, HTML_LANG, SITE, prefix, strings
 from kop.ids import IdRegistry
 from kop.models import Plugin
+from kop.site.data import home_rows, public_catalog, public_known
 
 HERE = Path(__file__).parent
 SIMILAR = 5
@@ -76,6 +80,8 @@ class Builder:
         self.d, self.out = data, out
         self.env = Environment(loader=FileSystemLoader(HERE / "templates"), autoescape=select_autoescape(["html"]))
         self.result = BuildResult(indexable={lang: [] for lang in data.langs})
+        self.alts: dict[str, dict] = {}
+        self.lastmod: dict[str, str] = {}
         static = HERE / "static"
         files = sorted(static.iterdir()) if static.exists() else []
         self.static_v = hashlib.sha256(b"".join(f.read_bytes() for f in files if f.is_file())).hexdigest()[:10]
@@ -103,6 +109,8 @@ class Builder:
         self.result.pages.append(str(target.relative_to(self.out)))
         if not page["noindex"] and not page.get("redirect"):
             self.result.indexable[lang].append(SITE + full)
+            self.alts[SITE + full] = page["alternates"]
+            self.lastmod[SITE + full] = page.get("lastmod") or self.d.now.date().isoformat()
 
     def alternates(self, kind: str, key: str, path: str) -> dict:
         alts = {}
@@ -183,6 +191,7 @@ class Builder:
                 similar = sorted((q for q in by_cat.get(p.category, []) if q.id != p.id),
                                  key=lambda q: (-d.downloads.get(q.id, 0), -q.details.stars))[:SIMILAR]
                 page = {
+                    "lastmod": max(p.details.pushed_at[:10], v["updated"]),
                     "title": (doc or {}).get("title") or t["plugin_title_fallback"].format(name=p.name),
                     "description": (doc or {}).get("description") or t["plugin_description_fallback"].format(name=p.name),
                     "noindex": doc is None,
@@ -205,6 +214,132 @@ class Builder:
                 target = SITE + prefix(lang) + f"/plugin/{new}"
                 self.write("redirect.html", f"/plugin/{old}", lang,
                            {"title": "Moved", "description": "", "noindex": True, "redirect": target, "canonical": target})
+
+
+    def page_text(self, name: str, lang: str) -> tuple[dict, bool]:
+        """The doc to show for a content page in this language, and whether it must stay out of Google."""
+        doc = self.doc_for("page", name, lang)
+        if doc is not None:
+            return doc, False
+        return (self.d.content.page(name, "en") or {}), True
+
+    def counts(self) -> Counter:
+        return Counter(p.category for p in self.d.plugins)
+
+    def tiles(self, lang: str) -> list[dict]:
+        t, counts = strings(lang), self.counts()
+        return [{"key": k, "label": t[f"cat_{k}"], "count": counts[k], "url": prefix(lang) + f"/category/{k}"}
+                for k in CATEGORIES if counts[k]]
+
+    def home_pages(self) -> None:
+        d = self.d
+        rows = home_rows(d.plugins, d.ratings, d.downloads)
+        for lang in d.langs:
+            t = strings(lang)
+            doc, noindex = self.page_text("home", lang)
+            page = {
+                "title": doc.get("title") or t["home_title_fallback"],
+                "description": doc.get("description") or t["home_description_fallback"],
+                "noindex": noindex,
+                "alternates": {} if noindex else self.alternates("page", "home", "/"),
+                "jsonld": self.jsonld([], doc.get("faq"), [{"@type": "WebSite", "name": "koplugins",
+                                                            "url": SITE + lang_path(lang, "/")}]),
+            }
+            self.write("home.html", "/", lang, page, doc=doc, h1=doc.get("h1") or t["home_h1_fallback"],
+                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang),
+                       rows=[(key, [self.view(p, lang) for p in plugins]) for key, plugins in rows.items() if plugins])
+
+    def browse_pages(self) -> None:
+        d = self.d
+        ordered = sorted(d.plugins, key=lambda p: (-p.details.stars, p.id))
+        for lang in d.langs:
+            t = strings(lang)
+            doc, noindex = self.page_text("plugins", lang)
+            page = {"title": doc.get("title") or t["browse_title"],
+                    "description": doc.get("description") or t["browse_description"],
+                    "noindex": noindex,
+                    "alternates": {} if noindex else self.alternates("page", "plugins", "/plugins")}
+            self.write("browse.html", "/plugins", lang, page, h1=doc.get("h1") or t["browse_h1"],
+                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang),
+                       views=[self.view(p, lang) for p in ordered])
+
+    def category_pages(self) -> None:
+        d = self.d
+        for key in CATEGORIES:
+            members = sorted((p for p in d.plugins if p.category == key), key=lambda p: (-p.details.stars, p.id))
+            if not members:
+                continue
+            for lang in d.langs:
+                t = strings(lang)
+                label = t[f"cat_{key}"]
+                doc = self.doc_for("category", key, lang)
+                path = f"/category/{key}"
+                page = {"title": (doc or {}).get("title") or t["category_title_fallback"].format(category=label),
+                        "description": (doc or {}).get("description")
+                        or t["category_description_fallback"].format(category=label),
+                        "noindex": doc is None,
+                        "alternates": self.alternates("category", key, path) if doc else {},
+                        "jsonld": self.jsonld([(t["breadcrumb_home"], SITE + lang_path(lang, "/")),
+                                               (label, SITE + lang_path(lang, path))], (doc or {}).get("faq"))}
+                self.write("category.html", path, lang, page, doc=doc, h1=(doc or {}).get("h1") or label,
+                           intro_html=md((doc or {}).get("intro_md")), views=[self.view(p, lang) for p in members])
+
+    def launch_pages(self) -> None:
+        d = self.d
+        for name in d.content.keys("page"):
+            en = d.content.page(name, "en")
+            if name in ("home", "plugins") or not en or not en.get("path"):
+                continue
+            for lang in d.langs:
+                doc, noindex = self.page_text(name, lang)
+                page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
+                        "alternates": {} if noindex else self.alternates("page", name, en["path"]),
+                        "jsonld": self.jsonld([], doc.get("faq"))}
+                self.write("page.html", en["path"], lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
+                           body_html=md(doc.get("body_md")))
+
+    def not_found(self) -> None:
+        t = strings("en")
+        self.write("404.html", "/404", "en", {"title": t["not_found_title"], "description": t["not_found_text"],
+                                               "noindex": True})
+
+    def sitemaps(self) -> None:
+        out = self.out
+        index = ['<?xml version="1.0" encoding="UTF-8"?>',
+                 '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        for lang in self.d.langs:
+            lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+            for u in self.result.indexable[lang]:
+                alts = "".join(f'<xhtml:link rel="alternate" hreflang="{code}" href="{escape(h)}"/>'
+                               for code, h in self.alts.get(u, {}).items())
+                lines.append(f"<url><loc>{escape(u)}</loc><lastmod>{self.lastmod[u]}</lastmod>{alts}</url>")
+            lines.append("</urlset>")
+            (out / f"sitemap-{lang}.xml").write_text("\n".join(lines) + "\n")
+            index.append(f"<sitemap><loc>{SITE}/sitemap-{lang}.xml</loc></sitemap>")
+        index.append("</sitemapindex>")
+        (out / "sitemap.xml").write_text("\n".join(index) + "\n")
+        (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /download/\n\n"
+                                        f"Sitemap: {SITE}/sitemap.xml\n")
+
+    def llms(self) -> None:
+        lines = ["# koplugins", "", "> " + strings("en")["home_description_fallback"], "", "## Pages", ""]
+        lines += [f"- {u}" for u in self.result.indexable.get("en", [])]
+        lines += ["", "## Data", "", f"- [Plugin catalog (JSON)]({SITE}/api/v1/catalog.json): every listed plugin, free to use"]
+        (self.out / "llms.txt").write_text("\n".join(lines) + "\n")
+
+    def data_files(self) -> None:
+        d = self.d
+        api = self.out / "api" / "v1"
+        api.mkdir(parents=True)
+        cat = public_catalog(d.plugins, d.builds, d.ratings, d.downloads, d.rules, d.content, d.now)
+        (api / "catalog.json").write_text(json.dumps(cat, ensure_ascii=False, separators=(",", ":")))
+        (api / "known.json").write_text(json.dumps(public_known(d.known), ensure_ascii=False, separators=(",", ":")))
+
+    def static_files(self) -> None:
+        src = HERE / "static"
+        if src.exists():
+            shutil.copytree(src, self.out / "static")
 
 
 def load_data(settings: Settings, now: datetime, include_drafts: bool) -> Data:
@@ -231,5 +366,14 @@ def build_site(settings: Settings, out: Path, now: datetime, *, include_drafts: 
     b = Builder(load_data(settings, now, include_drafts), out)
     b.plugin_pages()
     b.redirects()
+    b.home_pages()
+    b.browse_pages()
+    b.category_pages()
+    b.launch_pages()
+    b.not_found()
+    b.sitemaps()
+    b.llms()
+    b.data_files()
+    b.static_files()
     (out / "indexable.json").write_text(json.dumps(b.result.indexable, indent=1) + "\n")
     return b.result

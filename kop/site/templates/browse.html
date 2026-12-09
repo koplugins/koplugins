@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+{% block main %}
+<h1>{{ h1 }}</h1>
+<div class="filters" data-filters>
+  <input type="search" data-filter-q placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}">
+  <select data-filter-category aria-label="{{ t.category }}">
+    <option value="">{{ t.browse_all }}</option>
+    {% for c in tiles %}<option value="{{ c.key }}">{{ c.label }} ({{ c.count }})</option>{% endfor %}
+  </select>
+  <select data-sort aria-label="sort">
+    <option value="downloads">{{ t.sort_downloads }}</option>
+    <option value="rating">{{ t.sort_rating }}</option>
+    <option value="updated">{{ t.sort_updated }}</option>
+    <option value="stars" selected>{{ t.sort_stars }}</option>
+    <option value="created">{{ t.sort_newest }}</option>
+  </select>
+</div>
+<ul class="plugin-list" data-list>{% for v in views %}{% include "partials/plugin_row.html" %}{% endfor %}</ul>
+<p class="no-results" data-no-results hidden>{{ t.no_results }}</p>
+<section class="known" data-known hidden><h2>{{ t.known_heading }}</h2><p>{{ t.known_note }}</p><ul></ul></section>
+{% if body_html %}<section class="prose">{{ body_html|safe }}</section>{% endif %}
+{% endblock %}

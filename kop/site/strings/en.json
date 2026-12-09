@@ -98,5 +98,14 @@
  "plugin_title_fallback": "{name}: KOReader plugin download and reviews",
  "plugin_description_fallback": "Download {name} for KOReader as a ready-to-install zip, with install steps for Kobo, Kindle, PocketBook and Android, plus reader reviews.",
  "breadcrumb_home": "KOReader plugins",
- "language_label": "Language"
+ "language_label": "Language",
+ "browse_title": "All KOReader plugins: search, sort and download",
+ "browse_description": "Every KOReader plugin we list, with ratings, downloads and categories. Search by name, filter by category and download a ready-to-install zip.",
+ "browse_h1": "All KOReader plugins",
+ "category_title_fallback": "{category} plugins for KOReader: ratings and downloads",
+ "category_description_fallback": "{category} plugins for KOReader, with reader ratings, download counts and a ready-to-install zip for each one. Compare them and pick one.",
+ "home_title_fallback": "KOReader plugins: download, install and review",
+ "home_description_fallback": "An unofficial directory of KOReader plugins. Search hundreds of plugins, download ready-to-install zips and read reviews from other readers.",
+ "home_h1_fallback": "KOReader plugins",
+ "categories_heading": "Categories"
 }

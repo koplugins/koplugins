@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+{% block main %}
+<h1>{{ h1 }}</h1>
+{% if intro_html %}<section class="prose">{{ intro_html|safe }}</section>{% endif %}
+<ul class="plugin-list">{% for v in views %}{% include "partials/plugin_row.html" %}{% endfor %}</ul>
+{% if doc %}{% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}{% endif %}
+{% endblock %}

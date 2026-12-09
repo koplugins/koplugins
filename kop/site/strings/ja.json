@@ -98,5 +98,14 @@
  "plugin_title_fallback": "{name}：KOReader プラグインのダウンロードとレビュー",
  "plugin_description_fallback": "{name} を KOReader 用にそのままインストールできる zip でダウンロード。Kobo、Kindle、PocketBook、Android のインストール手順と読者のレビューも掲載。",
  "breadcrumb_home": "KOReader プラグイン",
- "language_label": "言語"
+ "language_label": "言語",
+ "browse_title": "KOReader プラグイン一覧：検索・並べ替え・ダウンロード",
+ "browse_description": "掲載している KOReader プラグインの一覧です。名前で検索し、カテゴリで絞り込み、そのままインストールできる zip をダウンロードできます。",
+ "browse_h1": "KOReader プラグイン一覧",
+ "category_title_fallback": "KOReader の{category}プラグイン",
+ "category_description_fallback": "KOReader の{category}プラグインを、読者の評価やダウンロード数と一緒に紹介します。どれもそのままインストールできる zip で入手できます。",
+ "home_title_fallback": "KOReader プラグインのダウンロードとレビュー",
+ "home_description_fallback": "KOReader プラグインの非公式ディレクトリです。プラグインを検索し、そのままインストールできる zip をダウンロードして、ほかの読者のレビューを読めます。",
+ "home_h1_fallback": "KOReader プラグイン",
+ "categories_heading": "カテゴリ"
 }

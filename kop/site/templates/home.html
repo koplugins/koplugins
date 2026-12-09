@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+{% block main %}
+<section class="hero">
+  <h1>{{ h1 }}</h1>
+  <form class="hero-search" action="{{ prefix }}/plugins" method="get" role="search">
+    <input type="search" name="q" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}">
+    <button type="submit">{{ t.search_button }}</button>
+  </form>
+</section>
+<section class="tiles">
+  <h2>{{ t.categories_heading }}</h2>
+  <ul>{% for c in tiles %}<li><a href="{{ c.url }}" data-count="{{ c.count }}">{{ c.label }} <span>{{ c.count }}</span></a></li>{% endfor %}</ul>
+</section>
+{% for key, views in rows %}<section class="row-section">
+  <h2>{{ t["row_" + key] }}</h2>
+  <ul class="plugin-list">{% for v in views %}{% include "partials/plugin_row.html" %}{% endfor %}</ul>
+</section>
+{% endfor %}
+{% if body_html %}<section class="prose">{{ body_html|safe }}</section>{% endif %}
+{% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
+{% endblock %}
