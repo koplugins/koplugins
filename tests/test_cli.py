@@ -24,3 +24,7 @@ def test_reviews_command_exists():
 
 def test_check_content_command_exists():
     assert "check-content" in commands()
+
+
+def test_dev_command_exists():
+    assert "dev" in commands()

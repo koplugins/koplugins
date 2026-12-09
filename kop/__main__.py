@@ -116,6 +116,13 @@ def cmd_check_content(args) -> int:
     return 1 if problems else 0
 
 
+def cmd_dev(args) -> int:
+    from kop.dev import dev
+
+    dev(_settings(), args.port)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -133,6 +140,9 @@ def build_parser() -> argparse.ArgumentParser:
     rp.add_argument("id", type=int)
     rp.add_argument("text", nargs="+")
     rp.set_defaults(func=cmd_reviews)
+    dv = sub.add_parser("dev", help="local preview of the site and API, drafts included")
+    dv.add_argument("--port", type=int, default=8000)
+    dv.set_defaults(func=cmd_dev)
     cc = sub.add_parser("check-content", help="check content docs and translations")
     cc.add_argument("paths", nargs="*")
     cc.set_defaults(func=cmd_check_content)

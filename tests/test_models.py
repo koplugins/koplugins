@@ -39,3 +39,9 @@ def test_settings_from_env(monkeypatch, tmp_path):
     monkeypatch.setenv("VAR_DIR", str(tmp_path / "var"))
     s = Settings.from_env()
     assert s.db_path == tmp_path / "var" / "koplugins.sqlite" and s.site_origin == "https://koplugins.com"
+
+
+def test_missing_commit_falls_back_to_default_branch():
+    p = make_plugin(latest_release=None, head_oid="", default_branch="master")
+    assert p.upstream_url == "https://github.com/alice/simpleui.koplugin/archive/refs/heads/master.zip"
+    assert p.version == "2026-12-01-master" and p.ref == "master"

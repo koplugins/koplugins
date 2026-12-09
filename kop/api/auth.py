@@ -39,12 +39,17 @@ def _redirect_uri(request: Request, provider: str) -> str:
     return f"{request.app.state.settings.site_origin}/api/v1/auth/callback/{provider}"
 
 
-def _set_session(resp, token: str) -> None:
-    resp.set_cookie(SESSION_COOKIE, token, max_age=SESSION_DAYS * 86400, httponly=True, secure=True, samesite="lax")
+def _secure(request: Request) -> bool:
+    return request.app.state.settings.site_origin.startswith("https://")  # plain http only for local preview
 
 
-def _clear_session(resp) -> None:
-    resp.delete_cookie(SESSION_COOKIE, httponly=True, secure=True, samesite="lax")
+def _set_session(request: Request, resp, token: str) -> None:
+    resp.set_cookie(SESSION_COOKIE, token, max_age=SESSION_DAYS * 86400, httponly=True, secure=_secure(request),
+                    samesite="lax")
+
+
+def _clear_session(request: Request, resp) -> None:
+    resp.delete_cookie(SESSION_COOKIE, httponly=True, secure=_secure(request), samesite="lax")
 
 
 def valid_display_name(name: str) -> bool:
@@ -61,7 +66,7 @@ def login(provider: str, request: Request, return_to: str | None = None):
     target = _safe_return(request.app.state.settings.site_origin, return_to)
     resp = RedirectResponse(providers[provider].authorize_url(state, nonce, _redirect_uri(request, provider)), status_code=302)
     resp.set_cookie(OAUTH_COOKIE, _signer(request).dumps({"p": provider, "s": state, "n": nonce, "r": target}),
-                    max_age=OAUTH_MAX_AGE, httponly=True, secure=True, samesite="lax")
+                    max_age=OAUTH_MAX_AGE, httponly=True, secure=_secure(request), samesite="lax")
     return resp
 
 
@@ -77,7 +82,7 @@ def callback(provider: str, request: Request, code: str | None = None, state: st
     if data.get("p") != provider or not state or not secrets.compare_digest(data.get("s", ""), state):
         return PlainTextResponse("Sign-in check failed. Please try again.", status_code=400)
     resp = RedirectResponse(_safe_return(st.settings.site_origin, data.get("r")), status_code=302)
-    resp.delete_cookie(OAUTH_COOKIE, httponly=True, secure=True, samesite="lax")
+    resp.delete_cookie(OAUTH_COOKIE, httponly=True, secure=_secure(request), samesite="lax")
     if error or not code:
         return resp  # the reader cancelled at the provider
     try:
@@ -87,7 +92,7 @@ def callback(provider: str, request: Request, code: str | None = None, state: st
     uid, created = st.db.upsert_user(provider, sub)
     if created:
         st.db.set_display_name(uid, f"Reader {secrets.randbelow(9000) + 1000}")
-    _set_session(resp, st.db.new_session(uid))
+    _set_session(request, resp, st.db.new_session(uid))
     return resp
 
 
@@ -96,7 +101,7 @@ def logout(request: Request):
     require_origin(request)
     request.app.state.db.end_session(request.cookies.get(SESSION_COOKIE))
     resp = JSONResponse({"ok": True})
-    _clear_session(resp)
+    _clear_session(request, resp)
     return resp
 
 
@@ -135,5 +140,5 @@ def delete_account(request: Request):
         raise HTTPException(status_code=401, detail="sign in first")
     request.app.state.db.delete_user(user["id"])
     resp = JSONResponse({"ok": True})
-    _clear_session(resp)
+    _clear_session(request, resp)
     return resp

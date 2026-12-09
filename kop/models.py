@@ -81,12 +81,12 @@ class Plugin:
         d = self.details
         if d.latest_release:
             return d.latest_release.tag
-        return f"{d.head_date[:10]}-{d.head_oid[:7]}"
+        return f"{d.head_date[:10]}-{d.head_oid[:7] or d.default_branch}"
 
     @property
     def ref(self) -> str:
         d = self.details
-        return d.latest_release.tag if d.latest_release else d.head_oid
+        return d.latest_release.tag if d.latest_release else (d.head_oid or d.default_branch)
 
     @property
     def folder(self) -> str:
@@ -105,7 +105,7 @@ class Plugin:
             if d.latest_release.zip_assets:
                 return d.latest_release.zip_assets[0]
             return f"{base}/refs/tags/{d.latest_release.tag}.zip"
-        return f"{base}/{d.head_oid}.zip"
+        return f"{base}/{d.head_oid}.zip" if d.head_oid else f"{base}/refs/heads/{d.default_branch}.zip"
 
     def path(self, lang: str = "en") -> str:
         return f"{prefix(lang)}/plugin/{self.id}"
