@@ -1,0 +1,175 @@
+{
+ "readest/readest": [
+  "讀者用它讓 Kobo 上的 KOReader 與 iPhone 上的 Readest App 同步閱讀位置。",
+  "有位 Kobo 使用者很依賴它，但希望自行放入的書在手機和閱讀器間同步能更順暢。"
+ ],
+ "doctorhetfield-cmd/simpleui": [
+  "有讀者說，搭配 Bookends 後，KOReader 變得好用，又不失強大功能。",
+  "也有人覺得 SimpleUI 的選項和 KOReader 原本的選單並列，容易混淆，因而改用 ZenOS。",
+  "一位喜歡它導覽列的使用者回報與 Project: Title 衝突，已在2026年4月修正。"
+ ],
+ "andyhazz/bookshelf": [
+  "有位 Kindle 讀者把它和 Bookends、KOAssistant 搭配，說是至今最好的閱讀設定。",
+  "有使用者稱讚它的清單檢視，以及能自由決定每行顯示內容的設計。",
+  "早期在 Android 上當機引來大量回報，作者約一個月內修好。"
+ ],
+ "finlater/weread": [
+  "閱讀公眾號文章時可能出現憑證過期錯誤；在微信讀書 App 登出其他裝置再重新掃碼即可解決。",
+  "早期版本每次上傳閱讀時長都會閃屏，已在2026年7月修正。"
+ ],
+ "xzenlabs/zen-os": [
+  "兩者都用過的讀者偏好 ZenOS 勝過 SimpleUI，因為功能放在合理的位置。",
+  "有位 Kindle 使用者同時裝了 SimpleUI，結果 KOReader 無法使用；介面外掛請一次只用一個。",
+  "有使用者很喜歡新的讀完畫面，並希望能在那裡直接刪除書籍。"
+ ],
+ "omer-faruq/appstore": [
+  "有讀者推薦越獄後的 Kindle 用它來透過 KOReader 外掛增加功能。"
+ ],
+ "andyhazz/bookends": [
+  "有位 Kindle 讀者以 Bookshelf 作為主畫面，用它設定頁首和頁尾。",
+  "有讀者把它和 SimpleUI 並列，說設定好後能讓 KOReader 更好用。",
+  "稱它為好外掛的使用者回報了固定頁碼下的計頁錯誤，當月就修好了。"
+ ],
+ "billiam/hardcoverapp": [
+  "有位 Kindle Scribe 使用者用它把進度同步到 Hardcover，但覺得 Hardcover 的推薦還不太準。",
+  "參考頁碼的問題依使用者提出的解法，在2025年11月修正。"
+ ],
+ "pxlflux/customisablesleepscreen": [
+  "Kindle Colorsoft 上回報的休眠當機，與使用者一起找出原因，已在2026年4月修正。",
+  "自訂背景圖出現殘影的使用者，感謝作者新增一種背景類型解決了問題。"
+ ],
+ "zeeyado/koassistant": [
+  "有位 Kindle 讀者說，選取詞句幾秒就有解釋，幫他看懂小說裡的古老航海用語。",
+  "也有讀者把它和 Bookshelf、Bookends 並列為最好閱讀設定的一部分。",
+  "有讀者希望能整合整個系列的結果，與作者來回討論後，他說現在運作完美。"
+ ],
+ "ajatt-tools/anki": [
+  "有位語言學習者拿掉音訊欄位後讓它順利運作，說這是很有幫助的好專案。",
+  "「無法取得牌組 ID」的同步錯誤其實是設定問題，有人把兩個欄位設為 Front 和 Back 就解決了。",
+  "在 KOReader 每夜建置版中，「加入 Anki」按鈕可能消失，回報尚未解決。"
+ ],
+ "gitalexcampos/highlightsync": [
+  "早期使用者把它視為缺少的那一塊，說畫線同步一旦可用，KOReader 就是最棒的閱讀器。",
+  "遠端已有畫線檔案時同步會當機，這項回報尚未解決。"
+ ],
+ "fank1/glimpse": [
+  "喜歡它的讀者要求加入真正的深色模式，已在2026年8月推出。",
+  "書庫全是 FB2 的讀者起初無法使用，該需求在2026年9月標記為已完成。"
+ ],
+ "stradichenko/audiobook": [
+  "有讀者推薦它正在開發中的 EPUB 有聲同步（Media Overlays）支援，也就是 Storyteller 使用的格式。",
+  "部分 Kindle（例如第11代）仍顯示「找不到 TTS 引擎」，回報尚未解決。",
+  "PocketBook 支援正與測試者在長串討論中進行，部分人已經能出聲。"
+ ],
+ "greywolf1499/opds_plus": [
+  "以往不接受家中 Calibre-Web 等本機伺服器名稱，已在2026年11月修正。",
+  "開啟 Komga OPDS 書目時當機的問題，在回報當月就修好了。"
+ ],
+ "ogkevin/kobo": [
+  "自動連線的藍牙裝置以前要重新啟動 KOReader 才能使用，修正後有使用者說很好用。",
+  "搭配 Project: Title 時虛擬書庫沒有封面的問題，已在2026年4月修正。"
+ ],
+ "dani84bs/annotationsync": [
+  "早期同步可能刪掉畫線的錯誤，已在2026年2月修正。",
+  "還原超過 1,000 筆註記非常慢的問題，在2026年7月加快了。"
+ ],
+ "emirertorer/ink-away": [
+  "Kobo Stylus 2 的按鍵和橡皮擦起初無法辨識，使用者協助測試後在2026年10月修正。",
+  "在 Kobo Elipsa 上用觸控筆繪圖延遲很高，回報當月就修好了。"
+ ],
+ "koplugin-swipe-animation/swipe_animation": [
+  "Kobo 裝置上的卡頓與使用者一起找出原因，已在2026年8月修正。",
+  "在 Kindle Colorsoft 上，開機後第一次翻頁可能出現黑條，回報尚未解決。"
+ ],
+ "peterboda236/readinginsights": [
+  "使用者協助打造的卡片式統計頁面重新設計，在2026年11月推出。",
+  "在彩色閱讀器上顯示彩色圖表，源自2026年7月一位使用者的要求。"
+ ],
+ "mysticknits/pencil": [
+  "一位 Kobo Libra Colour 使用者在別人協助下讓它運作，感謝作者的出色成果。",
+  "在 Kobo Elipsa 上畫線非常慢，回報尚未解決。"
+ ],
+ "joebumm/koreader-menu-customizer": [
+  "KOReader 2026.03 讓它的選單消失時，當月就推出了修正。"
+ ],
+ "euphoriyy/appearance": [
+  "可選畫線顏色的功能源自使用者要求，已在2026年4月加入。",
+  "它的前景色可能無法套用在 SimpleUI 的畫面上，該回報以不予處理結案。"
+ ],
+ "iceyear/readeck": [
+  "稱它很棒的使用者希望下載時保留檔案時間，已在2026年7月加入。",
+  "一則讓使用者感到不安的「刪除」狀態訊息，已在2026年5月修改。"
+ ],
+ "abrahamnm/filesync": [
+  "有位 Kindle 使用者感謝作者讓無線瀏覽檔案變得簡單流暢。",
+  "Kobo Clara 停止伺服器時卡住的問題已修正，回報者測試多次後說運作良好。",
+  "有回報指出關閉 Wi-Fi 時 Kindle 可能當住，尚未解決。"
+ ],
+ "introvertedmage/ao3downloader": [
+  "有位同人小說讀者說新功能改變了一切，不必在手機和閱讀器之間來回管理作品。",
+  "無法登入（「Failed to retrieve AO3 token」）的問題，已在2026年10月修正。",
+  "有回報指出建立篩選搜尋時 KOReader 會當機，尚未解決。"
+ ],
+ "sahandmalaei/ai-dictionary-koreader": [
+  "在越獄 Kindle 的 PDF 中使用時當機的問題，已在2026年7月修正。",
+  "有回報指出在 Android 上使用時 KOReader 會當機，尚未解決。"
+ ],
+ "korcomic/comicreader": [
+  "有使用者感謝作者做出這個非常實用的外掛。",
+  "與頁首和頁尾修補的衝突，已在2026年11月修正。",
+  "在 Supernote Manta 上，要移除改過的統計外掛後它才會出現。"
+ ],
+ "advokatb/updatesmanager": [
+  "很喜歡它的使用者回報清單超出螢幕、在 Android 上當機，當月就修好了。",
+  "覺得集中更新外掛很棒的使用者希望也能安裝新外掛，已在2026年2月加入。"
+ ],
+ "finlater/kindlebtcontroller": [
+  "早期版本可能在沒有連接控制器時讓 KOReader 無法使用，已在2026年3月修正。",
+  "部分 Kindle 缺少它所需的藍牙工具（「ace_bt_cli not found」），回報尚未解決。"
+ ],
+ "algusdark/miniflux": [
+  "時間格式造成的導覽錯誤已修正，回報者說修改後運作完美。",
+  "有回報指出點「Read entries」時 KOReader 會當機，尚未解決。"
+ ],
+ "gytwo/pinyin_enhancement": [
+  "稱它是好外掛的使用者，回報了輸入框中的當機，尚未解決。"
+ ],
+ "oleasteo/koreader-screenlockpin": [
+  "非常喜歡它的使用者寫了一個修補，換一種方式檢查 PIN 碼。",
+  "短暫休眠後可略過 PIN 碼的選項，已在2026年9月加入。"
+ ],
+ "fank1/foot-cream": [
+  "覺得它很實用的讀者提出要求後，從2026年8月起也能辨識英尺英寸的身高寫法。",
+  "起初在 KOReader 俄文介面下無法運作，已在2026年9月修正。"
+ ],
+ "kristianpennacchia/zzz-readermenuredesign": [
+  "有使用者說很喜歡這個外掛。",
+  "它曾隱藏其他外掛加入的按鈕；修正後有人說在 Android 上很好，在 macOS 上較差。",
+  "新版 KOReader 上圖示不見的問題在2026年3月修正，有使用者說現在運作完美。"
+ ],
+ "stevenzamora1/reading-log": [
+  "有使用者稱它是很棒的外掛。",
+  "有回報指出從裝置刪除書後，書也會從統計中消失，尚未解決。"
+ ],
+ "xusoo/shortcutstoolbar": [
+  "想在快速設定中加入自訂動作的使用者，稱讚它很棒。",
+  "與 SimpleUI 一起使用，是尚未解決的要求。",
+  "在彩色螢幕上，返回書庫按鈕會造成全螢幕刷新閃爍，回報尚未解決。"
+ ],
+ "yuchen971/kodashboard": [
+  "有使用者感謝作者，並稱讚儀表板的介面很棒。",
+  "有回報指出在 Kindle 上啟動儀表板時 KOReader 會當機，尚未解決。"
+ ],
+ "endle/readwisereader": [
+  "有位 Readwise 使用者說這正是他需要的；PocketBook Era 的同步問題在2025年7月修正。",
+  "2026年7月原作者退出時，一位使用者接手成為維護者。"
+ ],
+ "kristanlaimon/panelsplus": [
+  "一位心懷感謝的使用者回報的橫向旋轉問題，已在2026年9月修正。",
+  "在 Boox Palma 2 Pro 上自動旋轉時分格縮小的問題，已在2026年10月修正。"
+ ],
+ "naleo/audiobookshelf": [
+  "無法連線的使用者發現原因是路由器的防火牆規則，之後就運作良好。",
+  "有回報指出在 Kindle Paperwhite 上開啟書庫時 KOReader 會當機，尚未解決。"
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "readest/readest": [
+  {
+   "text": "Readers use it to keep their place in sync between KOReader on a Kobo and the Readest app on an iPhone.",
+   "url": "https://news.ycombinator.com/item?id=49097889",
+   "where": "Hacker News",
+   "date": "2026-07"
+  },
+  {
+   "text": "One Kobo owner relies on it but would like syncing sideloaded books between phone and e-reader to be smoother.",
+   "url": "https://news.ycombinator.com/item?id=46283504",
+   "where": "Hacker News",
+   "date": "2025-12"
+  }
+ ],
+ "doctorhetfield-cmd/simpleui": [
+  {
+   "text": "A reader says that, together with Bookends, it makes KOReader fairly friendly to use without losing its power.",
+   "url": "https://news.ycombinator.com/item?id=49839657",
+   "where": "Hacker News",
+   "date": "2026-09"
+  },
+  {
+   "text": "Another found some menus confusing because SimpleUI's options sit beside KOReader's own, and preferred ZenOS.",
+   "url": "https://news.ycombinator.com/item?id=50790476",
+   "where": "Hacker News",
+   "date": "2026-12"
+  },
+  {
+   "text": "A user who loves its navigation bar found it clashed with the Project: Title plugin; that was fixed in April 2026.",
+   "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/issues/134",
+   "where": "GitHub",
+   "date": "2026-04"
+  }
+ ],
+ "andyhazz/bookshelf": [
+  {
+   "text": "A Kindle reader pairs it with Bookends and KOAssistant and calls it their best reading setup yet.",
+   "url": "https://news.ycombinator.com/item?id=49097411",
+   "where": "Hacker News",
+   "date": "2026-07"
+  },
+  {
+   "text": "A user praises the list view and the flexible way you choose what each line shows.",
+   "url": "https://github.com/AndyHazz/bookshelf.koplugin/issues/346",
+   "where": "GitHub",
+   "date": "2026-08"
+  },
+  {
+   "text": "An early crash on Android drew a long thread of reports; the author fixed it within about a month.",
+   "url": "https://github.com/AndyHazz/bookshelf.koplugin/issues/87",
+   "where": "GitHub",
+   "date": "2026-05"
+  }
+ ],
+ "finlater/weread": [
+  {
+   "text": "Reading WeChat official-account articles can fail with an expired-credentials error; signing out other devices in the WeRead app and scanning again fixes it.",
+   "url": "https://github.com/finlater/weread.koplugin/issues/62",
+   "where": "GitHub",
+   "date": "2026-07"
+  },
+  {
+   "text": "Early versions flashed the screen whenever reading time was uploaded; this was fixed in July 2026.",
+   "url": "https://github.com/finlater/weread.koplugin/issues/31",
+   "where": "GitHub",
+   "date": "2026-07"
+  }
+ ],
+ "xzenlabs/zen-os": [
+  {
+   "text": "A reader who has used both prefers it to SimpleUI because it puts features in sensible places.",
+   "url": "https://news.ycombinator.com/item?id=50790476",
+   "where": "Hacker News",
+   "date": "2026-12"
+  },
+  {
+   "text": "A Kindle owner who installed it alongside SimpleUI ended up with an unusable KOReader; use one interface plugin at a time.",
+   "url": "https://news.ycombinator.com/item?id=50786785",
+   "where": "Hacker News",
+   "date": "2026-12"
+  },
+  {
+   "text": "A GitHub user loves the new end-of-book screen and asked for a delete option on it.",
+   "url": "https://github.com/xZenLabs/zen-os/issues/811",
+   "where": "GitHub",
+   "date": "2026-10"
+  }
+ ],
+ "omer-faruq/appstore": [
+  {
+   "text": "A reader points Kindle owners to it as the way to add features through KOReader plugins after jailbreaking.",
+   "url": "https://news.ycombinator.com/item?id=49392764",
+   "where": "Hacker News",
+   "date": "2026-08"
+  }
+ ],
+ "andyhazz/bookends": [
+  {
+   "text": "A Kindle reader uses it for the header and footer, with Bookshelf as their main screen.",
+   "url": "https://news.ycombinator.com/item?id=49095801",
+   "where": "Hacker News",
+   "date": "2026-07"
+  },
+  {
+   "text": "A reader names it, with SimpleUI, as what makes KOReader friendlier once it is set up.",
+   "url": "https://news.ycombinator.com/item?id=49839657",
+   "where": "Hacker News",
+   "date": "2026-09"
+  },
+  {
+   "text": "A user calls it a great plugin; a session page-count bug with stable page numbers was fixed the same month it was reported.",
+   "url": "https://github.com/AndyHazz/bookends.koplugin/issues/14",
+   "where": "GitHub",
+   "date": "2026-04"
+  }
+ ],
+ "billiam/hardcoverapp": [
+  {
+   "text": "A Kindle Scribe owner uses it to sync reading progress to Hardcover, though they find Hardcover's own recommendations still hit and miss.",
+   "url": "https://news.ycombinator.com/item?id=45611684",
+   "where": "Hacker News",
+   "date": "2025-10"
+  },
+  {
+   "text": "A problem with reference page numbers was fixed in November 2025, using a solution a user proposed.",
+   "url": "https://github.com/Billiam/hardcoverapp.koplugin/issues/30",
+   "where": "GitHub",
+   "date": "2025-09"
+  }
+ ],
+ "pxlflux/customisablesleepscreen": [
+  {
+   "text": "Crashes on sleep reported on the Kindle Colorsoft were tracked down with users and fixed in April 2026.",
+   "url": "https://github.com/pxlflux/customisablesleepscreen.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "A user who saw ghosting with a custom background image thanked the author for adding a new background type that fixed it.",
+   "url": "https://github.com/pxlflux/customisablesleepscreen.koplugin/issues/25",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "zeeyado/koassistant": [
+  {
+   "text": "A Kindle reader says being able to select a phrase and get an explanation in seconds helped with old nautical terms in a novel series.",
+   "url": "https://news.ycombinator.com/item?id=49095801",
+   "where": "Hacker News",
+   "date": "2026-07"
+  },
+  {
+   "text": "Another calls it part of their best reading setup yet, with Bookshelf and Bookends.",
+   "url": "https://news.ycombinator.com/item?id=49097411",
+   "where": "Hacker News",
+   "date": "2026-07"
+  },
+  {
+   "text": "A reader asked to combine its per-book results across a series; after rounds with the author, they report it works perfectly.",
+   "url": "https://github.com/zeeyado/koassistant.koplugin/issues/90",
+   "where": "GitHub",
+   "date": "2026-08"
+  }
+ ],
+ "ajatt-tools/anki": [
+  {
+   "text": "A language learner calls it a great project that really helps, after removing the audio field to get it working.",
+   "url": "https://github.com/Ajatt-Tools/anki.koplugin/issues/29",
+   "where": "GitHub",
+   "date": "2025-03"
+  },
+  {
+   "text": "A 'couldn't get deck ID' sync error turned out to be setup: one user fixed it by setting two field values to Front and Back.",
+   "url": "https://github.com/Ajatt-Tools/anki.koplugin/issues/15",
+   "where": "GitHub",
+   "date": "2024-01"
+  },
+  {
+   "text": "On KOReader nightly builds the Add to Anki button can disappear; the report is still open.",
+   "url": "https://github.com/Ajatt-Tools/anki.koplugin/issues/96",
+   "where": "GitHub",
+   "date": "2026-06"
+  }
+ ],
+ "gitalexcampos/highlightsync": [
+  {
+   "text": "An early user saw it as a missing piece, saying that with highlight sync working, KOReader would be the greatest ebook reader.",
+   "url": "https://github.com/gitalexcampos/highlightsync.koplugin/issues/1",
+   "where": "GitHub",
+   "date": "2025-05"
+  },
+  {
+   "text": "There is an open report of sync crashing when the highlights file already exists on the remote side.",
+   "url": "https://github.com/gitalexcampos/highlightsync.koplugin/issues/30",
+   "where": "GitHub",
+   "date": "2026-02"
+  }
+ ],
+ "fank1/glimpse": [
+  {
+   "text": "A reader who loves it asked for a proper dark mode, which arrived in August 2026.",
+   "url": "https://github.com/Fank1/glimpse/issues/9",
+   "where": "GitHub",
+   "date": "2026-07"
+  },
+  {
+   "text": "A reader with an all-FB2 library could not use it at first; the request was closed as done in September 2026.",
+   "url": "https://github.com/Fank1/glimpse/issues/3",
+   "where": "GitHub",
+   "date": "2026-07"
+  }
+ ],
+ "stradichenko/audiobook": [
+  {
+   "text": "A reader recommends it for its work-in-progress support for EPUB read-along audio (Media Overlays), the format Storyteller uses.",
+   "url": "https://news.ycombinator.com/item?id=49499278",
+   "where": "Hacker News",
+   "date": "2026-08"
+  },
+  {
+   "text": "On some Kindles, such as the 11th generation, users still see 'No TTS engine found'; the report is open.",
+   "url": "https://github.com/stradichenko/audiobook.koplugin/issues/11",
+   "where": "GitHub",
+   "date": "2026-03"
+  },
+  {
+   "text": "PocketBook support is being worked out with testers in a long open thread, and some now get sound.",
+   "url": "https://github.com/stradichenko/audiobook.koplugin/issues/15",
+   "where": "GitHub",
+   "date": "2026-04"
+  }
+ ],
+ "greywolf1499/opds_plus": [
+  {
+   "text": "It used to reject local server names, such as a home Calibre-Web server, that KOReader's own OPDS browser accepts; fixed in November 2026.",
+   "url": "https://github.com/greywolf1499/opds_plus.koplugin/issues/91",
+   "where": "GitHub",
+   "date": "2026-07"
+  },
+  {
+   "text": "A crash when opening a Komga OPDS catalog was fixed the month it was reported.",
+   "url": "https://github.com/greywolf1499/opds_plus.koplugin/issues/75",
+   "where": "GitHub",
+   "date": "2026-03"
+  }
+ ],
+ "ogkevin/kobo": [
+  {
+   "text": "Bluetooth devices that connected automatically used to need a KOReader restart to work; after the fix a user says it works great.",
+   "url": "https://github.com/OGKevin/kobo.koplugin/issues/44",
+   "where": "GitHub",
+   "date": "2025-12"
+  },
+  {
+   "text": "Book covers were missing in its virtual library when used with Project: Title; fixed in April 2026.",
+   "url": "https://github.com/OGKevin/kobo.koplugin/issues/192",
+   "where": "GitHub",
+   "date": "2026-02"
+  }
+ ],
+ "dani84bs/annotationsync": [
+  {
+   "text": "An early bug where syncing could remove highlights was fixed in February 2026.",
+   "url": "https://github.com/dani84bs/AnnotationSync.koplugin/issues/23",
+   "where": "GitHub",
+   "date": "2026-01"
+  },
+  {
+   "text": "Restoring more than 1,000 annotations was very slow; it was sped up in July 2026.",
+   "url": "https://github.com/dani84bs/AnnotationSync.koplugin/issues/68",
+   "where": "GitHub",
+   "date": "2026-06"
+  }
+ ],
+ "emirertorer/ink-away": [
+  {
+   "text": "The Kobo Stylus 2 button and eraser were not recognised at first; users helped test a fix in October 2026.",
+   "url": "https://github.com/EmirErtorer/ink-away.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "High drawing latency with a stylus on the Kobo Elipsa was reported and fixed the same month.",
+   "url": "https://github.com/EmirErtorer/ink-away.koplugin/issues/45",
+   "where": "GitHub",
+   "date": "2026-10"
+  }
+ ],
+ "koplugin-swipe-animation/swipe_animation": [
+  {
+   "text": "Stutter on Kobo devices was tracked down with users and fixed in August 2026.",
+   "url": "https://github.com/koplugin-swipe-animation/Swipe_Animation.koplugin/issues/18",
+   "where": "GitHub",
+   "date": "2026-08"
+  },
+  {
+   "text": "On a Kindle Colorsoft the first page turn after start-up can show a black bar; the report is open.",
+   "url": "https://github.com/koplugin-swipe-animation/Swipe_Animation.koplugin/issues/30",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "peterboda236/readinginsights": [
+  {
+   "text": "Users helped shape a card-based redesign of the insights page, released in November 2026.",
+   "url": "https://github.com/peterboda236/readinginsights.koplugin/issues/88",
+   "where": "GitHub",
+   "date": "2026-11"
+  },
+  {
+   "text": "Charts in colour on colour e-readers came from a user request in July 2026.",
+   "url": "https://github.com/peterboda236/readinginsights.koplugin/issues/4",
+   "where": "GitHub",
+   "date": "2026-07"
+  }
+ ],
+ "mysticknits/pencil": [
+  {
+   "text": "A Kobo Libra Colour user thanks the author for amazing work after getting help to make it run.",
+   "url": "https://github.com/mysticknits/pencil.koplugin/issues/28",
+   "where": "GitHub",
+   "date": "2026-02"
+  },
+  {
+   "text": "Drawing lines is very slow on the Kobo Elipsa; the report is open.",
+   "url": "https://github.com/mysticknits/pencil.koplugin/issues/67",
+   "where": "GitHub",
+   "date": "2026-05"
+  }
+ ],
+ "joebumm/koreader-menu-customizer": [
+  {
+   "text": "When KOReader 2026.03 hid its menu, a fix followed within the month.",
+   "url": "https://github.com/JoeBumm/Koreader-Menu-customizer/issues/10",
+   "where": "GitHub",
+   "date": "2026-03"
+  }
+ ],
+ "euphoriyy/appearance": [
+  {
+   "text": "Highlight colour choices came from a user request and arrived in April 2026.",
+   "url": "https://github.com/Euphoriyy/appearance.koplugin/issues/27",
+   "where": "GitHub",
+   "date": "2026-02"
+  },
+  {
+   "text": "Its foreground colours may not apply to SimpleUI's screens; that report was closed as not planned.",
+   "url": "https://github.com/Euphoriyy/appearance.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2026-04"
+  }
+ ],
+ "iceyear/readeck": [
+  {
+   "text": "A user calls it an awesome project; their request to keep file timestamps on download was added in July 2026.",
+   "url": "https://github.com/iceyear/readeck.koplugin/issues/26",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "A 'deletion' status message that a user found alarming was changed in May 2026.",
+   "url": "https://github.com/iceyear/readeck.koplugin/issues/27",
+   "where": "GitHub",
+   "date": "2026-04"
+  }
+ ],
+ "abrahamnm/filesync": [
+  {
+   "text": "A Kindle user thanks the author for making wireless file browsing easy and seamless.",
+   "url": "https://github.com/abrahamnm/filesync.koplugin/issues/31",
+   "where": "GitHub",
+   "date": "2026-07"
+  },
+  {
+   "text": "A Kobo Clara that got stuck when stopping the server was fixed; the reporter tested it several times and says it works great.",
+   "url": "https://github.com/abrahamnm/filesync.koplugin/issues/49",
+   "where": "GitHub",
+   "date": "2026-09"
+  },
+  {
+   "text": "One report, still open, says a Kindle can freeze when Wi-Fi is turned off.",
+   "url": "https://github.com/abrahamnm/filesync.koplugin/issues/53",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "introvertedmage/ao3downloader": [
+  {
+   "text": "A fan-fiction reader calls the newer features a game changer: no more switching between phone and e-reader to manage their works.",
+   "url": "https://github.com/IntrovertedMage/AO3Downloader.koplugin/issues/39",
+   "where": "GitHub",
+   "date": "2026-08"
+  },
+  {
+   "text": "A login failure ('Failed to retrieve AO3 token') was fixed in October 2026.",
+   "url": "https://github.com/IntrovertedMage/AO3Downloader.koplugin/issues/54",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "There is an open report of KOReader crashing while building a filter search.",
+   "url": "https://github.com/IntrovertedMage/AO3Downloader.koplugin/issues/41",
+   "where": "GitHub",
+   "date": "2026-08"
+  }
+ ],
+ "sahandmalaei/ai-dictionary-koreader": [
+  {
+   "text": "Crashes when using it in PDFs on a jailbroken Kindle were fixed in July 2026.",
+   "url": "https://github.com/SahandMalaei/ai-dictionary-koreader/issues/5",
+   "where": "GitHub",
+   "date": "2026-06"
+  },
+  {
+   "text": "There is an open report of KOReader crashing on Android when using it.",
+   "url": "https://github.com/SahandMalaei/ai-dictionary-koreader/issues/2",
+   "where": "GitHub",
+   "date": "2025-12"
+  }
+ ],
+ "korcomic/comicreader": [
+  {
+   "text": "A user thanks the author for a very useful plugin.",
+   "url": "https://github.com/KORComic/comicreader.koplugin/issues/45",
+   "where": "GitHub",
+   "date": "2025-10"
+  },
+  {
+   "text": "A clash with header and footer patches was fixed in November 2026.",
+   "url": "https://github.com/KORComic/comicreader.koplugin/issues/65",
+   "where": "GitHub",
+   "date": "2025-12"
+  },
+  {
+   "text": "On a Supernote Manta it did not appear until a modified statistics plugin was removed.",
+   "url": "https://github.com/KORComic/comicreader.koplugin/issues/75",
+   "where": "GitHub",
+   "date": "2026-01"
+  }
+ ],
+ "advokatb/updatesmanager": [
+  {
+   "text": "A user says they like it a lot; a list that did not fit the screen, and crashed on Android, was fixed the same month.",
+   "url": "https://github.com/advokatb/updatesmanager.koplugin/issues/11",
+   "where": "GitHub",
+   "date": "2025-12"
+  },
+  {
+   "text": "A user who finds updating plugins in one place awesome asked to install new ones too; that was added in February 2026.",
+   "url": "https://github.com/advokatb/updatesmanager.koplugin/issues/8",
+   "where": "GitHub",
+   "date": "2025-11"
+  }
+ ],
+ "finlater/kindlebtcontroller": [
+  {
+   "text": "An early version could leave KOReader unusable without a controller connected; fixed in March 2026.",
+   "url": "https://github.com/finlater/kindlebtcontroller.koplugin/issues/3",
+   "where": "GitHub",
+   "date": "2026-03"
+  },
+  {
+   "text": "Some Kindles lack the Bluetooth tool it relies on ('ace_bt_cli not found'); the report is open.",
+   "url": "https://github.com/finlater/kindlebtcontroller.koplugin/issues/9",
+   "where": "GitHub",
+   "date": "2026-05"
+  }
+ ],
+ "algusdark/miniflux": [
+  {
+   "text": "A navigation error caused by a timestamp format was fixed; the reporter says it works perfectly with the change.",
+   "url": "https://github.com/AlgusDark/miniflux.koplugin/issues/58",
+   "where": "GitHub",
+   "date": "2025-09"
+  },
+  {
+   "text": "There is an open report of KOReader crashing on 'Read entries'.",
+   "url": "https://github.com/AlgusDark/miniflux.koplugin/issues/52",
+   "where": "GitHub",
+   "date": "2025-08"
+  }
+ ],
+ "gytwo/pinyin_enhancement": [
+  {
+   "text": "A user calls it a great plugin; their report of a crash in a text box is still open.",
+   "url": "https://github.com/gytwo/pinyin_enhancement.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-11"
+  }
+ ],
+ "oleasteo/koreader-screenlockpin": [
+  {
+   "text": "A user who absolutely loves it wrote a patch for a different way of checking the PIN.",
+   "url": "https://github.com/oleasteo/koreader-screenlockpin/issues/62",
+   "where": "GitHub",
+   "date": "2026-11"
+  },
+  {
+   "text": "An option to skip the PIN after a short sleep was added in September 2026.",
+   "url": "https://github.com/oleasteo/koreader-screenlockpin/pull/61",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "fank1/foot-cream": [
+  {
+   "text": "A reader calls it really useful; heights written in feet and inches are recognised since August 2026, after their request.",
+   "url": "https://github.com/Fank1/foot-cream/issues/2",
+   "where": "GitHub",
+   "date": "2026-07"
+  },
+  {
+   "text": "It did not work with KOReader's Russian interface at first; fixed in September 2026.",
+   "url": "https://github.com/Fank1/foot-cream/issues/14",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "kristianpennacchia/zzz-readermenuredesign": [
+  {
+   "text": "A user says they love the plugin.",
+   "url": "https://github.com/kristianpennacchia/zzz-readermenuredesign.koplugin/issues/3",
+   "where": "GitHub",
+   "date": "2025-10"
+  },
+  {
+   "text": "It used to hide buttons added by other plugins; after the fix one user found it worked well on Android but less so on macOS.",
+   "url": "https://github.com/kristianpennacchia/zzz-readermenuredesign.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2025-08"
+  },
+  {
+   "text": "Missing icons on newer KOReader versions were fixed in March 2026; a user says it works perfectly now.",
+   "url": "https://github.com/kristianpennacchia/zzz-readermenuredesign.koplugin/issues/6",
+   "where": "GitHub",
+   "date": "2025-12"
+  }
+ ],
+ "stevenzamora1/reading-log": [
+  {
+   "text": "A user calls it an amazing plugin.",
+   "url": "https://github.com/stevenzamora1/reading-log/issues/6",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "There is an open report that books disappear from its statistics when deleted from the device.",
+   "url": "https://github.com/stevenzamora1/reading-log/issues/11",
+   "where": "GitHub",
+   "date": "2026-12"
+  }
+ ],
+ "xusoo/shortcutstoolbar": [
+  {
+   "text": "A user who wanted their own actions in a quick-settings menu calls it awesome.",
+   "url": "https://github.com/xusoo/shortcutstoolbar.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "Working alongside SimpleUI is an open request.",
+   "url": "https://github.com/xusoo/shortcutstoolbar.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-06"
+  },
+  {
+   "text": "On colour screens the back-to-library button causes a full refresh flash; the report is open.",
+   "url": "https://github.com/xusoo/shortcutstoolbar.koplugin/issues/8",
+   "where": "GitHub",
+   "date": "2026-05"
+  }
+ ],
+ "yuchen971/kodashboard": [
+  {
+   "text": "A user thanks the author and calls the dashboard's interface amazing.",
+   "url": "https://github.com/Yuchen971/Kodashboard/issues/2",
+   "where": "GitHub",
+   "date": "2026-02"
+  },
+  {
+   "text": "There is an open report of KOReader on a Kindle crashing when the dashboard is started.",
+   "url": "https://github.com/Yuchen971/Kodashboard/issues/6",
+   "where": "GitHub",
+   "date": "2026-03"
+  }
+ ],
+ "endle/readwisereader": [
+  {
+   "text": "A Readwise user calls it exactly what they needed; a sync problem on the PocketBook Era was fixed in July 2025.",
+   "url": "https://github.com/Endle/readwisereader.koplugin/issues/1",
+   "where": "GitHub",
+   "date": "2025-06"
+  },
+  {
+   "text": "When the original author stepped back in July 2026, a user took over as maintainer.",
+   "url": "https://github.com/Endle/readwisereader.koplugin/issues/28",
+   "where": "GitHub",
+   "date": "2026-07"
+  }
+ ],
+ "kristanlaimon/panelsplus": [
+  {
+   "text": "A landscape rotation problem reported by a grateful user was fixed in September 2026.",
+   "url": "https://github.com/KristanLaimon/PanelsPlus/issues/1",
+   "where": "GitHub",
+   "date": "2026-08"
+  },
+  {
+   "text": "Panels shrinking during auto-rotation on a Boox Palma 2 Pro were fixed in October 2026.",
+   "url": "https://github.com/KristanLaimon/PanelsPlus/issues/6",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "naleo/audiobookshelf": [
+  {
+   "text": "A user who could not connect found the cause was a firewall rule on their router; after that it works great.",
+   "url": "https://github.com/naleo/audiobookshelf.koplugin/issues/23",
+   "where": "GitHub",
+   "date": "2026-03"
+  },
+  {
+   "text": "There is an open report of KOReader crashing when opening a library on a Kindle Paperwhite.",
+   "url": "https://github.com/naleo/audiobookshelf.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2025-11"
+  }
+ ]
+}
