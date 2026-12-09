@@ -226,11 +226,11 @@ class DB:
         return dict(rows[0]) if rows else None
 
     def builds_for(self, plugin_id: str) -> list[dict]:
-        return [dict(r) for r in self._q("SELECT * FROM builds WHERE plugin_id=? ORDER BY built_at DESC", (plugin_id,))]
+        return [dict(r) for r in self._q("SELECT * FROM builds WHERE plugin_id=? ORDER BY built_at DESC, rowid DESC", (plugin_id,))]
 
     def all_builds(self) -> dict[str, list[dict]]:
         out: dict[str, list[dict]] = {}
-        for r in self._q("SELECT * FROM builds ORDER BY built_at DESC"):
+        for r in self._q("SELECT * FROM builds ORDER BY built_at DESC, rowid DESC"):
             out.setdefault(r["plugin_id"], []).append(dict(r))
         return out
 

@@ -50,10 +50,43 @@ def cmd_hosting(args) -> int:
     return run_hosting(s, args.action, args.plugin, args.version, Git(s.repo_dir))
 
 
+def cmd_releases(_args) -> int:
+    from datetime import datetime, timezone
+
+    import httpx
+
+    from kop.db import DB
+    from kop.github import GitHubClient
+    from kop.health import ping
+    from kop.hosting import HostingRules
+    from kop.prepare import prepare, refresh_featured
+    from kop.store import FileStore
+
+    s = _settings()
+    with httpx.Client() as http:
+        ping(http, s.hc_releases, "start")
+        try:
+            gh = GitHubClient(s.github_token)
+            plugins = refresh_featured(s, gh)
+            rep = prepare(plugins, HostingRules.load(s.data_dir / "hosting.json"), gh, FileStore(s.files_dir),
+                          DB(s.db_path), datetime.now(timezone.utc))
+        except Exception as e:
+            logging.exception("releases failed")
+            ping(http, s.hc_releases, "fail", f"{type(e).__name__}: {e}")
+            return 1
+        print(f"built={len(rep.built)} failed={len(rep.failed)}")
+        if rep.failed:
+            ping(http, s.hc_releases, "fail", "\n".join(f"{k}: {v}" for k, v in rep.failed.items()))
+            return 1
+        ping(http, s.hc_releases, "success")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("crawl", help="crawl GitHub and rewrite data/catalog.json (weekly)").set_defaults(func=cmd_crawl)
+    sub.add_parser("releases", help="package new releases of featured plugins (daily)").set_defaults(func=cmd_releases)
     h = sub.add_parser("hosting", help="stop/resume hosting, hide/unhide, pin/unpin a plugin")
     from kop.hosting import ACTIONS
     h.add_argument("action", choices=ACTIONS)

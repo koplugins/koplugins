@@ -12,3 +12,7 @@ def test_crawl_command_exists():
 
 def test_hosting_command_exists():
     assert "hosting" in commands()
+
+
+def test_releases_command_exists():
+    assert "releases" in commands()
