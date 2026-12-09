@@ -4,7 +4,11 @@
     "right9code/annas-fetch.koplugin",
     "bitesized/annasarchive.koplugin",
     "IT-Yohan/annas.koplugin",
-    "seshakiran/kindlefetch.koplugin"
+    "seshakiran/kindlefetch.koplugin",
+    "dd-personal/FetchAnna",
+    "b-/libgen-opds.koplugin",
+    "PyDude9/zlibrary.koplugin",
+    "renkasiyas/KindleFetch.koplugin"
   ],
   "domains": [
     "z-lib.org",

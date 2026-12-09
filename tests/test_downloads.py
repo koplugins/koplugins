@@ -155,3 +155,15 @@ def test_old_ids_redirect_in_the_api(app_env):
 def test_denylisted_plugin_cannot_be_downloaded(app_env):
     (app_env.settings.data_dir / "denylist.json").write_text('{"repos": ["alice/simpleui.koplugin"], "domains": []}')
     assert app_env.client().get("/download/alice/simpleui/v1.0", headers=UA).status_code == 404
+
+
+def test_running_api_picks_up_denylist_edits(app_env):
+    import os
+    import time as _t
+    app_env.seed_build("alice/simpleui", "v1.0")
+    client = app_env.client()
+    assert client.get("/download/alice/simpleui/v1.0", headers=UA).status_code == 302
+    deny = app_env.settings.data_dir / "denylist.json"
+    deny.write_text('{"repos": ["alice/simpleui.koplugin"], "domains": []}')
+    os.utime(deny, (_t.time() + 5, _t.time() + 5))
+    assert client.get("/download/alice/simpleui/v1.0", headers=UA).status_code == 404

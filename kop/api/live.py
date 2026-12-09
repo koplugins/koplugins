@@ -12,18 +12,17 @@ from kop.models import Plugin
 
 
 class _Watched:
-    def __init__(self, path: Path, load):
-        self.path, self.load = path, load
-        self._mtime: int | None = -1
+    """A value loaded from files, reloaded when any of them changes."""
+
+    def __init__(self, paths: list[Path], load):
+        self.paths, self.load = paths, load
+        self._stamp: tuple | None = None
         self._value = None
 
     def get(self):
-        try:
-            mtime = self.path.stat().st_mtime_ns
-        except FileNotFoundError:
-            mtime = None
-        if mtime != self._mtime:
-            self._value, self._mtime = self.load(self.path), mtime
+        stamp = tuple(p.stat().st_mtime_ns if p.exists() else None for p in self.paths)
+        if stamp != self._stamp:
+            self._value, self._stamp = self.load(*self.paths), stamp
         return self._value
 
 
@@ -33,13 +32,14 @@ def _denied(path: Path) -> set[str]:
 
 class Live:
     def __init__(self, settings):
-        deny = settings.data_dir / "denylist.json"
-        self._plugins = _Watched(settings.data_dir / "catalog.json",
-                                 lambda p: {x.id: x for x in read_catalog(p) if x.level == "listed"
-                                            and x.details.full_name.lower() not in _denied(deny)})
-        self._rules = _Watched(settings.data_dir / "hosting.json", HostingRules.load)
-        self._ids = _Watched(settings.data_dir / "ids.json",
-                             lambda p: IdRegistry(p).old_ids() if p.exists() else {})
+        def plugins(catalog: Path, deny: Path) -> dict[str, Plugin]:
+            denied = _denied(deny)
+            return {x.id: x for x in read_catalog(catalog)
+                    if x.level == "listed" and x.details.full_name.lower() not in denied}
+
+        self._plugins = _Watched([settings.data_dir / "catalog.json", settings.data_dir / "denylist.json"], plugins)
+        self._rules = _Watched([settings.data_dir / "hosting.json"], HostingRules.load)
+        self._ids = _Watched([settings.data_dir / "ids.json"], lambda p: IdRegistry(p).old_ids() if p.exists() else {})
 
     def plugins(self) -> dict[str, Plugin]:
         return self._plugins.get()

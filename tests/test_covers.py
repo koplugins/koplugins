@@ -18,3 +18,9 @@ def test_long_names_break_only_at_separators_and_shrink():
     assert cover("x/y", "SimpleUI")["title_size"] == 18
     assert cover("x/y", "Bookshelfs")["title_size"] == 16
     assert cover("x/y", "zen_os.plugin")["title"] == "zen_​os.​plugin"
+
+
+def test_title_size_follows_the_longest_word():
+    assert cover("x/y", "KiKomeScrubber")["title_size"] <= 12
+    assert cover("x/y", "Reading Speed Inspector")["title_size"] == 18
+    assert cover("x/y", "Sudoku")["title_size"] == 18

@@ -178,7 +178,7 @@ class Builder:
             provenance = t["provenance_pending"].format(version=served) if is_release else t["provenance_branch_pending"]
         name = pick_name(d.content, p)
         return {
-            "id": p.id, "name": name, "url": prefix(lang) + f"/plugin/{p.id}",
+            "id": p.id, "name": name, "repo": det.name, "url": prefix(lang) + f"/plugin/{p.id}",
             "tagline": pick_tagline(d.content, p, lang, d.include_drafts),
             "author_login": det.owner, "author_url": f"https://github.com/{det.owner}",
             "folder": current["folder"] if current else p.folder, "version": served,

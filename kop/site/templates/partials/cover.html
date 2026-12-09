@@ -1,5 +1,5 @@
-{% macro cover(v, size="shelf") -%}
-<a class="cover {{ v.cover.style }} {{ size }}" href="{{ v.url }}" data-external
+{% macro cover(v, size="") -%}
+<a class="cover {{ v.cover.style }}{% if size %} {{ size }}{% endif %}" href="{{ v.url }}" data-external
    style="--h:{{ v.cover.height }}px;--fs:{{ v.cover.title_size }}px;{% if v.cover.shade %}--shade:{{ v.cover.shade }};{% endif %}">
   <b>{{ v.cover.title }}</b>
   <small>{{ v.author_login }}<br>{{ v.stars_text }} ★</small>

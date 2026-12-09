@@ -1,5 +1,5 @@
 {% from "partials/cover.html" import mini %}
-<li class="plugin-row" data-name="{{ v.name|lower }} {{ v.tagline|lower }}" data-category="{{ v.category }}"
+<li class="plugin-row" data-name="{{ v.name|lower }} {{ v.repo|lower }} {{ v.id }} {{ v.tagline|lower }}" data-category="{{ v.category }}"
     data-rating="{{ v.rating.avg if v.rating else 0 }}" data-reviews="{{ v.rating.count if v.rating else 0 }}"
     data-downloads="{{ v.downloads }}" data-stars="{{ v.stars }}" data-updated="{{ v.updated }}" data-created="{{ v.created }}">
   {{ mini(v) }}

@@ -60,3 +60,15 @@ def test_display_name_validation(tmp_settings):
     p = tmp_settings.content_dir / "names.json"
     p.write_text(json.dumps({"a/b": "x" * 41, "c/d": "<b>"}))
     assert len([x for x in check_content(tmp_settings) if "names.json" in x]) == 2
+
+
+def test_empty_english_line_means_no_line_at_all(site):
+    write_taglines(site, "en", {"alice/simpleui": ""})
+    out = site.build()
+    assert "A simpler home screen" not in out.read("plugins.html")
+    assert "A simpler home screen" not in out.read("api/v1/catalog.json")
+
+
+def test_empty_line_is_valid_but_blank_spaces_are_not():
+    assert validate_taglines({"a/b": ""}, "en", DENY) == []
+    assert validate_taglines({"a/b": "   "}, "en", DENY) == ["a/b: empty"]

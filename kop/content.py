@@ -154,6 +154,8 @@ def validate_names(mapping: dict) -> list[str]:
 def validate_taglines(mapping: dict, lang: str, denylist: dict) -> list[str]:
     errs = []
     for pid, line in mapping.items():
+        if line == "":
+            continue  # an explicit "no line"
         if not isinstance(line, str) or not line.strip():
             errs.append(f"{pid}: empty")
             continue

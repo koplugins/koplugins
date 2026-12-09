@@ -26,9 +26,9 @@ def pick_tagline(content: Content, plugin: Plugin, lang: str, include_drafts: bo
         line = (content.plugin(plugin.id, lang) or {}).get("tagline")
         if line:
             return line
-    line = content.taglines.get(lang, {}).get(plugin.id)
-    if line:
-        return line
+    ours = content.taglines.get(lang, {})
+    if plugin.id in ours:
+        return ours[plugin.id]  # "" means: we chose to show no line, so don't fall back to GitHub's text
     desc = plugin.details.description or ""
     return desc.strip() if lang == "en" and is_latin(desc) else ""
 

@@ -9,8 +9,10 @@ SHADES = ["#242424", "#2F2F2D", "#3B3B38", "#4A4945", "#57564F", "#6E6D68"]
 
 
 def _title_size(name: str) -> int:
-    n = len(name)
-    return 18 if n <= 8 else 16 if n <= 11 else 14 if n <= 15 else 13
+    """Largest size at which the longest word still fits a 124-px cover (about 99 px of text)."""
+    longest = max((len(w) for w in re.split(r"[\s\-_.]+", name) if w), default=0)
+    size = 18 if longest <= 9 else 16 if longest <= 11 else 14 if longest <= 12 else 13 if longest <= 13 else 12 if longest <= 14 else 11
+    return min(size, 13) if len(name) >= 24 else size
 
 
 def cover(plugin_id: str, name: str) -> dict:
