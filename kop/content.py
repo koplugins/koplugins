@@ -87,6 +87,13 @@ class Content:
     files: dict[tuple[str, str, str], Path] = field(default_factory=dict)
     taglines: dict[str, dict[str, str]] = field(default_factory=dict)  # lang -> {plugin id: one-line description}
     names: dict[str, str] = field(default_factory=dict)  # plugin id -> display name, e.g. "SimpleUI"
+    home: dict = field(default_factory=dict)  # content/home.json, e.g. {"not_on_home": ["omer-faruq/appstore"]}
+
+    @property
+    def not_on_home(self) -> set[str]:
+        """Plugins that keep their page and listing but never appear on the home page."""
+        ids = self.home.get("not_on_home", [])
+        return set(ids) if isinstance(ids, list) else set()
 
     def get(self, kind: str, key: str, lang: str) -> dict | None:
         return self.docs.get((kind, key, lang))
@@ -126,6 +133,9 @@ def load_content(content_dir: str | Path) -> Content:
     names = content_dir / "names.json"
     if names.exists():
         c.names = json.loads(names.read_text() or "{}")
+    home = content_dir / "home.json"
+    if home.exists():
+        c.home = json.loads(home.read_text() or "{}")
     for lang in LANGS:
         p = content_dir / "taglines" / f"{lang}.json"
         if p.exists():
@@ -270,6 +280,9 @@ def check_content(settings, paths: list[Path] | None = None) -> list[str]:
         problems += [f"{rel}: {e}" for e in errs]
     if wanted is None:
         problems += [f"names.json: {e}" for e in validate_names(content.names)]
+        off = content.home.get("not_on_home", [])
+        if not isinstance(off, list) or not all(isinstance(i, str) and i.count("/") == 1 for i in off):
+            problems.append('home.json: not_on_home must be a list of plugin ids like "owner/name"')
         for lang, mapping in sorted(content.taglines.items()):
             problems += [f"taglines/{lang}.json: {e}" for e in validate_taglines(mapping, lang, denylist)]
     return problems

@@ -33,7 +33,9 @@ def pick_tagline(content: Content, plugin: Plugin, lang: str, include_drafts: bo
     return desc.strip() if lang == "en" and is_latin(desc) else ""
 
 
-def home_rows(plugins: list[Plugin], ratings: dict[str, Rating], downloads: dict[str, int]) -> dict[str, list[Plugin]]:
+def home_rows(plugins: list[Plugin], ratings: dict[str, Rating], downloads: dict[str, int],
+              not_on_home: set[str] = frozenset()) -> dict[str, list[Plugin]]:
+    plugins = [p for p in plugins if p.id not in not_on_home]
     if sum(downloads.values()) >= MIN_DOWNLOADS_FOR_RANKING:
         popular = sorted(plugins, key=lambda p: (-downloads.get(p.id, 0), -p.details.stars, p.id))
     else:

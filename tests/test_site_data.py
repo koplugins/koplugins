@@ -28,3 +28,8 @@ def test_recent_and_new_rows():
 def test_popular_label_until_500_downloads():
     assert "popular" in home_rows([pa], {}, {}) and "most_downloaded" not in home_rows([pa], {}, {})
     assert "most_downloaded" in home_rows([pa], {}, {"a/a": 500})
+
+
+def test_plugins_kept_off_home_are_in_no_home_row():
+    rows = home_rows([low_stars, high_stars], {}, {}, not_on_home={"high/y"})
+    assert all(high_stars not in row for row in rows.values()) and rows["popular"] == [low_stars]

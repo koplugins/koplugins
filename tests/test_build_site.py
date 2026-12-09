@@ -119,3 +119,17 @@ def test_untranslated_home_and_browse_use_localized_headings_not_english(site):
     out = site.enable("ja").build()
     ja = out.read("ja/plugins.html")
     assert strings("ja")["browse_h1"] in ja and "All the plugins" not in ja and "English body" not in ja
+
+
+def test_plugin_kept_off_home_still_has_its_page_and_listing(site):
+    (site.settings.content_dir / "home.json").write_text('{"not_on_home": ["alice/simpleui"]}')
+    out = site.build()
+    assert "/plugin/alice/simpleui" not in out.read("index.html")
+    assert "/plugin/alice/simpleui" in out.read("plugins.html") and out.exists("plugin/alice/simpleui.html")
+
+
+def test_home_json_is_checked(tmp_settings):
+    from kop.content import check_content
+    tmp_settings.content_dir.mkdir(parents=True, exist_ok=True)
+    (tmp_settings.content_dir / "home.json").write_text('{"not_on_home": "alice/simpleui"}')
+    assert any(p.startswith("home.json:") for p in check_content(tmp_settings))

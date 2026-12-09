@@ -258,7 +258,7 @@ class Builder:
 
     def home_pages(self) -> None:
         d = self.d
-        rows = home_rows(d.plugins, d.ratings, d.downloads)
+        rows = home_rows(d.plugins, d.ratings, d.downloads, d.content.not_on_home)
         for lang in d.langs:
             t = strings(lang)
             doc, noindex = self.page_text("home", lang, english_fallback=False)

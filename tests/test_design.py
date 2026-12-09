@@ -72,3 +72,9 @@ def test_wide_readme_content_cannot_widen_the_page(site):
     css = site.build().read("static/style.css")
     assert ".plugin-main, .sidebar { min-width: 0; }" in css
     assert ".readme table { display: block; overflow-x: auto; }" in css
+
+
+def test_headings_use_the_light_display_cut(site):
+    css = site.build().read("static/style.css")
+    assert 'h1 { font-weight: 300; font-variation-settings: "opsz" 72;' in css
+    assert "h2 { font-size: 24px; font-style: italic; font-weight: 400;" in css
