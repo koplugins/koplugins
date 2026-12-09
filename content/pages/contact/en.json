@@ -5,5 +5,5 @@
  "h1": "Contact",
  "body_md": "Email **contact@koplugins.com** to reach the person who runs this site. Good reasons to write:\n\n- **A correction.** Something on a plugin page is wrong or out of date, for example the devices it works on or the KOReader version it needs.\n- **A plugin author's request.** You wrote a plugin and want us to stop hosting a copy, change its page, or remove it from the site.\n- **A missing plugin.** Your plugin isn't listed. Check first that it has the `koreader-plugin` topic or `koplugin` in its name, a README, at least two stars and a change in the last year.\n- **A review problem.** Spam, abuse or personal details in a review.\n- **Privacy questions,** or a request to see or delete your data.\n\nQuestions about how a plugin works, or bugs in it, are best asked in that plugin's GitHub issues, where its author will see them. Questions about KOReader itself belong with the KOReader project.\n\nWe read every message and usually answer within a few days.",
  "faq": [],
- "approved": false
+ "approved": true
 }

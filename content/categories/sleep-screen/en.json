@@ -9,5 +9,5 @@
    "a": "On some devices the system draws its own sleep screen. The plugin can only replace it when KOReader handles sleep, so check the device notes on the plugin's page."
   }
  ],
- "approved": false
+ "approved": true
 }

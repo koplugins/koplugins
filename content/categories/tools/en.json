@@ -9,5 +9,5 @@
    "a": "Yes, with a plugin manager plugin such as AppStore. You still need to copy the manager itself onto the device once over USB."
   }
  ],
- "approved": false
+ "approved": true
 }
