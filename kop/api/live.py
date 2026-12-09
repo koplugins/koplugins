@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from kop.catalog import read_catalog
@@ -26,10 +27,16 @@ class _Watched:
         return self._value
 
 
+def _denied(path: Path) -> set[str]:
+    return {r.lower() for r in (json.loads(path.read_text()) if path.exists() else {}).get("repos", [])}
+
+
 class Live:
     def __init__(self, settings):
+        deny = settings.data_dir / "denylist.json"
         self._plugins = _Watched(settings.data_dir / "catalog.json",
-                                 lambda p: {x.id: x for x in read_catalog(p) if x.level == "listed"})
+                                 lambda p: {x.id: x for x in read_catalog(p) if x.level == "listed"
+                                            and x.details.full_name.lower() not in _denied(deny)})
         self._rules = _Watched(settings.data_dir / "hosting.json", HostingRules.load)
         self._ids = _Watched(settings.data_dir / "ids.json",
                              lambda p: IdRegistry(p).old_ids() if p.exists() else {})

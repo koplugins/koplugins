@@ -104,3 +104,18 @@ def test_build_refuses_without_a_catalog(site):
     (site.settings.data_dir / "catalog.json").unlink()
     with pytest.raises(FileNotFoundError):
         site.build()
+
+
+def test_denylisted_plugin_is_not_built_even_before_the_next_crawl(site):
+    site.add_plugin(node_id="P", owner="pirate", name="shadow.koplugin")
+    (site.settings.data_dir / "denylist.json").write_text('{"repos": ["pirate/shadow.koplugin"], "domains": []}')
+    out = site.build()
+    assert not out.exists("plugin/pirate/shadow.html") and "/plugin/pirate/shadow" not in out.read("plugins.html")
+    assert "pirate/shadow" not in out.read("api/v1/catalog.json")
+
+
+def test_untranslated_home_and_browse_use_localized_headings_not_english(site):
+    write_doc(site.settings.content_dir, "page", "plugins", "en", page_doc("plugins", h1="All the plugins", body_md="English body " * 40))
+    out = site.enable("ja").build()
+    ja = out.read("ja/plugins.html")
+    assert strings("ja")["browse_h1"] in ja and "All the plugins" not in ja and "English body" not in ja

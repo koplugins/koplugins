@@ -150,3 +150,8 @@ def test_old_ids_redirect_in_the_api(app_env):
     assert r.status_code == 301 and r.headers["location"] == "/download/alice/simpleui/v1.0"
     r = app_env.get("/api/v1/plugin/alice/old-name/reviews?lang=en")
     assert r.status_code == 301 and r.headers["location"] == "/api/v1/plugin/alice/simpleui/reviews?lang=en"
+
+
+def test_denylisted_plugin_cannot_be_downloaded(app_env):
+    (app_env.settings.data_dir / "denylist.json").write_text('{"repos": ["alice/simpleui.koplugin"], "domains": []}')
+    assert app_env.client().get("/download/alice/simpleui/v1.0", headers=UA).status_code == 404

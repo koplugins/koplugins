@@ -238,11 +238,14 @@ class Builder:
                            {"title": "Moved", "description": "", "noindex": True, "redirect": target, "canonical": target})
 
 
-    def page_text(self, name: str, lang: str) -> tuple[dict, bool]:
-        """The doc to show for a content page in this language, and whether it must stay out of Google."""
+    def page_text(self, name: str, lang: str, english_fallback: bool = True) -> tuple[dict, bool]:
+        """The doc to show for a content page in this language, and whether it must stay out of Google.
+        Home and browse pass english_fallback=False: their built-in headings are translated, English prose isn't."""
         doc = self.doc_for("page", name, lang)
         if doc is not None:
             return doc, False
+        if lang != "en" and not english_fallback:
+            return {}, True
         return (self.doc_for("page", name, "en") or {}), True  # approved English, else nothing
 
     def counts(self) -> Counter:
@@ -258,7 +261,7 @@ class Builder:
         rows = home_rows(d.plugins, d.ratings, d.downloads)
         for lang in d.langs:
             t = strings(lang)
-            doc, noindex = self.page_text("home", lang)
+            doc, noindex = self.page_text("home", lang, english_fallback=False)
             page = {
                 "title": doc.get("title") or t["home_title_fallback"],
                 "description": doc.get("description") or t["home_description_fallback"],
@@ -279,7 +282,7 @@ class Builder:
         ordered = sorted(d.plugins, key=lambda p: (-p.details.stars, p.id))
         for lang in d.langs:
             t = strings(lang)
-            doc, noindex = self.page_text("plugins", lang)
+            doc, noindex = self.page_text("plugins", lang, english_fallback=False)
             page = {"title": doc.get("title") or t["browse_title"],
                     "description": doc.get("description") or t["browse_description"],
                     "noindex": noindex,
@@ -373,7 +376,9 @@ def load_data(settings: Settings, now: datetime, include_drafts: bool) -> Data:
     if not (settings.data_dir / "catalog.json").exists():
         raise FileNotFoundError("data/catalog.json is missing; run `kop crawl` first")
     rules = HostingRules.load(settings.data_dir / "hosting.json")
-    catalog = read_catalog(settings.data_dir / "catalog.json")
+    deny_path = settings.data_dir / "denylist.json"
+    denied = {r.lower() for r in (json.loads(deny_path.read_text()) if deny_path.exists() else {}).get("repos", [])}
+    catalog = [p for p in read_catalog(settings.data_dir / "catalog.json") if p.details.full_name.lower() not in denied]
     content = load_content(settings.content_dir)
     db = DB(settings.db_path)
     return Data(

@@ -1,6 +1,10 @@
 {
   "repos": [
-    "ZlibraryKO/zlibrary.koplugin"
+    "ZlibraryKO/zlibrary.koplugin",
+    "right9code/annas-fetch.koplugin",
+    "bitesized/annasarchive.koplugin",
+    "IT-Yohan/annas.koplugin",
+    "seshakiran/kindlefetch.koplugin"
   ],
   "domains": [
     "z-lib.org",
