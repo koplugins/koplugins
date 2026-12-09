@@ -1,0 +1,79 @@
+from kop.i18n import strings
+from kop.site.build import sparkline_svg
+from tests.content_helpers import EN_DOC, README
+
+README_PHRASE = README.split(".")[0]
+EN_FIRST_WORDS = EN_DOC["summary_md"][:40]
+
+
+def test_plugin_page_noindex_until_summary(site):
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert '<meta name="robots" content="noindex">' in html and "data-readme" in html
+    html = site.with_en_doc(approved=True).build().read("plugin/alice/simpleui.html")
+    assert "noindex" not in html and EN_FIRST_WORDS in html
+
+
+def test_readme_text_never_in_html(site):
+    assert README_PHRASE not in site.with_en_doc(approved=True).build().read("plugin/alice/simpleui.html")
+
+
+def test_download_and_install_box(site):
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert 'href="/download/alice/simpleui/v1.0"' in html and "simpleui.koplugin" in html
+    assert strings("en")["install_kobo"].split("{folder}")[0].split(",")[0] in html
+
+
+def test_author_credited_once(site):
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert html.count('href="https://github.com/alice"') == 1 and "/author/" not in html
+
+
+def test_translated_line_and_hreflang(site):
+    out = site.with_en_doc(approved=True).with_ja_doc(current=True).enable("ja").build()
+    ja = out.read("ja/plugin/alice/simpleui.html")
+    assert strings("ja")["translated_from_english"] in ja and strings("ja")["unofficial"] in ja
+    assert 'hreflang="en"' in ja and 'hreflang="ja"' in ja and 'hreflang="zh-TW"' not in ja
+    assert '<html lang="ja">' in ja
+
+
+def test_stale_translation_is_noindex(site):
+    out = site.with_en_doc(approved=True).with_ja_doc(current=False).enable("ja").build()
+    ja = out.read("ja/plugin/alice/simpleui.html")
+    assert 'content="noindex"' in ja and strings("ja")["translated_from_english"] not in ja
+
+
+def test_disabled_language_not_built(site):
+    out = site.build()
+    assert not out.exists("zh-tw/plugin/alice/simpleui.html") and not out.exists("ja/plugin/alice/simpleui.html")
+
+
+def test_old_id_redirect_stub(site):
+    html = site.with_old_id("alice/simple-ui-old", "alice/simpleui").build().read("plugin/alice/simple-ui-old.html")
+    assert 'http-equiv="refresh"' in html and 'rel="canonical" href="https://koplugins.com/plugin/alice/simpleui"' in html
+    assert '<meta name="kop-redirect">' in html
+
+
+def test_hidden_plugin_has_no_page(site):
+    assert not site.hide("alice/simpleui").build().exists("plugin/alice/simpleui.html")
+
+
+def test_sidebar_provenance_credit_and_unmaintained_note(site):
+    html = site.seed_build("alice/simpleui", "v1.0").unmaintained("alice/simpleui").build().read("plugin/alice/simpleui.html")
+    assert "https://github.com/alice/simpleui.koplugin/releases/tag/v1.0" in html
+    assert strings("en")["credit"] in html and strings("en")["no_longer_maintained"] in html
+
+
+def test_no_fake_numbers(site):
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert 'itemprop="ratingValue"' not in html and "★0" not in html and "0 downloads" not in html
+
+
+def test_indexable_json_lists_only_indexable(site):
+    out = site.with_en_doc(approved=True).build()
+    assert "https://koplugins.com/plugin/alice/simpleui" in out.result.indexable["en"]
+    assert "https://koplugins.com/plugin/alice/simpleui" in out.read("indexable.json")
+
+
+def test_sparkline():
+    assert sparkline_svg([]) == "" and sparkline_svg([0, 0]) == ""
+    assert sparkline_svg([1, 3, 2]).startswith("<svg")

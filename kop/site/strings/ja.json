@@ -94,5 +94,9 @@
  "cat_book-sources": "書籍ソース",
  "cat_ai": "AI",
  "cat_tools": "ツール",
- "cat_other": "その他"
+ "cat_other": "その他",
+ "plugin_title_fallback": "{name}：KOReader プラグインのダウンロードとレビュー",
+ "plugin_description_fallback": "{name} を KOReader 用にそのままインストールできる zip でダウンロード。Kobo、Kindle、PocketBook、Android のインストール手順と読者のレビューも掲載。",
+ "breadcrumb_home": "KOReader プラグイン",
+ "language_label": "言語"
 }

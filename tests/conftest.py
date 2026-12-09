@@ -63,3 +63,10 @@ def auth_client(tmp_settings):
 
     seed_catalog(tmp_settings, [make_plugin()])
     return AuthClient(tmp_settings)
+
+
+@pytest.fixture
+def site(tmp_settings, tmp_path):
+    from tests.site_helpers import Site
+
+    return Site(tmp_settings, tmp_path)

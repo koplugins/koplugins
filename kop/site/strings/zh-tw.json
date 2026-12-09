@@ -94,5 +94,9 @@
  "cat_book-sources": "書源",
  "cat_ai": "AI",
  "cat_tools": "工具",
- "cat_other": "其他"
+ "cat_other": "其他",
+ "plugin_title_fallback": "{name}：KOReader 外掛下載與評論",
+ "plugin_description_fallback": "下載可直接安裝的 {name} KOReader 外掛 zip 檔，並提供 Kobo、Kindle、PocketBook 與 Android 的安裝步驟和讀者評論。",
+ "breadcrumb_home": "KOReader 外掛",
+ "language_label": "語言"
 }

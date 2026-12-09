@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="{{ html_lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+{% if page.noindex %}<meta name="robots" content="noindex">
+{% endif %}<link rel="canonical" href="{{ page.canonical }}">
+{% for code, href in page.alternates.items() %}<link rel="alternate" hreflang="{{ code }}" href="{{ href }}">
+{% endfor %}<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css?v={{ static_v }}">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.canonical }}">
+{% if page.jsonld %}<script type="application/ld+json">{{ page.jsonld|safe }}</script>
+{% endif %}</head>
+<body data-lang="{{ lang }}"{% if ga_id %} data-ga-id="{{ ga_id }}"{% endif %}>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="logo" href="{{ prefix }}/">koplugins</a>
+    <form class="search" action="{{ prefix }}/plugins" method="get" role="search">
+      <input type="search" name="q" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}">
+      <button type="submit">{{ t.search_button }}</button>
+    </form>
+    <nav class="nav">
+      <a href="{{ prefix }}/plugins">{{ t.nav_browse }}</a>
+      <a href="{{ prefix }}/install">{{ t.nav_install }}</a>
+      <a href="{{ prefix }}/about">{{ t.nav_about }}</a>
+    </nav>
+    {% if langs|length > 1 %}<nav class="langs" aria-label="{{ t.language_label }}">
+      {% for lg in langs %}<a href="{{ page.switch[lg] }}" hreflang="{{ lg }}"{% if lg == lang %} aria-current="true"{% endif %}>{{ lang_names[lg] }}</a>{% endfor %}
+    </nav>{% endif %}
+  </div>
+</header>
+<main class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="unofficial">{{ t.unofficial }}</p>
+    <p><a href="https://github.com/omer-faruq/appstore.koplugin" rel="noopener">{{ t.credit }}</a></p>
+    <p class="footer-links">
+      <a href="{{ prefix }}/catalog">{{ t.footer_catalog }}</a>
+      <a href="{{ prefix }}/privacy">{{ t.footer_privacy }}</a>
+      <a href="{{ prefix }}/terms">{{ t.footer_terms }}</a>
+      <a href="{{ prefix }}/contact">{{ t.footer_contact }}</a>
+    </p>
+  </div>
+</footer>
+<div class="consent" hidden data-consent>
+  <p>{{ t.consent_text }}</p>
+  <button type="button" data-consent-accept>{{ t.consent_accept }}</button>
+  <button type="button" data-consent-decline>{{ t.consent_decline }}</button>
+</div>
+<script id="kop-i18n" type="application/json">{{ i18n_json|safe }}</script>
+<script src="/static/script.js?v={{ static_v }}" defer></script>
+</body>
+</html>

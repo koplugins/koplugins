@@ -94,5 +94,9 @@
  "cat_book-sources": "Book sources",
  "cat_ai": "AI",
  "cat_tools": "Tools",
- "cat_other": "Other"
+ "cat_other": "Other",
+ "plugin_title_fallback": "{name}: KOReader plugin download and reviews",
+ "plugin_description_fallback": "Download {name} for KOReader as a ready-to-install zip, with install steps for Kobo, Kindle, PocketBook and Android, plus reader reviews.",
+ "breadcrumb_home": "KOReader plugins",
+ "language_label": "Language"
 }
