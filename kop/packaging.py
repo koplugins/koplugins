@@ -42,6 +42,19 @@ def _check_entry(info: zipfile.ZipInfo) -> None:
         raise PackagingError(f"symlink in zip: {name!r}")
 
 
+def _copy_entry(zin: zipfile.ZipFile, info: zipfile.ZipInfo, zout: zipfile.ZipFile, target: zipfile.ZipInfo,
+                budget: int) -> int:
+    """Stream one entry across, counting real bytes: headers can lie about sizes."""
+    written = 0
+    with zin.open(info) as src, zout.open(target, "w", force_zip64=True) as dst:
+        while chunk := src.read(64 * 1024):
+            written += len(chunk)
+            if written > info.file_size or written > budget:
+                raise PackagingError(f"{info.filename}: larger than its header says or than the size limit")
+            dst.write(chunk)
+    return written
+
+
 def find_plugin_dir(names: list[str]) -> str:
     dirs = [n[: -len(META)].rstrip("/") for n in names if n == META or n.endswith("/" + META)]
     if not dirs:
@@ -73,6 +86,7 @@ def package(src: bytes, fallback_folder: str, version: str, license_file: tuple[
 
     out = io.BytesIO()
     has_license = False
+    total = 0
     try:
         with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zout:
             for info in infos:
@@ -84,7 +98,7 @@ def package(src: bytes, fallback_folder: str, version: str, license_file: tuple[
                 target = zipfile.ZipInfo(f"{folder}/{rel}", date_time=info.date_time)
                 target.compress_type = zipfile.ZIP_DEFLATED
                 target.external_attr = (stat.S_IFREG | 0o644) << 16
-                zout.writestr(target, zin.read(info))
+                total += _copy_entry(zin, info, zout, target, MAX_UNCOMPRESSED - total)
             if license_file and not has_license:
                 zout.writestr(f"{folder}/{license_file[0]}", license_file[1])
     except (zipfile.BadZipFile, RuntimeError, ValueError, EOFError) as e:

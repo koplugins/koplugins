@@ -22,3 +22,20 @@ def test_ids_persist(tmp_path):
     reg.save()
     assert IdRegistry(tmp_path / "ids.json").id_for(make_repo(node_id="R1", name="renamed")) == "alice/renamed"
     assert IdRegistry(tmp_path / "ids.json").old_ids() == {}
+
+
+def test_old_ids_stay_reserved(tmp_path):
+    reg = IdRegistry(tmp_path / "ids.json")
+    reg.id_for(make_repo(node_id="R1", name="foo"))
+    reg.id_for(make_repo(node_id="R1", name="bar"))          # renamed: alice/foo is now an old id
+    assert reg.id_for(make_repo(node_id="R2", name="foo")) == "alice/foo-2"
+    assert reg.old_ids() == {"alice/foo": "alice/bar"}
+
+
+def test_moves_reported_for_this_run(tmp_path):
+    reg = IdRegistry(tmp_path / "ids.json")
+    reg.id_for(make_repo(node_id="R1", name="foo"))
+    reg.save()
+    reg = IdRegistry(tmp_path / "ids.json")
+    reg.id_for(make_repo(node_id="R1", name="bar"))
+    assert reg.moves == {"alice/foo": "alice/bar"}

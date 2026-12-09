@@ -57,6 +57,7 @@ class GitHubClient:
         sleep: Callable[[float], None] = time.sleep,
         min_interval: float = 2.1,
         today: date | None = None,
+        retries: int = 3,
     ):
         self.http = http or httpx.Client(base_url=API, timeout=30)
         self.headers = {"Accept": "application/vnd.github+json", "User-Agent": "koplugins-crawler"}
@@ -65,12 +66,13 @@ class GitHubClient:
         self.sleep = sleep
         self.min_interval = min_interval  # search API allows 30 requests/minute
         self.today = today or datetime.now(timezone.utc).date()
+        self.retries = max(1, retries)
 
     # -- HTTP -------------------------------------------------------------
 
     def _send(self, method: str, url: str, headers: dict | None = None, **kw) -> httpx.Response:
         last = ""
-        for attempt in range(3):
+        for attempt in range(self.retries):
             try:
                 r = self.http.request(method, url, headers={**self.headers, **(headers or {})}, **kw)
             except httpx.TransportError as e:
@@ -81,7 +83,7 @@ class GitHubClient:
                 last = f"HTTP {r.status_code}: {r.text[:200]}"
                 if r.status_code < 500 and r.status_code not in (403, 429):
                     break
-            if attempt < 2:
+            if attempt < self.retries - 1:
                 self.sleep(5 * 2**attempt)
         raise GitHubError(f"{method} {url} failed: {last}")
 
@@ -134,8 +136,10 @@ class GitHubClient:
                 "POST", "/graphql",
                 json={"query": NODES_QUERY, "variables": {"ids": node_ids[i : i + DETAILS_BATCH]}},
             )
-            if body.get("errors"):
-                raise GitHubError(f"GraphQL errors: {body['errors'][:2]}")
+            errors = body.get("errors") or []
+            # Deleted or private repos come back as null nodes with NOT_FOUND errors; skip just those.
+            if errors and (not (body.get("data") or {}).get("nodes") or any(e.get("type") != "NOT_FOUND" for e in errors)):
+                raise GitHubError(f"GraphQL errors: {errors[:2]}")
             out += [_parse(n) for n in body["data"]["nodes"] if n]
         return out
 

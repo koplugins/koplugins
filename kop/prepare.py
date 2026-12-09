@@ -95,3 +95,12 @@ def refresh_featured(settings, gh) -> list[Plugin]:
     generated = json.loads(path.read_text()).get("generated_at") if path.exists() else None
     write_catalog(path, out, datetime.fromisoformat(generated) if generated else datetime.now())
     return out
+
+
+def run_releases(settings, gh, git, store: FileStore, db: DB, now: datetime) -> PrepareReport:
+    """The daily job: pick up new releases of featured plugins, package them, commit the refreshed catalog."""
+    git.pull()
+    plugins = refresh_featured(settings, gh)
+    report = prepare(plugins, HostingRules.load(settings.data_dir / "hosting.json"), gh, store, db, now)
+    git.commit_and_push(["data/catalog.json"], f"data: new releases {now.date().isoformat()}")
+    return report

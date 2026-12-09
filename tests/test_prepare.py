@@ -106,3 +106,13 @@ def test_skips_github_mode_and_on_demand(env):
     env.rules.opt_out("alice/simpleui")
     assert prepare([make_plugin(stars=12), make_plugin(node_id="L", name="low", stars=3)], env.rules, env.gh,
                    env.store, env.db, NOW).built == []
+
+
+def test_run_releases_pulls_and_commits_the_refreshed_catalog(env):
+    from kop.prepare import run_releases
+    from tests.helpers import FakeGit
+    seed_catalog(env.settings, [make_plugin(stars=12)])
+    env.gh.details_result = [make_repo(stars=12, latest_release=Release("v2.0", "2026-12-09T00:00:00Z", [ASSET]))]
+    git = FakeGit()
+    rep = run_releases(env.settings, env.gh, git, env.store, env.db, NOW)
+    assert git.pulled and git.committed == [["data/catalog.json"]] and rep.built == ["alice/simpleui"]

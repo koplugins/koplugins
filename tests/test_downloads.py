@@ -121,3 +121,16 @@ def test_helpers():
     assert is_bot("Googlebot/2.1") and is_bot("") and not is_bot("Mozilla/5.0 (Kobo)")
     assert ip_hash("s", "2026-12-09", "1.2.3.4") != ip_hash("s", "2026-12-10", "1.2.3.4")
     assert len(ip_hash("s", "2026-12-09", "1.2.3.4")) == 32
+
+
+def test_failed_on_demand_build_not_retried_during_cooldown(app_env):
+    calls = []
+
+    def fail(p):
+        calls.append(p.id)
+        raise PackagingError("bad zip")
+
+    client = app_env.client(builder=fail, plugin=make_plugin(stars=3))
+    for _ in range(3):
+        assert client.get("/download/alice/simpleui/v1.0", headers=UA).headers["location"] == make_plugin().upstream_url
+    assert calls == ["alice/simpleui"]

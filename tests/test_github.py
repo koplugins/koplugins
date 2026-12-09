@@ -155,3 +155,23 @@ def test_download_returns_bytes_and_refuses_oversize():
     assert c.download("https://example.test/a.zip") == b"x" * 100
     with pytest.raises(GitHubError):
         c.download("https://example.test/a.zip", max_bytes=10)
+
+
+def test_not_found_nodes_are_skipped_not_fatal():
+    def handler(request):
+        return httpx.Response(200, json={"data": {"nodes": [NODES["R_1"], None]},
+                                         "errors": [{"type": "NOT_FOUND", "message": "Could not resolve to a node"}]})
+    assert [d.node_id for d in make_client(handler).details(["R_1", "R_gone"])] == ["R_1"]
+
+
+def test_retries_can_be_limited():
+    calls = []
+
+    def handler(request):
+        calls.append(1)
+        return httpx.Response(500, json={})
+    c = GitHubClient("t", http=httpx.Client(transport=httpx.MockTransport(handler), base_url=API),
+                     sleep=lambda s: None, min_interval=0, retries=1)
+    with pytest.raises(GitHubError):
+        c.readme("a", "b")
+    assert len(calls) == 1

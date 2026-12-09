@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import threading
+import time
 from concurrent.futures import Future, ThreadPoolExecutor
 from concurrent.futures import TimeoutError as FutureTimeout
 from datetime import datetime, timezone
@@ -17,11 +18,42 @@ from kop.models import Plugin
 log = logging.getLogger("kop.downloads")
 
 ON_DEMAND_TIMEOUT = 20.0
+FAIL_COOLDOWN = 3600.0  # after a failed build, send GitHub's file for an hour instead of rebuilding
 _executor = ThreadPoolExecutor(4, thread_name_prefix="on-demand")
-_lock = threading.Lock()
-_futures: dict[tuple[str, str], Future] = {}
 
 router = APIRouter()
+
+
+class BuildTracker:
+    """On-demand builds for one app: one build per (plugin, version) at a time, and a cooldown after a failure."""
+
+    def __init__(self):
+        self.lock = threading.RLock()  # a build that already finished runs its callback inside start()
+        self.futures: dict[tuple[str, str], Future] = {}
+        self.failed: dict[tuple[str, str], float] = {}
+
+    def _settle(self, key: tuple[str, str], fut: Future) -> None:
+        with self.lock:
+            if self.futures.get(key) is fut:
+                self.futures.pop(key, None)
+            if fut.exception() is not None or not fut.result():
+                self.failed[key] = time.monotonic()
+
+    def cooling_down(self, key: tuple[str, str]) -> bool:
+        with self.lock:
+            t = self.failed.get(key)
+            return t is not None and time.monotonic() - t < FAIL_COOLDOWN
+
+    def start(self, builder, plugin: Plugin) -> Future:
+        key = (plugin.id, plugin.version)
+        with self.lock:
+            fut = self.futures.get(key)
+            if fut is None or fut.done():
+                self.failed.pop(key, None)
+                fut = _executor.submit(builder, plugin)
+                self.futures[key] = fut
+                fut.add_done_callback(lambda f, k=key: self._settle(k, f))
+            return fut
 
 
 def _redirect(url: str, build: dict | None = None) -> RedirectResponse:
@@ -30,17 +62,6 @@ def _redirect(url: str, build: dict | None = None) -> RedirectResponse:
         headers["X-Checksum-SHA256"] = build["sha256"]
         headers["X-Size"] = str(build["size"])
     return RedirectResponse(url, status_code=302, headers=headers)
-
-
-def _build_future(builder, plugin: Plugin) -> Future:
-    key = (plugin.id, plugin.version)
-    with _lock:
-        fut = _futures.get(key)
-        if fut is None or fut.done():
-            fut = _executor.submit(builder, plugin)
-            _futures[key] = fut
-            fut.add_done_callback(lambda f, k=key: _futures.pop(k, None) if _futures.get(k) is f else None)
-        return fut
 
 
 @router.get("/download/{owner}/{name}/{version}")
@@ -65,8 +86,10 @@ def download(owner: str, name: str, version: str, request: Request):
     if rules.mode(plugin) == "github":
         return _redirect(plugin.upstream_url)
     if build is None:
+        if st.builds.cooling_down((plugin.id, plugin.version)):
+            return _redirect(plugin.upstream_url)
         try:
-            build = _build_future(st.builder, plugin).result(timeout=ON_DEMAND_TIMEOUT)
+            build = st.builds.start(st.builder, plugin).result(timeout=ON_DEMAND_TIMEOUT)
         except FutureTimeout:
             log.warning("on-demand build of %s timed out; sending GitHub's file", pid)
             return _redirect(plugin.upstream_url)

@@ -26,6 +26,7 @@ def build_catalog(
 ) -> list[Plugin]:
     was_listed = {p.details.node_id for p in previous if p.level == "listed"}
     seen: set[str] = set()
+    denied = {r.lower() for r in denylist.get("repos", [])}
     out: list[Plugin] = []
     for d in repos:
         level, featured, maintained = classify(d, today, denylist, d.node_id in was_listed)
@@ -36,6 +37,8 @@ def build_catalog(
         out.append(Plugin(id=pid, details=d, level=level, featured=featured, maintained=maintained,
                           category=(meta.get(pid) or {}).get("category") or guess_category(d)))
     for p in previous:
+        if p.details.full_name.lower() in denied:
+            continue  # the piracy denylist removes a plugin everywhere, even one that had a page
         if p.level == "listed" and p.details.node_id not in seen:
             out.append(replace(p, featured=False, maintained=False))
     return out

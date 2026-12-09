@@ -12,9 +12,12 @@ class IdRegistry:
     def __init__(self, path: str | Path):
         self.path = Path(path)
         self._nodes: dict[str, dict] = json.loads(self.path.read_text() or "{}") if self.path.exists() else {}
+        self.moves: dict[str, str] = {}  # old id -> new id, for ids moved since this registry was loaded
 
     def _taken(self, except_node: str | None = None) -> set[str]:
-        return {v["id"] for k, v in self._nodes.items() if k != except_node}
+        """Current ids of other repos, plus every old id (an old id keeps redirecting, so it's never reused)."""
+        taken = {v["id"] for k, v in self._nodes.items() if k != except_node}
+        return taken | {o for v in self._nodes.values() for o in v["old"]}
 
     def _free(self, base: str, node_id: str) -> str:
         taken = self._taken(node_id)
@@ -30,8 +33,11 @@ class IdRegistry:
         if entry is None:
             entry = self._nodes[d.node_id] = {"id": self._free(wanted, d.node_id), "base": wanted, "old": []}
         elif entry.get("base", entry["id"]) != wanted:
+            mine = set(entry["old"])
+            entry["old"] = []  # this repo may take back one of its own old ids
             new = self._free(wanted, d.node_id)
-            entry["old"] = [o for o in entry["old"] if o != new] + [entry["id"]]
+            entry["old"] = [o for o in mine if o != new] + [entry["id"]]
+            self.moves[entry["id"]] = new
             entry["id"], entry["base"] = new, wanted
         return entry["id"]
 

@@ -37,3 +37,18 @@ def test_categories():
     assert CATEGORIES == ["interface", "library", "reading", "sync", "dictionary", "sleep-screen",
                           "book-sources", "ai", "tools", "other"]
     assert guess_category(make_repo(name="hardcover.koplugin", description="Sync progress", topics=[])) == "sync"
+
+
+def test_newly_denied_plugin_is_dropped_not_carried_over(tmp_path):
+    prev = [make_plugin(node_id="P", owner="pirate", name="shadowlib.koplugin")]
+    deny = {"repos": ["pirate/shadowlib.koplugin"], "domains": []}
+    out = build_catalog([make_repo(node_id="P", owner="pirate", name="shadowlib.koplugin")], TODAY, deny,
+                        IdRegistry(tmp_path / "i.json"), {}, prev)
+    assert out == []
+    assert build_catalog([], TODAY, deny, IdRegistry(tmp_path / "j.json"), {}, prev) == []
+
+
+def test_listed_plugin_that_becomes_a_fork_keeps_its_page(tmp_path):
+    prev = [make_plugin(node_id="F")]
+    out = build_catalog([make_repo(node_id="F", is_fork=True)], TODAY, DENY, IdRegistry(tmp_path / "i.json"), {}, prev)
+    assert [(p.level, p.maintained) for p in out] == [("listed", False)]

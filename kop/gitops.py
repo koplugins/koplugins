@@ -18,7 +18,7 @@ class Git:
 
     def pull(self) -> None:
         if self._has_remote():
-            self._git("pull", "--rebase", "-q")
+            self._git("pull", "--rebase", "--autostash", "-q")
 
     def commit_and_push(self, paths: list[str], message: str) -> None:
         self._git("add", "--", *paths)

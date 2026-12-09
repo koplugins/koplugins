@@ -58,18 +58,16 @@ def cmd_releases(_args) -> int:
     from kop.db import DB
     from kop.github import GitHubClient
     from kop.health import ping
-    from kop.hosting import HostingRules
-    from kop.prepare import prepare, refresh_featured
+    from kop.gitops import Git
+    from kop.prepare import run_releases
     from kop.store import FileStore
 
     s = _settings()
     with httpx.Client() as http:
         ping(http, s.hc_releases, "start")
         try:
-            gh = GitHubClient(s.github_token)
-            plugins = refresh_featured(s, gh)
-            rep = prepare(plugins, HostingRules.load(s.data_dir / "hosting.json"), gh, FileStore(s.files_dir),
-                          DB(s.db_path), datetime.now(timezone.utc))
+            rep = run_releases(s, GitHubClient(s.github_token), Git(s.repo_dir), FileStore(s.files_dir),
+                               DB(s.db_path), datetime.now(timezone.utc))
         except Exception as e:
             logging.exception("releases failed")
             ping(http, s.hc_releases, "fail", f"{type(e).__name__}: {e}")

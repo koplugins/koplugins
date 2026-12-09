@@ -87,3 +87,33 @@ def test_checksum_and_safe_filename():
     assert p.filename == "a.koplugin-v1.4-beta.zip" and p.size == len(p.data)
     assert p.sha256 == hashlib.sha256(p.data).hexdigest()
     assert safe_version("v 2.0 (rc1)") == "v-2.0-rc1-"
+
+
+def lying_zip(real_size: int, claimed: int) -> bytes:
+    """A zip whose headers claim `claimed` bytes for an entry that really inflates to `real_size`."""
+    data = bytearray(zip_bytes({"a/_meta.lua": "", "a/big.bin": b"\0" * real_size}))
+    import struct
+    i = data.find(b"PK\x01\x02")
+    while i != -1:
+        name_len = struct.unpack_from("<H", data, i + 28)[0]
+        if data[i + 46:i + 46 + name_len] == b"a/big.bin":
+            struct.pack_into("<I", data, i + 24, claimed)
+        i = data.find(b"PK\x01\x02", i + 4)
+    j = data.find(b"PK\x03\x04")
+    while j != -1:
+        name_len = struct.unpack_from("<H", data, j + 26)[0]
+        if data[j + 30:j + 30 + name_len] == b"a/big.bin":
+            struct.pack_into("<I", data, j + 22, claimed)
+        j = data.find(b"PK\x03\x04", j + 4)
+    return bytes(data)
+
+
+def test_size_lying_zip_rejected_without_inflating_it():
+    import tracemalloc
+    src = lying_zip(real_size=60 * 1024 * 1024, claimed=10)
+    tracemalloc.start()
+    with pytest.raises(PackagingError):
+        package(src, "a.koplugin", "v1", None)
+    peak = tracemalloc.get_traced_memory()[1]
+    tracemalloc.stop()
+    assert peak < 20 * 1024 * 1024

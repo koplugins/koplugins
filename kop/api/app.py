@@ -27,6 +27,7 @@ def create_app(settings: Settings, *, gh=None, providers=None, builder: Callable
     st.store = FileStore(settings.files_dir)
     st.live = Live(settings)
     st.limiter = RateLimiter()
+    st.builds = downloads.BuildTracker()
     if gh is None:
         from kop.github import GitHubClient
         gh = GitHubClient(settings.github_token)
