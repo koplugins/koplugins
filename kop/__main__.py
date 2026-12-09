@@ -104,6 +104,18 @@ def cmd_reviews(args) -> int:
     return 0
 
 
+def cmd_check_content(args) -> int:
+    from pathlib import Path
+
+    from kop.content import check_content
+
+    problems = check_content(_settings(), [Path(p) for p in args.paths] or None)
+    for p in problems:
+        print(f"PROBLEM: {p}")
+    print("content check: OK" if not problems else f"content check: {len(problems)} problems")
+    return 1 if problems else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -121,6 +133,9 @@ def build_parser() -> argparse.ArgumentParser:
     rp.add_argument("id", type=int)
     rp.add_argument("text", nargs="+")
     rp.set_defaults(func=cmd_reviews)
+    cc = sub.add_parser("check-content", help="check content docs and translations")
+    cc.add_argument("paths", nargs="*")
+    cc.set_defaults(func=cmd_check_content)
     h = sub.add_parser("hosting", help="stop/resume hosting, hide/unhide, pin/unpin a plugin")
     from kop.hosting import ACTIONS
     h.add_argument("action", choices=ACTIONS)

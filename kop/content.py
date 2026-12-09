@@ -1,0 +1,216 @@
+"""Content documents (pages, categories, plugin summaries) in three languages, and the checks they must pass.
+
+Layout: content/pages/<name>/<lang>.json, content/categories/<key>/<lang>.json, content/plugins/<owner>/<name>/<lang>.json
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from collections import Counter
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from kop.categories import CATEGORIES
+from kop.i18n import KEY_PAGES, LANGS, TEXT_LIMITS
+
+COPY_RUN = 12  # words in a row shared with the README = copying
+MIN_WORDS = {"plugin": 400, "page": 150, "category": 150}
+TEXT_FIELDS = ["title", "description", "h1", "tagline", "summary_md", "install_md", "body_md", "intro_md", "faq"]
+BANNED = [
+    "drafted with ai",
+    "official koreader plugin directory",
+    "official plugin directory",
+    "official koreader plugin store",
+    "open vsx",
+    "open-vsx",
+    "eclipse",
+]
+REQUIRED = {
+    ("plugin", "en"): ["id", "title", "description", "tagline", "summary_md", "faq", "works_on", "cjk", "category",
+                       "facts", "approved"],
+    ("plugin", "tr"): ["id", "title", "description", "tagline", "summary_md", "faq", "source_sha"],
+    ("page", "en"): ["path", "title", "description", "h1", "body_md", "approved"],
+    ("page", "tr"): ["title", "description", "h1", "body_md", "source_sha"],
+    ("category", "en"): ["title", "description", "h1", "intro_md", "faq", "approved"],
+    ("category", "tr"): ["title", "description", "h1", "intro_md", "faq", "source_sha"],
+}
+FOLDERS = {"page": "pages", "category": "categories", "plugin": "plugins"}
+TOKEN_RE = re.compile(
+    r"`[^`]+`"                                   # code spans
+    r"|[A-Za-z0-9_.-]+\.koplugin"                # plugin folder names
+    r"|[A-Za-z0-9_.-]+/[A-Za-z0-9_./-]*[A-Za-z0-9_-]"  # paths
+    r"|v?\d+(?:\.\d+)+"                          # versions
+    r"|\d+"                                      # numbers
+)
+
+
+def words(text: str) -> list[str]:
+    return re.findall(r"[a-z0-9']+", text.lower())
+
+
+def source_sha(en_doc: dict) -> str:
+    body = {k: en_doc[k] for k in TEXT_FIELDS if k in en_doc}
+    return hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def _text(doc: dict, with_title: bool = False) -> str:
+    parts = [doc.get(k) or "" for k in ("summary_md", "install_md", "body_md", "intro_md")]
+    parts += [f"{f.get('q', '')} {f.get('a', '')}" for f in doc.get("faq") or []]
+    if with_title:
+        parts += [doc.get("title") or "", doc.get("description") or "", doc.get("h1") or "", doc.get("tagline") or ""]
+    return "\n".join(p for p in parts if p)
+
+
+def _copied_run(text: str, readme: str) -> str | None:
+    rw = words(readme)
+    runs = {" ".join(rw[i : i + COPY_RUN]) for i in range(len(rw) - COPY_RUN + 1)}
+    tw = words(text)
+    for i in range(len(tw) - COPY_RUN + 1):
+        run = " ".join(tw[i : i + COPY_RUN])
+        if run in runs:
+            return run
+    return None
+
+
+@dataclass
+class Content:
+    docs: dict[tuple[str, str, str], dict] = field(default_factory=dict)  # (kind, key, lang) -> doc
+    files: dict[tuple[str, str, str], Path] = field(default_factory=dict)
+
+    def get(self, kind: str, key: str, lang: str) -> dict | None:
+        return self.docs.get((kind, key, lang))
+
+    def page(self, name: str, lang: str) -> dict | None:
+        return self.get("page", name, lang)
+
+    def category(self, key: str, lang: str) -> dict | None:
+        return self.get("category", key, lang)
+
+    def plugin(self, plugin_id: str, lang: str) -> dict | None:
+        return self.get("plugin", plugin_id, lang)
+
+    def keys(self, kind: str) -> list[str]:
+        return sorted({k for (kd, k, _) in self.docs if kd == kind})
+
+    def paths(self) -> list[Path]:
+        return sorted(self.files.values())
+
+
+def parse_path(content_dir: Path, path: Path) -> tuple[str, str, str] | None:
+    rel = path.relative_to(content_dir).parts
+    kind = {v: k for k, v in FOLDERS.items()}.get(rel[0])
+    if kind is None or path.suffix != ".json" or path.stem not in LANGS:
+        return None
+    return kind, "/".join(rel[1:-1]), path.stem
+
+
+def load_content(content_dir: str | Path) -> Content:
+    content_dir = Path(content_dir)
+    c = Content()
+    for path in sorted(content_dir.rglob("*.json")) if content_dir.exists() else []:
+        key = parse_path(content_dir, path)
+        if key:
+            c.docs[key] = json.loads(path.read_text())
+            c.files[key] = path
+    return c
+
+
+def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist: dict) -> list[str]:
+    errs = [f"missing field: {f}" for f in REQUIRED[(kind, "en" if lang == "en" else "tr")] if f not in doc]
+    if errs:
+        return errs
+    if lang == "en" and not isinstance(doc["approved"], bool):
+        errs.append("approved must be true or false")
+    if "checked" in doc and not isinstance(doc["checked"], bool):
+        errs.append("checked must be true or false")
+
+    for fld in ("title", "description"):
+        lo, hi = TEXT_LIMITS[lang][fld]
+        n = len(doc[fld])
+        if not lo <= n <= hi:
+            errs.append(f"{fld} is {n} characters; needs {lo}-{hi}")
+
+    text = _text(doc)
+    if lang == "en":
+        n = len(words(text))
+        if n < MIN_WORDS[kind]:
+            errs.append(f"only {n} words; needs at least {MIN_WORDS[kind]}")
+
+    everything = _text(doc, with_title=True).lower()
+    errs += [f"banned text: '{b}'" for b in BANNED if b in everything]
+    errs += [f"links to a denied site: {d}" for d in denylist.get("domains", []) if d.lower() in everything]
+
+    if readme_text and kind == "plugin" and lang == "en":
+        run = _copied_run(text, readme_text)
+        if run:
+            errs.append(f"copies the README: '{run}'")
+
+    if lang == "en":
+        facts = doc.get("facts") or []
+        if kind == "plugin" and not facts:
+            errs.append("no facts listed for review")
+        errs += [f"fact without a source: '{f.get('claim', '')}'" for f in facts if not f.get("claim") or not f.get("source")]
+        if kind == "plugin" and doc["category"] not in CATEGORIES:
+            errs.append(f"unknown category: {doc['category']}")
+    return errs
+
+
+def _tokens(doc: dict) -> Counter:
+    return Counter(TOKEN_RE.findall(_text(doc)))
+
+
+def consistency(en_doc: dict, tr_doc: dict) -> list[str]:
+    errs = []
+    if "source_sha" in tr_doc and tr_doc["source_sha"] != source_sha(en_doc):
+        errs.append("translation is out of date: the English text changed since it was translated")
+    en_t, tr_t = _tokens(en_doc), _tokens(tr_doc)
+    missing, extra = en_t - tr_t, tr_t - en_t
+    if missing:
+        errs.append(f"names, paths or numbers missing from the translation: {sorted(missing)}")
+    if extra:
+        errs.append(f"names, paths or numbers not in the English: {sorted(extra)}")
+    return errs
+
+
+def indexable(content: Content, kind: str, key: str, lang: str, include_drafts: bool = False) -> bool:
+    en = content.get(kind, key, "en")
+    if en is None:
+        return False
+    tr = en if lang == "en" else content.get(kind, key, lang)
+    if tr is None:
+        return False
+    if include_drafts:
+        return True
+    if en.get("approved") is not True:
+        return False
+    return lang == "en" or tr.get("source_sha") == source_sha(en)
+
+
+def enabled_langs(content: Content, include_drafts: bool = False) -> list[str]:
+    out = ["en"]
+    for lang in LANGS[1:]:
+        if include_drafts or all((content.page(n, lang) or {}).get("checked") is True for n in KEY_PAGES):
+            out.append(lang)
+    return out
+
+
+def check_content(settings, paths: list[Path] | None = None) -> list[str]:
+    """Problems in content docs (all, or the given files): field checks plus translation consistency."""
+    denylist_path = settings.data_dir / "denylist.json"
+    denylist = json.loads(denylist_path.read_text()) if denylist_path.exists() else {}
+    content = load_content(settings.content_dir)
+    wanted = {Path(p).resolve() for p in paths} if paths else None
+    problems = []
+    for (kind, key, lang), doc in sorted(content.docs.items()):
+        path = content.files[(kind, key, lang)]
+        if wanted is not None and path.resolve() not in wanted:
+            continue
+        rel = path.relative_to(settings.content_dir)
+        errs = validate(doc, kind, lang, None, denylist)
+        if lang != "en":
+            en = content.get(kind, key, "en")
+            errs += ["no English original"] if en is None else consistency(en, doc)
+        problems += [f"{rel}: {e}" for e in errs]
+    return problems
