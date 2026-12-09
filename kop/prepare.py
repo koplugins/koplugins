@@ -82,7 +82,7 @@ def prepare(plugins: list[Plugin], rules: HostingRules, gh, store: FileStore, db
 
 
 def refresh_featured(settings, gh) -> list[Plugin]:
-    """Pick up new releases of featured plugins between weekly crawls. No-release plugins keep their crawl version."""
+    """Re-read featured plugins' latest releases (it can also run between crawls). No-release plugins keep their crawl version."""
     path = settings.data_dir / "catalog.json"
     plugins = read_catalog(path)
     fresh = {d.node_id: d for d in gh.details([p.details.node_id for p in plugins if p.featured])}
@@ -98,7 +98,7 @@ def refresh_featured(settings, gh) -> list[Plugin]:
 
 
 def run_releases(settings, gh, git, store: FileStore, db: DB, now: datetime) -> PrepareReport:
-    """The daily job: pick up new releases of featured plugins, package them, commit the refreshed catalog."""
+    """The weekly releases job (after the crawl): package new releases of featured plugins, commit the catalog."""
     git.pull()
     plugins = refresh_featured(settings, gh)
     report = prepare(plugins, HostingRules.load(settings.data_dir / "hosting.json"), gh, store, db, now)

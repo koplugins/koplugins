@@ -280,7 +280,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("crawl", help="crawl GitHub and rewrite data/catalog.json (weekly)").set_defaults(func=cmd_crawl)
-    sub.add_parser("releases", help="package new releases of featured plugins (daily)").set_defaults(func=cmd_releases)
+    sub.add_parser("releases", help="package new releases of featured plugins (weekly, after the crawl)").set_defaults(func=cmd_releases)
     rv = sub.add_parser("reviews", help="moderate reviews").add_subparsers(dest="action", required=True)
     n = rv.add_parser("new", help="list recent reviews")
     n.add_argument("--days", type=int, default=7)

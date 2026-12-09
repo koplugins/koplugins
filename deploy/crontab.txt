@@ -6,8 +6,8 @@ SHELL=/bin/sh
 # Daily database backup (kept 14 days, copied off the server when BACKUP_REMOTE is set)
 47 2 * * * cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop backup >> logs/backup.log 2>&1
 
-# Weekly crawl on Mondays, then rebuild the site
-17 3 * * 1 cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop crawl >> logs/crawl.log 2>&1; .venv/bin/python -m kop update >> logs/update.log 2>&1
+# Weekly on Mondays: crawl GitHub, package new releases of featured plugins, rebuild the site
+17 3 * * 1 cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop crawl >> logs/crawl.log 2>&1; .venv/bin/python -m kop releases >> logs/releases.log 2>&1; .venv/bin/python -m kop update >> logs/update.log 2>&1
 
-# Daily: package new releases of featured plugins, then rebuild the site (also picks up pushed content)
-7 4 * * * cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop releases >> logs/releases.log 2>&1; .venv/bin/python -m kop update >> logs/update.log 2>&1
+# Daily: rebuild the site only (no GitHub calls) so pushed content and download counts appear within a day
+7 4 * * * cd /opt/koplugins && set -a && . ./.env && set +a && .venv/bin/python -m kop update >> logs/update.log 2>&1

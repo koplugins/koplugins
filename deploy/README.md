@@ -8,7 +8,7 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 - [ ] koplugins.com on Cloudflare: `A` records for `koplugins.com` and `www` pointing to the VPS, **proxied** (orange cloud).
 - [ ] Cloudflare → SSL/TLS → Origin Server → create an **Origin Certificate** for `koplugins.com, *.koplugins.com`; keep the certificate and key for step 5. Set SSL mode to **Full (strict)**.
 - [ ] Google OAuth client (Google Cloud console → Credentials → OAuth client ID, type Web) with redirect URI `https://koplugins.com/api/v1/auth/callback/google`.
-- [ ] GA4 Measurement ID; a GitHub token (classic, no scopes needed for public data); healthchecks.io checks for crawl (period 7 days, grace 1 day), releases, update and backup (period 1 day, grace 2 hours).
+- [ ] GA4 Measurement ID; a GitHub token (classic, no scopes needed for public data); healthchecks.io checks for crawl and releases (period 7 days, grace 1 day), and for update and backup (period 1 day, grace 2 hours).
 - [ ] For off-server backups: an rclone remote (for example Backblaze B2 or a second server); its name goes in `BACKUP_REMOTE`.
 
 ## Steps
