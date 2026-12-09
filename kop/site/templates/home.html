@@ -1,21 +1,29 @@
 {% extends "layout.html" %}
+{% from "partials/cover.html" import cover %}
+{% block header_search %}{% endblock %}
 {% block main %}
 <section class="hero">
   <h1>{{ h1 }}</h1>
+  <p class="lede">{{ t.home_lede.format(n=total) }}</p>
   <form class="hero-search" action="{{ prefix }}/plugins" method="get" role="search">
     <input type="search" name="q" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}">
-    <button type="submit">{{ t.search_button }}</button>
+    <button type="submit" class="visually-hidden">{{ t.search_button }}</button>
   </form>
 </section>
-<section class="tiles">
-  <h2>{{ t.categories_heading }}</h2>
-  <ul>{% for c in tiles %}<li><a href="{{ c.url }}" data-count="{{ c.count }}">{{ c.label }} <span>{{ c.count }}</span></a></li>{% endfor %}</ul>
+{% if shelf %}<section class="section">
+  <h2>{{ t["row_" + shelf_key] }}</h2>
+  <div class="shelf">{% for v in shelf %}{{ cover(v) }}{% endfor %}</div>
+  <p class="more"><a href="{{ prefix }}/plugins">{{ t.all_plugins_link.format(n=total) }}</a></p>
+</section>{% endif %}
+<section class="section">
+  <h2>{{ t.contents_heading }}</h2>
+  <ul class="toc">{% for c in tiles %}<li><a href="{{ c.url }}" data-count="{{ c.count }}"><span>{{ c.label }}</span><span class="lead" aria-hidden="true"></span><span class="toc-n">{{ c.count }}</span></a></li>{% endfor %}</ul>
 </section>
-{% for key, views in rows %}<section class="row-section">
+{% for key, views in rows %}<section class="section">
   <h2>{{ t["row_" + key] }}</h2>
   <ul class="plugin-list">{% for v in views %}{% include "partials/plugin_row.html" %}{% endfor %}</ul>
 </section>
 {% endfor %}
-{% if body_html %}<section class="prose">{{ body_html|safe }}</section>{% endif %}
+{% if body_html %}<section class="section prose">{{ body_html|safe }}</section>{% endif %}
 {% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
 {% endblock %}

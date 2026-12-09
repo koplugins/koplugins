@@ -1,19 +1,22 @@
 {% extends "layout.html" %}
+{% from "partials/cover.html" import cover, mini %}
 {% block main %}
 <article class="plugin" data-plugin="{{ p.id }}">
   <header class="plugin-head">
-    <span class="icon big" aria-hidden="true">{{ p.name[:1]|upper }}</span>
-    <div class="head-main">
+    {{ cover(p, "big") }}
+    <div class="head-text">
       <h1 data-external>{{ p.name }}</h1>
-      <p class="tagline" data-external>{{ p.tagline }}</p>
-      <p class="meta">
-        {{ t.by_author }} <a href="{{ p.author_url }}" rel="noopener" data-external>{{ p.author_login }}</a>
-        {% if p.rating %}· <span class="stars">★{{ p.rating.avg }}</span> ({{ t.reviews_count.format(n=p.rating.count) }}){% endif %}
-        {% if p.downloads %}· {{ downloads_text(p.downloads) }}{% endif %}
-        · {{ t.updated_label }} {{ p.updated }} · {{ t.version_label }} {{ p.version }}
+      {% if p.tagline %}<p class="tagline" data-external>{{ p.tagline }}</p>{% endif %}
+      <p class="byline">{{ t.by_author }} <a href="{{ p.author_url }}" rel="noopener" data-external>{{ p.author_login }}</a></p>
+      <p class="stats">
+        {% if p.rating %}<span><span class="stars">★ {{ p.rating.avg }}</span> {{ t.reviews_count.format(n=p.rating.count) }}</span>{% endif %}
+        {% if p.downloads %}<span>{{ downloads_text(p.downloads) }}</span>{% endif %}
+        <span>{{ p.stars_text }} {{ t.stars_label }}</span>
+        <span>{{ t.updated_on.format(date=date_text(p.updated)) }}</span>
+        <span>{{ t.version_label }} {{ p.version }}</span>
       </p>
+      <p class="actions"><a class="btn download" href="{{ p.download_url }}" rel="nofollow">{{ t.download }}</a></p>
     </div>
-    <a class="btn download" href="{{ p.download_url }}" rel="nofollow">{{ t.download }} {{ p.version }}</a>
   </header>
   {% if not p.maintained %}<p class="notice">{{ t.no_longer_maintained }}</p>{% endif %}
 
@@ -24,14 +27,14 @@
         <a href="#changes" role="tab" data-tab="changes">{{ t.tab_changes }}</a>
         <a href="#reviews" role="tab" data-tab="reviews">{{ t.tab_reviews }}{% if p.rating %} ({{ p.rating.count }}){% endif %}</a>
       </nav>
-      <section id="overview" data-panel="overview">
+      <section id="overview" data-panel="overview" class="prose">
         {% if doc %}
         {% if lang != "en" %}<p class="translated">{{ t.translated_from_english }}</p>{% endif %}
         <div class="summary">{{ summary_html|safe }}</div>
         {% if doc.install_md %}<div class="install-notes">{{ install_html|safe }}</div>{% endif %}
         {% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
         {% endif %}
-        <h2>{{ t.readme_heading }}</h2>
+        <h2 class="readme-heading">{{ t.readme_heading }}</h2>
         <div class="readme" data-readme data-github="{{ p.github_url }}"></div>
       </section>
       <section id="changes" data-panel="changes" hidden><div data-changes></div></section>
@@ -41,8 +44,7 @@
     <aside class="sidebar">
       <section class="install-box" data-external>
         <h2>{{ t.install_heading }}</h2>
-        <a class="btn" href="{{ p.download_url }}" rel="nofollow">{{ t.download }}</a>
-        {% if p.mode == "github" %}<p class="note">{{ t.github_file_note.format(folder=p.folder) }}</p>
+        {% if p.mode == "github" %}<p>{{ t.github_file_note.format(folder=p.folder) }}</p>
         {% else %}<p>{{ t.install_unzip.format(folder=p.folder) }}</p>{% endif %}
         <ul class="devices">
           <li>{{ t.install_kobo.format(folder=p.folder) }}</li>
@@ -50,28 +52,32 @@
           <li>{{ t.install_pocketbook.format(folder=p.folder) }}</li>
           <li>{{ t.install_android.format(folder=p.folder) }}</li>
         </ul>
-        <a href="{{ prefix }}/install">{{ t.install_guide_link }}</a>
+        <p><a href="{{ prefix }}/install">{{ t.install_guide_link }}</a></p>
       </section>
       {% if p.versions %}<section>
         <h2>{{ t.versions_heading }}</h2>
         <ul class="versions">{% for b in p.versions %}
-          <li><a href="{{ b.download_url }}" rel="nofollow">{{ b.version }}</a> · {{ b.date }} · <code title="SHA-256">{{ b.sha256[:12] }}…</code></li>{% endfor %}
+          <li><a href="{{ b.download_url }}" rel="nofollow">{{ b.version }}</a> <span>{{ date_text(b.date) }}</span> <code title="SHA-256">{{ b.sha256[:12] }}…</code></li>{% endfor %}
         </ul>
       </section>{% endif %}
       {% if p.weekly_svg %}<section><h2>{{ t.weekly_downloads }}</h2>{{ p.weekly_svg|safe }}</section>{% endif %}
-      <dl class="facts">
-        <dt>{{ t.works_on }}</dt><dd>{{ t.works_on_any if p.works_on == "any" else p.works_on }}</dd>
-        {% if p.koreader_min %}<dt>{{ t.koreader_min }}</dt><dd>{{ p.koreader_min }}</dd>{% endif %}
-        {% if p.cjk is not none %}<dt>{{ t.cjk_support }}</dt><dd>{{ t.cjk_yes if p.cjk else t.cjk_no }}</dd>{% endif %}
-        <dt>{{ t.license }}</dt><dd>{{ p.license or t.no_license }}</dd>
-        <dt>{{ t.category }}</dt><dd><a href="{{ p.category_url }}">{{ p.category_label }}</a></dd>
-      </dl>
-      <p class="links"><a href="{{ p.github_url }}" rel="noopener">{{ t.github }}</a> · <a href="{{ p.issues_url }}" rel="noopener">{{ t.issues }}</a></p>
-      <p class="provenance"><a href="{{ p.release_url }}" rel="noopener" data-external>{{ p.provenance }}</a></p>
-      <p class="credit"><a href="https://github.com/omer-faruq/appstore.koplugin" rel="noopener">{{ t.credit }}</a></p>
+      <section>
+        <dl class="facts">
+          <dt>{{ t.works_on }}</dt><dd>{{ t.works_on_any if p.works_on == "any" else p.works_on }}</dd>
+          {% if p.koreader_min %}<dt>{{ t.koreader_min }}</dt><dd>{{ p.koreader_min }}</dd>{% endif %}
+          {% if p.cjk is not none %}<dt>{{ t.cjk_support }}</dt><dd>{{ t.cjk_yes if p.cjk else t.cjk_no }}</dd>{% endif %}
+          <dt>{{ t.license }}</dt><dd>{{ p.license or t.no_license }}</dd>
+          <dt>{{ t.category }}</dt><dd><a href="{{ p.category_url }}">{{ p.category_label }}</a></dd>
+        </dl>
+      </section>
+      <section class="links">
+        <p><a href="{{ p.github_url }}" rel="noopener">{{ t.github }}</a> <a href="{{ p.issues_url }}" rel="noopener">{{ t.issues }}</a></p>
+        <p class="provenance"><a href="{{ p.release_url }}" rel="noopener" data-external>{{ p.provenance }}</a></p>
+        <p class="credit"><a href="https://github.com/omer-faruq/appstore.koplugin" rel="noopener">{{ t.credit }}</a></p>
+      </section>
       {% if similar %}<section>
         <h2>{{ t.similar_plugins }}</h2>
-        <ul class="similar">{% for s in similar %}<li><a href="{{ s.url }}" data-external>{{ s.name }}</a> <span data-external>{{ s.tagline }}</span></li>{% endfor %}</ul>
+        <ul class="similar">{% for s in similar %}<li>{{ mini(s) }}<span><a href="{{ s.url }}" data-external>{{ s.name }}</a>{% if s.tagline %}<span class="similar-tag" data-external>{{ s.tagline }}</span>{% endif %}</span></li>{% endfor %}</ul>
       </section>{% endif %}
     </aside>
   </div>

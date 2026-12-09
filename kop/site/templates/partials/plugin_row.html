@@ -1,16 +1,11 @@
+{% from "partials/cover.html" import mini %}
 <li class="plugin-row" data-name="{{ v.name|lower }} {{ v.tagline|lower }}" data-category="{{ v.category }}"
     data-rating="{{ v.rating.avg if v.rating else 0 }}" data-reviews="{{ v.rating.count if v.rating else 0 }}"
     data-downloads="{{ v.downloads }}" data-stars="{{ v.stars }}" data-updated="{{ v.updated }}" data-created="{{ v.created }}">
-  <span class="icon" aria-hidden="true">{{ v.name[:1]|upper }}</span>
-  <span class="row-main">
-    <a class="row-name" href="{{ v.url }}" data-external>{{ v.name }}</a>
-    <span class="row-tagline" data-external>{{ v.tagline }}</span>
-  </span>
-  <span class="row-meta">
-    <a class="chip" href="{{ v.category_url }}">{{ v.category_label }}</a>
-    {% if v.rating %}<span class="stars">★{{ v.rating.avg }} ({{ v.rating.count }})</span>{% endif %}
-    {% if v.downloads %}<span>{{ downloads_text(v.downloads) }}</span>{% endif %}
-    <span title="{{ t.stars_label }}">☆ {{ v.stars }}</span>
-    <span>{{ v.updated }}</span>
-  </span>
+  {{ mini(v) }}
+  <div class="row-body">
+    <div class="row-line"><a class="row-name" href="{{ v.url }}" data-external>{{ v.name }}</a><span class="lead" aria-hidden="true"></span><span class="row-stars" title="{{ t.stars_suffix }}">{{ v.stars_text }} ★</span></div>
+    {% if v.tagline %}<p class="row-tag" data-external>{{ v.tagline }}</p>{% endif %}
+    <p class="row-meta"><a href="{{ v.category_url }}">{{ v.category_label }}</a>{% if v.rating %}<span>★ {{ v.rating.avg }} ({{ v.rating.count }})</span>{% endif %}{% if v.downloads %}<span>{{ downloads_text(v.downloads) }}</span>{% endif %}<span>{{ t.updated_on.format(date=date_text(v.updated)) }}</span></p>
+  </div>
 </li>

@@ -112,5 +112,11 @@
  "row_popular": "熱門",
  "provenance_branch": "取自 GitHub 上的最新程式碼，{date} 檢查。SHA-256 {sha}",
  "provenance_branch_pending": "第一次下載時，從 GitHub 上的最新程式碼打包。",
- "provenance_github": "下載直接來自 GitHub。"
+ "provenance_github": "下載直接來自 GitHub。",
+ "home_lede": "{n} 個社群外掛，每一個都能直接解壓縮到 koreader/plugins。",
+ "contents_heading": "目錄",
+ "updated_on": "{date} 更新",
+ "all_plugins_link": "查看全部 {n} 個外掛",
+ "stars_suffix": "GitHub 星數",
+ "skip_link": "跳到內容"
 }

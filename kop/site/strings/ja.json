@@ -112,5 +112,11 @@
  "row_popular": "人気",
  "provenance_branch": "GitHub の最新コードから作成、{date} に確認。SHA-256 {sha}",
  "provenance_branch_pending": "最初のダウンロード時に GitHub の最新コードから作成します。",
- "provenance_github": "ダウンロードは GitHub から直接届きます。"
+ "provenance_github": "ダウンロードは GitHub から直接届きます。",
+ "home_lede": "{n} 件のコミュニティ製プラグイン。どれも展開して、そのまま koreader/plugins に入れられます。",
+ "contents_heading": "目次",
+ "updated_on": "{date}更新",
+ "all_plugins_link": "{n} 件すべて見る",
+ "stars_suffix": "GitHub のスター",
+ "skip_link": "本文へ移動"
 }

@@ -112,5 +112,11 @@
  "row_popular": "Popular",
  "provenance_branch": "From the latest code on GitHub, checked {date}. SHA-256 {sha}",
  "provenance_branch_pending": "Packaged from the latest code on GitHub when first downloaded.",
- "provenance_github": "Downloads come straight from GitHub."
+ "provenance_github": "Downloads come straight from GitHub.",
+ "home_lede": "{n} community plugins for your e-reader, each one ready to unzip into koreader/plugins.",
+ "contents_heading": "Contents",
+ "updated_on": "Updated {date}",
+ "all_plugins_link": "See all {n} plugins",
+ "stars_suffix": "stars on GitHub",
+ "skip_link": "Skip to content"
 }

@@ -23,6 +23,7 @@ from kop.hosting import HostingRules
 from kop.i18n import HREFLANG, HTML_LANG, SITE, prefix, strings
 from kop.ids import IdRegistry
 from kop.models import Plugin
+from kop.site.covers import cover
 from kop.site.data import home_rows, pick_tagline, public_catalog, public_known
 
 HERE = Path(__file__).parent
@@ -70,6 +71,17 @@ def sparkline_svg(weeks: list[int]) -> str:
             f'<polyline fill="none" stroke="currentColor" stroke-width="2" points="{pts}"/></svg>')
 
 
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def fmt_date(iso: str, lang: str) -> str:
+    """'2026-12-09' -> '9 Dec 2026' in English, '2026年12月9日' in Japanese and Chinese."""
+    if not iso or len(iso) < 10:
+        return iso or ""
+    y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
+    return f"{d} {MONTHS[m - 1]} {y}" if lang == "en" else f"{y}年{m}月{d}日"
+
+
 def lang_path(lang: str, path: str) -> str:
     """'/' -> '/' or '/ja/'; '/plugin/a/b' -> '/ja/plugin/a/b'."""
     return (prefix(lang) + "/") if path == "/" else prefix(lang) + path
@@ -94,6 +106,8 @@ class Builder:
                 "lang_names": {lg: strings(lg)["lang_name"] for lg in self.d.langs}, "static_v": self.static_v,
                 "ga_id": self.d.settings.ga_id, "year": self.d.now.year,
                 "downloads_text": lambda n, t=t: t["downloads_one" if n == 1 else "downloads_other"].format(n=n),
+                "date_text": lambda iso, lang=lang: fmt_date(iso, lang),
+                "total": len(self.d.plugins),
                 "i18n_json": json.dumps({"prefix": prefix(lang), "lang": lang, **{k: t[k] for k in JS_KEYS}},
                                         ensure_ascii=False).replace("</", "<\\/")}
 
@@ -178,6 +192,7 @@ class Builder:
             "mode": d.rules.mode(p), "download_url": f"/download/{p.id}/{served}",
             "github_url": det.url, "issues_url": f"{det.url}/issues", "release_url": release_url,
             "provenance": provenance, "maintained": p.maintained, "stars": det.stars,
+            "stars_text": f"{det.stars:,}", "cover": cover(p.id, p.name),
             "updated": det.pushed_at[:10], "created": det.created_at[:10],
         }
 
@@ -251,9 +266,12 @@ class Builder:
                 "jsonld": self.jsonld([], doc.get("faq"), [{"@type": "WebSite", "name": "koplugins",
                                                             "url": SITE + lang_path(lang, "/")}]),
             }
+            shelf_key = next(iter(rows))
             self.write("home.html", "/", lang, page, doc=doc, h1=doc.get("h1") or t["home_h1_fallback"],
-                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang),
-                       rows=[(key, [self.view(p, lang) for p in plugins]) for key, plugins in rows.items() if plugins])
+                       body_html=md(doc.get("body_md")), tiles=self.tiles(lang), shelf_key=shelf_key,
+                       shelf=[self.view(p, lang) for p in rows[shelf_key][:6]],
+                       rows=[(key, [self.view(p, lang) for p in plugins]) for key, plugins in rows.items()
+                             if plugins and key != shelf_key])
 
     def browse_pages(self) -> None:
         d = self.d
