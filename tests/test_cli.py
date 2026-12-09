@@ -28,3 +28,7 @@ def test_check_content_command_exists():
 
 def test_dev_command_exists():
     assert "dev" in commands()
+
+
+def test_update_and_check_site_commands_exist():
+    assert {"update", "check-site"} <= commands()

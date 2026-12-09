@@ -123,6 +123,47 @@ def cmd_dev(args) -> int:
     return 0
 
 
+def cmd_update(_args) -> int:
+    from datetime import datetime, timezone
+
+    import httpx
+
+    from kop.deploy import update
+    from kop.gitops import Git
+    from kop.health import ping
+
+    s = _settings()
+    with httpx.Client() as http:
+        ping(http, s.hc_update, "start")
+        try:
+            res = update(s, datetime.now(timezone.utc), http, Git(s.repo_dir))
+        except Exception as e:
+            logging.exception("update failed")
+            ping(http, s.hc_update, "fail", f"{type(e).__name__}: {e}")
+            return 1
+        if not res.switched:
+            for p in res.problems[:50]:
+                print(f"PROBLEM: {p}")
+            ping(http, s.hc_update, "fail", "\n".join(res.problems[:50]))
+            print(f"site not switched: {len(res.problems)} problems; the previous build stays live")
+            return 1
+        print(f"site switched; {len(res.submitted)} new URLs sent to IndexNow")
+        ping(http, s.hc_update, "success")
+    return 0
+
+
+def cmd_check_site(args) -> int:
+    from pathlib import Path
+
+    from kop.site.check import check_site
+
+    problems = check_site(Path(args.out))
+    for p in problems:
+        print(f"PROBLEM: {p}")
+    print("site check: OK" if not problems else f"site check: {len(problems)} problems")
+    return 1 if problems else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -140,6 +181,10 @@ def build_parser() -> argparse.ArgumentParser:
     rp.add_argument("id", type=int)
     rp.add_argument("text", nargs="+")
     rp.set_defaults(func=cmd_reviews)
+    sub.add_parser("update", help="pull, build, check and switch the live site").set_defaults(func=cmd_update)
+    cs = sub.add_parser("check-site", help="check a built site folder")
+    cs.add_argument("out")
+    cs.set_defaults(func=cmd_check_site)
     dv = sub.add_parser("dev", help="local preview of the site and API, drafts included")
     dv.add_argument("--port", type=int, default=8000)
     dv.set_defaults(func=cmd_dev)

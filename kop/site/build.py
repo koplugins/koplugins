@@ -375,5 +375,7 @@ def build_site(settings: Settings, out: Path, now: datetime, *, include_drafts: 
     b.llms()
     b.data_files()
     b.static_files()
+    if settings.indexnow_key:
+        (out / f"{settings.indexnow_key}.txt").write_text(settings.indexnow_key)
     (out / "indexable.json").write_text(json.dumps(b.result.indexable, indent=1) + "\n")
     return b.result
