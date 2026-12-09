@@ -1,0 +1,310 @@
+{
+ "R_1": {
+  "id": "R_1",
+  "name": "simpleui.koplugin",
+  "owner": {
+   "login": "doctorhetfield-cmd"
+  },
+  "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
+  "description": "A highly customizable UI plugin for KOReader that features a home screen, bottom navigation bar, top bar and desktop modules/widgets. ",
+  "stargazerCount": 2246,
+  "pushedAt": "2026-12-08T22:24:04Z",
+  "createdAt": "2026-03-13T12:34:19Z",
+  "isFork": false,
+  "isArchived": false,
+  "licenseInfo": {
+   "spdxId": "GPL-3.0"
+  },
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "ebook"
+     }
+    },
+    {
+     "topic": {
+      "name": "kindle"
+     }
+    },
+    {
+     "topic": {
+      "name": "kobo"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader"
+     }
+    },
+    {
+     "topic": {
+      "name": "lua"
+     }
+    },
+    {
+     "topic": {
+      "name": "plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "reader"
+     }
+    }
+   ]
+  },
+  "defaultBranchRef": {
+   "name": "main",
+   "target": {
+    "oid": "0123456789abcdef",
+    "committedDate": "2026-12-08T22:24:04Z"
+   }
+  },
+  "latestRelease": {
+   "tagName": "3.1.1",
+   "publishedAt": "2026-11-27T09:03:35Z",
+   "releaseAssets": {
+    "nodes": [
+     {
+      "name": "extras.zip",
+      "downloadUrl": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/download/3.1.1/extras.zip"
+     },
+     {
+      "name": "simpleui.koplugin.zip",
+      "downloadUrl": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/download/3.1.1/simpleui.koplugin.zip"
+     }
+    ]
+   }
+  },
+  "object": {
+   "entries": [
+    {
+     "name": ".github",
+     "type": "tree"
+    },
+    {
+     "name": ".gitignore",
+     "type": "blob"
+    },
+    {
+     "name": "CONTRIBUTING.md",
+     "type": "blob"
+    },
+    {
+     "name": "LICENSE",
+     "type": "blob"
+    },
+    {
+     "name": "README.md",
+     "type": "blob"
+    },
+    {
+     "name": "_meta.lua",
+     "type": "blob"
+    },
+    {
+     "name": "docs",
+     "type": "tree"
+    },
+    {
+     "name": "engines",
+     "type": "tree"
+    }
+   ]
+  }
+ },
+ "R_2": {
+  "id": "R_2",
+  "name": "multi.koplugin",
+  "owner": {
+   "login": "bob"
+  },
+  "url": "https://github.com/bob/multi.koplugin",
+  "description": "\u4e00\u6b3e\u8f7b\u91cf\u3001\u7b80\u7ea6\u3001\u7701\u7535\u7684\u5fae\u4fe1\u8bfb\u4e66 koreader \u63d2\u4ef6\uff0c\u5728 koreader \u91cc\u9605\u8bfb\u5fae\u4fe1\u8bfb\u4e66\u91cc\u7684\u4e66\u7c4d\u3001\u516c\u4f17\u53f7\u6587\u7ae0\uff0c\u652f\u6301\u9605\u8bfb\u8fdb\u5ea6\u540c\u6b65\uff0c\u9605\u8bfb\u65f6\u957f\u4e0a\u62a5\u548c\u7edf\u8ba1\uff0c\u672c\u5730\u4e66\u7c4d\u652f\u6301\u83b7\u53d6\u5fae\u4fe1\u8bfb\u4e66\u5212\u7ebf\u548c\u60f3\u6cd5\u5185\u5bb9\uff0c\u652f\u6301Kindle\u3001Kobo\u7b49\u6240\u6709\u80fd\u5b89\u88c5 koreader \u7684\u8bbe\u5907\u3002",
+  "stargazerCount": 1144,
+  "pushedAt": "2026-12-04T09:18:02Z",
+  "createdAt": "2026-06-07T08:06:01Z",
+  "isFork": false,
+  "isArchived": false,
+  "licenseInfo": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "koreader"
+     }
+    },
+    {
+     "topic": {
+      "name": "plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "weread"
+     }
+    },
+    {
+     "topic": {
+      "name": "weixin"
+     }
+    },
+    {
+     "topic": {
+      "name": "wxread"
+     }
+    },
+    {
+     "topic": {
+      "name": "kindle"
+     }
+    },
+    {
+     "topic": {
+      "name": "kobo"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-kindle"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-plugins"
+     }
+    }
+   ]
+  },
+  "defaultBranchRef": {
+   "name": "main",
+   "target": {
+    "oid": "r_20000000000",
+    "committedDate": "2026-12-04T09:18:02Z"
+   }
+  },
+  "latestRelease": null,
+  "object": {
+   "entries": [
+    {
+     "name": "README.md",
+     "type": "blob"
+    },
+    {
+     "name": "a.koplugin",
+     "type": "tree"
+    },
+    {
+     "name": "b.koplugin",
+     "type": "tree"
+    }
+   ]
+  }
+ },
+ "R_3": {
+  "id": "R_3",
+  "name": "weread.koplugin",
+  "owner": {
+   "login": "finlater"
+  },
+  "url": "https://github.com/finlater/weread.koplugin",
+  "description": "\u4e00\u6b3e\u8f7b\u91cf\u3001\u7b80\u7ea6\u3001\u7701\u7535\u7684\u5fae\u4fe1\u8bfb\u4e66 koreader \u63d2\u4ef6\uff0c\u5728 koreader \u91cc\u9605\u8bfb\u5fae\u4fe1\u8bfb\u4e66\u91cc\u7684\u4e66\u7c4d\u3001\u516c\u4f17\u53f7\u6587\u7ae0\uff0c\u652f\u6301\u9605\u8bfb\u8fdb\u5ea6\u540c\u6b65\uff0c\u9605\u8bfb\u65f6\u957f\u4e0a\u62a5\u548c\u7edf\u8ba1\uff0c\u672c\u5730\u4e66\u7c4d\u652f\u6301\u83b7\u53d6\u5fae\u4fe1\u8bfb\u4e66\u5212\u7ebf\u548c\u60f3\u6cd5\u5185\u5bb9\uff0c\u652f\u6301Kindle\u3001Kobo\u7b49\u6240\u6709\u80fd\u5b89\u88c5 koreader \u7684\u8bbe\u5907\u3002",
+  "stargazerCount": 1144,
+  "pushedAt": "2026-12-04T09:18:02Z",
+  "createdAt": "2026-06-07T08:06:01Z",
+  "isFork": false,
+  "isArchived": false,
+  "licenseInfo": null,
+  "repositoryTopics": {
+   "nodes": [
+    {
+     "topic": {
+      "name": "koreader"
+     }
+    },
+    {
+     "topic": {
+      "name": "plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "weread"
+     }
+    },
+    {
+     "topic": {
+      "name": "weixin"
+     }
+    },
+    {
+     "topic": {
+      "name": "wxread"
+     }
+    },
+    {
+     "topic": {
+      "name": "kindle"
+     }
+    },
+    {
+     "topic": {
+      "name": "kobo"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-kindle"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-plugin"
+     }
+    },
+    {
+     "topic": {
+      "name": "koreader-plugins"
+     }
+    }
+   ]
+  },
+  "defaultBranchRef": {
+   "name": "main",
+   "target": {
+    "oid": "r_30000000000",
+    "committedDate": "2026-12-04T09:18:02Z"
+   }
+  },
+  "latestRelease": {
+   "tagName": "v1.7.1",
+   "publishedAt": "2026-12-04T09:41:16Z",
+   "releaseAssets": {
+    "nodes": [
+     {
+      "name": "weread.koplugin-v1.7.1.zip",
+      "downloadUrl": "https://github.com/finlater/weread.koplugin/releases/download/v1.7.1/weread.koplugin-v1.7.1.zip"
+     },
+     {
+      "name": "weread.koplugin-v1.7.1.zip.sha256",
+      "downloadUrl": "https://github.com/finlater/weread.koplugin/releases/download/v1.7.1/weread.koplugin-v1.7.1.zip.sha256"
+     }
+    ]
+   }
+  },
+  "object": {
+   "entries": [
+    {
+     "name": "README.md",
+     "type": "blob"
+    }
+   ]
+  }
+ }
+}
