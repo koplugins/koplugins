@@ -10,7 +10,7 @@ from typing import Callable
 
 from fastapi import FastAPI
 
-from kop.api import downloads
+from kop.api import auth, downloads
 from kop.api.common import RateLimiter
 from kop.api.live import Live
 from kop.config import Settings
@@ -37,7 +37,15 @@ def create_app(settings: Settings, *, gh=None, providers=None, builder: Callable
         def builder(plugin: Plugin) -> dict:
             return build_one(plugin, st.gh, st.store, st.db, st.live.rules(), datetime.now(timezone.utc))
     st.builder = builder
+    if providers is None:
+        from kop.api.oidc import OIDCProviderClient
+        providers = {}
+        if settings.google_client_id and settings.google_client_secret:
+            providers["google"] = OIDCProviderClient(auth.DISCOVERY["google"], settings.google_client_id,
+                                                     settings.google_client_secret)
+    st.providers = providers
     app.include_router(downloads.router)
+    app.include_router(auth.router)
     return app
 
 
