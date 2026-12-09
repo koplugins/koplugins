@@ -8,7 +8,7 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 - [ ] koplugins.com on Cloudflare: `A` records for `koplugins.com` and `www` pointing to the VPS, **proxied** (orange cloud).
 - [ ] Cloudflare → SSL/TLS → Origin Server → create an **Origin Certificate** for `koplugins.com, *.koplugins.com`; keep the certificate and key for step 5. Set SSL mode to **Full (strict)**.
 - [ ] Google OAuth client (Google Cloud console → Credentials → OAuth client ID, type Web) with redirect URI `https://koplugins.com/api/v1/auth/callback/google`.
-- [ ] GA4 Measurement ID; a GitHub token (classic, no scopes needed for public data); healthchecks.io checks for crawl and releases (period 7 days, grace 1 day), and for update and backup (period 1 day, grace 2 hours).
+- [ ] GA4 Measurement ID; a GitHub token (classic, no scopes needed for public data); a healthchecks.io check for the daily backup (period 1 day, grace 2 hours). Crawl and update run by hand for now, so their checks (`HC_CRAWL`, `HC_RELEASES`, `HC_UPDATE`) can stay empty.
 - [ ] For off-server backups: an rclone remote (for example Backblaze B2 or a second server); its name goes in `BACKUP_REMOTE`.
 
 ## Steps
@@ -56,7 +56,7 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 
 7. **Firewall** (SSH from anywhere, web only from Cloudflare): `sh deploy/firewall.sh`
 
-8. **Jobs and log rotation**
+8. **Backup job and log rotation** (only the backup is scheduled; crawling and rebuilding are manual for now)
 
    ```sh
    crontab -u koplugins deploy/crontab.txt
@@ -91,7 +91,8 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 
 | Task | Command |
 |---|---|
-| Rebuild the site now (after pushing content) | `.venv/bin/python -m kop update` |
+| **Refresh from GitHub** (new plugins and releases), then rebuild | `kop crawl && kop releases && kop update` |
+| Rebuild the site only (after pushing content) | `.venv/bin/python -m kop update` |
 | New reviews from the last week | `.venv/bin/python -m kop reviews new` |
 | Hide a review / reply to one | `kop reviews hide ID` · `kop reviews reply ID "text"` |
 | An author asks us to stop hosting | `kop hosting stop owner/name` (deletes our zips at once), then `kop update`, then in Cloudflare: Caching → Configuration → Custom purge → prefix `https://koplugins.com/files/owner/name/` |
