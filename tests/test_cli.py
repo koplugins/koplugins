@@ -1,0 +1,10 @@
+from kop.__main__ import build_parser
+
+
+def commands() -> set[str]:
+    sub = next(a for a in build_parser()._actions if a.dest == "command")
+    return set(sub.choices)
+
+
+def test_crawl_command_exists():
+    assert "crawl" in commands()

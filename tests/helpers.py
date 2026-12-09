@@ -44,3 +44,25 @@ def zip_bytes(files: dict, symlinks: dict | None = None) -> bytes:
             info.external_attr = (stat.S_IFLNK | 0o777) << 16
             z.writestr(info, target)
     return buf.getvalue()
+
+
+def seed_catalog(settings, plugins=None, n_listed: int = 0) -> list:
+    """Write data/catalog.json with the given plugins, or n listed plugins N0..N(n-1)."""
+    from kop.catalog import write_catalog
+
+    if plugins is None:
+        plugins = [make_plugin(node_id=f"N{i}", name=f"p{i}.koplugin") for i in range(n_listed)]
+    write_catalog(settings.data_dir / "catalog.json", plugins, NOW)
+    return plugins
+
+
+class FakeGit:
+    def __init__(self):
+        self.pulled = False
+        self.committed: list[list[str]] = []
+
+    def pull(self):
+        self.pulled = True
+
+    def commit_and_push(self, paths, message):
+        self.committed.append(list(paths))
