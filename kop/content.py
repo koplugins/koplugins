@@ -17,6 +17,9 @@ from kop.i18n import KEY_PAGES, LANGS, TEXT_LIMITS
 
 COPY_RUN = 12  # words in a row shared with the README = copying
 TAGLINE_MAX = {"en": 120, "ja": 60, "zh-tw": 50}
+FEEDBACK_MAX = 3  # points per plugin
+FEEDBACK_TEXT_MAX = {"en": 160, "ja": 80, "zh-tw": 70}
+FEEDBACK_DOMAINS = ("github.com", "mobileread.com", "news.ycombinator.com", "reddit.com")
 LINK_RE = re.compile(r"https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|ru|cn|xyz|info|top|me|app|dev|site|online|shop|biz)\b", re.I)
 MIN_WORDS = {"plugin": 400, "page": 150, "category": 150}
 TEXT_FIELDS = ["title", "description", "h1", "tagline", "summary_md", "install_md", "body_md", "intro_md", "faq"]
@@ -88,6 +91,9 @@ class Content:
     taglines: dict[str, dict[str, str]] = field(default_factory=dict)  # lang -> {plugin id: one-line description}
     names: dict[str, str] = field(default_factory=dict)  # plugin id -> display name, e.g. "SimpleUI"
     home: dict = field(default_factory=dict)  # content/home.json, e.g. {"not_on_home": ["omer-faruq/appstore"]}
+    # content/feedback/<lang>.json: readers' feedback from public discussions, in our words.
+    # en: {plugin id: [{"text", "url", "where", "date"}]}; ja/zh-tw: {plugin id: [text, ...]} in the English order.
+    feedback: dict[str, dict] = field(default_factory=dict)
 
     @property
     def not_on_home(self) -> set[str]:
@@ -137,6 +143,10 @@ def load_content(content_dir: str | Path) -> Content:
     if home.exists():
         c.home = json.loads(home.read_text() or "{}")
     for lang in LANGS:
+        p = content_dir / "feedback" / f"{lang}.json"
+        if p.exists():
+            c.feedback[lang] = json.loads(p.read_text() or "{}")
+    for lang in LANGS:
         p = content_dir / "taglines" / f"{lang}.json"
         if p.exists():
             c.taglines[lang] = json.loads(p.read_text() or "{}")
@@ -149,6 +159,66 @@ def is_latin(text: str) -> bool:
 
 
 NAME_MAX = 40
+
+
+def _text_problems(text, lang: str) -> list[str]:
+    if not isinstance(text, str) or not text.strip():
+        return ["empty"]
+    errs = []
+    if len(text) > FEEDBACK_TEXT_MAX[lang]:
+        errs.append(f"{len(text)} characters; at most {FEEDBACK_TEXT_MAX[lang]}")
+    if LINK_RE.search(text):
+        errs.append("contains a link")
+    if "<" in text or ">" in text:
+        errs.append("contains < or >")
+    return errs
+
+
+def _source_problems(point: dict, denylist: dict) -> list[str]:
+    url = point.get("url") or ""
+    errs = []
+    m = re.match(r"https://([^/?#]+)", url)
+    if not m:
+        errs.append("source must be https")
+    host = (m.group(1) if m else re.sub(r"^[a-z]+://", "", url).split("/")[0]).lower()
+    if not any(host == d or host.endswith("." + d) for d in FEEDBACK_DOMAINS):
+        errs.append("source not on an allowed site")
+    errs += ["source names a denied site" for d in denylist.get("domains", []) if d.lower() in url.lower()]
+    if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", point.get("date") or ""):
+        errs.append("date must be YYYY-MM")
+    if not (point.get("where") or "").strip():
+        errs.append("where is empty")
+    return errs
+
+
+def validate_feedback(feedback: dict[str, dict], denylist: dict) -> list[str]:
+    """Readers' feedback points: at most FEEDBACK_MAX per plugin, each with an allowed https source."""
+    errs = []
+    en = feedback.get("en", {})
+    for pid, points in en.items():
+        where = f"feedback/en.json: {pid}"
+        if not isinstance(points, list):
+            errs.append(f"{where}: must be a list")
+            continue
+        if len(points) > FEEDBACK_MAX:
+            errs.append(f"{where}: {len(points)} points; at most {FEEDBACK_MAX}")
+        for point in points:
+            if not isinstance(point, dict):
+                errs.append(f"{where}: each point needs text, url, where and date")
+                continue
+            errs += [f"{where}: {e}" for e in _text_problems(point.get("text"), "en") + _source_problems(point, denylist)]
+    for lang, mapping in sorted(feedback.items()):
+        if lang == "en":
+            continue
+        for pid, texts in mapping.items():
+            where = f"feedback/{lang}.json: {pid}"
+            want = len(en.get(pid) or [])
+            if not isinstance(texts, list) or len(texts) != want:
+                errs.append(f"{where}: {len(texts) if isinstance(texts, list) else 0} points; English has {want}")
+                continue
+            for text in texts:
+                errs += [f"{where}: {e}" for e in _text_problems(text, lang)]
+    return errs
 
 
 def validate_names(mapping: dict) -> list[str]:
@@ -285,4 +355,5 @@ def check_content(settings, paths: list[Path] | None = None) -> list[str]:
             problems.append('home.json: not_on_home must be a list of plugin ids like "owner/name"')
         for lang, mapping in sorted(content.taglines.items()):
             problems += [f"taglines/{lang}.json: {e}" for e in validate_taglines(mapping, lang, denylist)]
+        problems += validate_feedback(content.feedback, denylist)
     return problems
