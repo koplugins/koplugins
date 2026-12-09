@@ -14,7 +14,7 @@ def test_top_rated_needs_three_reviews():
 
 
 def test_most_downloaded_uses_stars_until_500_downloads():
-    assert home_rows([low_stars, high_stars], {}, {"low/x": 400})["most_downloaded"][0] is high_stars
+    assert home_rows([low_stars, high_stars], {}, {"low/x": 400})["popular"][0] is high_stars
     assert home_rows([low_stars, high_stars], {}, {"low/x": 500})["most_downloaded"][0] is low_stars
 
 
@@ -23,3 +23,8 @@ def test_recent_and_new_rows():
     fresh = make_plugin(owner="f", name="fresh", node_id="F", pushed_at="2026-12-08T00:00:00Z", created_at="2026-12-01T00:00:00Z")
     rows = home_rows([old, fresh], {}, {})
     assert rows["recently_updated"][0] is fresh and rows["new"][0] is fresh
+
+
+def test_popular_label_until_500_downloads():
+    assert "popular" in home_rows([pa], {}, {}) and "most_downloaded" not in home_rows([pa], {}, {})
+    assert "most_downloaded" in home_rows([pa], {}, {"a/a": 500})

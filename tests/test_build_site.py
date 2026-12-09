@@ -7,7 +7,7 @@ from tests.helpers import make_plugin
 
 def test_home_has_rows_tiles_and_website_jsonld(site):
     html = site.build().read("index.html")
-    assert strings("en")["row_most_downloaded"] in html and '"WebSite"' in html
+    assert strings("en")["row_popular"] in html and '"WebSite"' in html
     assert 'href="/category/interface"' in html and 'href="/plugin/alice/simpleui"' in html
 
 

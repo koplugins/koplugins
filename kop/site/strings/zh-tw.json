@@ -12,7 +12,6 @@
  "search_button": "搜尋",
  "download": "下載",
  "by_author": "作者",
- "downloads_label": "次下載",
  "reviews_count": "{n} 則評論",
  "stars_label": "GitHub 星數",
  "updated_label": "更新日期",
@@ -107,5 +106,11 @@
  "home_title_fallback": "KOReader 外掛：下載、安裝與評論",
  "home_description_fallback": "非官方的 KOReader 外掛目錄。搜尋外掛、下載可直接安裝的 zip 檔，並閱讀其他讀者的評論。",
  "home_h1_fallback": "KOReader 外掛",
- "categories_heading": "分類"
+ "categories_heading": "分類",
+ "downloads_one": "{n} 次下載",
+ "downloads_other": "{n} 次下載",
+ "row_popular": "熱門",
+ "provenance_branch": "取自 GitHub 上的最新程式碼，{date} 檢查。SHA-256 {sha}",
+ "provenance_branch_pending": "第一次下載時，從 GitHub 上的最新程式碼打包。",
+ "provenance_github": "下載直接來自 GitHub。"
 }

@@ -12,7 +12,6 @@
  "search_button": "検索",
  "download": "ダウンロード",
  "by_author": "作者",
- "downloads_label": "ダウンロード",
  "reviews_count": "レビュー {n} 件",
  "stars_label": "GitHub スター",
  "updated_label": "更新日",
@@ -107,5 +106,11 @@
  "home_title_fallback": "KOReader プラグインのダウンロードとレビュー",
  "home_description_fallback": "KOReader プラグインの非公式ディレクトリです。プラグインを検索し、そのままインストールできる zip をダウンロードして、ほかの読者のレビューを読めます。",
  "home_h1_fallback": "KOReader プラグイン",
- "categories_heading": "カテゴリ"
+ "categories_heading": "カテゴリ",
+ "downloads_one": "{n} 回ダウンロード",
+ "downloads_other": "{n} 回ダウンロード",
+ "row_popular": "人気",
+ "provenance_branch": "GitHub の最新コードから作成、{date} に確認。SHA-256 {sha}",
+ "provenance_branch_pending": "最初のダウンロード時に GitHub の最新コードから作成します。",
+ "provenance_github": "ダウンロードは GitHub から直接届きます。"
 }

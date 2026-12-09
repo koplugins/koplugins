@@ -1,5 +1,6 @@
 from kop.i18n import strings
 from kop.site.build import sparkline_svg
+from tests.helpers import make_plugin
 from tests.content_helpers import EN_DOC, README
 
 README_PHRASE = README.split(".")[0]
@@ -97,3 +98,25 @@ def test_github_text_does_not_trip_the_banned_word_check(site):
         write_doc(site.settings.content_dir, "page", name, "en", page_doc(name))
     out = site.build()
     assert not [p for p in check_site(out.out) if "banned" in p]
+
+
+def test_one_download_is_singular(site):
+    from kop.db import DB
+    DB(site.settings.db_path).count_download("alice/simpleui", "2026-12-09", "h1")
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert "1 download" in html and "1 downloads" not in html
+
+
+def test_provenance_wording(site):
+    from kop.hosting import HostingRules
+    site.plugins = [make_plugin(latest_release=None)]
+    from tests.helpers import seed_catalog
+    seed_catalog(site.settings, site.plugins)
+    site.seed_build("alice/simpleui", "2026-12-01-abc1234")
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert "latest code" in html and "/commit/abc1234def" in html
+    rules = HostingRules.load(site.settings.data_dir / "hosting.json")
+    rules.opt_out("alice/simpleui")
+    rules.save()
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert strings("en")["provenance_github"] in html and "Packaged" not in html

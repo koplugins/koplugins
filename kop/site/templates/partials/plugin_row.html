@@ -9,7 +9,7 @@
   <span class="row-meta">
     <a class="chip" href="{{ v.category_url }}">{{ v.category_label }}</a>
     {% if v.rating %}<span class="stars">★{{ v.rating.avg }} ({{ v.rating.count }})</span>{% endif %}
-    {% if v.downloads %}<span>{{ v.downloads }} {{ t.downloads_label }}</span>{% endif %}
+    {% if v.downloads %}<span>{{ downloads_text(v.downloads) }}</span>{% endif %}
     <span title="{{ t.stars_label }}">☆ {{ v.stars }}</span>
     <span>{{ v.updated }}</span>
   </span>

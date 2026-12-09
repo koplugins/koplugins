@@ -36,8 +36,9 @@ def home_rows(plugins: list[Plugin], ratings: dict[str, Rating], downloads: dict
         popular = sorted(plugins, key=lambda p: (-p.details.stars, p.id))
     rated = [p for p in plugins if p.id in ratings and ratings[p.id].count >= TOP_RATED_MIN_REVIEWS]
     rated.sort(key=lambda p: (-ratings[p.id].avg, -ratings[p.id].count, p.id))
+    first = "most_downloaded" if sum(downloads.values()) >= MIN_DOWNLOADS_FOR_RANKING else "popular"
     return {
-        "most_downloaded": popular[:ROW_SIZE],
+        first: popular[:ROW_SIZE],
         "top_rated": rated[:ROW_SIZE],
         "recently_updated": sorted(plugins, key=lambda p: p.details.pushed_at, reverse=True)[:ROW_SIZE],
         "new": sorted(plugins, key=lambda p: p.details.created_at, reverse=True)[:ROW_SIZE],

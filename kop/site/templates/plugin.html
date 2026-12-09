@@ -9,7 +9,7 @@
       <p class="meta">
         {{ t.by_author }} <a href="{{ p.author_url }}" rel="noopener" data-external>{{ p.author_login }}</a>
         {% if p.rating %}· <span class="stars">★{{ p.rating.avg }}</span> ({{ t.reviews_count.format(n=p.rating.count) }}){% endif %}
-        {% if p.downloads %}· {{ p.downloads }} {{ t.downloads_label }}{% endif %}
+        {% if p.downloads %}· {{ downloads_text(p.downloads) }}{% endif %}
         · {{ t.updated_label }} {{ p.updated }} · {{ t.version_label }} {{ p.version }}
       </p>
     </div>

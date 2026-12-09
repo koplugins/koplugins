@@ -30,7 +30,7 @@ SIMILAR = 5
 JS_KEYS = ["readme_loading", "read_on_github", "changes_loading", "changes_none", "reviews_none", "review_write",
            "review_edit", "review_delete", "review_your_rating", "review_placeholder", "review_submit",
            "review_display_name", "review_owner_reply", "review_error", "review_delete_account", "reviews_count",
-           "sign_in_google", "sign_out", "no_results", "known_heading", "known_note", "downloads_label"]
+           "sign_in_google", "sign_out", "no_results", "known_heading", "known_note"]
 
 
 @dataclass
@@ -93,6 +93,7 @@ class Builder:
         return {"lang": lang, "html_lang": HTML_LANG[lang], "t": t, "prefix": prefix(lang), "langs": self.d.langs,
                 "lang_names": {lg: strings(lg)["lang_name"] for lg in self.d.langs}, "static_v": self.static_v,
                 "ga_id": self.d.settings.ga_id, "year": self.d.now.year,
+                "downloads_text": lambda n, t=t: t["downloads_one" if n == 1 else "downloads_other"].format(n=n),
                 "i18n_json": json.dumps({"prefix": prefix(lang), "lang": lang, **{k: t[k] for k in JS_KEYS}},
                                         ensure_ascii=False).replace("</", "<\\/")}
 
@@ -148,14 +149,19 @@ class Builder:
         doc = self.doc_for("plugin", p.id, lang)
         rating = d.ratings.get(p.id)
         det = p.details
-        if det.latest_release:
-            release_url = f"{det.url}/releases/tag/{det.latest_release.tag}"
+        mode = d.rules.mode(p)
+        is_release = det.latest_release is not None
+        if is_release:
+            release_url = f"{det.url}/releases/tag/{served}"
         else:
-            release_url = f"{det.url}/commit/{det.head_oid}"
-        if current:
-            provenance = t["provenance"].format(version=served, date=current["built_at"][:10], sha=current["sha256"][:12] + "…")
+            release_url = f"{det.url}/commit/{det.head_oid}" if det.head_oid else f"{det.url}/tree/{det.default_branch}"
+        if mode == "github":
+            provenance = t["provenance_github"]
+        elif current:
+            key = "provenance" if is_release else "provenance_branch"
+            provenance = t[key].format(version=served, date=current["built_at"][:10], sha=current["sha256"][:12] + "…")
         else:
-            provenance = t["provenance_pending"].format(version=served)
+            provenance = t["provenance_pending"].format(version=served) if is_release else t["provenance_branch_pending"]
         return {
             "id": p.id, "name": p.name, "url": prefix(lang) + f"/plugin/{p.id}",
             "tagline": pick_tagline(d.content, p, lang, d.include_drafts),
