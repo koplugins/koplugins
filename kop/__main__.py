@@ -164,6 +164,99 @@ def cmd_check_site(args) -> int:
     return 1 if problems else 0
 
 
+def cmd_queue(args) -> int:
+    import hashlib
+
+    from kop.catalog import read_catalog
+    from kop.content import load_content
+    from kop.github import GitHubClient
+    from kop.weekly import next_queue
+
+    s = _settings()
+    plugins = read_catalog(s.data_dir / "catalog.json")
+    content = load_content(s.content_dir)
+    gh = GitHubClient(s.github_token)
+    shas = {}
+    for p in plugins:
+        if (content.plugin(p.id, "en") or {}).get("approved") is True:
+            text = gh.readme(p.details.owner, p.details.name) or ""
+            shas[p.id] = hashlib.sha256(text.encode()).hexdigest()
+    for pid in next_queue(plugins, content, shas, args.n):
+        print(pid)
+    return 0
+
+
+def cmd_factsheet(args) -> int:
+    import json
+    from pathlib import Path
+
+    from kop.catalog import read_catalog
+    from kop.content import validate
+    from kop.factsheet import render_factsheet
+    from kop.github import GitHubClient
+
+    s = _settings()
+    by_id = {p.id: p for p in read_catalog(s.data_dir / "catalog.json")}
+    denylist = json.loads((s.data_dir / "denylist.json").read_text())
+    paths = [Path(p) for p in args.paths] or sorted(s.content_dir.glob("plugins/*/*/en.json"))
+    gh = GitHubClient(s.github_token)
+    problems = 0
+    for path in paths:
+        doc = json.loads(path.read_text())
+        p = by_id.get(doc.get("id", ""))
+        readme = gh.readme(p.details.owner, p.details.name) if p else None
+        errs = validate(doc, "plugin", "en", readme, denylist)
+        print(render_factsheet(doc))
+        if readme is None:
+            print("(README not fetched: copy check skipped)")
+        for e in errs:
+            print(f"PROBLEM: {e}")
+        problems += len(errs)
+        print("-" * 60)
+    return 1 if problems else 0
+
+
+def cmd_notices(args) -> int:
+    import json
+
+    from kop.catalog import read_catalog
+    from kop.gitops import Git
+    from kop.hosting import HostingRules
+    from kop.weekly import draft_notices
+
+    s = _settings()
+    path = s.data_dir / "notices.json"
+    data = json.loads(path.read_text()) if path.exists() else {"sent": []}
+    if args.mark_sent:
+        if args.mark_sent not in data["sent"]:
+            data["sent"].append(args.mark_sent)
+        path.write_text(json.dumps(data, indent=1, sort_keys=True) + "\n")
+        Git(s.repo_dir).commit_and_push(["data/notices.json"], f"notices: sent {args.mark_sent}")
+        print(f"marked {args.mark_sent} as sent")
+        return 0
+    drafts = draft_notices(read_catalog(s.data_dir / "catalog.json"), HostingRules.load(s.data_dir / "hosting.json"),
+                           set(data["sent"]), args.n)
+    out = s.repo_dir / "drafts" / "notices"
+    out.mkdir(parents=True, exist_ok=True)
+    for pid, body in drafts.items():
+        (out / (pid.replace("/", "__") + ".md")).write_text(body)
+        print(pid)
+    print(f"{len(drafts)} drafts in {out}")
+    return 0
+
+
+def cmd_publish(args) -> int:
+    from kop.gitops import Git
+    from kop.publish import publish
+
+    s = _settings()
+    problems = publish(s, args.message, Git(s.repo_dir))
+    for p in problems:
+        print(f"PROBLEM: {p}")
+    print("published" if not problems else f"not published: {len(problems)} problems")
+    return 1 if problems else 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="kop")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -185,6 +278,19 @@ def build_parser() -> argparse.ArgumentParser:
     cs = sub.add_parser("check-site", help="check a built site folder")
     cs.add_argument("out")
     cs.set_defaults(func=cmd_check_site)
+    q = sub.add_parser("queue", help="plugins to write up next")
+    q.add_argument("--n", type=int, default=25)
+    q.set_defaults(func=cmd_queue)
+    f = sub.add_parser("factsheet", help="one screen of claims per plugin doc, plus problems")
+    f.add_argument("paths", nargs="*")
+    f.set_defaults(func=cmd_factsheet)
+    nt = sub.add_parser("notices", help="draft notices for authors of unlicensed plugins we host")
+    nt.add_argument("--n", type=int, default=25)
+    nt.add_argument("--mark-sent", metavar="ID")
+    nt.set_defaults(func=cmd_notices)
+    pb = sub.add_parser("publish", help="check all content, then commit and push content/")
+    pb.add_argument("-m", "--message", default="content: weekly batch")
+    pb.set_defaults(func=cmd_publish)
     dv = sub.add_parser("dev", help="local preview of the site and API, drafts included")
     dv.add_argument("--port", type=int, default=8000)
     dv.set_defaults(func=cmd_dev)

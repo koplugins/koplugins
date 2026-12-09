@@ -32,3 +32,7 @@ def test_dev_command_exists():
 
 def test_update_and_check_site_commands_exist():
     assert {"update", "check-site"} <= commands()
+
+
+def test_weekly_commands_exist():
+    assert {"queue", "factsheet", "notices", "publish"} <= commands()
