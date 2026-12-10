@@ -30,14 +30,16 @@ def mount_static(app: FastAPI, site_dir: Path, files_dir: Path) -> None:
     files_dir.mkdir(parents=True, exist_ok=True)
     app.mount("/files", StaticFiles(directory=files_dir), name="files")
     root = site_dir.resolve()
+    # The preview is rebuilt on every start; without this, browsers may keep showing a page from an older build.
+    fresh = {"Cache-Control": "no-cache"}
 
     def serve(path: str):
         for candidate in (root / path, root / f"{path}.html", root / path / "index.html"):
             c = candidate.resolve()
             if c.is_file() and c.is_relative_to(root):
-                return FileResponse(c)
+                return FileResponse(c, headers=fresh)
         not_found = root / "404.html"
-        return HTMLResponse(not_found.read_text() if not_found.exists() else "Not found", status_code=404)
+        return HTMLResponse(not_found.read_text() if not_found.exists() else "Not found", status_code=404, headers=fresh)
 
     app.add_api_route("/{path:path}", serve, methods=["GET"], include_in_schema=False)
 

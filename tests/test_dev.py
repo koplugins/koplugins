@@ -24,6 +24,13 @@ def test_dev_serves_site_and_api(tmp_settings_with_seed):
     assert c.get("/nope").status_code == 404
 
 
+def test_dev_pages_are_always_rechecked(tmp_settings_with_seed):
+    """After a rebuild the browser must show the new page, not a copy it kept from the last preview."""
+    c = TestClient(dev_app(tmp_settings_with_seed))
+    for path in ("/plugin/alice/simpleui", "/static/script.js", "/nope"):
+        assert c.get(path).headers.get("cache-control") == "no-cache", path
+
+
 def test_dev_fake_login_only_when_enabled(tmp_settings_with_seed, monkeypatch):
     c = TestClient(dev_app(tmp_settings_with_seed), follow_redirects=False)
     assert c.get("/api/v1/auth/login/dev").status_code == 404
