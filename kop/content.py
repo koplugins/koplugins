@@ -161,16 +161,20 @@ def is_latin(text: str) -> bool:
 NAME_MAX = 40
 
 
-def _text_problems(text, lang: str) -> list[str]:
+def _text_problems(text, lang: str, denylist: dict) -> list[str]:
     if not isinstance(text, str) or not text.strip():
         return ["empty"]
     errs = []
+    if lang != "en" and is_latin(text):
+        errs.append("not translated")  # English left in a ja/zh-tw file would show English on that page
     if len(text) > FEEDBACK_TEXT_MAX[lang]:
         errs.append(f"{len(text)} characters; at most {FEEDBACK_TEXT_MAX[lang]}")
     if LINK_RE.search(text):
         errs.append("contains a link")
     if "<" in text or ">" in text:
         errs.append("contains < or >")
+    errs += [f"banned text: '{b}'" for b in banned_in(text.lower())]
+    errs += [f"names a denied site {d}" for d in denylist.get("domains", []) if d.lower() in text.lower()]
     return errs
 
 
@@ -206,7 +210,7 @@ def validate_feedback(feedback: dict[str, dict], denylist: dict) -> list[str]:
             if not isinstance(point, dict):
                 errs.append(f"{where}: each point needs text, url, where and date")
                 continue
-            errs += [f"{where}: {e}" for e in _text_problems(point.get("text"), "en") + _source_problems(point, denylist)]
+            errs += [f"{where}: {e}" for e in _text_problems(point.get("text"), "en", denylist) + _source_problems(point, denylist)]
     for lang, mapping in sorted(feedback.items()):
         if lang == "en":
             continue
@@ -217,7 +221,7 @@ def validate_feedback(feedback: dict[str, dict], denylist: dict) -> list[str]:
                 errs.append(f"{where}: {len(texts) if isinstance(texts, list) else 0} points; English has {want}")
                 continue
             for text in texts:
-                errs += [f"{where}: {e}" for e in _text_problems(text, lang)]
+                errs += [f"{where}: {e}" for e in _text_problems(text, lang, denylist)]
     return errs
 
 

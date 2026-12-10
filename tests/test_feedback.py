@@ -100,3 +100,15 @@ def test_tabs_open_on_intro_when_reviews_are_empty(site):
     assert _tab_state(out.read("plugin/alice/simpleui.html")) == (["reviews", "intro", "versions"], "intro")
     ja = out.read("ja/plugin/alice/simpleui.html")
     assert ">紹介</a>" in ja and ">バージョン</a>" in ja
+
+
+def test_translation_left_in_english_is_rejected():
+    msgs = validate_feedback({"en": {"a/b": [GOOD]}, "ja": {"a/b": ["Readers like it."]}}, DENY)
+    assert any("feedback/ja.json: a/b: not translated" in m for m in msgs)
+
+
+def test_feedback_text_cannot_name_banned_or_denied_sites():
+    msgs = validate_feedback({"en": {"a/b": [{**GOOD, "text": "Works with z-lib.org books"},
+                                             {**GOOD, "text": "The official KOReader plugin directory says so"}]}}, DENY)
+    assert any("a/b: names a denied site z-lib.org" in m for m in msgs)
+    assert any("a/b: banned text" in m for m in msgs)
