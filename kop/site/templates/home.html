@@ -26,4 +26,7 @@
 {% endfor %}
 {% if body_html %}<section class="section prose">{{ body_html|safe }}</section>{% endif %}
 {% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
+<section class="section home-contact">
+  <p>{{ t.home_contact }} <a href="mailto:support@koplugins.com">support@koplugins.com</a></p>
+</section>
 {% endblock %}
