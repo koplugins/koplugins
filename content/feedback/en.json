@@ -590,5 +590,317 @@
    "where": "GitHub",
    "date": "2025-11"
   }
+ ],
+ "pengcw/legado": [
+  {
+   "text": "In whole-book mode, a reader saw pages freeze for seconds as chapters loaded; the author blames KOReader's re-layout and suggests chapter mode.",
+   "url": "https://github.com/pengcw/legado.koplugin/issues/60",
+   "where": "GitHub",
+   "date": "2026-09"
+  },
+  {
+   "text": "A Kindle Paperwhite 3 reader found switching to another book source could take minutes, leaving a restart as the only way out.",
+   "url": "https://github.com/pengcw/legado.koplugin/issues/40",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "Opening the next comic chapter crashed KOReader on a Kindle; the author fixed it within a day, though paging back still skipped pages then.",
+   "url": "https://github.com/pengcw/legado.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2025-05"
+  }
+ ],
+ "victoria-riley-barnett/koreader-tailscale": [
+  {
+   "text": "It would not start on several older Kindles whose kernels lack TUN support; the author switched it to userspace networking in March 2026.",
+   "url": "https://github.com/victoria-riley-barnett/koreader-tailscale/issues/9",
+   "where": "GitHub",
+   "date": "2026-01"
+  },
+  {
+   "text": "At first only incoming connections worked; in v1.3.0 one Kobo user has both directions working, despite error pop-ups.",
+   "url": "https://github.com/victoria-riley-barnett/koreader-tailscale/issues/19",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "A Hacker News commenter suggests adding Tailscale's no-logs flag, since otherwise the company collects metadata about the reader's connections.",
+   "url": "https://news.ycombinator.com/item?id=49093871",
+   "where": "Hacker News",
+   "date": "2026-07"
+  }
+ ],
+ "hesan1232/fanqie": [
+  {
+   "text": "In September 2026, books failed to open with an all-sources-failed error even through the official API; the author reported a fix in October.",
+   "url": "https://github.com/hesan1232/fanqie.koplugin/issues/6",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "ckilb/pocketbooksync": [
+  {
+   "text": "Early errors when opening some books, such as titles with an apostrophe, were fixed in July 2023 with changes a user proposed.",
+   "url": "https://github.com/ckilb/pocketbooksync.koplugin/issues/1",
+   "where": "GitHub",
+   "date": "2023-07"
+  },
+  {
+   "text": "A user worried that syncing on every page turn would wear storage and battery; the author cut the writes, and the user says it works for them.",
+   "url": "https://github.com/ckilb/pocketbooksync.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2023-07"
+  },
+  {
+   "text": "Refreshing PocketBook's own library after adding books is still an open request; a collaborator has a menu option for it in a separate branch.",
+   "url": "https://github.com/ckilb/pocketbooksync.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2024-08"
+  }
+ ],
+ "kaikozlov/kindle": [
+  {
+   "text": "On an old Paperwhite, opening a book from the Kindle library took about ten minutes the first time.",
+   "url": "https://github.com/kaikozlov/kindle.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-09"
+  },
+  {
+   "text": "A missing sync menu was fixed in v0.0.6 in September 2026; a crash one user then hit in the library menus was fixed the same day.",
+   "url": "https://github.com/kaikozlov/kindle.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-09"
+  },
+  {
+   "text": "The author released a fix for a crash during the library scan at start-up; one user says it still crashes for them every time.",
+   "url": "https://github.com/kaikozlov/kindle.koplugin/issues/18",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "kaikozlov/acsm": [
+  {
+   "text": "On a 2012 Kindle, a Libby loan took about 15 minutes to process after a memory fix in v0.0.3, but then opened fine.",
+   "url": "https://github.com/kaikozlov/acsm.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2026-04"
+  },
+  {
+   "text": "Some Simon & Schuster loans failed to process; the author traced it to a regression and fixed it within days, which a reader confirmed.",
+   "url": "https://github.com/kaikozlov/acsm.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-05"
+  },
+  {
+   "text": "On PocketBook, opening a loan file from the built-in library failed until a patch in July 2026, which the reporter says worked.",
+   "url": "https://github.com/kaikozlov/acsm.koplugin/issues/16",
+   "where": "GitHub",
+   "date": "2026-06"
+  }
+ ],
+ "qewer33/quickrss": [
+  {
+   "text": "One user calls it a great little app that covers most of what they want for reading RSS on e-ink.",
+   "url": "https://github.com/qewer33/quickrss.koplugin/issues/4",
+   "where": "GitHub",
+   "date": "2026-05"
+  },
+  {
+   "text": "A reader who loves it found HEIC images in a feed crashed the plugin; another hit the same with JFIF images. Still open.",
+   "url": "https://github.com/qewer33/quickrss.koplugin/issues/8",
+   "where": "GitHub",
+   "date": "2026-06"
+  },
+  {
+   "text": "Two users report KOReader crashing after fetching feeds and then on every launch; another user's fork fixes an out-of-memory cause. Still open.",
+   "url": "https://github.com/qewer33/quickrss.koplugin/issues/11",
+   "where": "GitHub",
+   "date": "2026-07"
+  }
+ ],
+ "emirertorer/cyberui": [
+  {
+   "text": "A Paperwhite user calls it their favourite KOReader interface plugin; their report that Exit left KOReader running was fixed in v1.1.0.",
+   "url": "https://github.com/EmirErtorer/CyberUI.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "Night mode crashed KOReader at start-up on a Kindle Colorsoft; v1.1.2 fixed it the next day, which the reporter confirmed.",
+   "url": "https://github.com/EmirErtorer/CyberUI.koplugin/issues/29",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "A Kobo Color user caught in a start-up crash loop sent the cause and a fix; it shipped two days later, and they say it works perfectly.",
+   "url": "https://github.com/EmirErtorer/CyberUI.koplugin/issues/35",
+   "where": "GitHub",
+   "date": "2026-11"
+  }
+ ],
+ "ebandev/iconschanger": [
+  {
+   "text": "Switching back to the original icons deletes every icon in the folder, which also removes Project: Title's icons. Still open.",
+   "url": "https://github.com/ebanDev/iconschanger.koplugin/issues/9",
+   "where": "GitHub",
+   "date": "2025-10"
+  },
+  {
+   "text": "Users on Kindle and PocketBook can't find the Download option that the instructions describe. Still open.",
+   "url": "https://github.com/ebanDev/iconschanger.koplugin/issues/7",
+   "where": "GitHub",
+   "date": "2025-10"
+  }
+ ],
+ "grimmory-tools/grimmory": [
+  {
+   "text": "Reading-session sync failed for a Kobo Clara 2E user on v0.0.22; they confirmed everything works in v0.0.23.",
+   "url": "https://github.com/grimmory-tools/grimmory.koplugin/issues/119",
+   "where": "GitHub",
+   "date": "2026-06"
+  }
+ ],
+ "loeffner/weatherlockscreen": [
+  {
+   "text": "On a Kindle 4 the weather did not refresh during sleep; the author traced it to KOReader's auto-suspend and sent a test build. Still open.",
+   "url": "https://github.com/loeffner/WeatherLockscreen/issues/20",
+   "where": "GitHub",
+   "date": "2026-01"
+  },
+  {
+   "text": "A user's request for different update intervals while charging arrived in September 2026; the author says updates stopping when plugged in were fixed too.",
+   "url": "https://github.com/loeffner/WeatherLockscreen/issues/22",
+   "where": "GitHub",
+   "date": "2026-01"
+  }
+ ],
+ "lalocaballero/readmastery": [
+  {
+   "text": "Layout problems on the larger screen of a Kobo Clara Colour were fixed within days, which the reporter confirmed.",
+   "url": "https://github.com/Lalocaballero/readmastery.koplugin/issues/4",
+   "where": "GitHub",
+   "date": "2025-12"
+  },
+  {
+   "text": "A user motivated by the game side asked for Project: Title footer support, which arrived in March 2026; a display glitch got a fix two days later.",
+   "url": "https://github.com/Lalocaballero/readmastery.koplugin/issues/9",
+   "where": "GitHub",
+   "date": "2026-02"
+  }
+ ],
+ "0xmiki/telegramhighlights": [
+  {
+   "text": "A Kobo Clara BW user calls it their best KOReader find of the year; Wi-Fi is now switched on according to KOReader's own network settings.",
+   "url": "https://github.com/0xmiki/telegramhighlights.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2025-05"
+  },
+  {
+   "text": "Sending failed when Wi-Fi had only just come on; automatic retries arrived the next day, and the reporter says everything works great.",
+   "url": "https://github.com/0xmiki/telegramhighlights.koplugin/issues/4",
+   "where": "GitHub",
+   "date": "2025-05"
+  }
+ ],
+ "korcomic/comicmeta": [
+  {
+   "text": "The v2.1 download did not show up in KOReader because outdated code had been uploaded; it was fixed the next day, which the user confirmed.",
+   "url": "https://github.com/KORComic/comicmeta.koplugin/issues/55",
+   "where": "GitHub",
+   "date": "2026-09"
+  },
+  {
+   "text": "In a large library every extraction run processes all files again; a request to handle only new files was closed as not planned.",
+   "url": "https://github.com/KORComic/comicmeta.koplugin/issues/39",
+   "where": "GitHub",
+   "date": "2025-12"
+  }
+ ],
+ "moritz-john/homeassistant": [
+  {
+   "text": "Sending KOReader's status to Home Assistant on wake and sleep was unreliable; after weeks of testing with a user, it moved to a separate Heartbeat plugin.",
+   "url": "https://github.com/moritz-john/homeassistant.koplugin/issues/15",
+   "where": "GitHub",
+   "date": "2026-02"
+  },
+  {
+   "text": "Actions failed at once when Wi-Fi was off; after first declining, the author shipped a contributor's wait-for-Wi-Fi change in October 2026.",
+   "url": "https://github.com/moritz-john/homeassistant.koplugin/issues/25",
+   "where": "GitHub",
+   "date": "2026-09"
+  }
+ ],
+ "lyfts/shelfsync": [
+  {
+   "text": "Goodreads linking failed for two users while Hardcover and StoryGraph worked; with the right login cookie, both had it working the next day.",
+   "url": "https://github.com/Lyfts/ShelfSync/issues/2",
+   "where": "GitHub",
+   "date": "2026-08"
+  },
+  {
+   "text": "StoryGraph updates stopped for a Kobo Libra Colour user in November 2026; the cause was on StoryGraph's side and cleared up the next day.",
+   "url": "https://github.com/Lyfts/ShelfSync/issues/44",
+   "where": "GitHub",
+   "date": "2026-11"
+  }
+ ],
+ "gytwo/quickui": [
+  {
+   "text": "A user who finds it useful asked for a Russian translation; it shipped two days later.",
+   "url": "https://github.com/gytwo/quickui.koplugin/issues/14",
+   "where": "GitHub",
+   "date": "2026-11"
+  }
+ ],
+ "ultimatejimmy/backup": [
+  {
+   "text": "Tapping Test in the WebDAV, FTP or SFTP settings crashed KOReader; a beta fixed it within days, which the reporter confirmed.",
+   "url": "https://github.com/ultimatejimmy/backup.koplugin/issues/12",
+   "where": "GitHub",
+   "date": "2026-10"
+  },
+  {
+   "text": "A WebDAV server that redirects could not be used; a beta fixed it the same day, and the reporter then sent a backup to it.",
+   "url": "https://github.com/ultimatejimmy/backup.koplugin/issues/13",
+   "where": "GitHub",
+   "date": "2026-10"
+  }
+ ],
+ "xblain/annotationsviewer": [
+  {
+   "text": "Annotations disappeared from the viewer after books were moved to other folders; the author added a refresh button for this in November 2026.",
+   "url": "https://github.com/xblain/annotationsviewer.koplugin/issues/9",
+   "where": "GitHub",
+   "date": "2026-06"
+  },
+  {
+   "text": "A user's screen-refresh gesture did not work inside the viewer, which matters on colour e-ink; the author added better gesture support in May 2026.",
+   "url": "https://github.com/xblain/annotationsviewer.koplugin/issues/4",
+   "where": "GitHub",
+   "date": "2026-02"
+  }
+ ],
+ "omer-faruq/instapaper": [
+  {
+   "text": "One user found Instapaper's API sign-up was instant, so they could start using the plugin without waiting for approval.",
+   "url": "https://github.com/omer-faruq/instapaper.koplugin/pull/2",
+   "where": "GitHub",
+   "date": "2026-03"
+  }
+ ],
+ "advokatb/readingstreak": [
+  {
+   "text": "An error when opening the settings was fixed within two days; two users confirmed they could get in.",
+   "url": "https://github.com/advokatb/readingstreak.koplugin/issues/2",
+   "where": "GitHub",
+   "date": "2025-11"
+  },
+  {
+   "text": "A user asked to see the streak in the file browser's title bar; it arrived the next day, and they were thrilled.",
+   "url": "https://github.com/advokatb/readingstreak.koplugin/issues/3",
+   "where": "GitHub",
+   "date": "2025-11"
+  }
  ]
 }
