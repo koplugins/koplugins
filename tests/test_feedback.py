@@ -67,3 +67,36 @@ def test_no_feedback_no_block_but_reader_reviews_still_introduced(site):
 def test_feedback_text_is_escaped(site):
     write_feedback(site.settings.content_dir, "en", {"alice/simpleui": [{**GOOD, "text": "x <b>y</b>"}]})
     assert "<b>y</b>" not in site.build().read("plugin/alice/simpleui.html")
+
+
+def _tab_state(html):
+    """Tab order and which panel shows before the script runs, e.g. (['reviews', 'intro', 'versions'], 'reviews')."""
+    import re
+    order = re.findall(r'data-tab="([a-z]+)"', html)
+    shown = [m.group(1) for m in re.finditer(r'<section id="([a-z]+)" data-panel="[a-z]+"([^>]*)>', html)
+             if "hidden" not in m.group(2)]
+    default = re.search(r'data-default-tab="([a-z]+)"', html).group(1)
+    assert shown == [default]
+    return order, default
+
+
+def test_tabs_reviews_first_and_open_when_there_is_feedback(site):
+    write_feedback(site.settings.content_dir, "en", {"alice/simpleui": [GOOD]})
+    html = site.build().read("plugin/alice/simpleui.html")
+    assert _tab_state(html) == (["reviews", "intro", "versions"], "reviews")
+    assert ">Intro</a>" in html and ">Versions</a>" in html and "Overview" not in html and ">Changes<" not in html
+
+
+def test_tabs_open_on_reviews_when_readers_reviewed_it(site):
+    from kop.db import DB
+    db = DB(site.settings.db_path)
+    uid, _ = db.upsert_user("google", "s1")
+    db.put_review(uid, "alice/simpleui", 5, "great", "en", "v1.0")
+    assert _tab_state(site.build().read("plugin/alice/simpleui.html"))[1] == "reviews"
+
+
+def test_tabs_open_on_intro_when_reviews_are_empty(site):
+    out = site.enable("ja").build()
+    assert _tab_state(out.read("plugin/alice/simpleui.html")) == (["reviews", "intro", "versions"], "intro")
+    ja = out.read("ja/plugin/alice/simpleui.html")
+    assert ">紹介</a>" in ja and ">バージョン</a>" in ja

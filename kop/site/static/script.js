@@ -69,13 +69,16 @@
     var base = "/api/v1/plugin/" + id;
     var loaded = {};
 
+    var tabs = $("[data-default-tab]", root);
+    var first = (tabs && tabs.getAttribute("data-default-tab")) || "intro";
+
     function show(tab) {
-      if (["overview", "changes", "reviews"].indexOf(tab) < 0) tab = "overview";
+      if (["reviews", "intro", "versions"].indexOf(tab) < 0) tab = first;
       $$("[data-panel]", root).forEach(function (p) { p.hidden = p.getAttribute("data-panel") !== tab; });
       $$("[data-tab]", root).forEach(function (a) {
         a.setAttribute("aria-selected", a.getAttribute("data-tab") === tab ? "true" : "false");
       });
-      if (tab === "changes" && !loaded.changes) { loaded.changes = true; loadChanges(); }
+      if (tab === "versions" && !loaded.changes) { loaded.changes = true; loadChanges(); }
       if (tab === "reviews" && !loaded.reviews) { loaded.reviews = true; loadReviews(); }
     }
     window.addEventListener("hashchange", function () { show(location.hash.slice(1)); });

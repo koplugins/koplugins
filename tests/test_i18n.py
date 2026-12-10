@@ -11,7 +11,7 @@ def test_required_keys_and_placeholders():
     for lang in LANGS:
         t = strings(lang)
         for key in ("unofficial", "credit", "translated_from_english", "no_longer_maintained", "download",
-                    "tab_overview", "tab_changes", "tab_reviews", "provenance", "readme_heading", "read_on_github",
+                    "tab_intro", "tab_versions", "tab_reviews", "provenance", "readme_heading", "read_on_github",
                     "sign_in_google", "consent_text", "consent_accept", "consent_decline", "lang_name"):
             assert t[key], (lang, key)
         for device in ("kobo", "kindle", "pocketbook", "android"):
