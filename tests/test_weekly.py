@@ -40,7 +40,7 @@ def test_notices_only_unlicensed_unsent_not_opted_out(tmp_path):
                make_plugin(node_id="C", name="c", license=None), make_plugin(node_id="D", name="d", license=None)]
     drafts = draft_notices(plugins, rules, {"alice/d"}, 25)
     assert list(drafts) == ["alice/a"] and "https://koplugins.com/plugin/alice/a" in drafts["alice/a"]
-    assert "contact@koplugins.com" in drafts["alice/a"] and "license" in drafts["alice/a"].lower()
+    assert "support@koplugins.com" in drafts["alice/a"] and "license" in drafts["alice/a"].lower()
 
 
 def test_factsheet_lists_claims_with_sources():

@@ -84,7 +84,7 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 
 11. **Cloudflare settings**
     - Caching → Cache Rules: **bypass** cache for `/api/*` and `/download/*` (except `/api/v1/catalog.json` and `/api/v1/known.json`, which may be cached); **cache everything** for `/files/*` (edge TTL: respect origin).
-    - Email → Email Routing: forward `contact@koplugins.com` to your inbox.
+    - Email → Email Routing: forward `support@koplugins.com` to your inbox.
     - After launch: verify the site in Google Search Console and Bing Webmaster Tools and submit `https://koplugins.com/sitemap.xml`.
 
 ## Everyday commands (as `koplugins`, after `set -a && . ./.env && set +a`)

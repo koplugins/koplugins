@@ -12,7 +12,7 @@ NOTICE = """Hi! koplugins.com is an unofficial community directory of KOReader p
 
 Readers can download {name} there as a ready-to-install zip: the `{folder}` folder, unchanged, packaged from your latest version on GitHub, so it unzips straight into `koreader/plugins`. Your repository is linked and credited on the page.
 
-The repository doesn't have a license yet. If you'd rather we didn't host a copy, just reply here or email contact@koplugins.com and we'll switch the download to point to your GitHub release instead, right away.
+The repository doesn't have a license yet. If you'd rather we didn't host a copy, just reply here or email support@koplugins.com and we'll switch the download to point to your GitHub release instead, right away.
 
 If you're happy for others to share it, adding a license file (for example MIT or GPL-3.0, like many KOReader plugins) would make that clear for everyone.
 
