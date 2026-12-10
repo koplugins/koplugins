@@ -143,3 +143,12 @@ def test_links_inside_page_text_stay_in_the_page_language(site):
     assert '<a href="/ja/install">how to install</a>' in ja
     assert '<a href="/api/v1/catalog.json">the API</a>' in ja and '<a href="https://github.com">GitHub</a>' in ja
     assert '<a href="/install">how to install</a>' in out.read("about.html")
+
+
+def test_no_cookie_banner_and_analytics_id_is_in_every_page(site):
+    from dataclasses import replace
+    site.settings = replace(site.settings, ga_id="G-TEST123")
+    html = site.build().read("index.html")
+    assert "data-consent" not in html and "consent" not in html.lower()
+    assert 'data-ga-id="G-TEST123"' in html
+    assert "googletagmanager.com" not in html  # the script itself is added by script.js, never inlined

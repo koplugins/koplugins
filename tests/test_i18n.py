@@ -12,7 +12,7 @@ def test_required_keys_and_placeholders():
         t = strings(lang)
         for key in ("unofficial", "credit", "translated_from_english", "no_longer_maintained", "download",
                     "tab_intro", "tab_versions", "tab_reviews", "provenance", "readme_heading", "read_on_github",
-                    "sign_in_google", "consent_text", "consent_accept", "consent_decline", "lang_name"):
+                    "sign_in_google", "lang_name"):
             assert t[key], (lang, key)
         for device in ("kobo", "kindle", "pocketbook", "android"):
             assert "{folder}" in t[f"install_{device}"], (lang, device)

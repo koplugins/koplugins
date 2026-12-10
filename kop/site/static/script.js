@@ -1,4 +1,4 @@
-/* koplugins page script: tabs, README/changes loaders, reviews, browse filters, consent. No dependencies. */
+/* koplugins page script: tabs, README/changes loaders, reviews, browse filters, analytics. No dependencies. */
 (function () {
   "use strict";
 
@@ -13,13 +13,6 @@
     Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
     if (text !== undefined && text !== null) e.textContent = String(text);  // never innerHTML for user text
     return e;
-  }
-  function store(key, value) {
-    try {
-      if (value === undefined) return window.localStorage.getItem(key);
-      window.localStorage.setItem(key, value);
-    } catch (e) { /* private mode or blocked storage */ }
-    return null;
   }
   function api(method, url, body) {
     var opts = { method: method, headers: {}, credentials: "same-origin" };
@@ -38,7 +31,8 @@
   function fmt(s, vars) { return String(s || "").replace(/\{(\w+)\}/g, function (_, k) { return vars[k]; }); }
   function stars(n) { var s = ""; for (var i = 1; i <= 5; i++) s += i <= n ? "★" : "☆"; return s; }
 
-  /* ---------- consent and Google Analytics ---------- */
+  /* ---------- Google Analytics ---------- */
+  // Disclosed on the Privacy page. Visitors who send Do Not Track or Global Privacy Control are not counted.
   function loadGA(id) {
     var s = el("script", { async: "", src: "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id) });
     document.head.appendChild(s);
@@ -47,20 +41,11 @@
     window.gtag("js", new Date());
     window.gtag("config", id, { anonymize_ip: true });
   }
-  (function consent() {
+  (function analytics() {
     var id = document.body.getAttribute("data-ga-id");
-    var banner = $("[data-consent]");
-    if (!id || !banner) return;
-    var choice = store("kop-consent");
-    if (choice === "yes") { loadGA(id); return; }
-    if (choice === "no") return;
-    banner.hidden = false;
-    $("[data-consent-accept]", banner).addEventListener("click", function () {
-      store("kop-consent", "yes"); banner.hidden = true; loadGA(id);
-    });
-    $("[data-consent-decline]", banner).addEventListener("click", function () {
-      store("kop-consent", "no"); banner.hidden = true;
-    });
+    if (!id) return;
+    if (navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
+    loadGA(id);
   })();
 
   /* ---------- plugin page ---------- */

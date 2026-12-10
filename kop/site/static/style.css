@@ -203,14 +203,10 @@ h3 { font-size: 19px; margin: 28px 0 8px; }
 .owner-reply { margin: 10px 0 0 16px; padding-left: 12px; border-left: 2px solid var(--ink); font-size: 15px; }
 .owner-reply p { margin: 4px 0 0; }
 
-/* colophon, consent */
+/* colophon */
 .colophon { margin-top: 88px; border-top: 1px solid var(--rule); padding: 26px 0 48px; font-size: 14px; color: var(--graphite); }
 .colophon p { margin: 0 0 6px; }
 .colophon-links a { margin-right: 18px; }
-.consent { position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 600px; margin: 0 auto; background: var(--paper);
-           border: 1.5px solid var(--ink); padding: 14px 18px; z-index: 10; font-size: 15px; }
-.consent p { margin: 0 0 10px; }
-.consent .btn { margin-right: 14px; }
 
 @media (min-width: 900px) {
   .plugin-body { grid-template-columns: minmax(0, 1fr) 280px; gap: 56px; }
