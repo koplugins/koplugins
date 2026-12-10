@@ -42,7 +42,6 @@
         {% if feedback %}
         <div class="elsewhere">
           <h3>{{ t.elsewhere_h }}</h3>
-          <p class="note">{{ t.elsewhere_note }}</p>
           <ul>
             {% for f in feedback %}<li>{{ f.text }} <a href="{{ f.url }}" rel="noopener nofollow">{{ f.where }}, {{ f.date_text }}</a></li>
             {% endfor %}
