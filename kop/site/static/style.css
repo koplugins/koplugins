@@ -235,7 +235,8 @@ h3 { font-size: 19px; margin: 28px 0 8px; }
 
 /* reviews tab: feedback from elsewhere, then reviews on this site */
 .elsewhere { margin: 0 0 36px; }
-.elsewhere h3, .reader-reviews-h { margin-top: 8px; }
+.elsewhere h3, .reader-reviews-h { margin-top: 8px; display: flex; align-items: center; gap: 12px; }
+.h-icon { flex: none; width: 44px; height: 44px; }
 .elsewhere h3 { margin-bottom: 14px; }
 .review-prompt { color: var(--graphite); font-size: 15px; margin: 0 0 14px; }
 .elsewhere ul { list-style: none; padding: 0; margin: 0; }

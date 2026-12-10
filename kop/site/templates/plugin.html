@@ -43,14 +43,14 @@
       <section id="reviews" data-panel="reviews"{% if first != "reviews" %} hidden{% endif %}>
         {% if feedback %}
         <div class="elsewhere">
-          <h3>{{ t.elsewhere_h }}</h3>
+          <h3>{% include "partials/icon_elsewhere.html" %}{{ t.elsewhere_h }}</h3>
           <ul>
             {% for f in feedback %}<li>{{ f.text }} <a href="{{ f.url }}" rel="noopener nofollow">{{ f.where }}, {{ f.date_text }}</a></li>
             {% endfor %}
           </ul>
         </div>
         {% endif %}
-        <h3 class="reader-reviews-h">{{ t.reader_reviews_h }}</h3>
+        <h3 class="reader-reviews-h">{% include "partials/icon_reviews.html" %}{{ t.reader_reviews_h }}</h3>
         <div data-reviews></div>
       </section>
     </div>

@@ -120,3 +120,20 @@ def test_provenance_wording(site):
     rules.save()
     html = site.build().read("plugin/alice/simpleui.html")
     assert strings("en")["provenance_github"] in html and "Packaged" not in html
+
+
+def test_reviews_tab_headings_have_decorative_icons(site):
+    import json
+    point = {"text": "Readers like it.", "url": "https://github.com/alice/simpleui/issues/1", "where": "GitHub", "date": "2026-03"}
+
+    def reviews_panel(html):
+        part = html[html.index('<section id="reviews"'):]
+        return part[:part.index("</section>")]
+
+    plain = reviews_panel(site.build().read("plugin/alice/simpleui.html"))
+    assert plain.count('<svg class="h-icon"') == 1  # "Reviews on koplugins" only
+    (site.settings.content_dir / "feedback").mkdir(parents=True, exist_ok=True)
+    (site.settings.content_dir / "feedback" / "en.json").write_text(json.dumps({"alice/simpleui": [point]}))
+    panel = reviews_panel(site.build().read("plugin/alice/simpleui.html"))
+    icons = [s for s in panel.split("<svg")[1:]]
+    assert len(icons) == 2 and all('aria-hidden="true"' in s.split(">")[0] for s in icons)
