@@ -96,3 +96,38 @@ def test_rename_moves_everything_keyed_by_the_old_id(tmp_settings):
     assert not (tmp_settings.content_dir / "plugins" / "alice" / "simpleui").exists()
     assert read_catalog(tmp_settings.data_dir / "catalog.json")[0].category == "sync"
     assert set(git.committed[0]) >= {"data/catalog.json", "data/ids.json", "data/hosting.json", "data/meta.json", "content"}
+
+
+def test_rename_moves_id_keyed_content_files(tmp_settings):
+    """Feedback, taglines, display names and the off-home list are keyed by plugin id inside JSON files."""
+    import json
+
+    from tests.helpers import make_plugin
+
+    def put(rel, data):
+        p = tmp_settings.content_dir / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+
+    def get(rel):
+        return json.loads((tmp_settings.content_dir / rel).read_text())
+
+    seed_catalog(tmp_settings, [make_plugin()])
+    (tmp_settings.data_dir / "ids.json").write_text(json.dumps({"R_1": {"id": "alice/simpleui", "base": "alice/simpleui", "old": []}}))
+    point = {"text": "Readers like it.", "url": "https://github.com/alice/simpleui/issues/1", "where": "GitHub", "date": "2026-03"}
+    put("feedback/en.json", {"z/first": [point], "alice/simpleui": [point]})
+    put("feedback/ja.json", {"alice/simpleui": ["読者に好評。"]})
+    put("taglines/en.json", {"alice/simpleui": "A simpler home screen."})
+    put("names.json", {"alice/simpleui": "SimpleUI"})
+    put("home.json", {"not_on_home": ["alice/simpleui"]})
+
+    git = FakeGit()
+    run_crawl(tmp_settings, FakeGH([make_repo(name="simple-ui.koplugin")]), NOW, git)
+
+    new = "alice/simple-ui"
+    assert list(get("feedback/en.json")) == ["z/first", new]  # ranked order kept
+    assert get("feedback/ja.json") == {new: ["読者に好評。"]}
+    assert get("taglines/en.json") == {new: "A simpler home screen."}
+    assert get("names.json") == {new: "SimpleUI"}
+    assert get("home.json") == {"not_on_home": [new]}
+    assert "content" in git.committed[0]

@@ -21,6 +21,20 @@ def remap_meta(meta: dict, moves: dict[str, str]) -> dict:
     return {moves.get(k, k): v for k, v in meta.items()}
 
 
+def _remap_content_json(path: Path, moves: dict[str, str]) -> bool:
+    """Rename plugin-id keys (and the off-home list) in one content JSON file, keeping key order."""
+    if not path.exists():
+        return False
+    data = json.loads(path.read_text() or "{}")
+    new = remap_meta(data, moves)
+    if isinstance(new.get("not_on_home"), list):
+        new["not_on_home"] = [moves.get(x, x) for x in new["not_on_home"]]
+    if new == data and list(new) == list(data):
+        return False
+    path.write_text(json.dumps(new, ensure_ascii=False, indent=1) + "\n")
+    return True
+
+
 def migrate_ids(settings, moves: dict[str, str]) -> list[str]:
     """Apply id moves to the database, plugin files, content docs and data files. Returns repo paths to commit."""
     if not moves:
@@ -37,6 +51,11 @@ def migrate_ids(settings, moves: dict[str, str]) -> list[str]:
                 doc["id"] = new
                 doc_path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
             changed.add("content")
+
+    c = settings.content_dir
+    id_keyed = [c / "names.json", c / "home.json", *sorted(c.glob("taglines/*.json")), *sorted(c.glob("feedback/*.json"))]
+    if any([_remap_content_json(p, moves) for p in id_keyed]):
+        changed.add("content")
 
     hosting_path = settings.data_dir / "hosting.json"
     rules = HostingRules.load(hosting_path)
