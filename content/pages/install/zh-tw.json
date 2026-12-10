@@ -21,6 +21,6 @@
    "a": "大多數外掛在能執行 KOReader 的地方都能用。有些依賴特定裝置，或需要 Wi-Fi、觸控螢幕等功能，它們的頁面會註明。"
   }
  ],
- "checked": false,
+ "checked": true,
  "source_sha": "ee25c9ee5f4ba3363c157b52741aa0fb44bd83b65e7d49b91949ef0b31f54e79"
 }

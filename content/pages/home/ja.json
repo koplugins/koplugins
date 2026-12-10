@@ -25,6 +25,6 @@
    "a": "GitHub リポジトリに koreader-plugin トピックを付けるか、名前に koplugin を入れてください。GitHub は定期的に確認しています。README があり、スターが二つ以上あり、過去一年以内に更新されている必要があります。"
   }
  ],
- "checked": false,
+ "checked": true,
  "source_sha": "34cd86cf1905e882b45966b1cd81fbcdf8c1f1c4183e2ef78ef10bbe9edf64aa"
 }

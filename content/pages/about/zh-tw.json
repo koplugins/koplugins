@@ -13,6 +13,6 @@
    "a": "可以。寫信到 contact@koplugins.com，我們會立刻停止。下載按鈕會改為指向你的 GitHub 發行版。"
   }
  ],
- "checked": false,
+ "checked": true,
  "source_sha": "07c2bfa5e234b9755ad9d2510594cbb1b2184b805eb796300a6480b84b4ea75b"
 }

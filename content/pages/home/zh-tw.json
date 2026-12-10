@@ -25,6 +25,6 @@
    "a": "在 GitHub 儲存庫加上 koreader-plugin 主題，或在名稱中加入 koplugin。我們會定期檢查 GitHub。外掛需要有 README、至少兩顆星，而且在過去一年內有更新。"
   }
  ],
- "checked": false,
+ "checked": true,
  "source_sha": "34cd86cf1905e882b45966b1cd81fbcdf8c1f1c4183e2ef78ef10bbe9edf64aa"
 }
