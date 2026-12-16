@@ -73,6 +73,8 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
 
 - **2026-12-17, suggestion 4 (backlinks):** the owner sent the link outreach from `drafts/outreach-2026-12-17.md` (blog pitches to The eBook Reader and Good e-Reader, AppStore GitHub issue, r/koreader, MobileRead wiki and the "Essential Plugins?" thread, Show HN, Spanish forum). The owner's own 2026-12-10 MobileRead thread was left as it is. Piracy directories (FMHY, NetMegathread) are not targets. Follow up: answer replies; one polite follow-up to the blogs after about a week; check Ahrefs Backlinks → New weekly; compare "koreader plugins" (position 6.95 on Dec 15) in Search Console in 2–3 weeks.
 
+- **2026-12-17, Search Console:** no sitemap had ever been submitted; the owner submitted `https://koplugins.com/sitemap.xml` (index of the three language sitemaps, 175 URLs each). It showed "Couldn't fetch" right after submitting, but the files return 200 `text/xml`, are valid XML, and URL inspection already lists the sitemap under Discovery. Pages report (data from about Dec 12): 7 indexed, 861 not indexed — 812 noindex (intended, includes plugin pages that got texts after that crawl), 43 "Crawled – currently not indexed" (e.g. /plugins, /ja/install, /ja/category/sync; crawled Dec 12 when the site was mostly noindex), 3 redirects, 2 canonical alternates, 1 robots.txt (download/API). Requested indexing for /, /guides, /guides/best-koreader-plugins-for-new-users, /plugins, /ja/, /zh-tw/. Check again around Dec 24: sitemap Success, Indexed rising toward 525.
+
 ## Suggestions, most important first
 
 ### 1. Write and approve texts for more plugins (the biggest lever)
