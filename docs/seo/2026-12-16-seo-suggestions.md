@@ -1,0 +1,93 @@
+# SEO suggestions — 2026-12-16
+
+Based on Google Search Console data (seen through GA4, last 28 days: Nov 18 – Dec 15, 2026), a Google search for "koplugin", and a read of the live site and this repo.
+
+## Setup state
+
+- **GA4 property:** `koplugins`, property ID **568891809**, web stream "koplugins", Measurement ID **`G-ZWXZ3DWL25`**. This is the ID the site loads, via `<body data-ga-id>` in `kop/site/static/script.js`. Data collection is active.
+- **Spare properties** 570228861 and 570235617 (one had the empty stream `G-58NMG7WBWR`) are to be moved to trash. They are deleted for good 35 days after that.
+- **Search Console:** the Domain property `koplugins.com` is linked to the GA4 stream above. The Search Console reports (Queries, Google organic search traffic, Generative AI) are published in GA under Reports.
+- **Tracking gap:** visitors who send Do Not Track or Global Privacy Control are not counted (see `script.js`). Test in plain Chrome, not Brave or a browser with a privacy extension.
+
+## Baseline (28 days to Dec 15, 2026)
+
+| Query | Clicks | Impressions | CTR | Avg position |
+|---|---:|---:|---:|---:|
+| **Total** | 30 | 1,306 | 2.3% | 7.55 |
+| koreader plugins | 9 | 244 | 3.7% | 6.95 |
+| koplugins | 3 | 6 | 50% | 1.67 |
+| koplugin | 2 | 7 | 28.6% | 3.00 |
+| koreader | 2 | 16 | 12.5% | 9.50 |
+| koreader plugin | 2 | 27 | 7.4% | 6.41 |
+| ai dictionary koreader | 1 | 2 | 50% | 6.00 |
+| best koreader plugins | 1 | 17 | 5.9% | 9.65 |
+| bookshelf koreader | 1 | 141 | 0.7% | 7.18 |
+
+- Google clicks started around Dec 11–12.
+- Search Console's last 1–2 days are always incomplete, so ignore the drop on the last day until it fills in.
+- GA hides rare queries, so the clicks in the query table can come out lower than in the clicks chart. For exact numbers, use Search Console → Performance → Search results.
+
+## Owner decisions (2026-12-16)
+
+After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-rebuild-design.md`):
+
+- **Keep:** pages stay out of Google until they have an approved text (no thin pages), and no page is ever removed. Translations must match the current English text. The writing queue stays stars-first.
+- **Keep the fork rule** (owner: no redundant plugins). This holds even though some big plugins are forks: Assistant 694★, Storefront 460★, LocalSend 398★, X-Ray 270★ and FileBrowser 174★ (GitHub search, 2026-12-16).
+- **Not doing:** suggestions 2 (list forks) and 3 (remove stale plugins). Suggestion 5 (Bookshelf description) waits for more search data.
+- **Doing:** suggestion 1, through the weekly text session in §6.9 of the spec (`kop queue`, `kop factsheet`, `kop publish`).
+
+## Progress
+
+- **2026-12-16, batch 2:** the owner chose to write texts for all 246 featured plugins, in batches of 25, as fast as the fact checks allow. 23 plugins got approved texts in English, Japanese and Traditional Chinese; each language now has 26 indexable plugin pages and 44 URLs in its sitemap (a local build passed `check_site`). Fact sheets are in `drafts/factsheets-2026-12-16.txt`. Deployed to the VPS on 2026-12-16 (`1520ab4`): live sitemaps list 44 URLs per language, and 77 new URLs were sent to IndexNow.
+- **Held back (owner, 2026-12-16)**, so skip these in later batches even though `kop queue` keeps listing them:
+  - `hesan1232/fanqie`: fakes the Fanqie app's device identity and signatures, decrypts its content, and downloads whole books.
+  - `koplugin-swipe-animation/swipe_animation`: a KOReader patch that overwrites KOReader's own files, not a plugin.
+  - `kaikozlov/kindle`: its main feature is removing Kindle DRM.
+  - `ogkevin/kobo`: has a Kobo Store DRM decryption option. Its draft is kept in `drafts/held/`.
+  - `AnkioTomas/moon`: already on the denylist; it shows in the queue only because `catalog.json` is from the Dec 9 crawl.
+  - `korcomic/comicreader` (held in batch 3): its release zip ships a replacement `statistics.koplugin` that overwrites KOReader's built-in Statistics plugin.
+  - `kaikozlov/acsm` (held in batch 3): its main feature is turning Adobe-DRM library loans into plain EPUB.
+- Seven category corrections are in `data/meta.json`. They take effect at the next `kop crawl`.
+- **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`.
+
+## Suggestions, most important first
+
+### 1. Write and approve texts for more plugins (the biggest lever)
+
+Only **3 of about 525 plugin pages** can be indexed by Google: AppStore, SimpleUI and Bookshelf. This is not a sitemap bug. `kop/site/build.py` marks a plugin page `noindex` when it has no approved text (`"noindex": doc is None`), and `kop/content.py:indexable()` needs `"approved": true` in `content/plugins/<owner>/<name>/en.json`. Translations also need a `source_sha` that matches the English text. The sitemap then lists only the indexable pages, so it is right as it is. Do **not** add `noindex` pages to it.
+
+Each approved text adds the page, in each language, to the sitemap automatically. Write the next texts in order of search demand, stars and downloads. The AI and dictionary plugins already get searches ("ai dictionary koreader").
+
+### 2. List popular forks
+
+`kop/levels.py` → `classify()` starts with `if d.is_fork ... return "ignored"`. So `omer-faruq/assistant.koplugin` gets no page. It has **694 stars**, was updated on 2026-11-23, and has the topic `koreader-plugin`. On GitHub it is a fork of `drewbaumann/AskGPT`. It also ranks #3 on Google for "koplugin".
+
+Suggested rule: list a fork when it is clearly its own project. For example, the fork has more stars than its parent, or at least 50 stars and recent pushes. Other popular plugins are probably missing for the same reason.
+
+### 3. Remove stale plugins from the listing
+
+`classify()` keeps any plugin that was listed once listed forever (`was_listed`). It only loses the "maintained" flag. For example, `dourofficer/assistant` has 4 stars and its last push was 2025-12-10, more than a year ago. Yet it is listed in the AI category while the 694-star Assistant is not. Consider dropping old, low-star plugins from the listing, or at least sorting them below maintained ones.
+
+### 4. Push "koreader plugins" into the top 3
+
+It is the main keyword: 244 impressions at position 7.0. The homepage title already starts with it ("KOReader plugins: download, install and review"). Clicks rise sharply from position 7 to the top 3. Ways to get there:
+- More indexable plugin pages (point 1) that link back to the homepage and the category pages.
+- Backlinks from KOReader places: the MobileRead forum, r/koreader, and plugin GitHub READMEs.
+- Ask the AppStore author (`omer-faruq/appstore.koplugin`, 719 stars) to link to `/plugin/omer-faruq/appstore` from the README.
+
+### 5. Improve the Bookshelf result's CTR
+
+"bookshelf koreader" gets 141 impressions at position 7.2, but only a 0.7% CTR. About 2–3% is normal at that position. The title is already good ("Bookshelf KOReader Plugin: Browse Your Library on a Shelf"). Searchers probably want the GitHub repo or the Reddit thread, which rank above. Use the meta description to show what GitHub doesn't: the ready-to-install zip download, install steps in plain words, and screenshots if the page has them. Add the same to the page itself.
+
+### 6. Add a "best KOReader plugins" page
+
+"best koreader plugins" is at position 9.7 with no dedicated page. A page like `/best-koreader-plugins` that ranks the top 10–15 plugins by stars, downloads and reviews would match this search directly. It would also support "koreader plugins".
+
+### 7. Ignore "koplugin" as a brand problem
+
+Every KOReader plugin folder ends in `.koplugin`, so "koplugin" is a generic technical word, not the brand. GitHub repos named `*.koplugin` will always rank above. Position 3 is fine. The real brand query, "koplugins", is at 1.7.
+
+## Check again
+
+- **Dec 17–18:** see whether the Dec 15 dip filled in.
+- **After the next batch of approved texts:** in Search Console → Pages, check that the new plugin URLs show as indexed. Compare clicks and positions with the baseline above.
