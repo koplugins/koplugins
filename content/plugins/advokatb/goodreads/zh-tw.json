@@ -1,0 +1,27 @@
+{
+ "id": "advokatb/goodreads",
+ "title": "Goodreads：同步閱讀狀態與評分",
+ "description": "Goodreads 外掛把你在 KOReader 的閱讀狀態、進度和星級評分送到你的 Goodreads 帳號，附離線佇列。說明用 Cookie 設定的方式。",
+ "tagline": "把閱讀狀態、進度和星級評分從 KOReader 送到你的 Goodreads 帳號",
+ "summary_md": "## Goodreads 外掛能做什麼\n\n很多讀者用 Goodreads 記錄正在讀、想讀和讀完的書，並替書評分。但要更新它，就得在讀到一半時拿起手機。這個外掛把 KOReader 連上你的 Goodreads 帳號，替你完成這些事：開始讀時把書標為正在閱讀，邊讀邊送出進度，讀完時連同你的評分和日期標為已讀。\n\nGoodreads 已不再提供給 App 使用的公開介面，所以外掛用和瀏覽器一樣的方式登入，也就是使用已登入瀏覽器的工作階段 Cookie。這是非官方的工具。\n\n## 連結書籍\n\n打開一本書，在 Goodreads 選單中選 Link book。如果 EPUB 含有 Goodreads 識別碼或 ISBN，外掛會自動連結；否則會用書名和作者搜尋 Goodreads 並顯示結果。連結會和書一起保存。\n\n## 狀態、進度和評分\n\n- **狀態：**設定想讀、正在閱讀或已讀，或移除狀態。你帳號中額外的專屬書架，例如 Did not finish 或 Paused，也會出現。\n- **自動追蹤：**閱讀時把書標為正在閱讀，並可用百分比送出進度；讀到最後就標為已讀。如果 Goodreads 上顯示其他狀態，例如暫停，外掛會提出警告而不是覆寫。\n- **手動進度：**隨時從選單或手勢送出目前的百分比。\n- **評分：**你在 KOReader 書籍狀態中給的一到五顆星，會原封不動送到 Goodreads。\n\n## 離線佇列\n\n自動同步絕不會自行打開 Wi-Fi。更新會在佇列中等到你上線，失敗的可以重試或清除。\n\n## 設定方式\n\n在瀏覽器登入 Goodreads，從瀏覽器的開發者工具複製某個請求完整的 Cookie 標頭，貼到外掛的設定檔或設定選單中。Test connection 按鈕會檢查工作階段是否有效或已過期。沒有 Cookie 時，外掛會保持安靜，不發出任何請求。\n\n## 適合誰\n\n適合在 KOReader 中閱讀、想不用手機就讓書架、進度和評分保持最新的 Goodreads 使用者。設定需要幾個技術步驟，而且因為是非官方工具，Goodreads 改版時可能需要更新。",
+ "install_md": "把 `goodreads.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，把你的 Goodreads 工作階段 Cookie 貼到它的設定檔或設定選單，然後重新啟動 KOReader。",
+ "faq": [
+  {
+   "q": "這是 Goodreads 官方 App 嗎？",
+   "a": "不是。Goodreads 沒有給 App 的公開介面，所以外掛使用你瀏覽器的工作階段 Cookie。"
+  },
+  {
+   "q": "它會為了同步打開 Wi-Fi 嗎？",
+   "a": "不會。更新會在佇列中等到你上線。"
+  },
+  {
+   "q": "它會覆寫 Paused 或 Did not finish 狀態嗎？",
+   "a": "不會。自動追蹤會提出警告，而不會覆寫其他狀態。"
+  },
+  {
+   "q": "評分怎麼換算？",
+   "a": "不需換算：KOReader 的一到五顆星就是 Goodreads 的一到五顆星。"
+  }
+ ],
+ "source_sha": "b49c6a21a7d49d14c63e422bdeaa76fe034b1d9083a0211ee2ff307555a3075d"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "advokatb/goodreads",
+ "title": "Goodreads KOReader Plugin: Sync Reading Status and Ratings",
+ "description": "The Goodreads plugin sends your reading status, progress and star ratings from KOReader to your Goodreads account, with an offline queue. Setup with cookies.",
+ "tagline": "Sends reading status, progress and star ratings from KOReader to your Goodreads account",
+ "summary_md": "## What the Goodreads plugin does\n\nGoodreads is where many readers keep track of what they are reading, want to read and have finished, and rate their books. But updating it means picking up a phone in the middle of a chapter. This plugin connects KOReader to your Goodreads account and does it for you: it marks a book as currently reading when you start, posts your progress as you go, and marks it as read with your rating and the date when you finish.\n\nGoodreads no longer offers a public interface for apps, so the plugin signs in the way your browser does, using the session cookies from a logged-in browser. It is an unofficial tool.\n\n## Linking books\n\nOpen a book and choose Link book in the Goodreads menu. If the EPUB contains a Goodreads identifier or an ISBN, the plugin links it automatically; otherwise it searches Goodreads by title and author and shows the results. The link is stored with the book.\n\n## Status, progress and ratings\n\n- **Status:** set Want to read, Currently reading or Finished, or remove the status. Extra exclusive shelves from your account, such as Did not finish or Paused, also appear.\n- **Automatic tracking:** while you read, the book is marked as currently reading, and progress can be posted as a percentage; at the end it is marked as read. If Goodreads shows another status, such as paused, the plugin warns rather than overwriting it.\n- **Manual progress:** post your current percentage at any moment from the menu or a gesture.\n- **Ratings:** the stars you give in KOReader's book status, from one to five, go to Goodreads unchanged.\n\n## Offline queue\n\nAutomatic syncing never turns Wi-Fi on by itself. Updates wait in a queue until you are online, and failed ones can be retried or cleared.\n\n## Setting it up\n\nLog in to Goodreads in a browser, copy the whole Cookie header of a request from the browser's developer tools, and paste it into the plugin's configuration file or its settings menu. A Test connection button checks whether the session works or has expired. Without cookies the plugin stays quiet and makes no requests.\n\n## Who it suits\n\nIt suits Goodreads users who read in KOReader and want their shelves, progress and ratings kept up to date without a phone. Setup takes a few technical steps, and because it is unofficial, it may need updating if Goodreads changes its website.",
+ "install_md": "Copy the `goodreads.koplugin` folder into KOReader's plugins folder, paste your Goodreads session cookies into its configuration or settings menu, and restart KOReader.",
+ "faq": [
+  {
+   "q": "Is this an official Goodreads app?",
+   "a": "No. Goodreads has no public interface for apps, so the plugin uses your browser session cookies."
+  },
+  {
+   "q": "Does it turn on Wi-Fi to sync?",
+   "a": "No. Updates wait in a queue until you are online."
+  },
+  {
+   "q": "Will it overwrite a Paused or Did not finish status?",
+   "a": "No. Automatic tracking warns instead of overwriting another status."
+  },
+  {
+   "q": "How are ratings converted?",
+   "a": "They are not: one to five stars in KOReader are one to five stars on Goodreads."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs reading status, progress and ratings to Goodreads",
+   "source": "README intro"
+  },
+  {
+   "claim": "Search by title/author; link edition stored in sidecar; autolink from GOODREADS identifier or ISBN",
+   "source": "README Features"
+  },
+  {
+   "claim": "Statuses Want to read / Currently reading / Finished / Remove; extra exclusive shelves shown",
+   "source": "README Features; note"
+  },
+  {
+   "claim": "Rating 1-5 from KOReader Book Status; same scale",
+   "source": "README Features; Rating"
+  },
+  {
+   "claim": "Auto-tracking, manual Update progress N% (menu and gesture); warns instead of overwriting Paused/DNF/Finished",
+   "source": "README Features"
+  },
+  {
+   "claim": "Offline queue; auto-sync never turns Wi-Fi on; retry/clear",
+   "source": "README Features"
+  },
+  {
+   "claim": "Session cookies from browser DevTools; config file or Settings > Session cookies; Test connection",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Without cookies, no background calls",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Unofficial (no public Goodreads API) is an editorial summary of the cookie approach",
+   "source": "Editorial"
+  }
+ ],
+ "readme_sha": "17d51fca71c9eb6f929c1dd014d6ffd0108092d84a4e973f48c625e03edd5a00",
+ "approved": true
+}

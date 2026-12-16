@@ -1,0 +1,62 @@
+{
+ "id": "bozo22/imagebookmarks",
+ "title": "Image Bookmarks KOReader Plugin: Save Pictures From Books",
+ "description": "Image Bookmarks lets you bookmark images in a book by long-pressing them and view them later in a zoomable viewer, such as a map you check while reading.",
+ "tagline": "Bookmark pictures in a book with a long-press and view them later in a zoomable viewer",
+ "summary_md": "## What Image Bookmarks does\n\nSome pictures you need again and again while reading: the map at the front of a fantasy novel, a family tree, a diagram in a textbook, a floor plan in a mystery. Flipping back to find them each time breaks the flow. Image Bookmarks lets you save those pictures and call them up instantly.\n\n## Bookmarking a picture\n\nLong-press an image in your book and choose to bookmark it. That is all. Your saved images belong to the book, so each book keeps its own set.\n\n## Viewing saved pictures\n\nTo open the viewer, assign a gesture to the \"Open image bookmark viewer\" action in KOReader's gesture manager, for example a corner tap. Then, from anywhere in the book:\n\n- Tap the sides to move between your saved images.\n- Pinch and spread to zoom, and swipe to move around.\n- Tap the centre to close the viewer and go back to reading.\n- Long-press to open a menu where you can zoom, rotate, remove or reorder bookmarks.\n\nBy default the plugin remembers each picture's rotation, zoom and position, so a map opens exactly where you left it. This can be switched off in the plugin's settings. On devices with physical buttons, you can also choose what the buttons do in the viewer.\n\n## Adding pictures from outside the book\n\nSometimes a better version of a picture exists elsewhere, such as a high-resolution map on the internet that is sharper than the one in the book. Put that image file in the book's own settings folder, the one ending in .sdr next to the book, and it appears in the viewer the next time you open the book.\n\n## Good to know\n\nSettings are under Image bookmarks in the top menu. The plugin works with images that KOReader can show in a book; how well a picture reads on e-ink depends on its size and detail, which is where zoom and rotation help.\n\n## Who it suits\n\nIt suits readers of fantasy and history with maps, readers of complex novels with family trees, students with diagrams to consult, and anyone who keeps flipping back to the same picture.",
+ "install_md": "Copy the `imagebookmarks.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Assign a gesture to Open image bookmark viewer.",
+ "faq": [
+  {
+   "q": "How do I bookmark an image?",
+   "a": "Long-press the image in the book and choose to bookmark it."
+  },
+  {
+   "q": "How do I open my saved images?",
+   "a": "Assign a gesture to the Open image bookmark viewer action in the gesture manager."
+  },
+  {
+   "q": "Can I add a better version of a map?",
+   "a": "Yes. Put the image file in the book's .sdr folder next to the book."
+  },
+  {
+   "q": "Does it remember zoom and rotation?",
+   "a": "Yes, by default. You can turn that off in the settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Long-press an image to bookmark it",
+   "source": "README Bookmarking an image"
+  },
+  {
+   "claim": "Gesture 'Open image bookmark viewer' (General) needed",
+   "source": "README Viewing bookmarked images"
+  },
+  {
+   "claim": "Viewer: side tap cycles, centre tap closes, pinch/spread zoom, swipe pan, long press menu (zoom, rotate, remove, reorder)",
+   "source": "README Viewing"
+  },
+  {
+   "claim": "External images in the book's .sdr folder",
+   "source": "README Adding external images"
+  },
+  {
+   "claim": "Settings: Top menu > Image bookmarks; remembers rotation/zoom/pan (can disable); physical buttons",
+   "source": "README Configuration"
+  },
+  {
+   "claim": "Bookmarks per book (inferred from sidecar storage)",
+   "source": "README Adding external images"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "7783180f6e0a1050097571e8fc9d63aae5c429e4679ba404add00d44a650b810",
+ "approved": true
+}

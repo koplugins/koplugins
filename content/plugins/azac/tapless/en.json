@@ -1,0 +1,66 @@
+{
+ "id": "azac/tapless",
+ "title": "Tapless KOReader Plugin: Swipe Typing for the Keyboard",
+ "description": "Tapless adds swipe typing to KOReader's on-screen keyboard: slide across the letters instead of tapping each one, with word suggestions and several languages.",
+ "tagline": "Swipe typing for KOReader's keyboard: slide across the letters instead of tapping each one",
+ "summary_md": "## What Tapless does\n\nTyping on an e-ink keyboard is slow. Every tap takes a moment to register and the screen redraws after each letter. Phones solved this long ago with swipe typing: you slide your finger from letter to letter, and the keyboard works out the word from the shape of the path. Tapless brings swipe typing to KOReader's on-screen keyboard, so searching, naming collections or writing notes takes fewer taps and less waiting.\n\n## How it works\n\nDraw a word in one stroke across the keys. Tapless compares the shape of your path with the words in its dictionary and picks the most likely one, offering other candidates in a row of suggestions above the keyboard. You can still tap individual keys whenever you like.\n\nRecognition has been tuned over several versions. It copes with inaccurate paths, recovers long words and missed letters, handles repeated letters with a small loop, and gets capitalisation right. The trail of your swipe is drawn smoothly with as few screen refreshes as possible, which matters on e-ink.\n\n## Languages and your own words\n\nEnglish and Polish dictionaries come with the plugin. A dictionary manager adds more languages, including Spanish, German, French, Portuguese, Italian, Dutch, Danish, Czech and Turkish. A personal dictionary learns the words you use that are not in the standard list, such as names and specialist terms.\n\n## Speed\n\nMatching a path against thousands of words is demanding for an e-reader's processor. Tapless includes fast compiled code for Android and common e-reader processors, and recent versions sped up recognition further, with extra work on Android devices. Where the compiled part cannot load, a slower built-in version takes over.\n\n## Good to know\n\nThe plugin's own documentation is very short, so expect to explore it yourself. Releases include notes about what changed, and the author has improved the plugin quickly since its first release.\n\n## Who it suits\n\nIt suits readers who type a lot on their e-reader, for notes, searches or annotations, and who are used to swipe typing on a phone. If you rarely type in KOReader, the standard keyboard will do.",
+ "install_md": "Extract the `tapless.koplugin` folder into KOReader's `plugins` directory and restart KOReader.",
+ "faq": [
+  {
+   "q": "Can I still tap single keys?",
+   "a": "Yes. Swiping is added to the keyboard; tapping still works."
+  },
+  {
+   "q": "Which languages are supported?",
+   "a": "English and Polish are included, and a dictionary manager adds Spanish, German, French and several more."
+  },
+  {
+   "q": "Will it learn my words?",
+   "a": "Yes. A personal dictionary keeps words that are not in the standard list."
+  },
+  {
+   "q": "Is it fast enough on an e-reader?",
+   "a": "It uses compiled code on Android and common e-reader processors for faster recognition."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Swipe typing for KOReader",
+   "source": "README"
+  },
+  {
+   "claim": "Candidate row of suggestions; recognition engine and matcher",
+   "source": "Source files candidate_row.lua, recognition_engine.lua"
+  },
+  {
+   "claim": "0.5: inaccurate paths, long words and missed letters, faster matcher, smoother trails, fewer refreshes",
+   "source": "CHANGELOG 0.5.0"
+  },
+  {
+   "claim": "0.4: personalised dictionaries, loops for repeated letters, geometric re-ranking, correct capitalisation",
+   "source": "CHANGELOG 0.4.0"
+  },
+  {
+   "claim": "0.3: Spanish, German, French, Portuguese, Italian, Dutch, Danish, Czech, Turkish; dictionary manager",
+   "source": "CHANGELOG 0.3.0"
+  },
+  {
+   "claim": "Bundled dictionaries en and pl",
+   "source": "Repo tree"
+  },
+  {
+   "claim": "Native C acceleration (0.6), on Android (0.7); prebuilt libs for Android and ARM; Lua matcher fallback",
+   "source": "Release notes; repo tree native/, lua_matcher.lua"
+  },
+  {
+   "claim": "README is one line; menu location not documented",
+   "source": "README"
+  }
+ ],
+ "readme_sha": "096e8ba4127cca6afb03026cf2c8feda6ec3e6bd7f55c0b674140e0b5c23ccf3",
+ "approved": true
+}

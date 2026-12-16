@@ -1,0 +1,62 @@
+{
+ "id": "finlater/one",
+ "title": "ONE KOReader Plugin: A Picture, an Essay and a Q&A Daily",
+ "description": "The ONE plugin brings the daily picture, essay and question-and-answer from the Chinese site ONE · 一个 to KOReader for offline reading, with the last seven days.",
+ "tagline": "One picture, one essay and one Q&A a day from the Chinese site ONE, for offline reading",
+ "summary_md": "## What the ONE plugin does\n\nONE · 一个 is a long-running Chinese website and app with a simple idea: every day it offers just one picture, one piece of writing and one question with an answer. Its motto is that in a complicated world, one is enough. This unofficial plugin brings that daily selection to KOReader, so you can read it on an e-ink screen, offline.\n\n## Reading\n\nOpen ONE from the Tools tab in KOReader's top menu, either in the file browser or while reading a book. Each day's content appears in three parts:\n\n- **Picture:** the day's image with its caption.\n- **Essay:** the day's piece of writing.\n- **Q&A:** the day's question and its answer.\n\nA view of the last seven days lets you catch up on anything you missed, which suits a reading habit that does not happen every single day. The pieces are short, so one fits easily into a coffee break. Content is saved for offline reading, so you can download it while connected and read it later.\n\n## Home screen shortcuts\n\nIf you use the SimpleUI or ZenUI home screen plugins, ONE offers a \"last seven days\" shortcut that can be pinned to the home screen or its bottom bar, and the plugin provides an icon for it. It does not change your home screen settings by itself.\n\n## Updates\n\nThe plugin can check for updates by hand or once a day, shows release notes and download progress, verifies each package before installing it, and keeps the previous version as a backup. Updates use a proxy first by default and fall back to GitHub, and the proxy can be turned off.\n\n## Good to know\n\nThis is an unofficial project, not made by ONE. The author describes it as for personal study only, not commercial use, and asks users to follow ONE's user agreement. The content is in Chinese.\n\n## Who it suits\n\nIt suits Chinese readers who enjoy ONE's short daily pieces, and learners of Chinese who want a small, well-written daily reading habit on their e-reader.",
+ "install_md": "Copy the `one.koplugin` folder into KOReader's `plugins/` folder and restart KOReader. Open it from the Tools tab in the top menu.",
+ "faq": [
+  {
+   "q": "Is this the official ONE app?",
+   "a": "No. It is an unofficial plugin for personal use."
+  },
+  {
+   "q": "Can I read offline?",
+   "a": "Yes. The daily content is saved so you can read it without a connection."
+  },
+  {
+   "q": "Can I see earlier days?",
+   "a": "Yes. A view shows the last seven days."
+  },
+  {
+   "q": "What language is the content in?",
+   "a": "Chinese."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Offline reading of ONE · 一个 (wufazhuce.com) daily content: one picture, one text, one Q&A",
+   "source": "README intro"
+  },
+  {
+   "claim": "Tools tab > ONE · 一个, in file browser and reader",
+   "source": "README 安装"
+  },
+  {
+   "claim": "Updates: manual or daily check, release notes, progress, SHA-256 check, rollback backup, proxy first with GitHub fallback",
+   "source": "README 安装"
+  },
+  {
+   "claim": "Screens: main menu, quick menu, last 7 days, picture, article, Q&A",
+   "source": "README 功能 screenshots"
+  },
+  {
+   "claim": "SimpleUI / ZenUI 'last 7 days' shortcut and icon; does not change user config",
+   "source": "README SimpleUI / ZenUI 集成"
+  },
+  {
+   "claim": "Personal study only, not commercial; follow ONE's user agreement",
+   "source": "README 声明"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "a69e43704b12c09171da1afe2f38456127b9c26ee42a6019e63dac7f1106208d",
+ "approved": true
+}

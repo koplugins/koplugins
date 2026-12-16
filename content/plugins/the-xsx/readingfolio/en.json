@@ -1,0 +1,78 @@
+{
+ "id": "the-xsx/readingfolio",
+ "title": "Reading Folio KOReader Plugin: Reading Cards for Sleep",
+ "description": "Reading Folio turns your book's cover, progress, reading time and highlights into styled reading cards in KOReader, for preview or as a sleep screen. Styles.",
+ "tagline": "Styled reading cards with cover, progress, reading time and highlights, also as a sleep screen",
+ "summary_md": "## What Reading Folio does\n\nReading Folio, 阅笺 in Chinese, gathers what KOReader knows about the book you are reading, its cover, progress, today's and total reading time, chapter progress, highlights, and lays it out as a designed card. You can look at the card full screen at any time, or use it as your sleep screen, so the device shows a beautiful summary of your current book when you put it down. It is the sister plugin of Type Folio, by the same author, and was inspired by a well-known \"book receipt\" sleep screen patch.\n\n## Many styles\n\nMore than a dozen built-in styles, plus a random choice, cover very different looks: a Swiss grid, a black terminal screen, a quote poster, a ticket stub, a cover-first design, a gallery page, a reading dossier, a library stamp, a Japanese minimal style, a set of four ink paintings of plum, orchid, bamboo and chrysanthemum drawn by the author, and a clean style modelled on Kobo's own sleep screens.\n\n## Fine control\n\n- **Content:** show or hide each item, such as title, author, cover, chapter, page count, percentage, progress bar, time left in the chapter or book, reading time, battery, clock, highlights and your own message.\n- **Card:** aspect ratio, border, background colour, shadow, cover size and font size adjustments; text scales smoothly with the card.\n- **Custom layout:** choose a white, grey, black, transparent or picture background, and move, rotate and scale the parts of the card yourself.\n- **Presets:** save a complete look under a name, and export it as a theme file to use on another device.\n\nEvery change refreshes the preview live, so you can see the result while adjusting.\n\n## Sleep screen details\n\nLandscape styles rotate the screen automatically when the device goes to sleep and turn it back on waking. The clock can stay fixed or update every minute by refreshing only its own small area. If you also use Type Folio, Reading Folio can follow its per-book settings.\n\n## Good to know\n\nThe interface and much of the documentation are in Chinese, with an English summary. Recent versions adapt layouts to screen size and resolution, from six-inch readers to large tablets.\n\n## Who it suits\n\nIt suits readers who want a sleep screen that celebrates the book they are reading, fans of thoughtful typography, and anyone who likes to see their reading progress presented with care.",
+ "install_md": "Copy the `readingfolio.koplugin` folder into KOReader's plugins folder and restart KOReader. Then choose Reading Folio as the sleep screen or open its preview.",
+ "faq": [
+  {
+   "q": "Can I use it as a sleep screen?",
+   "a": "Yes. Set it as KOReader's sleep screen; landscape styles rotate automatically."
+  },
+  {
+   "q": "How many styles are there?",
+   "a": "More than a dozen built-in styles, plus a random option and a custom layout."
+  },
+  {
+   "q": "Can I move a design to another device?",
+   "a": "Yes. Save it as a preset and export it as a theme file."
+  },
+  {
+   "q": "Does it work with Type Folio?",
+   "a": "Yes. It can follow Type Folio's per-book settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "sleep-screen",
+ "facts": [
+  {
+   "claim": "Formats cover, progress, session stats, chapter info and highlights into reading cards; live preview; sleep screen",
+   "source": "README English intro"
+  },
+  {
+   "claim": "Inspired by Reddit user hundredpercentcocoa's book-receipt lockscreen patch; sister of Type Folio",
+   "source": "README Acknowledgements; 中文说明"
+  },
+  {
+   "claim": "15-16 built-in styles + custom + random; listed styles incl. 梅兰竹菊 and KOBO minimal",
+   "source": "README Core Features; 中文 1"
+  },
+  {
+   "claim": "Sleep screen with auto rotation for landscape styles",
+   "source": "README Core Features"
+  },
+  {
+   "claim": "Card ratio 0.30-1.00, border, background, shadow, cover scale, font deltas -20..+20; font scales with ratio (v1.8)",
+   "source": "README Core Features; v1.8.0"
+  },
+  {
+   "claim": "15 toggleable items",
+   "source": "README Core Features"
+  },
+  {
+   "claim": "Custom layout editor with wallpapers and transforms; presets; .readingfolio-theme.json export/import",
+   "source": "README Core Features"
+  },
+  {
+   "claim": "Minute clock refresh; Folio Scenes with Type Folio 2.4+",
+   "source": "README Core Features"
+  },
+  {
+   "claim": "Four ink illustrations original by the author (AGPL)",
+   "source": "README Assets"
+  },
+  {
+   "claim": "DPI and screen-size adaptation (v1.7)",
+   "source": "README v1.7.0"
+  },
+  {
+   "claim": "Category changed from reading to sleep-screen (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "09e051b0c54eef954e0b7f3cd30cc98f7d3785ca900037a3213c5886f04e310d",
+ "approved": true
+}

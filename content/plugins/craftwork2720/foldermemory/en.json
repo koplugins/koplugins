@@ -1,0 +1,66 @@
+{
+ "id": "craftwork2720/foldermemory",
+ "title": "FolderMemory KOReader Plugin: Settings That Stick per Folder",
+ "description": "FolderMemory remembers sort order, display mode, grid size and status filter for each folder in KOReader's file browser, and restores them when you return.",
+ "tagline": "Remembers sort order, display mode and grid size for each folder and restores them on return",
+ "summary_md": "## What FolderMemory does\n\nKOReader's file browser has one set of view settings for everything. But different folders often want different views: a cover grid for comics, a detailed list for novels sorted by author, newest first for downloads. Without a plugin, you change the settings every time you switch folders. FolderMemory remembers your choices for each folder and puts them back automatically when you return.\n\n## What it remembers\n\n- **Sort order** and whether it is reversed.\n- **Folders and files mixed** or kept apart.\n- **Book status filter**, such as only new or only unfinished books.\n- **Display mode:** classic file names, a mosaic of covers, or a detailed list.\n- **Items per page:** the number of columns and rows in the cover grid, for portrait and landscape, and the number of entries in list views.\n\nYou don't have to save anything by hand. Change the view through KOReader's own menus or the plugin's menu, and the change is recorded for the current folder.\n\n## Inheritance\n\nA folder without its own settings borrows them from the nearest parent folder that has some. Set up your main books folder once, and every subfolder follows, unless you give one its own settings. Inheritance can be switched off. Folders with nothing to inherit fall back to a default template, created from your current settings when you install the plugin and editable at any time.\n\n## No surprises elsewhere\n\nThe plugin keeps its per-folder memory to itself and does not change KOReader's global settings, so history, collections, search results and catalogues look the same as before. A separate, clearly labelled menu edits the settings those other views use.\n\n## Using it\n\nFrom the file browser menu, open Folder memory to configure the current folder in one window, clear its saved settings, toggle inheritance, edit the default template or clear everything. Configuring the current folder can also be put on a gesture. Display mode and grid options need KOReader's built-in Cover Browser plugin; without it, the other settings still work. The author tested it on KOReader 2026.03 and nightly builds.\n\n## Who it suits\n\nIt suits readers with large, mixed libraries, such as comics alongside novels, who want each folder to look the way that suits its content.",
+ "install_md": "Copy the `foldermemory.koplugin` folder to `koreader/plugins/` and restart KOReader. Open Folder memory from the file browser menu.",
+ "faq": [
+  {
+   "q": "Do I have to save settings for each folder?",
+   "a": "No. Changes you make in a folder are saved automatically for that folder."
+  },
+  {
+   "q": "Do subfolders follow their parent folder?",
+   "a": "Yes, by default. A folder without settings inherits from the nearest parent that has some."
+  },
+  {
+   "q": "Will it change my History or Collections views?",
+   "a": "No. It does not touch KOReader's global settings unless you use its separate menu for that."
+  },
+  {
+   "q": "Do I need Cover Browser?",
+   "a": "Only for display mode and grid settings. Sorting and filters work without it."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Remembers per-folder: sort, reverse, mixed, status filter, display mode, items per page (grid portrait/landscape, list, classic)",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Inheritance from nearest ancestor; fallback to __default__ template; toggle",
+   "source": "README Inheritance"
+  },
+  {
+   "claim": "Default template auto-created on install; editable",
+   "source": "README Default settings for folders"
+  },
+  {
+   "claim": "Auto-save from native menus; seamless restore; no global side effects; explicit global editing menu",
+   "source": "README How it works"
+  },
+  {
+   "claim": "Menu: Configure this folder, Clear, Inherit toggle, Default settings, Global settings for other views, Clear all",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Dispatcher action for Configure this folder",
+   "source": "README Gesture shortcut"
+  },
+  {
+   "claim": "Tested on KOReader 2026.03 and nightly; CoverBrowser needed for display mode/grid; degrades gracefully",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Category changed from other to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "4b7e0aed6a1e5320f29ba1f3e946109bb5e9f2630a5b7147f4d01061c19fabfc",
+ "approved": true
+}

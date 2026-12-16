@@ -1,0 +1,74 @@
+{
+ "id": "jadehawk/deluxe-sync",
+ "title": "Deluxe-Sync KOReader Plugin: Progress Sync With Many Servers",
+ "description": "Deluxe-Sync extends KOReader's progress sync to several servers at once, with offline retry queues, previews before syncing and extras on capable servers.",
+ "tagline": "Sync reading progress with several KOReader sync servers at once, with retries and previews",
+ "summary_md": "## What Deluxe-Sync does\n\nKOReader's built-in progress sync talks to one sync server. Deluxe-Sync extends the same system to as many servers as you like, each set up independently, and adds safety and convenience on top. It works with any standard KOReader sync server, and unlocks extra features on servers that support them.\n\n## Several servers, one plugin\n\nPush your reading position to all servers at once, or pull from all of them and compare the results in one view. Before accepting a position from a server, you can review and preview it, and you decide separately how to treat positions that are ahead of or behind yours. Gestures can turn automatic syncing on or off and push or pull everywhere. Automatic syncing of documents is off by default.\n\nBooks are matched with each server either by the file's content, the default, or by its file name, as KOReader does, chosen per server.\n\n## When you are offline\n\nEach server has its own retry queue. If a sync fails because you are offline or a server is down, it is saved and retried in the background at growing intervals, and you can inspect the queue or retry by hand.\n\n## Extras on compatible servers\n\nOn servers that advertise the support, Deluxe-Sync can also sync highlights, notes and bookmarks with conflict handling, upload reading statistics, share Vocabulary Builder words, back up KOReader's settings, browse the server's library and link different editions of a book together. Every kind of data has its own sharing switch per server, and uploads such as statistics need your consent. Standard servers simply receive ordinary progress updates.\n\n## Getting started\n\nOn first start, with no servers configured, the plugin offers the free server run by the author's service, Techy-Notes.com, or lets you enter any KOReader sync server of your own. The plugin can check for and install its own updates.\n\n## Good to know\n\nThe plugin is in active development, as its version number suggests, and the most advanced features depend on server support. Your data goes only to the servers you configure.\n\n## Who it suits\n\nIt suits readers who use more than one sync server, people who self-host and want a backup server, and anyone who wants more control and safety than KOReader's single-server sync offers.",
+ "install_md": "Copy the `deluxe-sync.koplugin` folder into KOReader's `plugins` folder and restart KOReader. Open a book and choose Deluxe-Sync from the reader menu.",
+ "faq": [
+  {
+   "q": "Does it work with my existing KOReader sync server?",
+   "a": "Yes. It works with standard KOReader sync servers and adds extras on servers that support them."
+  },
+  {
+   "q": "Is automatic syncing on by default?",
+   "a": "No. Auto-sync of documents is off until you turn it on."
+  },
+  {
+   "q": "What happens if a sync fails offline?",
+   "a": "It waits in that server's retry queue and is retried in the background."
+  },
+  {
+   "q": "Do I have to use the author's server?",
+   "a": "No. It is offered on first start, but you can configure any KOReader sync server instead."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Extends KOSync to multiple independent servers; compatible with standard KOSync",
+   "source": "README intro; Overview"
+  },
+  {
+   "claim": "Manual multi-server push/pull; Pull Results view; gestures for auto-sync and push/pull all",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Auto-Sync Documents OFF by default",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Newer/older remote position behaviour; review and preview",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Per-server retry queues with backoff (30 s to 60 min); manual retry",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Document matching by partial MD5 or filename per server",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Enhanced servers: annotations, statistics (consent), vocabulary, settings backup, library browsing, logical-book linking, notices; per-server sharing controls",
+   "source": "README Overview; intro bullets"
+  },
+  {
+   "claim": "First start offers complimentary Techy-Notes.com server or custom server",
+   "source": "README Overview"
+  },
+  {
+   "claim": "In-plugin updates; version 0.2.0.7",
+   "source": "README"
+  },
+  {
+   "claim": "Reader menu > Deluxe-Sync",
+   "source": "README Installation"
+  }
+ ],
+ "readme_sha": "0df619ee6a9e5465282e3964fa52cb3778224907aba8c40626f8c58a10a184fb",
+ "approved": true
+}
