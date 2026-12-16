@@ -1,0 +1,70 @@
+{
+ "id": "fank1/glimpse",
+ "title": "Glimpse KOReader Plugin: Peek at a Book's Maps and Images",
+ "description": "Glimpse opens a book's maps, family trees and diagrams from anywhere in KOReader, without losing your place, and hides spoilers. Features and setup.",
+ "tagline": "Peek at a book's maps, family trees and diagrams from anywhere, without losing your place",
+ "summary_md": "## What Glimpse does\n\nFantasy novels open with a map, family sagas with a family tree, and textbooks are full of diagrams. On an e-reader, checking one of them usually means setting a bookmark, opening the contents, finding the image and finding your way back. Glimpse turns that into one step. Open it, swipe to the image you want, zoom in if you need to, and close it. You are still on the same page.\n\nGlimpse looks through the book and picks out the images worth seeing, such as maps, family trees, diagrams and illustrations, while skipping covers, logos, ornaments and dividers. If it sets aside an image you actually want, you can add it back, and your choice is remembered for that book.\n\nUseful touches make it pleasant to come back to:\n\n- it reopens on the last image you looked at, at the same zoom and position, which helps when you keep checking one corner of one map;\n- a Gallery shows every image as a grid, and can include your bookmarked pages too;\n- by default it only shows images up to the chapter you are reading, so a map of later journeys does not give anything away, and you can switch to all images whenever you like;\n- line drawings stay visible in night mode instead of disappearing into the dark page.\n\n## Making it yours\n\nYou can choose where the viewer opens, as a side panel or a band at the top or bottom in portrait. You can add arrows to move between images, a zoom control, or a small overview map that shows which part of the image you are looking at while zoomed in. Double-tap zooms, swiping moves between images, and the maximum zoom can be set from 150% to 400%. If the panel's shadow leaves ghosting on your screen, you can turn it off.\n\n## Who it suits\n\nGlimpse suits anyone reading books where pictures carry meaning: epic fantasy with maps, histories with diagrams, illustrated non-fiction. It works with EPUB, FB2 and MOBI books. PDFs, DjVu files, comics and manga are not supported. On MOBI files it cannot tell which chapter an image belongs to, so it always shows all images there.\n\n## Getting the most from it\n\nThe whole point is quick access, so assign Open Glimpse to a gesture in KOReader's gesture manager, for example a two-finger tap. Then a map is always one touch away. Glimpse can also update itself from its menu, under Tools, Glimpse, Updates.",
+ "install_md": "With a book open, go to Tools, Glimpse, Open Glimpse, or assign Open Glimpse to a gesture under Taps and gestures, Gesture manager, Reader.",
+ "faq": [
+  {
+   "q": "Which book formats does Glimpse support?",
+   "a": "EPUB, FB2 and MOBI. PDF, DjVu, comics and manga are not supported."
+  },
+  {
+   "q": "Will Glimpse show me maps from later in the book?",
+   "a": "Not by default. It shows images up to your current chapter, and you can switch to all images from the viewer's menu."
+  },
+  {
+   "q": "A map I want isn't in Glimpse. Can I add it?",
+   "a": "Yes. Open the Ignored list from the Gallery, long-press the image and add it back. The choice is saved for that book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Peek at maps, family trees and reference images without losing your place",
+   "source": "glimpse README intro"
+  },
+  {
+   "claim": "Filters covers, logos, ornaments, dividers; keeps maps, trees, diagrams, illustrations",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Gallery grid; can include bookmarks",
+   "source": "README, Features and Gallery"
+  },
+  {
+   "claim": "Reopens last image at same zoom and pan",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Spoiler-safe by default, tracks current chapter; switch to all images",
+   "source": "README, Features and Scope"
+  },
+  {
+   "claim": "Line art visible in night mode",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Layout: side panel or top/bottom band in portrait; nav arrows, zoom pill, mini-map; max zoom 150-400%, default 200%; disable shadows",
+   "source": "README, Settings table"
+  },
+  {
+   "claim": "Ignored images: long-press to add back, persists per book",
+   "source": "README, Gallery"
+  },
+  {
+   "claim": "EPUB, FB2, MOBI supported; PDF, DjVu, comics, manga not; MOBI locked to All images",
+   "source": "README, Scope and limitations"
+  },
+  {
+   "claim": "Open via Tools > Glimpse > Open Glimpse or a Reader gesture; updates via Tools > Glimpse > Updates",
+   "source": "README, Usage and Installation"
+  }
+ ],
+ "readme_sha": "e32a3cab484ccf565cfb8408e9335028ea18632413b5d604067fe9b794a46ecd",
+ "approved": true
+}

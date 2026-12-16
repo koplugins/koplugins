@@ -1,0 +1,23 @@
+{
+ "id": "euphoriyy/appearance",
+ "title": "Appearance 外掛：主題、色彩與字型",
+ "description": "Appearance 讓你重新打扮 KOReader：一鍵主題、介面和頁面的顏色、自訂介面字型和背景圖片。功能與設定。",
+ "tagline": "為 KOReader 介面和你的書加上主題、顏色、字型和背景圖片",
+ "summary_md": "## Appearance 能做什麼\n\nKOReader 的外觀出了名的樸素：白底黑字，幾乎沒什麼能改。Appearance 加入了 Readest、Librera 和 Moon+ Reader 這類閱讀 App 才有的外觀選項。所有設定都在「設定」分頁新增的 Appearance 選單中，大部分變更會立刻顯示，所以你可以邊試邊看結果。\n\n## 主題\n\n主題一鍵就能同時設定介面和書的顏色，不需要重新啟動。你可以挑選背景和前景顏色來建立自己的主題，之後在清單中按住主題即可重新命名、改色或刪除。重設選項能找回 KOReader 原本的顏色。主題也能用手勢或設定檔切換，例如晚上用深色主題。\n\n## 顏色\n\n介面和書各有自己的顏色設定。介面可以設定背景、文字和外框的顏色，以及開關和進度條的強調色。書可以設定頁面背景、文字顏色、連結顏色、畫線用的顏色（名稱也能編輯），以及進度條已讀和未讀部分的顏色。顏色可以用色輪挑選，或輸入色碼。頁面顏色不只適用於 EPUB，也適用於 PDF、DjVu 和漫畫等固定版面檔案。\n\n## 字型、背景與框線\n\n你可以把 KOReader 選單和字典視窗的字型，換成任何一款你為書安裝的字型，也隨時能關掉替換。支援 TTF、OTF、PFB 和 PFA 格式。像桌布一樣的背景圖片可以顯示在檔案瀏覽器、閱讀器、頂端選單和 SimpleUI 首頁後面。你也可以調整框線的圓角和粗細。\n\n## 適合誰\n\nAppearance 在彩色電子書閱讀器、平板、手機和電腦上最能發揮，因為顏色真的看得出來；不過字型、框線和背景在黑白螢幕上也能用。作者在電子紙、桌機和行動裝置上測試，它也能和 SimpleUI、Rakuyomi 等熱門外掛一起使用。在 Linux 電腦上，它還能跟隨系統的淺色或深色主題。\n\nAppearance 可以從「Appearance → About → Check for updates」檢查並安裝新版本，也能在新版本推出時通知你。更新後請重新啟動 KOReader。",
+ "install_md": "複製 `appearance.koplugin` 資料夾並重新啟動 KOReader 之後，打開頂端選單的「設定」分頁，選 Appearance。",
+ "faq": [
+  {
+   "q": "Appearance 的設定在哪裡？",
+   "a": "在 KOReader 頂端選單「設定」分頁中新增的 Appearance 選單。"
+  },
+  {
+   "q": "怎麼回到 KOReader 原本的顏色？",
+   "a": "選「Appearance → Themes → Reset themes → Reset to default themes」。"
+  },
+  {
+   "q": "可以改 KOReader 選單的字型嗎？",
+   "a": "可以。在「Appearance → User interface → Font」中選任何已安裝的字型。字典視窗有自己的字型設定。"
+  }
+ ],
+ "source_sha": "e753f2b3ad8d867b19e1a31c781e11d1513c2f0f202923c40b57d3eca1a3065d"
+}

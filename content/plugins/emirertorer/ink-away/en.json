@@ -1,0 +1,82 @@
+{
+ "id": "emirertorer/ink-away",
+ "title": "Ink Away KOReader Plugin: Draw, Take Notes, Write on Books",
+ "description": "Ink Away turns KOReader into a drawing and note-taking app: notebooks, handwriting to text, ink on EPUB and PDF that follows the words, and PDF export.",
+ "tagline": "Drawing, handwritten notebooks and ink on your books, with palm rejection and pen pressure",
+ "summary_md": "## What Ink Away does\n\nMany e-readers with a stylus come with their own note app, but it can't work with KOReader's books. Ink Away brings pen features into KOReader itself. It is a drawing app, a notebook and a way to write on any book KOReader can open, with palm rejection and pen pressure for stylus users.\n\n- **Drawing:** pens of many kinds, including fineliner, fountain pen, calligraphy, pencil, highlighter and marker, plus watercolour that blends and a smudge tool, on up to five layers. Shapes snap into place, and a lasso moves, resizes or recolours what you drew.\n- **Notebooks:** as many pages as you like on eighteen paper styles, from lined, grid and dotted to planners. Handwriting can be turned into typed text. Notebooks live in a library with folders, search and a 30-day trash, and PDFs can be opened as notebooks too.\n- **Writing on books:** ink on EPUB, MOBI, PDF and comics. In books whose text reflows, the ink is anchored to the words, so it moves with them when you change the font size. A smart highlighter creates KOReader's own highlights, and each book can have its own notebook.\n- **Boards:** select a passage and add it to a board, a pinboard that opens beside the book. Each passage becomes a card that leads back to its page; you can write on cards, add notes and link cards with string.\n\n## Taking your work with you\n\nYou can export a book you have written on as a PDF that keeps your ink, highlights and pictures in place, with the text still searchable, or as PNG images, or as an editable copy of the original PDF. Files can also be sent to a phone or computer over Wi-Fi. Everything is saved automatically in an ink away folder.\n\n## Who it suits\n\nInk Away is for anyone with a pen-enabled e-reader who wants to sketch, keep handwritten notes or mark up books without leaving KOReader. The author designs and tests it on a Kindle Paperwhite, and it supports colour screens and dark mode, in eleven languages. Notebooks and drawings can even get shelves of their own in the Bookshelf plugin.\n\n## Getting started\n\nOpen it from the Tools tab of the top menu. In the file browser, swipe up the right edge to draw or start a notebook. In a book, swipe down the right edge to write on the page, then close with the X. If another tool already uses those edges, there are two-finger alternatives, and every gesture can be changed. Tap a tool twice to see its settings, and use the Guide in Settings to learn the rest. Ink Away can update itself from Settings, Updates.\n\nPalm rejection needs KOReader 2026.07 or newer. Use only one pen plugin at a time, since they share KOReader's single pen connection.",
+ "install_md": "Copy the `ink-away.koplugin` folder and restart KOReader. Open it from the top menu, Tools tab, Ink Away (drawing canvas).",
+ "faq": [
+  {
+   "q": "Does my ink stay in place if I change the font size?",
+   "a": "Yes. On books whose text reflows, Ink Away anchors your ink to the words, so it moves with them."
+  },
+  {
+   "q": "Can I use Ink Away together with another pen plugin?",
+   "a": "Use one at a time. They share KOReader's single pen connection; Ink Away hands it back when it closes."
+  },
+  {
+   "q": "Can I export what I wrote?",
+   "a": "Yes: as a PDF with your ink and searchable text, as PNG images, or as an editable copy of the original PDF."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Drawing, notes and book annotation app for KOReader with palm rejection and pen pressure",
+   "source": "ink-away README intro"
+  },
+  {
+   "claim": "Pens: fineliner, fountain, calligraphy, pencil, highlighter, marker, watercolor, smudge; up to five layers; snapping shapes; lasso",
+   "source": "README intro and What's inside"
+  },
+  {
+   "claim": "Notebooks: eighteen papers and planners, handwriting to text, PDFs as notebooks, library with folders, search, 30-day trash",
+   "source": "README, What's inside"
+  },
+  {
+   "claim": "Ink on EPUB, MOBI, PDF and comics; follows words on font change; smart highlighter makes KOReader highlights; notebook per book",
+   "source": "GitHub description and README"
+  },
+  {
+   "claim": "Boards: passages as cards, string between cards, export as PDF",
+   "source": "README, Start step 3 and What's inside"
+  },
+  {
+   "claim": "Export PNG, PDF, editable PDF; searchable text; send over Wi-Fi",
+   "source": "README intro and Export"
+  },
+  {
+   "claim": "Opened from Top menu > Tools tab > Ink Away (drawing canvas); updates via Settings > Updates",
+   "source": "README, Install"
+  },
+  {
+   "claim": "Swipe up right edge in file browser; swipe down right edge in a book; two-finger alternatives; gestures changeable",
+   "source": "README, Start"
+  },
+  {
+   "claim": "Eleven languages; colour screens; dark mode; Bookshelf shelves",
+   "source": "README, Made for e-ink"
+  },
+  {
+   "claim": "Palm rejection needs KOReader 2026.07+; one pen plugin at a time",
+   "source": "README, Notes"
+  },
+  {
+   "claim": "Saved in an 'ink away' folder",
+   "source": "README, Notes"
+  },
+  {
+   "claim": "Designed and tested on Kindle Paperwhite",
+   "source": "README, How it's made"
+  },
+  {
+   "claim": "Category set to tools (crawler guessed sync)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "9158994862418eb3efc18a7ee9b46bfdc16a8642ac1d438acbf50f286ac7eb44",
+ "approved": true
+}

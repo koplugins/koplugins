@@ -1,0 +1,66 @@
+{
+ "id": "victoria-riley-barnett/koreader-tailscale",
+ "title": "Tailscale KOReader Plugin: Reach Your E-reader Anywhere",
+ "description": "The Tailscale plugin puts your e-reader on your tailnet, so Syncthing, SSH and file transfers keep working when you change networks. How to set it up.",
+ "tagline": "Puts your e-reader on your Tailscale network, so sync and SSH keep working on any Wi-Fi",
+ "summary_md": "## What the Tailscale plugin does\n\nTailscale is a service that links your own devices into a private network, called a tailnet, that works wherever each device happens to be. This plugin runs a Tailscale client inside KOReader, so your e-reader joins that network like your phone or laptop.\n\nThe problem it solves is a familiar one. Every time an e-reader joins a different Wi-Fi network, it gets a new address, and sync tools such as Syncthing or an SSH connection have to be set up again. The author wrote the plugin after getting tired of looking up short-lived addresses. On a tailnet, the e-reader keeps the same name, so your other devices can always find it, at home, at work or on a hotel network.\n\nWith the plugin running you can:\n\n- reach services on the e-reader from your other devices, such as Syncthing on port 22000 or KOReader's SSH server on port 2222;\n- use Tailscale SSH;\n- send and receive files with Taildrop from the plugin's menu;\n- let KOReader and other apps reach services elsewhere on your tailnet.\n\nYou can use Tailscale's own service or a self-hosted Headscale server, which you set under Network setup, Control plane.\n\n## How the connection works\n\nWhere the device allows it, the plugin creates a normal network interface and traffic flows transparently. On devices where that isn't possible, it falls back to a userspace mode. Incoming connections still work there, but outgoing traffic from KOReader has to go through the plugin's HTTP proxy at `127.0.0.1:1056`, which you set in KOReader's network settings.\n\n## Who it suits\n\nThis plugin is for people who already sync or manage their e-reader over the network and are comfortable with Tailscale or Headscale. Most of the author's testing has been on two Kindles. The documentation also lists folder paths for Kobo and PocketBook and for reMarkable-style setups, and the author fixes platform problems when they are reported.\n\n## Setting it up\n\nYou need a Tailscale account or a Headscale server. After installing and restarting KOReader, go to Network, Tailscale VPN, Plugin config and choose Install/Update Tailscale to fetch the Tailscale programs. Then sign in, either by scanning a QR code with your phone, which uses Tailscale's own sign-in, or by placing an auth key in the plugin's `bin/auth.key` file and choosing Use an auth key. On PocketBook the key goes in a separate folder so plugin updates leave it alone.\n\nWhen you connect from another device, remember to include the port, for example the Syncthing port 22000 after the e-reader's tailnet name.",
+ "install_md": "After copying `tailscale.koplugin` and restarting KOReader, open Network, Tailscale VPN, Plugin config, Install/Update Tailscale, then sign in with the QR code or an auth key.",
+ "faq": [
+  {
+   "q": "Do I need a Tailscale account?",
+   "a": "You need either a Tailscale account or your own Headscale server, which you can set as the control plane in the plugin's network setup."
+  },
+  {
+   "q": "Why can't KOReader reach my server in userspace mode?",
+   "a": "In userspace mode, outgoing traffic must use the plugin's proxy. Set KOReader's HTTP proxy to 127.0.0.1:1056."
+  },
+  {
+   "q": "Which devices has it been tested on?",
+   "a": "Mostly on Kindles. The documentation also covers Kobo, PocketBook and other setups, and platform fixes are made when problems are reported."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Tailscale client for KOReader; connects the e-reader to your tailnet; Headscale also supported",
+   "source": "koreader-tailscale README intro"
+  },
+  {
+   "claim": "Motivation: tired of short-lived IP addresses and reconfiguring sync plugins",
+   "source": "README intro"
+  },
+  {
+   "claim": "Syncthing (:22000), KOReader SSH (:2222), Tailscale SSH, Taildrop via plugin menu",
+   "source": "README, Networking table"
+  },
+  {
+   "claim": "Kernel TUN vs userspace networking; userspace outbound via proxy 127.0.0.1:1056 (Settings > Network > HTTP proxy)",
+   "source": "README, Networking table"
+  },
+  {
+   "claim": "Most testing on two Kindles; platform fixes possible",
+   "source": "README intro"
+  },
+  {
+   "claim": "Platform paths for Kindle, Kobo, PocketBook, other; reMarkable via extra_plugin_paths; PocketBook keeps key in /mnt/ext1/tailscale/bin/",
+   "source": "docs/reference.md, Platform paths"
+  },
+  {
+   "claim": "Setup: Network > Tailscale VPN > Plugin config > Install/Update Tailscale; QR sign-in or auth key in bin/auth.key",
+   "source": "README, Setup and Sign in"
+  },
+  {
+   "claim": "Control plane setting for Headscale under Network setup",
+   "source": "README, Sign in"
+  },
+  {
+   "claim": "Category changed to tools (crawler guessed reading)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "43751f71225ccebec88322bc044bec9234a5da33b46e1ebffaaaa30e583cd2d4",
+ "approved": true
+}

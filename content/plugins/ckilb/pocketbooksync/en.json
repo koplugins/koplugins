@@ -1,0 +1,62 @@
+{
+ "id": "ckilb/pocketbooksync",
+ "title": "PocketBook Sync: KOReader Progress on the PocketBook Home",
+ "description": "PocketBook Sync sends your KOReader reading progress to PocketBook's Library, so the home screen progress bars stay right. What it does and what it doesn't.",
+ "tagline": "Keeps the progress bars on PocketBook's home screen right when you read in KOReader",
+ "summary_md": "## What PocketBook Sync does\n\nPocketBook e-readers show your books on a home screen and in a Library, each with a progress bar. Those bars come from PocketBook's own reading app. If you read in KOReader instead, PocketBook never hears about it, so a book you are halfway through still looks unread on the home screen.\n\nThis plugin fixes that. As you turn pages in KOReader, it quietly writes your progress into PocketBook's Library, so the bars on the home screen and in the Library match how far you have really read. There is nothing to press: once it is installed, it updates with each page you turn.\n\nThere is also an option, which you switch on in KOReader's plugin menu, to hide books you have marked as finished from the home screen. That keeps the home screen for books you are still reading.\n\n## What it does not do\n\nIt is important to know the limits. The sync goes one way only, from KOReader to PocketBook. And it only updates the progress bars in the Library. It does not move your reading position between KOReader and PocketBook's reader app, so if you open the same book in PocketBook's app, it will not jump to the page you reached in KOReader. If you want to read the same book in both apps, this plugin is not the tool for that.\n\n## Faster start after sleep\n\nPocketBook can show a picture while it starts up, and one choice in its Personalize settings is Current Page. With that choice, the plugin asks PocketBook to take a snapshot of the page you were reading just before the device sleeps. When the e-reader turns itself off after a while and you switch it back on, you see your page straight away instead of waiting. The project also offers a small patch, `2-skip-first-repaint.lua`, that skips the Opening file screen; copy it to KOReader's patches folder on the device.\n\n## Who it suits\n\nThis plugin is only for PocketBook e-readers. It suits PocketBook owners who read mostly in KOReader but still like PocketBook's home screen and Library to show where they are in each book. A discussion thread on the MobileRead forum has more background and answers from other users.",
+ "install_md": "Copy the `pocketbooksync.koplugin` folder to `/applications/koreader/plugins` on your PocketBook and keep the folder name exactly as it is. Syncing starts by itself after you restart KOReader.",
+ "faq": [
+  {
+   "q": "Does it sync my place in a book between KOReader and PocketBook's reader?",
+   "a": "No. It only updates the progress bars in PocketBook's Library and home screen, from KOReader to PocketBook."
+  },
+  {
+   "q": "Can it hide finished books from the home screen?",
+   "a": "Yes. Switch on that option in KOReader's plugin menu."
+  },
+  {
+   "q": "Does it work on Kobo or Kindle?",
+   "a": "No. It is made for PocketBook e-readers only."
+  }
+ ],
+ "works_on": "PocketBook",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs reading progress from KOReader to PocketBook Library to make home screen progress bars accurate",
+   "source": "pocketbooksync README intro"
+  },
+  {
+   "claim": "Optional: hide finished books from home screen (toggle in Plugins menu)",
+   "source": "README intro"
+  },
+  {
+   "claim": "Copy to /applications/koreader/plugins; keep folder name",
+   "source": "README, Installation"
+  },
+  {
+   "claim": "Sync happens silently with each page update",
+   "source": "README, Usage"
+  },
+  {
+   "claim": "One way only; only progress bars; not reading position between KOReader and PBReader",
+   "source": "README, Usage"
+  },
+  {
+   "claim": "Boot Logo 'Current Page': snapshot of last page before sleep; 2-skip-first-repaint.lua patch skips 'Opening file' screen",
+   "source": "README, Boot logo"
+  },
+  {
+   "claim": "MobileRead thread exists",
+   "source": "README, Usage"
+  },
+  {
+   "claim": "NOTE for owner: no license on the repo (hosted under the no-license rule; notice needed)",
+   "source": "GitHub license: none"
+  }
+ ],
+ "readme_sha": "4cd590fe45d4bf8debe3a874af7f89082cbc2f1254b2c316b9523debe298cab7",
+ "approved": true
+}

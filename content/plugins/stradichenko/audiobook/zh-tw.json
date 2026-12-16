@@ -1,0 +1,23 @@
+{
+ "id": "stradichenko/audiobook",
+ "title": "Audiobook 外掛：跟讀式文字轉語音",
+ "description": "Audiobook 為 KOReader 加入離線文字轉語音，支援逐字標示、自動翻頁和藍牙，還能播放有聲書和連接 Audiobookshelf。需要什麼。",
+ "tagline": "逐字標示的離線文字轉語音，還能播放有聲書和連接 Audiobookshelf",
+ "summary_md": "## Audiobook 能做什麼\n\n這個外掛在 KOReader 裡把你的書念出來。念的同時，它會在頁面上逐字標示，並自動翻頁，所以你可以邊聽邊看，也可以關掉螢幕只用聽的。語音是在裝置上產生的，所以不需要網路連線。在支援的機型上，聲音可以輸出到藍牙耳機或喇叭。\n\n開始很簡單：長按一個字並選「Read aloud from here」，選取一段文字後做同樣的事，或使用「工具 → Audiobook Read-Along → Start reading from current page」。\n\n## 語音\n\n發行版內建三種語音引擎，可以在外掛的 Voice settings 中切換：\n\n- **Piper** 聽起來最自然。它完全離線執行，內附一個英文語音。你可以加入許多語言的更多語音，有低、中、高三種品質；在記憶體有限的 Kobo 上，低品質語音載入最快。\n- **sanoTTS** 是小得多的引擎，聽起來仍比傳統的機器人聲音好得多，即使在慢速的單核心電子書閱讀器上也跟得上。它內附兩個英文語音和一個法文語音。\n- **espeak-ng** 是經典引擎，聽起來比另外兩個更像機器人。\n\n在 Android 上，外掛改用手機或平板本身的文字轉語音系統。作者建議在那裡使用 SherpaTTS 以獲得自然的聲音。如果你自己下載語音檔案，也可以使用日文引擎。\n\n## 不只是文字轉語音\n\n這個外掛也能播放音樂檔案和真正的有聲書，支援拖曳定位、章節導覽和睡眠定時器。如果你有 Audiobookshelf 伺服器，可以瀏覽它的書庫、下載有聲書離線收聽，並同步收聽進度，全部都在 KOReader 的選單裡完成。內含旁白的 EPUB 書籍，例如 Storyteller 或 BookOrbit 的跟讀書，會以出版社的時間軸播放它們自己錄製的聲音；這項支援仍在開發中。\n\n## 支援哪些裝置\n\n它支援所有 Kobo 機型，不過 Clara HD 和 Nia 等單核心機型沒有藍牙。Paperwhite 2 以後的 Kindle 沒有喇叭，所以你需要在 Kindle 設定中配對藍牙耳機，而適用的版本取決於你的韌體版本。PocketBook、Android 和桌面 Linux 也都支援。\n\n## 開始使用\n\n請從外掛的 Assets 下載發行版 zip，不要下載 GitHub 的 Source code zip：只有發行版內含語音引擎和語音。本頁的下載按鈕提供的就是發行版。第一次使用時，先用 Piper 和內附的語音，看看速度是否適合你的裝置；如果句子之間有停頓，就換成 sanoTTS。",
+ "install_md": "複製 `audiobook.koplugin` 資料夾並重新啟動 KOReader。然後長按一個字並選「Read aloud from here」，或使用「工具 → Audiobook Read-Along → Start reading from current page」。",
+ "faq": [
+  {
+   "q": "需要網路連線嗎？",
+   "a": "不需要。語音是在裝置上產生的。只有使用 Audiobookshelf 或下載額外語音時才需要連線。"
+  },
+  {
+   "q": "為什麼我的 Kindle 沒有聲音？",
+   "a": "Paperwhite 2 以後的 Kindle 沒有喇叭。請先在 Kindle 設定中配對藍牙耳機。"
+  },
+  {
+   "q": "在 Android 上能用更好的語音嗎？",
+   "a": "外掛使用 Android 本身的文字轉語音系統。安裝 SherpaTTS 這類聲音自然的引擎，並設為預設即可。"
+  }
+ ],
+ "source_sha": "f85e4388f20cb01fa8a1d644ef793ae1a2a384d02b98015981de92fca53d1268"
+}

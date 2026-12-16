@@ -1,0 +1,23 @@
+{
+ "id": "dani84bs/annotationsync",
+ "title": "AnnotationSync：同步畫線與筆記",
+ "description": "AnnotationSync 透過你的雲端儲存空間，在裝置之間同步 KOReader 的畫線、筆記、書籤、閱讀位置和設定。設定指南。",
+ "tagline": "在裝置之間同步畫線、筆記、書籤、精確的閱讀位置和設定",
+ "summary_md": "## AnnotationSync 能做什麼\n\nAnnotationSync 讓你在每台執行 KOReader 的裝置上，閱讀狀態都一模一樣。它透過你已經在用的雲端儲存空間，例如 Dropbox、WebDAV 或 FTP，同步 EPUB 和 PDF 書籍的畫線、筆記和書籤。同一則筆記在兩處被修改時，以較新的為準；還有一道安全檢查，防止剛設定好的裝置清掉雲端上已有的資料。\n\n在較新的 KOReader 上，它也能在裝置之間同步閱讀位置。對 EPUB 書籍，它可以用頁面的最後一個字而不是頁碼來定位，所以即使裝置的螢幕、字型或邊界不同，也能回到正確的地方。每台裝置可以取一個好認的名字，例如 Bedside Kobo 或 Phone，而「Jump to device progress」選單能帶你到任何一台停下的地方。翻頁時，進度會安靜地送出，不會跳出視窗。\n\n第三項功能是同步 KOReader 本身的設定。外掛會列出你改過預設值的設定，例如手勢、快速鍵或頁面重疊，你勾選想分享的項目，然後從一台裝置推送到雲端，再在另一台拉取。\n\n## 安全網\n\n刪掉的畫線和筆記會進到資源回收筒，你可以查看並復原。待處理佇列會顯示等待同步的書，而整個書庫的同步可以找出從未同步過、帶有註記的書，第一次使用時很有用。不再使用的裝置可以從進度同步中移除，改變主意時也能加回來。\n\n## 需要什麼\n\n註記同步在新舊版本的 KOReader 上都能用。閱讀位置同步需要 KOReader 2026.07 或更新版本，其中內含 Cloud storage+ 外掛；在較舊的版本上，這些選項會變成灰色，並有一個選單項目說明原因。有 Cloud storage+ 時，你在那裡加入帳號一次，然後在「工具 → Annotation Sync → Settings → Cloud settings」選擇它。在舊版本上，則是在同一個地方直接輸入伺服器資訊。\n\n## 充分發揮它\n\n要分清楚兩個同步指令。「Sync All」會送出你在這台裝置上做過註記的書，但不會抓取其他裝置送出的內容。「Manual Sync」則會為目前開啟的書兩者都做。所以在手機上做完註記後，請在閱讀器上打開那本書並使用「Manual Sync」，或開啟連上網路時自動執行「Sync All」。\n\n如果你用 Calibre 整理書籍，可以把同步檔案改用書的檔名而不是代碼命名，在雲端資料夾裡比較好辨認。",
+ "install_md": "資料夾名稱必須正好是 `AnnotationSync.koplugin`。重新啟動後，在外掛選單中啟用它，然後在「工具 → Annotation Sync → Settings → Cloud settings」選擇你的雲端帳號。",
+ "faq": [
+  {
+   "q": "為什麼 AnnotationSync 有些選項是灰色的？",
+   "a": "閱讀位置同步需要內含 Cloud storage+ 外掛的 KOReader 2026.07 或更新版本。註記同步在較舊的版本上仍可使用。"
+  },
+  {
+   "q": "為什麼 Sync All 沒有抓到另一台裝置的筆記？",
+   "a": "Sync All 只會送出你在這台裝置上改過的書。請在書開著時使用 Manual Sync，拉取其他裝置送出的內容。"
+  },
+  {
+   "q": "可以用哪些雲端服務？",
+   "a": "KOReader 雲端儲存支援的服務，例如 Dropbox、WebDAV 和 FTP。"
+  }
+ ],
+ "source_sha": "04da50f939cbbf4531d642550f1eefde38ed2f7473d89d6d28b1706c701072e7"
+}

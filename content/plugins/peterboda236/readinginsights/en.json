@@ -1,0 +1,78 @@
+{
+ "id": "peterboda236/readinginsights",
+ "title": "Reading Insights KOReader Plugin: Your Reading Statistics",
+ "description": "Reading Insights turns KOReader's statistics into charts: streaks, a reading calendar, yearly goals, achievements and a shelf of covers. Features and setup.",
+ "tagline": "Charts, streaks, goals and achievements from your reading history, in full-screen popups",
+ "summary_md": "## What Reading Insights does\n\nKOReader quietly records how long you read and how many pages you turn, but its own statistics screens are plain. Reading Insights takes that same data and presents it in a set of full-screen popups, from the Tools menu, Reading insights. There is nothing to set up: once installed, your whole reading history is already there.\n\nThe main window gives an overview of everything you have read:\n\n- **the last 7 days**, with your average time and pages per day, and an 8-week trend if you tap them;\n- **streaks**, your current and best runs of daily and weekly reading;\n- **years and months**, with hours, days and pages, and a monthly chart you can tap to see which books you read;\n- **all-time totals**, with a heatmap of reading days and a breakdown of the times of day you read;\n- **a reading goal** for the year, such as 24 of 30 books, where you can also add books you read elsewhere;\n- **achievements**, over 80 of them, from finishing your first book to reading between midnight and 4 a.m.\n\nEach part can be switched off or reordered.\n\n## More views\n\nA **reading calendar** marks your streaks day by day, all the way back to your first reading day. A **records** card shows your best day for time and for pages, your longest streak, and your progress towards the next milestone in total hours. The **year shelf** lays out the covers of every book you read in a year like books on a shelf, and tapping a cover opens its details.\n\nFor the book you are reading, a **book progress** view shows pages read and remaining, your pace, today's reading against your average, and an estimate of when you will finish.\n\nTwo looks are available, Classic and Cards, which show the same data in different styles.\n\n## On the sleep screen\n\nReading Insights can also take over the sleep screen, showing your progress whenever the device is asleep. Choose it in KOReader's settings under Screen, Sleep screen, Wallpaper, then pick what it shows in the plugin's own settings, such as the main window, your streak or the current book's progress, over the book's cover or a plain page.\n\n## Who it suits\n\nThis plugin is for readers who enjoy seeing their habits, chasing a yearly goal or keeping a streak going. It reads KOReader's statistics database, so it only knows about reading done in KOReader, but your earlier history appears as soon as you install it.\n\nIt can check for new versions and install them from its Updates menu, without a computer. If you used the older Reading insights or Reading stats patches, delete them from KOReader's patches folder, because they register the same actions twice.",
+ "install_md": "Copy the `readinginsights.koplugin` folder and restart KOReader. If `2-reading-insights-popup.lua` or `2-reading-stats-popup.lua` is in your patches folder, remove it.",
+ "faq": [
+  {
+   "q": "Do I need to set anything up?",
+   "a": "No. It reads KOReader's own statistics, so your reading history appears as soon as it's installed."
+  },
+  {
+   "q": "Can I show my reading statistics on the sleep screen?",
+   "a": "Yes. In KOReader's settings choose Screen, Sleep screen, Wallpaper, Reading insights, then pick the content in the plugin's settings."
+  },
+  {
+   "q": "When does a book count as finished for the yearly goal?",
+   "a": "When its last reading entry reaches 99% of the book. You can also mark books finished by hand or add books you read elsewhere."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Reading-stats popups from KOReader's statistics database; nothing to configure; Tools > Reading insights",
+   "source": "readinginsights README intro"
+  },
+  {
+   "claim": "Last 7 days averages with 8-week trend; streaks; yearly and monthly; all-time with heatmap and time-of-day",
+   "source": "README, Reading insights section"
+  },
+  {
+   "claim": "Reading goal e.g. 24/30; add books read elsewhere; finished at 99%",
+   "source": "README, Reading goal"
+  },
+  {
+   "claim": "Over 80 achievements, e.g. First book, 100 hours, Weekly streak, Night owl (midnight to 4 a.m.)",
+   "source": "README, Achievements"
+  },
+  {
+   "claim": "Sections can be switched off and reordered",
+   "source": "README, Reading insights section"
+  },
+  {
+   "claim": "Reading calendar back to first reading day; Records card with milestones",
+   "source": "README, Reading calendar and Records"
+  },
+  {
+   "claim": "Year shelf of covers; tap opens Book info",
+   "source": "README, Year shelf"
+  },
+  {
+   "claim": "Book progress: pages, pace, estimated finish, today vs average",
+   "source": "README, Book progress"
+  },
+  {
+   "claim": "Classic and Cards looks",
+   "source": "README, Cards look"
+  },
+  {
+   "claim": "Sleep screen via Settings > Screen > Sleep screen > Wallpaper > Reading insights; content choices; cover or plain background",
+   "source": "README, Sleep screen"
+  },
+  {
+   "claim": "In-app updates from Tools > Reading insights > Updates",
+   "source": "README, Updates"
+  },
+  {
+   "claim": "Remove 2-reading-insights-popup.lua / 2-reading-stats-popup.lua patches",
+   "source": "README, Install step 3"
+  }
+ ],
+ "readme_sha": "842073155cd19a6f404621ef7c349034af779fd5a5924993a9ab8b9f0cc03bf2",
+ "approved": true
+}

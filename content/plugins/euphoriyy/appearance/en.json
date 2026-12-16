@@ -1,0 +1,74 @@
+{
+ "id": "euphoriyy/appearance",
+ "title": "Appearance KOReader Plugin: Themes, Colours and Fonts",
+ "description": "Appearance lets you restyle KOReader: one-tap themes, colours for the interface and pages, custom UI fonts and background images. Features and setup.",
+ "tagline": "Themes, colours, fonts and background images for KOReader's interface and your books",
+ "summary_md": "## What Appearance does\n\nKOReader's look is famously plain: black text on white, with few ways to change it. Appearance adds the kind of styling options found in reading apps such as Readest, Librera and Moon+ Reader. Everything is in a new Appearance menu on the Settings tab, and most changes show up immediately, so you can try things and see the result.\n\n## Themes\n\nA theme sets the colours of the interface and the book together in one tap, with no restart. You can create your own themes by choosing their background and foreground colours, and rename, recolour or delete them later by holding a theme in the list. A reset option brings back KOReader's original colours. Themes can also be switched by a gesture or a profile, for example a dark theme in the evening.\n\n## Colours\n\nThe interface and the book have their own colour settings. For the interface you can set the background, the colour of text and outlines, and an accent colour for switches and progress bars. For the book you can set the page background, the text colour, link colour, the colours used for highlights, whose names you can also edit, and the read and unread colours of the progress bar. Colours can be picked on a visual colour wheel or entered as a code. Page colours work for EPUBs and also for fixed-layout files such as PDFs, DjVu files and comics.\n\n## Fonts, backgrounds and borders\n\nYou can replace the font of KOReader's menus and of the dictionary popup with any font installed for your books, and switch the replacement off again at any time. Fonts in TTF, OTF, PFB and PFA formats work. A background image, like a wallpaper, can be shown behind the file browser, the reader, the top menu and the SimpleUI home screen. You can also change how round and thick borders are.\n\n## Who it suits\n\nAppearance is most rewarding on colour e-readers, tablets, phones and computers, where its colours really show, but its fonts, borders and backgrounds work on black-and-white screens too. The author tests it on e-ink, desktop and mobile devices, and it works alongside popular plugins such as SimpleUI and Rakuyomi. On Linux computers, it can follow the system's light or dark theme.\n\nAppearance can check for new versions and install them from Appearance, About, Check for updates, and can also tell you when a new version is out. Restart KOReader after an update.",
+ "install_md": "After copying the `appearance.koplugin` folder and restarting KOReader, open the Settings tab of the top menu and choose Appearance.",
+ "faq": [
+  {
+   "q": "Where are the Appearance settings?",
+   "a": "In a new Appearance menu on the Settings tab of KOReader's top menu."
+  },
+  {
+   "q": "How do I go back to KOReader's normal colours?",
+   "a": "Go to Appearance, Themes, Reset themes, Reset to default themes."
+  },
+  {
+   "q": "Can I change the font of KOReader's menus?",
+   "a": "Yes. Choose any of your installed fonts under Appearance, User interface, Font. The dictionary popup has its own font setting."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Features similar to Readest, Librera, Moon+ Reader",
+   "source": "appearance README intro"
+  },
+  {
+   "claim": "Themes one tap, no restart; add/configure (rename, recolour, delete by holding); reset to default; dispatcher actions",
+   "source": "README, Applying/Adding Themes"
+  },
+  {
+   "claim": "UI colours: background, foreground, accent; Book: background, font, link, highlight colours (names editable), progress bar colours; colour wheel or code; live",
+   "source": "README, Changing Colors"
+  },
+  {
+   "claim": "Page style for reflowable and fixed-layout (EPUB, PDF, DJVU, CBZ)",
+   "source": "README, Features table"
+  },
+  {
+   "claim": "UI and dictionary font replacement; toggle off; ttf, otf, pfb, pfa",
+   "source": "README, Changing the UI/Dictionary Font"
+  },
+  {
+   "claim": "Background image in file browser, reader, top menu, SimpleUI homescreen",
+   "source": "README, Setting a Background Image"
+  },
+  {
+   "claim": "Border roundness and thickness; Linux system theme detection",
+   "source": "README, Features table"
+  },
+  {
+   "claim": "Menu on the Settings tab: Appearance",
+   "source": "README, Configuration"
+  },
+  {
+   "claim": "Check for updates under Appearance > About; automatic notification; restart after install",
+   "source": "README, Updating the Plugin"
+  },
+  {
+   "claim": "Tested on e-ink, desktop, mobile; compatible with Rakuyomi and SimpleUI",
+   "source": "README, Compatibility"
+  },
+  {
+   "claim": "Category set to interface (crawler guessed sync)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "e6a3805026ffbcd089c54fe90cc5d21e5c513b882bc7d3647d9ba4e9dad4fa1c",
+ "approved": true
+}

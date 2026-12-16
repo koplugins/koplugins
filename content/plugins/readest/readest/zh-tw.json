@@ -1,0 +1,23 @@
+{
+ "id": "readest/readest",
+ "title": "Readest 外掛：同步書籍、筆記與閱讀進度",
+ "description": "Readest 外掛讓 KOReader 與閱讀 App Readest 保持同步：書籍檔案、閱讀進度、畫線和筆記。它同步什麼，以及如何設定。",
+ "tagline": "在 KOReader 與 Readest App 之間同步書籍、進度、畫線和筆記",
+ "summary_md": "## Readest 外掛能做什麼\n\nReadest 是一款開源的閱讀 App，可以在電腦、手機和網頁上使用。這個外掛就是它和 KOReader 之間的橋樑。用你的 Readest 帳號登入之後，電子書閱讀器和其他裝置就會共用同一個書庫：書籍檔案、閱讀位置、書籤、畫線和筆記。\n\n所有功能都在「工具 → Readest」裡。你可以在那裡把書推送到 Readest 雲端或拉回來，也能用同樣的方式傳送或取回目前這本書的閱讀位置和註記。Readest library 畫面讓你在 KOReader 裡瀏覽帳號中的所有書，包括只存在雲端的書；點一下就會下載。已經在裝置上的書會依內容辨識，所以不會出現重複的書。\n\n你不必同步整個書庫。在 KOReader 的檔案瀏覽器裡長按一本書，選「Add to Readest」，就只會上傳那一本。\n\n確認手動同步沒問題之後，打開「Auto sync」。外掛會在你開啟或關閉書時，自動同步閱讀進度和註記。\n\n## 適合誰\n\n這個外掛適合在電子書閱讀器和手機、平板或電腦上讀同一本書，並希望在任何一台都能接著讀的人。如果你只需要閱讀位置，Readest 不用這個外掛也能連上 KOReader 的進度同步伺服器。想讓筆記、畫線和書籍檔案本身也跟著你走時，才需要這個外掛。\n\n## 需要什麼\n\n你需要一個 Readest 帳號，並在其他裝置上使用 Readest App 0.11.0 或更新版本。Readest 團隊建議使用目前的穩定版 KOReader，也就是 2025.08 或更新版本。\n\n外掛用電子郵件和密碼登入。如果你的 Readest 帳號是用 Google、Apple 或其他社群帳號建立的，請先在 Readest App 的 Main Menu → Account 設定密碼，再在 KOReader 用那組電子郵件和密碼登入。\n\n## 充分發揮它\n\n打開「Auto sync」之前，先手動跑一輪：推送你的書，再推送目前這本書的進度和註記，然後確認它們出現在另一台裝置上。如果有什麼不對，打開同一個選單裡的「Sync info」，它會顯示 KOReader 如何辨識目前這本書，以及上次同步的時間，求助時很有用。\n\n在 Readest 伺服器上，閱讀位置只會往前移。如果某台裝置讀得比較前面，請在落後的那台拉取，而不是推送較舊的位置。也請確認每台裝置的時鐘和時區都正確，差太多可能導致登入或同步失敗。",
+ "install_md": "安裝並重新啟動 KOReader 之後，打開「工具 → Readest」，用你的 Readest 電子郵件和密碼登入。",
+ "faq": [
+  {
+   "q": "只想和 Readest 同步閱讀位置，也需要這個外掛嗎？",
+   "a": "只同步位置的話不需要。Readest 不用外掛也能連上 KOReader 的進度同步伺服器。要同步畫線、筆記和書籍檔案時才需要外掛。"
+  },
+  {
+   "q": "我用 Google 註冊 Readest，在 KOReader 要怎麼登入？",
+   "a": "外掛使用電子郵件和密碼。請在 Readest App 的 Main Menu → Account 設定密碼，再用它登入 KOReader。"
+  },
+  {
+   "q": "為什麼拉取之後閱讀位置沒有退回去？",
+   "a": "Readest 伺服器只會讓一本書的位置往前移。請在落後的裝置拉取，並從讀到最新位置的裝置推送。"
+  }
+ ],
+ "source_sha": "fa3e863fef45a97347ab6c9bebd1115246adbde3fd09fd96d6237721007fab16"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "finlater/weread",
+ "title": "WeRead KOReader Plugin: Read WeChat Read Books on E-ink",
+ "description": "WeRead brings your WeChat Read (微信读书) books and articles into KOReader, with progress sync and reading-time reports. What it does and how to sign in.",
+ "tagline": "Read your WeChat Read books and articles in KOReader, with progress sync and reading-time reports",
+ "summary_md": "## What WeRead does\n\nWeChat Read (微信读书) is a large Chinese reading service with its own apps for phones and tablets. This plugin lets you read the books in your WeChat Read account on an e-ink device running KOReader instead. Its author describes it as light, simple and easy on the battery.\n\nYou sign in by scanning a QR code with your phone. After that, the books and public account articles you read on WeChat Read open in KOReader, and your reading position syncs back, so you can switch between your phone and your e-reader. Several devices can stay signed in at the same time.\n\nThe plugin also reports your reading time to WeChat Read, so the time you spend on the e-reader counts in your WeChat Read statistics. You can choose whether it reports every 30 or every 60 seconds.\n\nFor books you already have as local files, WeRead can fetch the matching highlights and thoughts (想法) from WeChat Read and line them up with the text. A status for each chapter shows whether its notes are still to be fetched, still to be matched, or already matched.\n\n## Who it suits\n\nWeRead is for readers who already use WeChat Read and own a Kindle, Kobo or another e-reader with KOReader. The author says it works on every device that can run KOReader. The plugin's menus follow KOReader's interface language.\n\nYou need a WeChat Read account, and what you can read depends on that account. The project asks everyone to respect WeChat Read's user agreement and the law.\n\n## Using it day to day\n\nAfter installing, WeChat Read is the first entry in KOReader's Tools menu. The plugin adds gestures you can assign in KOReader's gesture settings: sync your reading position right now, see the status of reading-time reports, and keep matching highlights and thoughts in a local book. Assigning the sync gesture to a corner tap is handy before you put the e-reader down.\n\nThe plugin checks for new versions itself and offers to update now, remind you later or skip that version. New releases come often, so it is worth accepting updates. Footnotes in WeChat Read books follow KOReader's own footnote settings.\n\n## If sign-in fails\n\nIf the QR code looks cut off or the sign-in stops halfway, update to the latest version: recent releases fixed both problems, including a clipped QR code on Kindle.",
+ "install_md": "After installing and restarting KOReader, open Tools, WeChat Read and scan the QR code with your phone to sign in.",
+ "faq": [
+  {
+   "q": "Do I need a WeChat Read account?",
+   "a": "Yes. You sign in with your WeChat Read account by scanning a QR code, and the plugin shows the books and articles from that account."
+  },
+  {
+   "q": "Does my reading time on the e-reader count in WeChat Read?",
+   "a": "Yes. The plugin reports reading time to WeChat Read every 30 or 60 seconds, whichever you choose."
+  },
+  {
+   "q": "Can I see WeChat Read highlights in my own book files?",
+   "a": "Yes. For local books, WeRead can fetch the matching highlights and thoughts and line them up with the text, chapter by chapter."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Light, simple, power-saving WeChat Read plugin; read WeRead books and public account articles in KOReader",
+   "source": "GitHub repo description (Chinese)"
+  },
+  {
+   "claim": "Reading progress sync; reading-time reports and statistics",
+   "source": "GitHub repo description"
+  },
+  {
+   "claim": "Local books can fetch WeRead highlights and thoughts (划线和想法)",
+   "source": "GitHub repo description"
+  },
+  {
+   "claim": "Works on Kindle, Kobo and every device that can run KOReader",
+   "source": "GitHub repo description"
+  },
+  {
+   "claim": "Sign-in by QR code",
+   "source": "v1.7.0 release notes (QR login fixes, Kindle QR clipping fix)"
+  },
+  {
+   "claim": "Reading-time report interval: 30 or 60 seconds",
+   "source": "v1.7.0 release notes"
+  },
+  {
+   "claim": "Chapter status: pending fetch / pending match / matched; 'continue matching' gesture",
+   "source": "v1.7.0 release notes"
+  },
+  {
+   "claim": "Multi-device login; update prompt (update now / later / skip); gestures for progress sync and report status",
+   "source": "v1.6.0 release notes"
+  },
+  {
+   "claim": "WeRead entry first in the Tools menu; plugin follows KOReader's interface language; footnotes follow KOReader settings",
+   "source": "v1.6.0 release notes"
+  },
+  {
+   "claim": "Project asks users to follow WeRead's user agreement and the law",
+   "source": "README (only line)"
+  },
+  {
+   "claim": "NOTE for owner: README is one line, no license; facts come from the repo description and release notes",
+   "source": "github.com/finlater/weread.koplugin"
+  }
+ ],
+ "readme_sha": "64bb75661b4e29c83425029c365d26be26f1535e4a2e4c1003e22297bdb4ebdd",
+ "approved": true
+}

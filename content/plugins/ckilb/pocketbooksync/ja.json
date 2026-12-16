@@ -1,0 +1,23 @@
+{
+ "id": "ckilb/pocketbooksync",
+ "title": "PocketBook Sync：ホーム画面の進捗を正しく",
+ "description": "PocketBook Sync は KOReader での読書の進み具合を PocketBook のライブラリに送り、ホーム画面の進捗バーを正しく保ちます。できることとできないこと。",
+ "tagline": "KOReader で読んでも、PocketBook のホーム画面の進捗バーを正しく保つ",
+ "summary_md": "## PocketBook Sync でできること\n\nPocketBook の電子書籍リーダーは、ホーム画面とライブラリに本を並べ、それぞれに進捗バーを表示します。そのバーは PocketBook 自身の読書アプリから来ています。KOReader で読んでいると PocketBook はそれを知らないので、半分まで読んだ本もホーム画面では未読のままに見えます。\n\nこのプラグインはそれを直します。KOReader でページをめくるたびに、読み進めた分を PocketBook のライブラリに静かに書き込むので、ホーム画面とライブラリのバーが実際の進み具合と一致します。押すボタンはありません。インストールすれば、ページをめくるたびに更新されます。\n\nKOReader のプラグインメニューでオンにできる設定として、読了にした本をホーム画面から隠すこともできます。ホーム画面をいま読んでいる本だけにしておけます。\n\n## できないこと\n\n限界を知っておくことが大切です。同期は一方通行で、KOReader から PocketBook へだけです。しかも、更新するのはライブラリの進捗バーだけです。KOReader と PocketBook の読書アプリのあいだで読書位置を動かすわけではないので、同じ本を PocketBook のアプリで開いても、KOReader で読んだページには飛びません。同じ本を両方のアプリで読みたいなら、このプラグインは向いていません。\n\n## スリープからの素早い再開\n\nPocketBook は起動中に画像を表示でき、その個人設定の選択肢のひとつに「Current Page」があります。これを選ぶと、プラグインは端末がスリープする直前に、読んでいたページのスナップショットを撮るよう PocketBook に頼みます。しばらくして自動で電源が切れたあと、再びオンにすると、待たずにすぐ自分のページが見えます。プロジェクトは「Opening file」の画面を飛ばす小さなパッチ `2-skip-first-repaint.lua` も用意しているので、端末の KOReader の patches フォルダーにコピーしてください。\n\n## 向いている人\n\nこのプラグインは PocketBook の電子書籍リーダー専用です。おもに KOReader で読みながらも、PocketBook のホーム画面とライブラリで各本の進み具合を見たい PocketBook の持ち主に向いています。MobileRead フォーラムの議論スレッドに、さらに詳しい背景やほかの利用者の答えがあります。",
+ "install_md": "`pocketbooksync.koplugin` フォルダーを PocketBook の `/applications/koreader/plugins` にコピーし、フォルダー名はそのままにしてください。KOReader を再起動すると同期が自動で始まります。",
+ "faq": [
+  {
+   "q": "KOReader と PocketBook の読書アプリのあいだで、本の中の位置を同期しますか？",
+   "a": "いいえ。KOReader から PocketBook へ、PocketBook のライブラリとホーム画面の進捗バーを更新するだけです。"
+  },
+  {
+   "q": "読み終えた本をホーム画面から隠せますか？",
+   "a": "はい。KOReader のプラグインメニューでその設定をオンにしてください。"
+  },
+  {
+   "q": "Kobo や Kindle で使えますか？",
+   "a": "いいえ。PocketBook の電子書籍リーダー専用です。"
+  }
+ ],
+ "source_sha": "bc73643b1f94be3a46fd9a128a3ef78759e8f30cfd1ee24f817559f881b7ecac"
+}

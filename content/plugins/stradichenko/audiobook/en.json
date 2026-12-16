@@ -1,0 +1,78 @@
+{
+ "id": "stradichenko/audiobook",
+ "title": "Audiobook KOReader Plugin: Read-Along Text-to-Speech",
+ "description": "Audiobook adds offline text-to-speech to KOReader, with word highlighting, page turns and Bluetooth, plus audiobooks and Audiobookshelf. What it needs.",
+ "tagline": "Offline text-to-speech with word-by-word highlighting, plus audiobooks and Audiobookshelf",
+ "summary_md": "## What Audiobook does\n\nThis plugin reads your books aloud inside KOReader. As it speaks, it highlights each word on the page and turns pages by itself, so you can listen and follow along, or just listen with the screen off. The speech is generated on the device, so it works without an internet connection. On models that support it, sound can go to Bluetooth headphones or speakers.\n\nStarting is simple: long-press a word and choose Read aloud from here, select a paragraph and do the same, or use Tools, Audiobook Read-Along, Start reading from current page.\n\n## Voices\n\nThe release comes with three speech engines, and you can switch between them in the plugin's Voice settings:\n\n- **Piper** sounds the most natural. It runs fully offline and comes with an English voice. More voices in many languages can be added, in low, medium or high quality; on a Kobo, with its limited memory, the low quality voices load fastest.\n- **sanoTTS** is a much smaller engine that still sounds far better than the classic robot voices, and keeps up even on slow single-core e-readers. It comes with two English voices and a French one.\n- **espeak-ng** is the classic engine, which sounds more robotic than the other two.\n\nOn Android, the plugin uses the phone or tablet's own text-to-speech system instead. The author suggests SherpaTTS there for natural voices. A Japanese engine is also available if you download its voice files yourself.\n\n## More than text-to-speech\n\nThe plugin also plays music files and real audiobooks, with seeking, chapter navigation and a sleep timer. If you run an Audiobookshelf server, you can browse its library, download audiobooks for offline listening and sync your listening position, all from KOReader's menus. EPUB books with built-in narration, such as read-along books from Storyteller or BookOrbit, play their own recorded voice with the publisher's timing; this support is still being developed.\n\n## Which devices it works on\n\nIt supports every Kobo model, though single-core models such as the Clara HD and Nia have no Bluetooth. On Kindles from the Paperwhite 2 onwards there is no speaker, so you need Bluetooth headphones paired in Kindle's settings, and the right build depends on your firmware version. PocketBook, Android and desktop Linux are supported too.\n\n## Getting started\n\nDownload the release zip from the plugin's Assets, not GitHub's Source code zip: only the release includes the speech engines and voice. The Download button here gives you the release. For your first try, use Piper with its included voice and see whether the speed suits your device; if sentences come with gaps, switch to sanoTTS.",
+ "install_md": "Copy the `audiobook.koplugin` folder and restart KOReader. Then long-press a word and choose Read aloud from here, or use Tools, Audiobook Read-Along, Start reading from current page.",
+ "faq": [
+  {
+   "q": "Does it need an internet connection?",
+   "a": "No. Speech is generated on the device. You only need a connection for Audiobookshelf or to download extra voices."
+  },
+  {
+   "q": "Why is there no sound on my Kindle?",
+   "a": "Kindles from the Paperwhite 2 onwards have no speaker. Pair Bluetooth headphones in Kindle's settings first."
+  },
+  {
+   "q": "Can I use better voices on Android?",
+   "a": "The plugin uses Android's own text-to-speech system. Install a natural-sounding engine such as SherpaTTS and set it as the default."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "TTS with synchronized word highlighting, automatic page turns, Bluetooth audio; offline on Kobo, Kindle, Android, Linux",
+   "source": "audiobook README intro"
+  },
+  {
+   "claim": "Also plays music files and audiobooks with scrubber, chapters, sleep timer",
+   "source": "README, Also available"
+  },
+  {
+   "claim": "Audiobookshelf: browse, download, sync progress, configured in KOReader menu",
+   "source": "README, Audiobookshelf integration"
+  },
+  {
+   "claim": "Storyteller / EPUB 3 Media Overlays (work in progress); BookOrbit read-along narration",
+   "source": "README, Also available and BookOrbit"
+  },
+  {
+   "claim": "Kobo all models; single-core models no Bluetooth; Kindle PW2+ no speaker, Bluetooth needed, paired in Kindle Settings; firmware decides build; PocketBook; Android system TTS; desktop Linux",
+   "source": "README, Compatibility table"
+  },
+  {
+   "claim": "Release zip includes espeak-ng, sanoTTS and Piper; don't use Source code zip",
+   "source": "README, Quick start step 1 and 2"
+  },
+  {
+   "claim": "Start: Read aloud from here (dictionary popup or selection) or Tools > Audiobook Read-Along > Start reading from current page",
+   "source": "README, Quick start step 3"
+  },
+  {
+   "claim": "Piper offline with default voice en_US-danny-low; low voices recommended on Kobo; quality levels",
+   "source": "README, Piper"
+  },
+  {
+   "claim": "sanoTTS: small, faster than real time on single-core (kristin); voices kristin, amy, fr",
+   "source": "README, sanoTTS"
+  },
+  {
+   "claim": "Android: Piper/espeak-ng don't run; SherpaTTS suggested",
+   "source": "README, Quick start step 2"
+  },
+  {
+   "claim": "Japanese engine sanoTTS-jp: bring your own voice data, download in-app",
+   "source": "README, Japanese section"
+  },
+  {
+   "claim": "Piper and sanoTTS sound more natural than espeak-ng",
+   "source": "README, Piper and sanoTTS sections"
+  }
+ ],
+ "readme_sha": "ee1e4ea0764e43c93e47edba4f30bedf4149537888a196a2e67512a33b65f193",
+ "approved": true
+}

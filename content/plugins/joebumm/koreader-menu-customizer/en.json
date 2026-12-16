@@ -1,0 +1,62 @@
+{
+ "id": "joebumm/koreader-menu-customizer",
+ "title": "Menu Customizer KOReader Plugin: Hide Menus You Don't Use",
+ "description": "Menu Customizer (Menu Disabler) hides KOReader menu items you never use, with profiles and a safe way back. How to use it and how to undo a mistake.",
+ "tagline": "Hides the KOReader menu items you never use, with profiles and protected essentials",
+ "summary_md": "## What Menu Customizer does\n\nKOReader can do almost anything, and its menus show it: tab after tab of options, most of which you will never touch. Its author jokes that they have more buttons than a spaceship cockpit. This plugin, which calls itself Menu Disabler once installed, lets you hide the items you don't use, so the menus only show what matters to you.\n\nHiding is all it does. Nothing is deleted or switched off, and any item you hide can be shown again from the same screen. KOReader keeps working exactly as before; you just see less.\n\n## How you use it\n\nOpen More tools, Menu Disabler. Choose whether you are editing the menus of the file browser or of the reader, the screen you see while a book is open. Then tap items to hide or show them. The list marks visible items with an X and hidden ones with empty brackets. When you are done, press Save; changes that are not saved are not kept.\n\nIf you want the same layout in both places, set up the file browser first, then use Apply File Manager Layout to Reader to copy it across in one step.\n\n## Profiles\n\nYou can save different setups as profiles, for example a stripped-down one for deep reading, another for reading at night, or a minimal one for days when KOReader feels overwhelming. Switch between them instead of hiding and showing items one by one.\n\n## Safety\n\nSome items can't be hidden. The author has locked essentials such as Search and Settings, so you can't lock yourself out of the options you need to undo your changes.\n\nIf something still goes wrong, there is a simple way back. First delete the files `filemanager_menu_order.lua` and `reader_menu_order.lua` from KOReader's `settings` folder. If that doesn't help, delete the plugin's folder and KOReader returns to its normal menus. As with any tool that changes settings, back up your KOReader settings before you start.\n\n## Who it suits\n\nThis plugin is for readers who find KOReader's menus cluttered and want a calmer, simpler set of options, without replacing the whole interface. If you want a complete redesign with a new home screen and library, a larger plugin such as ZenOS goes further; Menu Customizer only trims what is already there.",
+ "install_md": "The release zip contains a folder named `menu_disabler.koplugin`: copy that folder into `koreader/plugins/` and restart KOReader. The plugin appears under More tools, Menu Disabler.",
+ "faq": [
+  {
+   "q": "Does hiding a menu item delete or disable it?",
+   "a": "No. It only hides the item. You can show it again from the same screen at any time."
+  },
+  {
+   "q": "I hid too much. How do I get my menus back?",
+   "a": "Delete filemanager_menu_order.lua and reader_menu_order.lua from KOReader's settings folder. If that doesn't work, delete the plugin's folder."
+  },
+  {
+   "q": "Why can't I hide Search or Settings?",
+   "a": "The author locked essential items so you can't hide the menus you need to undo your changes."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Hides menus (doesn't delete them)",
+   "source": "menu customizer README, What can it do"
+  },
+  {
+   "claim": "Profiles, e.g. Deep Reading, Night Mode, I Am Overwhelmed",
+   "source": "README, What can it do"
+  },
+  {
+   "claim": "Apply File Manager Layout to Reader",
+   "source": "README, One-Click Sync"
+  },
+  {
+   "claim": "Critical items (Search, Settings, etc.) locked",
+   "source": "README, Safety First"
+  },
+  {
+   "claim": "Folder menu_disabler.koplugin; More tools > Menu Disabler; File Manager or Reader mode; X visible, [] hidden; must Save",
+   "source": "README, How to Install and How to Use"
+  },
+  {
+   "claim": "Recovery: delete filemanager_menu_order.lua and reader_menu_order.lua in koreader/settings, else delete plugin folder",
+   "source": "README, Help! I Broke It!"
+  },
+  {
+   "claim": "Back up settings",
+   "source": "README, Disclaimer"
+  },
+  {
+   "claim": "NOTE for owner: repo/zip say 'menu customizer' but the plugin folder and menu say 'Menu Disabler'",
+   "source": "README vs release zip name"
+  }
+ ],
+ "readme_sha": "835003b2e7789dab88f74e9224e9426cefa9313b139f38bbd6992dcfa3d67c71",
+ "approved": true
+}

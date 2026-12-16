@@ -1,0 +1,74 @@
+{
+ "id": "gitalexcampos/highlightsync",
+ "title": "Highlight Sync KOReader Plugin: Merge Notes Across Devices",
+ "description": "Highlight Sync merges your KOReader highlights, notes and bookmarks across devices through WebDAV or Dropbox, even when made offline. Setup and limits.",
+ "tagline": "Merges highlights, notes and bookmarks across your e-readers through WebDAV or Dropbox",
+ "summary_md": "## What Highlight Sync does\n\nKOReader's own progress sync keeps your reading position in step across devices, but not your highlights and notes. Highlight Sync fills that gap. It copies your highlights, notes and bookmarks for each book to a folder in your cloud storage and merges them with what your other devices have put there.\n\nThe key word is merge. If you read the same book on a Kindle on the train and on a Boox at home, highlighting on each without Wi-Fi, the plugin combines both sets the next time each device syncs, instead of one overwriting the other. When the same highlight was edited on two devices, the newer edit wins.\n\nIt works with WebDAV, which many home servers and storage services offer, and with Dropbox. Syncing can run by itself when you open, close or return to a book, or by hand from the menu or a gesture.\n\n## Who it suits\n\nThis plugin is for readers who annotate the same books on more than one device, or who want a cloud copy of their annotations. The author has tested it with KOReader on Linux, the Boox Go 6 and Go 10.3, and Android 15, and invites reports from other devices. It is marked as beta, and the author asks you to back up your annotations regularly.\n\n## Setting it up\n\nGo to Tools, Highlight Sync, Sync Cloud, set up WebDAV or Dropbox, and pick the folder where the plugin should keep its files. That folder can be anywhere in your cloud storage; it does not have to be where your books are. Then choose when it should sync automatically.\n\nChoose that folder carefully. If you change it after books have synced, move each book's file to the new folder in your cloud storage yourself. Otherwise the plugin will think the highlights were deleted on another device and remove them.\n\n## Things to know\n\nA book is recognised by its file name, so the name must be exactly the same on every device. If you set KOReader to keep book settings in one central place by file fingerprint (the Hash based option), the plugin uses that fingerprint instead. Either way, every device must use the same setting, or they will not see each other's highlights.\n\nDuring a sync KOReader may freeze for a few seconds while it talks to the server, and the book then reloads so the new highlights appear on the page. Both are expected. If two highlights start at the same spot but end in different places, only the most recent is kept.",
+ "install_md": "After copying the `highlightsync.koplugin` folder and restarting KOReader, open Tools, Highlight Sync, Sync Cloud to connect WebDAV or Dropbox and choose a sync folder.",
+ "faq": [
+  {
+   "q": "Which cloud services does Highlight Sync support?",
+   "a": "WebDAV and Dropbox."
+  },
+  {
+   "q": "Why don't my two devices see each other's highlights?",
+   "a": "The book's file name must be identical on both, and both devices must use the same KOReader setting for where book settings are kept."
+  },
+  {
+   "q": "Why did KOReader freeze during sync?",
+   "a": "That's normal for a few seconds while the plugin talks to the server. The book then reloads to show the new highlights."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs and merges highlights, notes and bookmarks across devices; offline highlights from several devices combined",
+   "source": "HighlightSync README intro and Features"
+  },
+  {
+   "claim": "WebDAV and Dropbox",
+   "source": "README intro and Features"
+  },
+  {
+   "claim": "Beta; author not responsible for data loss; back up annotations",
+   "source": "README, Beta Warning"
+  },
+  {
+   "claim": "Tested on KOReader Linux, Boox Go 6, Boox Go 10.3, Android 15",
+   "source": "README, Tested Devices"
+  },
+  {
+   "claim": "Automatic sync on open, close, resume; manual via menu or gestures; latest timestamp wins for edits",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Setup: Tools > Highlight Sync > Sync Cloud; choose folder for JSON files, need not be ebook folder",
+   "source": "README, Setup"
+  },
+  {
+   "claim": "Changing folder after syncing: move JSON files manually or highlights are treated as deleted",
+   "source": "README, Setup step 4"
+  },
+  {
+   "claim": "Hash-based metadata uses hash filename; all devices must use same setting",
+   "source": "README, Hash-based Metadata"
+  },
+  {
+   "claim": "Brief freeze during sync; document reload after sync",
+   "source": "README, Sync Freeze & Reload"
+  },
+  {
+   "claim": "Book names must match exactly; same start different end: most recent kept",
+   "source": "README, Known Limitations"
+  },
+  {
+   "claim": "NOTE for owner: no GitHub release zip in the catalog; download packaged from the repository",
+   "source": "catalog: zip_assets empty"
+  }
+ ],
+ "readme_sha": "be358c2c730cbed1832b07baef5c9f82f79dc4b263df72527982153b918f7084",
+ "approved": true
+}

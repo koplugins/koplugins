@@ -1,0 +1,82 @@
+{
+ "id": "andyhazz/bookends",
+ "title": "Bookends KOReader Plugin: Custom Page Headers and Footers",
+ "description": "Bookends puts your own text on the reading screen: page numbers, time left, clock, battery and progress bars, in any corner. How it works and how to start.",
+ "tagline": "Your own headers and footers on the page: page numbers, time left, clock, battery and progress bars",
+ "summary_md": "## What Bookends does\n\nKOReader has one status bar with a fixed set of items. Bookends replaces it with overlays you design yourself. There are six places to put text, the left, centre and right of the top and bottom edges, and each place can hold several lines.\n\nEach line is a small template. You type ordinary words and add placeholders that fill in live: the page number and page count, percentage read, time left in the chapter or book, the chapter title, the author, the clock, the battery level and many more. For example, `Page %page_num of %page_count` shows the current page out of the total, and `%bar` draws a progress bar inside the line. You do not need to remember any of this: the line editor has a Tokens button listing every placeholder, and a preview that changes while you type.\n\nLines can change with the situation. Conditions let a line appear only when the battery is low, only on odd pages, only late at night or only near the end of the book. Lines whose values are all empty hide themselves, and long titles are shortened with an ellipsis so they do not run into each other.\n\nFor a stronger visual, you can add up to 8 full-width progress bars behind the text, along any edge, in styles from solid to rounded, wave or radial, with optional chapter ticks.\n\n## Presets and sharing\n\nA whole layout can be saved as a preset. The preset library lets you preview presets on the page before applying them, star favourites to cycle through with a gesture, and browse a gallery of presets shared by other readers, which install with one tap. Rules by file type can switch presets automatically, for example hiding all overlays for comics in CBZ files and bringing them back when you open an EPUB.\n\n## Who it suits\n\nBookends is for readers who care how the reading screen looks and want exactly the information they use, in the place they want it. If the stock status bar already suits you, you do not need it. If you also use Bookshelf by the same author, its status line and Bookends make room for each other.\n\n## Getting the most from it\n\nTurn off KOReader's own status bar in Bookends settings once your overlay is ready. That gives the page back the space the stock footer used, avoids showing the same information twice and cuts extra e-ink refreshes when you turn pages. Assign the toggle or cycle-preset actions to a gesture so you can switch between a busy layout and a clean page with one tap. Bookends can check for new versions and install them from inside KOReader.",
+ "install_md": "Open a book, then the document (style) menu, Bookends, Bookends settings, and tick Enable bookends. Tap a position such as Bottom-center, choose Add line, and save your first line.",
+ "faq": [
+  {
+   "q": "How do I turn Bookends on?",
+   "a": "In an open book, go to the document menu, Bookends, Bookends settings and tick Enable bookends. Then add a line at any position."
+  },
+  {
+   "q": "Should I keep KOReader's own status bar?",
+   "a": "The author recommends turning it off in Bookends settings. It frees space, avoids duplicates and reduces e-ink flicker, and everything it showed is available as a Bookends placeholder."
+  },
+  {
+   "q": "Can I hide the overlays for comics?",
+   "a": "Yes. Add a rule under Auto preset by file type, for example CBZ set to Hidden."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Text overlays anywhere on the reading screen: page numbers, stats, progress bars, clocks",
+   "source": "bookends README intro"
+  },
+  {
+   "claim": "Six positions (TL, TC, TR, BL, BC, BR), several lines each",
+   "source": "README, Screen positions"
+  },
+  {
+   "claim": "Format strings with tokens such as %page_num, %page_count, %bar; Tokens picker and live preview",
+   "source": "README, Recipes"
+  },
+  {
+   "claim": "Conditional [if:...] blocks: battery, Wi-Fi, odd/even page, time, book percentage",
+   "source": "README, Conditional tokens"
+  },
+  {
+   "claim": "Auto-hide of empty lines; ellipsis truncation; odd/even page lines",
+   "source": "README, Smart features"
+  },
+  {
+   "claim": "Up to 8 full-width progress bars; styles Solid, Bordered, Rounded, Metro, Wave, Radial; chapter ticks",
+   "source": "README, Full-width progress bars"
+  },
+  {
+   "claim": "Preset library: live preview, star for cycle gesture, online community gallery, one-tap install",
+   "source": "README, Preset library"
+  },
+  {
+   "claim": "Auto preset by file type, e.g. CBZ > Hidden",
+   "source": "README, Auto preset by file type"
+  },
+  {
+   "claim": "Disabling stock status bar reduces flicker, frees space, avoids duplication",
+   "source": "README, Disabling the stock status bar"
+  },
+  {
+   "claim": "Gestures: toggle visibility, cycle preset, set visibility, open preset library",
+   "source": "README, Gesture support"
+  },
+  {
+   "claim": "Check for updates installs from GitHub inside KOReader",
+   "source": "README, Settings table and Installation"
+  },
+  {
+   "claim": "Bookshelf's status line: Bookends shifts its top regions down",
+   "source": "README, Bookshelf's status line"
+  },
+  {
+   "claim": "Enable: document menu > Bookends > Bookends settings > Enable bookends; tap position > Add line",
+   "source": "README, Quick start"
+  }
+ ],
+ "readme_sha": "6cbf9da331afc65ed8bfafdc2f1ba89d7cab21d6ebda100b128bbed8a978c161",
+ "approved": true
+}

@@ -1,0 +1,86 @@
+{
+ "id": "pengcw/legado",
+ "title": "Legado KOReader Plugin: Your Legado Bookshelf on E-ink",
+ "description": "The Legado plugin opens the bookshelf of your Legado reading app or server inside KOReader, with chapter caching and progress sync. Setup and fixes.",
+ "tagline": "Read the books on your Legado (开源阅读) bookshelf inside KOReader, with offline chapter caching",
+ "summary_md": "## What the Legado plugin does\n\nLegado (开源阅读) is a popular open-source reading app for Android, used mostly for long serialised Chinese web fiction. This plugin connects KOReader to a Legado bookshelf, so the books you follow there can be read on an e-ink device. Its author built it because the web browser on Kindles is slow and awkward, and a plugin gives a much smoother way to read long serialised stories on older e-readers.\n\nThe plugin talks to Legado's web service. It works with the Legado phone app (3.0) with its web service switched on, and with server versions such as reader3 and 轻阅读. It does not provide any books itself: everything comes from the bookshelf you have already set up there.\n\nOnce connected, you get:\n\n- turning straight from the end of one chapter into the next or previous one, without going back to a list;\n- offline caching, with chapters ahead and behind downloaded in advance, so you can keep reading without a connection;\n- reading position sync with your Legado bookshelf;\n- searching for the same book in another source you have set up in Legado;\n- a flowing, scrolling mode for comics;\n- shortcuts you can bind to keys or gestures;\n- links to your online books from KOReader's file browser.\n\n## Who it suits\n\nThis plugin is for readers who already use Legado on a phone or run a Legado-compatible server, and would rather read on an e-ink screen. The author has tested it on a Kobo Libra 2 and on Kindle K3, K5 and PW4 models, and expects other KOReader devices to work too. The menus and documentation are in Chinese.\n\n## Setting it up\n\nAfter installing, the plugin's menu sits in the search section of the top menu in KOReader's file browser. Enter the address of your Legado service there. For the phone app, switch on its web service and enter the address it shows, such as `http://192.168.1.8:1122`, with no suffix. A reader3 server needs `/reader3` added, and 轻阅读 needs `/api/5`. If your service uses a login, add it as well.\n\nPosition sync is manual, to save battery: on the chapter list, use the menu items to pull your position from the network or upload your chapter.\n\n## If the bookshelf won't load\n\nA timeout almost always means KOReader cannot reach the service, not a problem with the plugin. Check that the phone's web service is on, that the address and port are right, and that both devices are on the same network without isolation between devices. You can test by opening the address followed by `/test` in another device's browser. If the phone keeps closing the web service, let the Legado app run in the background in your phone's battery settings. Errors or crashes when opening chapters usually mean your KOReader is too old, so update it.",
+ "install_md": "Copy the `legado.koplugin` folder from the release into `koreader/plugins` and restart KOReader. You can check the install under Tools, More tools, Plugin management, where it is listed as Legado 阅读书库.",
+ "faq": [
+  {
+   "q": "Where do I find the plugin after installing?",
+   "a": "Go to KOReader's file browser, open the search section of the top menu and look for the Legado entry."
+  },
+  {
+   "q": "Does the Legado app need to stay open?",
+   "a": "Only while chapters download. Chapters that are already cached can be read offline."
+  },
+  {
+   "q": "Why does my bookshelf time out?",
+   "a": "KOReader cannot reach the service. Check the address, port and suffix, that the app's web service is on, and that both devices share the same network."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Reads the Legado (开源阅读) bookshelf in KOReader; supports Legado 3.0 phone app, reader3 and 轻阅读 backends",
+   "source": "legado README intro"
+  },
+  {
+   "claim": "Motivation: Kindle browser experience is poor; smooth web-novel reading on limited/older devices",
+   "source": "README intro"
+  },
+  {
+   "claim": "Features: seamless chapter paging, offline cache with pre-caching, progress sync, source switching, comic flow reading, key/gesture binding, cloud book links in file browser",
+   "source": "README, 功能特性"
+  },
+  {
+   "claim": "Menu entry in the file browser's top menu search section",
+   "source": "README, install step 4 and FAQ"
+  },
+  {
+   "claim": "Address formats: app no suffix, reader3 needs /reader3, 轻阅读 needs /api/5; example http://192.168.1.8:1122",
+   "source": "README, install step 5 and timeout FAQ"
+  },
+  {
+   "claim": "Verified on Kobo Libra 2, Kindle K3/K5/PW4; other devices theoretically compatible",
+   "source": "README, 设备支持"
+  },
+  {
+   "claim": "Test address with /test; common causes: web service off, wrong address/port, different network, network isolation",
+   "source": "README, timeout FAQ"
+  },
+  {
+   "claim": "Progress sync is manual from the chapter list (pull network progress / upload chapter)",
+   "source": "README FAQ, 如何同步阅读进度"
+  },
+  {
+   "claim": "Cached chapters readable offline",
+   "source": "README FAQ, web service question"
+  },
+  {
+   "claim": "Chapter errors/crashes usually mean KOReader is too old",
+   "source": "README FAQ"
+  },
+  {
+   "claim": "Listed as 'Legado 阅读书库' in Plugin management",
+   "source": "README FAQ, 验证插件是否安装成功"
+  },
+  {
+   "claim": "Plugin provides no content",
+   "source": "README, 开源声明"
+  },
+  {
+   "claim": "PIRACY CHECK: page names no book sources and links nothing; Legado content depends on user-added sources",
+   "source": "piracy policy, rebuild spec §4"
+  },
+  {
+   "claim": "NOTE for owner: README shows a CC BY-NC 3.0 badge, while GitHub reports AGPL-3.0",
+   "source": "README badge vs GitHub license"
+  }
+ ],
+ "readme_sha": "6e1ac425bfc7053d52a088460b0e247f19d700d60e612d48f8bb72084514d08c",
+ "approved": true
+}

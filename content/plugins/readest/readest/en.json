@@ -1,0 +1,74 @@
+{
+ "id": "readest/readest",
+ "title": "Readest KOReader Plugin: Sync Books, Notes and Progress",
+ "description": "The Readest plugin keeps KOReader in step with the Readest reading app: book files, progress, highlights and notes. What it syncs and how to set it up.",
+ "tagline": "Syncs books, reading progress, highlights and notes between KOReader and the Readest app",
+ "summary_md": "## What the Readest plugin does\n\nReadest is an open-source reading app for computers, phones and the web. This plugin is its bridge to KOReader. Once you sign in with your Readest account, your e-reader and your other devices share the same library: book files, reading position, bookmarks, highlights and notes.\n\nEverything lives under Tools, Readest. From there you can push your books up to the Readest cloud or pull them down, send or fetch your position in the open book, and do the same for annotations. A Readest library view lets you browse everything in your account from inside KOReader, including books that are only in the cloud. Tap one of those and it downloads. Books you already have on the device are recognised by their content, so you do not end up with duplicates.\n\nYou do not have to sync your whole library. Long-press a single book in KOReader's file browser and choose Add to Readest to upload just that one.\n\nWhen you are happy that manual syncing works, switch on Auto sync. The plugin then syncs progress and annotations by itself when you open or close a book.\n\n## Who it suits\n\nThis plugin is for people who read the same books on an e-reader and on a phone, tablet or computer, and want to pick up where they left off on any of them. If you only need your reading position, Readest can also connect to a KOReader progress sync server without this plugin. You need the plugin when you want notes, highlights and the book files themselves to follow you.\n\n## What it needs\n\nYou need a Readest account and the Readest app 0.11.0 or newer on your other devices. The Readest team recommends a current stable KOReader, 2025.08 or newer.\n\nThe plugin signs in with an email address and password. If you created your Readest account with Google, Apple or another social login, set a password first in the Readest app under Main Menu, Account, then use that email and password in KOReader.\n\n## Getting the most from it\n\nStart with one manual round before turning on Auto sync: push your books, then push progress and annotations for a book you have open, and check that they appear on your other device. If something looks wrong, open Sync info in the same menu. It shows how KOReader identifies the current book and when it last synced, which helps when you ask for help.\n\nReading position only moves forward on the Readest server. If one device is ahead, pull on the device that is behind rather than pushing an older position. Make sure the clock and time zone are right on every device, since a large difference can make sign-in or syncing fail.",
+ "install_md": "After installing and restarting KOReader, open Tools, Readest and sign in with your Readest email and password.",
+ "faq": [
+  {
+   "q": "Do I need this plugin to sync my reading position with Readest?",
+   "a": "Not for position alone. Readest can connect to a KOReader progress sync server without any plugin. You need the plugin to sync highlights, notes and the book files too."
+  },
+  {
+   "q": "I signed up for Readest with Google. How do I log in on KOReader?",
+   "a": "The plugin uses email and password. Set a password in the Readest app under Main Menu, Account, then sign in with it on KOReader."
+  },
+  {
+   "q": "Why doesn't my reading position go back after I pull?",
+   "a": "The Readest server only moves a book's position forward. Pull on the device that is behind, and push from the one with the latest position."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.08",
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs reading progress, bookmarks, highlights, notes and book files between KOReader and Readest (Option 2)",
+   "source": "Readest wiki: Sync with Koreader devices, 'What syncs today'"
+  },
+  {
+   "claim": "Needs Readest 0.11.0 or newer; KOReader 2025.08 or newer recommended",
+   "source": "Readest wiki, Option 2 prerequisites"
+  },
+  {
+   "claim": "Menu at Tools > Readest: Readest library, Push/Pull books, Push/Pull progress, Push/Pull annotations, Sync info, Auto sync",
+   "source": "Readest wiki, 'What the KOReader plugin menu does'"
+  },
+  {
+   "claim": "Cloud-only books download on tap; books already on disk are matched by content hash",
+   "source": "Readest wiki, Readest library item"
+  },
+  {
+   "claim": "Long-press a book in the file browser > Add to Readest uploads one file",
+   "source": "Readest wiki, plugin menu section"
+  },
+  {
+   "claim": "Auto sync runs progress/annotation sync when a book is opened or closed",
+   "source": "Readest wiki, Auto sync item"
+  },
+  {
+   "claim": "Plugin signs in with email + password; social-login users set a password in Readest > Main Menu > Account",
+   "source": "Readest wiki, Option 2 Step 1 note"
+  },
+  {
+   "claim": "Progress-only sync is possible without the plugin via a KOReader Sync Server (Option 1)",
+   "source": "Readest wiki, Option 1"
+  },
+  {
+   "claim": "Readest server does not support backward syncing of position",
+   "source": "Readest wiki, Troubleshooting"
+  },
+  {
+   "claim": "Clock and time zone differences can cause token or TLS problems",
+   "source": "Readest wiki, Troubleshooting"
+  },
+  {
+   "claim": "Readest is open source and runs on macOS, Windows, Linux, Android, iOS and the web",
+   "source": "readest README intro"
+  }
+ ],
+ "readme_sha": "fb350e8b297a831bd8ab8f0badd8eb641ef2e055c13385f74891acdf9a14faa9",
+ "approved": true
+}

@@ -1,0 +1,90 @@
+{
+ "id": "pxlflux/customisablesleepscreen",
+ "title": "Customisable Sleep Screen: Reading Stats When You Sleep",
+ "description": "Customisable Sleep Screen shows your book, progress, reading goal and a highlight when the e-reader sleeps. Presets, devices that work and how to set it up.",
+ "tagline": "Shows your book, reading progress, goals and a highlight on the sleep screen, with presets",
+ "summary_md": "## What Customisable Sleep Screen does\n\nWhen your e-reader goes to sleep, KOReader normally shows a cover or a plain image. This plugin turns that screen into a small dashboard about your reading. It can show how far you are through the book and the chapter, how much you have read today against your daily goal, and the battery level. It can also show a random highlight, from the current book or from all your books, with where it came from, or a message you write yourself.\n\nThe background can be the book's cover, with an optional overlay, your own image, a random image from a folder, a solid colour or nothing at all. Light, dark and monochrome modes keep it readable on black-and-white screens, and progress bars can be coloured on colour e-readers.\n\nAlmost everything can be adjusted: which sections appear and in what order, spacing, position, padding, borders, transparency, corner rounding, fonts and text alignment. Seven icon sets are included, and you can add your own. Chapter titles can be cleaned up so that only the chapter's name shows.\n\n## Presets and extras\n\nYou can save a layout as a preset and load it later, and 10 presets come built in. The plugin can switch between two presets on a schedule or when KOReader's night mode turns on, for example a dark screen at night. Gestures give quick access to the preset menu, to cycling presets and to settings.\n\nThere is also an optional lock screen with a 4-digit PIN that appears after the sleep screen. It keeps casual hands out but is not real security, because the files on the device are not protected.\n\n## Which devices it works on\n\nThe author lists Kobo as the best supported platform and Kindle as working. On Android and desktop, KOReader has no sleep screen, but you can export the design as an image and use it as your device's screensaver. PocketBook firmware replaces KOReader's sleep screen with its own, so there too you export an image and set it as the device's sleep picture; PocketBook may keep showing an older copy until you restart. Cervantes and reMarkable have not been tested.\n\n## Getting the most from it\n\nEnable Postpone screen update after wakeup in KOReader's settings, so the sleep screen stays visible with the front light on when you wake the device. Decide whether the daily statistics should count all books or only the current one. If you forget your PIN, create an empty file named `reset-lock` in the plugin's folder and restart KOReader to clear it. The interface is translated into 16 languages, including Japanese.",
+ "install_md": "After copying the `customisablesleepscreen.koplugin` folder and restarting KOReader, switch it on under Settings, Screen, Customisable Sleep Screen.",
+ "faq": [
+  {
+   "q": "Where do I turn it on?",
+   "a": "In KOReader's settings, under Screen, Customisable Sleep Screen."
+  },
+  {
+   "q": "Does it work on PocketBook or Android?",
+   "a": "Partly. KOReader's sleep screen doesn't run there, but you can export your design as an image and set it as the device's sleep picture or screensaver."
+  },
+  {
+   "q": "I forgot my lock screen PIN. What now?",
+   "a": "Create an empty file named reset-lock inside the plugin's folder, then restart KOReader. That removes the PIN and switches the lock screen off."
+  }
+ ],
+ "works_on": "Kobo, Kindle",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sleep-screen",
+ "facts": [
+  {
+   "claim": "Shows book progress, chapter progress, daily reading/goal progress, battery",
+   "source": "customisablesleepscreen README, Features"
+  },
+  {
+   "claim": "Random highlights from current or all books, with location, or custom messages",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Backgrounds: cover with overlay, custom image, folder images, solid colour, transparent",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Light/dark/monochrome modes; coloured progress bars",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Layout options incl. reorder, spacing, padding, opacity, borders, fonts, alignment, corner rounding; 7 icon sets; custom icon sets",
+   "source": "README, Features and Notes"
+  },
+  {
+   "claim": "Clean chapter title option",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Save/load presets, 10 built-in; automatic switching between two presets by schedule or night mode",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Optional 4-digit PIN lock screen; not strong security",
+   "source": "README, Features and Notes"
+  },
+  {
+   "claim": "Kobo works (most supported), Kindle works; Android/desktop and PocketBook partial via exported image; Cervantes/reMarkable unverified",
+   "source": "README, Compatibility table"
+  },
+  {
+   "claim": "PocketBook caches the image, reboot may be needed",
+   "source": "README, Compatibility table"
+  },
+  {
+   "claim": "Postpone screen update after wakeup tip; reset-lock file clears PIN",
+   "source": "README, Notes"
+  },
+  {
+   "claim": "Daily stats for all books or current book only; gesture shortcuts",
+   "source": "README, Features"
+  },
+  {
+   "claim": "16 languages including ja",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Enable in Settings > Screen > Customisable Sleep Screen",
+   "source": "README, Installation step 4"
+  },
+  {
+   "claim": "works_on set to 'Kobo, Kindle' (the two platforms marked as working)",
+   "source": "README, Compatibility table"
+  }
+ ],
+ "readme_sha": "aff5b25e4a1f17b0d69671fbc5f7ff70c5596860b6d7f14ac5b62dde9474f8cd",
+ "approved": true
+}

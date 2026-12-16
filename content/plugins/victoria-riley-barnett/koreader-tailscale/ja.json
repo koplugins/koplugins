@@ -1,0 +1,23 @@
+{
+ "id": "victoria-riley-barnett/koreader-tailscale",
+ "title": "Tailscale：どこからでも電子書籍リーダーへ",
+ "description": "Tailscale プラグインは電子書籍リーダーを tailnet に参加させ、ネットワークが変わっても Syncthing、SSH、ファイル転送が使えます。設定方法。",
+ "tagline": "電子書籍リーダーを Tailscale のネットワークに。どの Wi-Fi でも同期と SSH がそのまま",
+ "summary_md": "## Tailscale プラグインでできること\n\nTailscale は、自分の端末どうしを、それぞれがどこにあっても使えるプライベートなネットワーク（tailnet）でつなぐサービスです。このプラグインは KOReader の中で Tailscale のクライアントを動かし、電子書籍リーダーをスマートフォンやノートパソコンと同じようにそのネットワークに参加させます。\n\n解決するのは、よくある悩みです。電子書籍リーダーが別の Wi-Fi につながるたびにアドレスが変わり、Syncthing などの同期ツールや SSH の接続を設定し直す必要があります。作者は、すぐ変わるアドレスを調べ直すことに疲れて、このプラグインを作りました。tailnet の上なら電子書籍リーダーの名前は変わらないので、家でも職場でもホテルのネットワークでも、ほかの端末からいつでも見つけられます。\n\nプラグインが動いているあいだは、次のことができます。\n\n- ほかの端末から電子書籍リーダーのサービスに届く。たとえばポート 22000 の Syncthing や、ポート 2222 の KOReader の SSH サーバー\n- Tailscale SSH を使う\n- プラグインのメニューから Taildrop でファイルを送受信する\n- KOReader やほかのアプリから、tailnet 上のほかのサービスに届く\n\nTailscale 自身のサービスも、自分で運用する Headscale サーバーも使えます。Headscale は Network setup → Control plane で設定します。\n\n## 接続のしくみ\n\n端末が許せば、プラグインは普通のネットワークインターフェースを作り、通信はそのまま流れます。それができない端末ではユーザースペースのモードに切り替わります。そこでも外からの接続は届きますが、KOReader から外への通信はプラグインの HTTP プロキシ `127.0.0.1:1056` を通す必要があり、KOReader のネットワーク設定で指定します。\n\n## 向いている人\n\nすでに電子書籍リーダーをネットワーク越しに同期したり管理したりしていて、Tailscale や Headscale に慣れている人向けです。作者のテストはおもに二台の Kindle で行われています。説明書には Kobo、PocketBook、reMarkable のような環境向けのフォルダーの場所も載っていて、作者は報告された端末ごとの問題を直しています。\n\n## 設定のしかた\n\nTailscale のアカウントか Headscale のサーバーが必要です。インストールして KOReader を再起動したら、ネットワーク → Tailscale VPN → Plugin config で「Install/Update Tailscale」を選び、Tailscale のプログラムを取得します。次にサインインします。スマートフォンで QR コードを読み取る方法（Tailscale 自身のサインイン）か、プラグインの `bin/auth.key` ファイルに認証キーを置いて「Use an auth key」を選ぶ方法があります。PocketBook では、プラグインを更新してもキーが消えないよう、キーを別のフォルダーに置きます。\n\nほかの端末からつなぐときはポートを忘れずに。たとえば電子書籍リーダーの tailnet 上の名前のあとに Syncthing のポート 22000 をつけます。",
+ "install_md": "`tailscale.koplugin` をコピーして KOReader を再起動したら、ネットワーク → Tailscale VPN → Plugin config → Install/Update Tailscale を開き、QR コードか認証キーでサインインしてください。",
+ "faq": [
+  {
+   "q": "Tailscale のアカウントは必要ですか？",
+   "a": "Tailscale のアカウントか、自分の Headscale サーバーが必要です。Headscale はプラグインのネットワーク設定でコントロールプレーンとして指定できます。"
+  },
+  {
+   "q": "ユーザースペースのモードで KOReader がサーバーに届かないのはなぜですか？",
+   "a": "ユーザースペースのモードでは、外への通信はプラグインのプロキシを通す必要があります。KOReader の HTTP プロキシを 127.0.0.1:1056 に設定してください。"
+  },
+  {
+   "q": "どの端末でテストされていますか？",
+   "a": "おもに Kindle です。説明書には Kobo、PocketBook ほかの環境も載っていて、問題が報告されれば端末ごとに修正されています。"
+  }
+ ],
+ "source_sha": "4051b17cb1cfac24f0d444300e8bd29df5ae6a19b2664d119d660ad2f74915ea"
+}

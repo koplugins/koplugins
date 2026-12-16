@@ -1,0 +1,23 @@
+{
+ "id": "ckilb/pocketbooksync",
+ "title": "PocketBook Sync：首頁顯示 KOReader 進度",
+ "description": "PocketBook Sync 把你在 KOReader 的閱讀進度送到 PocketBook 的書庫，讓首頁的進度條保持正確。它能做什麼、不能做什麼。",
+ "tagline": "在 KOReader 閱讀時，讓 PocketBook 首頁的進度條保持正確",
+ "summary_md": "## PocketBook Sync 能做什麼\n\nPocketBook 電子書閱讀器會在首頁和書庫中列出你的書，每本都有進度條。這些進度條來自 PocketBook 自己的閱讀 App。如果你改用 KOReader 閱讀，PocketBook 完全不知道，所以一本讀到一半的書，在首頁上看起來仍像沒讀過。\n\n這個外掛解決了這個問題。你在 KOReader 翻頁時，它會安靜地把進度寫進 PocketBook 的書庫，讓首頁和書庫的進度條符合你真正讀到的地方。不需要按任何東西：安裝後，每翻一頁它就更新一次。\n\n還有一個可以在 KOReader 外掛選單中開啟的選項，能把你標記為讀完的書從首頁隱藏，讓首頁只留下你還在讀的書。\n\n## 它不能做什麼\n\n了解它的限制很重要。同步是單向的，只從 KOReader 到 PocketBook。而且它只更新書庫裡的進度條，不會在 KOReader 和 PocketBook 的閱讀 App 之間移動你的閱讀位置，所以你在 PocketBook 的 App 裡打開同一本書時，它不會跳到你在 KOReader 讀到的那一頁。如果你想在兩個 App 裡讀同一本書，這個外掛不適合。\n\n## 睡眠後更快開始\n\nPocketBook 開機時可以顯示一張圖片，它的個人化設定中有一個選項叫 Current Page。選了它之後，外掛會在裝置睡眠前，請 PocketBook 擷取你正在讀的頁面。閱讀器過一陣子自動關機後，你再打開它，就能立刻看到你的頁面，不必等待。專案也提供一個小修補檔 `2-skip-first-repaint.lua`，可以跳過「Opening file」畫面；把它複製到裝置上 KOReader 的 patches 資料夾即可。\n\n## 適合誰\n\n這個外掛只適用於 PocketBook 電子書閱讀器。它適合主要用 KOReader 閱讀、但仍希望 PocketBook 的首頁和書庫顯示每本書讀到哪裡的 PocketBook 使用者。MobileRead 論壇上有一個討論串，提供更多背景和其他使用者的解答。",
+ "install_md": "把 `pocketbooksync.koplugin` 資料夾複製到 PocketBook 的 `/applications/koreader/plugins`，並保持資料夾名稱不變。重新啟動 KOReader 後，同步會自動開始。",
+ "faq": [
+  {
+   "q": "它會在 KOReader 和 PocketBook 的閱讀 App 之間同步我在書中的位置嗎？",
+   "a": "不會。它只會從 KOReader 更新 PocketBook 書庫和首頁的進度條。"
+  },
+  {
+   "q": "可以把讀完的書從首頁隱藏嗎？",
+   "a": "可以。在 KOReader 的外掛選單中開啟這個選項。"
+  },
+  {
+   "q": "在 Kobo 或 Kindle 上能用嗎？",
+   "a": "不能。它只適用於 PocketBook 電子書閱讀器。"
+  }
+ ],
+ "source_sha": "bc73643b1f94be3a46fd9a128a3ef78759e8f30cfd1ee24f817559f881b7ecac"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "iceyear/readeck",
+ "title": "Readeck KOReader Plugin: Read Saved Articles on E-ink",
+ "description": "The Readeck plugin downloads saved articles from your Readeck server to KOReader and syncs highlights, tags and progress back. Features, setup and tips.",
+ "tagline": "Downloads saved articles from your Readeck server and syncs highlights, tags and progress back",
+ "summary_md": "## What the Readeck plugin does\n\nReadeck is a self-hosted read-it-later service: you save web articles to it so you can read them later and keep them. This plugin brings those articles to your e-reader, so long reads you saved during the day become a calm, distraction-free read on an e-ink screen.\n\nWhen you sync, the plugin downloads your saved articles from the Readeck server into a folder on the device. You can limit it to articles with a certain tag, skip articles with other tags, and sort what comes down by date, reading time, site or title. Downloads run in a small queue, and you can lower how many run at once so slower e-readers stay responsive.\n\nWhile reading you can also save new links. Open a link in KOReader's browser and choose Add to Readeck; if you are offline, it waits in a queue and is sent at your next sync.\n\n## Sending your reading back\n\nThe plugin works in both directions. Highlights you make in KOReader, with their notes and colours, are sent to Readeck, and annotations made in Readeck appear as KOReader highlights. By default changes on both sides are merged, but you can make either side win. Other options send back:\n\n- **tags**, written as a comma-separated list in KOReader's Review field;\n- **likes**, by marking articles as liked in Readeck when you rate them above a star level you choose;\n- **reading progress** for unfinished articles, a beta feature that is off by default.\n\nWhen you finish an article, the plugin can archive or delete it in Readeck and remove the local file, but only after Readeck confirms the change. It can also tidy finished articles out of KOReader's history. A beta option runs syncs on a schedule while KOReader is open.\n\n## What it needs\n\nYou need your own Readeck server. Under Main Menu, Readeck, Settings, Configure Readeck server, enter its address without `/api`, then sign in with OAuth, if your server offers it, or with an API token. Username and password sign-in is no longer supported. Choose a download folder used only for Readeck, because the plugin may delete files in it.\n\n## Good to know\n\nThe author started the project for personal use and built it quickly with an AI coding assistant. It is used by many people now, but the author describes it as working without being perfect in every situation, and plans to focus on maintenance and bug fixes. If you upgrade from a very early version and syncing behaves oddly, clear its old settings and set it up again. The plugin's menus come in English and Chinese.",
+ "install_md": "Copy the `readeck.koplugin` folder and restart KOReader fully (Exit from the menu, then start it again). Then set up your server under Main Menu, Readeck, Settings.",
+ "faq": [
+  {
+   "q": "Do I need my own Readeck server?",
+   "a": "Yes. The plugin downloads articles from a Readeck server whose address you enter in its settings."
+  },
+  {
+   "q": "Why can't I log in with my username and password?",
+   "a": "Username and password sign-in is no longer supported. Use OAuth or an API token from your Readeck server."
+  },
+  {
+   "q": "Can I save new articles from my e-reader?",
+   "a": "Yes. Open a link in KOReader's browser and choose Add to Readeck. Offline links wait in a queue until your next sync."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Syncs articles from a Readeck server to KOReader; Readeck saves web content",
+   "source": "readeck README, Overview"
+  },
+  {
+   "claim": "Personal project prototyped with AI assistance (GitHub Copilot); functional, not perfect; focus on maintenance and bug fixes",
+   "source": "README, Project Status"
+  },
+  {
+   "claim": "Tag filtering, ignore tags, auto-add tags; sorting by added/published date, duration, site name, title",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Completion actions: archive or delete, local files removed only after server confirms; history cleanup",
+   "source": "README, Features and Marking Articles as Finished"
+  },
+  {
+   "claim": "Add to Readeck from KOReader browser with offline queue",
+   "source": "README, Adding Articles"
+  },
+  {
+   "claim": "Review field tags; star/like sync; reading progress sync (beta, off by default); highlight sync both ways with merge strategy",
+   "source": "README, Features and Syncing Highlights"
+  },
+  {
+   "claim": "Periodic sync (beta); concurrency 1 to 3",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Setup: Main Menu > Readeck > Settings > Configure Readeck server; URL without /api; OAuth device flow or API token; dedicated download folder",
+   "source": "README, Initial Setup"
+  },
+  {
+   "claim": "Download folder files may be deleted; username/password no longer supported",
+   "source": "README, Notes"
+  },
+  {
+   "claim": "Restart fully via Exit; clear old readeck.lua settings after upgrading from very old builds",
+   "source": "README, Installation"
+  },
+  {
+   "claim": "English and Chinese plugin strings",
+   "source": "README, Features (i18n fallbacks)"
+  }
+ ],
+ "readme_sha": "70d00577c2652e8bd971195e0ce8d1c937a02ffe55480d124ec076252d3abf27",
+ "approved": true
+}

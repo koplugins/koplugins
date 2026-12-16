@@ -1,0 +1,74 @@
+{
+ "id": "dani84bs/annotationsync",
+ "title": "AnnotationSync KOReader Plugin: Sync Highlights and Notes",
+ "description": "AnnotationSync keeps KOReader highlights, notes, bookmarks, reading position and settings in sync across devices through your cloud storage. Setup guide.",
+ "tagline": "Syncs highlights, notes, bookmarks, exact reading position and settings across devices",
+ "summary_md": "## What AnnotationSync does\n\nAnnotationSync keeps your reading life the same on every device that runs KOReader. It syncs highlights, notes and bookmarks for both EPUB and PDF books through cloud storage you already use, such as Dropbox, WebDAV or FTP. When the same note was changed in two places, the newer change wins, and a safety check stops a freshly set-up device from wiping what is already in the cloud.\n\nOn recent KOReader versions it can also sync your reading position between devices. For EPUB books, it can use the last word on the page rather than the page number, so you land in the right place even when your devices have different screens, fonts or margins. Each device can have a friendly name, such as Bedside Kobo or Phone, and a Jump to device progress menu takes you to where any of them left off. Progress is pushed quietly as you turn pages, without pop-ups.\n\nA third feature syncs KOReader settings themselves. The plugin lists the settings you have changed from the defaults, such as gestures, hotkeys or page overlap, and you tick the ones you want to share. You then push them to the cloud from one device and pull them on another.\n\n## Safety nets\n\nDeleted highlights and notes go to a trash bin where you can see and restore them. A pending queue shows books waiting to sync, and a full library sync can find books with annotations that were never synced, which is useful the first time you use the plugin. Devices you no longer use can be removed from progress sync, and added back if you change your mind.\n\n## What it needs\n\nAnnotation sync works on older and newer KOReader versions. Reading position sync needs KOReader 2026.07 or newer, which includes the Cloud storage+ plugin; on older versions those options are greyed out, and a menu item explains why. With Cloud storage+, you add your account there once and then pick it under Tools, Annotation Sync, Settings, Cloud settings. On older versions you enter the server details directly in the same place.\n\n## Getting the most from it\n\nKnow the difference between the two sync commands. Sync All sends the books you annotated on this device, but does not fetch what other devices sent. Manual Sync does both for the book you have open. So after annotating on your phone, open the book on your e-reader and use Manual Sync, or switch on automatic Sync All when a network connection appears.\n\nIf you organise books with Calibre, you can name sync files after the book's file name instead of a code, which makes them easier to recognise in your cloud folder.",
+ "install_md": "The folder must be named exactly `AnnotationSync.koplugin`. After restarting, enable it from the plugins menu, then choose your cloud account under Tools, Annotation Sync, Settings, Cloud settings.",
+ "faq": [
+  {
+   "q": "Why are some AnnotationSync options greyed out?",
+   "a": "Reading position sync needs KOReader 2026.07 or newer with the Cloud storage+ plugin. Annotation sync still works on older versions."
+  },
+  {
+   "q": "Why didn't Sync All fetch notes from my other device?",
+   "a": "Sync All only sends books you changed on this device. Use Manual Sync with the book open to pull what other devices sent."
+  },
+  {
+   "q": "Which cloud services can I use?",
+   "a": "The ones KOReader's cloud storage supports, such as Dropbox, WebDAV and FTP."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs highlights, notes, bookmarks for EPUB and PDF via cloud storage",
+   "source": "AnnotationSync README, Features"
+  },
+  {
+   "claim": "Reading progress sync incl. last-word-of-page alignment for EPUB; device names; Jump to device progress",
+   "source": "README, Features and Reading Progress Sync"
+  },
+  {
+   "claim": "Settings sync: list of changed settings, tick to sync, push/pull",
+   "source": "README, Settings Synchronization"
+  },
+  {
+   "claim": "Timestamp merge; failsafe against data loss on fresh device",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Trash bin, pending queue, full library sync, device purging with un-purge",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Dropbox, FTP, WebDAV via Cloud storage+ or legacy SyncService",
+   "source": "README, Features and Cloud Storage Setup"
+  },
+  {
+   "claim": "Progress sync requires KOReader 2026.07+ (Cloud storage+); greyed out otherwise with explanation; annotation sync works on older",
+   "source": "README, KOReader Version Requirements"
+  },
+  {
+   "claim": "Folder must be AnnotationSync.koplugin; enable from plugins menu",
+   "source": "README, Installation"
+  },
+  {
+   "claim": "Cloud settings at Tools > Annotation Sync > Settings > Cloud settings",
+   "source": "README, Cloud Storage Setup"
+  },
+  {
+   "claim": "Sync All only pushes locally changed docs; Manual Sync is bidirectional for active doc; auto Sync All on network",
+   "source": "README, Manual & Bulk Annotation Sync"
+  },
+  {
+   "claim": "Use filename instead of hash option (Calibre)",
+   "source": "README, Cloud Storage Setup note"
+  }
+ ],
+ "readme_sha": "af15d2f6fe05f6d6df6a7ef0ccd219b6991fd0f6c1ad3ca6115b1e200e1c6f7b",
+ "approved": true
+}

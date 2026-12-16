@@ -1,0 +1,82 @@
+{
+ "id": "billiam/hardcoverapp",
+ "title": "Hardcover KOReader Plugin: Update Your Reading Status",
+ "description": "The Hardcover plugin sends your KOReader reading status, progress, ratings and quotes to Hardcover.app. How to link books, track progress and set it up.",
+ "tagline": "Sends your reading status, progress, ratings and quotes from KOReader to Hardcover.app",
+ "summary_md": "## What the Hardcover plugin does\n\nHardcover is a book tracking site, a place to log what you want to read, what you are reading and what you have finished. This plugin connects KOReader to your Hardcover account, so you can keep it up to date without picking up your phone.\n\nFirst you link the book you are reading to the right book on Hardcover. The plugin searches using your file's metadata and shows the matches; if the right one is missing, you can search by hand, and then pick a specific edition. You can also let the plugin link books by itself when you open them, using the ISBN, a Hardcover identifier added by Calibre, or the title and author. Automatic linking is off until you switch it on.\n\nOnce a book is linked, you can set its status (Want To Read, Currently Reading, Read or Did Not Finish), change your current page, rate it, add a journal entry or remove it from your Hardcover library. Select a passage while reading and choose Hardcover quote to save it as a journal entry with the page filled in.\n\n## Automatic progress tracking\n\nIf you switch on Track progress for a book, the plugin sends your page to Hardcover as you read, at most once a minute, or less often if you prefer, or each time you pass a percentage step such as every 10%. When you finish the book, it is marked as read on Hardcover too. You can make tracking the default for every new book.\n\nE-book pages rarely match the printed book. When a file contains page numbers from the print edition, the plugin sends those. Otherwise it converts your position into the matching share of the edition's page count, so the page on Hardcover can be a little off.\n\nThere is also a Suggest a book button that picks up to 10 random titles from your Want To Read list and looks for them on your device.\n\n## Saving battery\n\nOn some devices the plugin can turn Wi-Fi on just long enough to send a progress update and turn it off again, which can make a big difference to battery life. Manual status changes still need Wi-Fi switched on by you.\n\n## What it needs\n\nYou need a Hardcover account and its API key. Setup takes one extra step that many plugins do not have: the download includes an example settings file, `hardcover_config.example.lua`. Rename it to `hardcover_config.lua` and paste your API key into its token field, keeping only the part after the word Bearer. For KOReader versions before 2024.07, the plugin uses a simpler search list automatically.",
+ "install_md": "Before copying the `hardcoverapp.koplugin` folder to your device, rename `hardcover_config.example.lua` inside it to `hardcover_config.lua` and add your Hardcover API key to the token field. The plugin's menu is under the Bookmark menu at the top while a book is open.",
+ "faq": [
+  {
+   "q": "Where is the Hardcover menu?",
+   "a": "Open a book and look in the Bookmark menu at the top of the screen."
+  },
+  {
+   "q": "Why does Hardcover show a different page from my e-reader?",
+   "a": "E-book pages differ from the printed edition. The plugin sends the print page when the file includes it, and otherwise converts your position into the edition's page count."
+  },
+  {
+   "q": "Does it update Hardcover automatically?",
+   "a": "Only for books you have linked and set to Track progress. You can make tracking the default for new books in the settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Updates Hardcover.app reading status from KOReader",
+   "source": "hardcoverapp README intro"
+  },
+  {
+   "claim": "Setup: rename hardcover_config.example.lua to hardcover_config.lua, put API key (after 'Bearer ') in token field",
+   "source": "README, Installation steps 2-4"
+  },
+  {
+   "claim": "Menu is in the Bookmark top menu when a document is open",
+   "source": "README, Usage"
+  },
+  {
+   "claim": "Link book from metadata search, manual search, then Change edition",
+   "source": "README, Linking a book"
+  },
+  {
+   "claim": "Statuses Want To Read, Currently Reading, Read, Did Not Finish; remove; page; rating; journal entry",
+   "source": "README, Updating reading status"
+  },
+  {
+   "claim": "Hardcover quote from the highlight menu creates a journal entry with text and page",
+   "source": "README, Add a journal entry quote"
+  },
+  {
+   "claim": "Track progress: at most once per minute, configurable, or by percentage threshold (e.g. every 10%); finished books marked read",
+   "source": "README, Automatically track progress and Track progress settings"
+  },
+  {
+   "claim": "Page mapping to the print edition when available, otherwise proportional conversion",
+   "source": "README, Automatically track progress"
+  },
+  {
+   "claim": "Suggest a book: up to 10 random Want To Read books, file search on device",
+   "source": "README, Suggest a book"
+  },
+  {
+   "claim": "Automatic linking by ISBN, Hardcover identifier (Calibre plugin), or title; off by default",
+   "source": "README, Automatic linking"
+  },
+  {
+   "claim": "Always track progress by default option",
+   "source": "README, Always track progress by default"
+  },
+  {
+   "claim": "Wi-Fi on demand on some devices; manual status changes need Wi-Fi on",
+   "source": "README, Enable wifi on demand"
+  },
+  {
+   "claim": "Compatibility mode default before KOReader v2024.07",
+   "source": "README, Compatibility mode"
+  }
+ ],
+ "readme_sha": "f34ced7de63e71199b81708b93861f85ab4144a1b1d0432ac0a1c92433c14638",
+ "approved": true
+}

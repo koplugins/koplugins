@@ -1,0 +1,70 @@
+{
+ "id": "ajatt-tools/anki",
+ "title": "Anki KOReader Plugin: Flashcards From Words You Look Up",
+ "description": "The Anki plugin turns words you look up in KOReader's dictionary into Anki notes, with the sentence, definition and audio. What it needs and how to set it up.",
+ "tagline": "Turns the words you look up in KOReader's dictionary into Anki notes, with sentence and audio",
+ "summary_md": "## What the Anki plugin does\n\nAnki is a flashcard program that many language learners use to remember new words. This plugin connects KOReader's dictionary to Anki, so building a deck becomes part of reading. When you look up a word, the dictionary popup gets an extra button. Press it and the plugin creates an Anki note for that word.\n\nEach note can collect several pieces of information, each sent to its own field on your note type:\n\n- the word you selected;\n- the sentence it came from, taken from the book, with more sentences before or after it if you set that;\n- a translation of that sentence, using the target language from KOReader's translation settings;\n- the dictionary definition you were looking at;\n- a pronunciation recording, fetched from the Forvo pronunciation service in the language of the dictionary or the book;\n- the book's author and title and the page.\n\n## Working without a connection\n\nAnki usually runs on a computer, and your e-reader will not always be able to reach it. When it can't, the plugin keeps the notes on the device. Once Anki is reachable again, it reminds you that you have notes waiting to be sent, and you can also send them from the settings.\n\n## More control over each note\n\nPress and hold the add button for more options. You can add custom tags to the card, choose exactly how much of the surrounding text to keep, undo the last note you created, for example to redo it with more context, and link the current book to a different profile.\n\nProfiles hold your settings, such as which field each piece of information goes to. You can have several, for example one per language, and a profile that is not the default can fall back to the default's settings one by one.\n\n## What it needs\n\nYou need the AnkiConnect add-on in Anki on your computer. By default AnkiConnect only accepts connections from the computer it runs on, so change its webBindAddress setting, for example to 0.0.0.0, and restart Anki before the e-reader can connect. Then enter AnkiConnect's address, and its key if you set one, in the plugin's settings.\n\nIf you want audio, the plugin needs to know each word's language. It reads it from your dictionary's information file or from the book's language setting, which you can edit in KOReader's book information. If you don't want audio, leave the audio field empty and that step is skipped.",
+ "install_md": "The plugin's folder must be named `anki.koplugin` for KOReader to load it. Its settings are under the Search menu (magnifying glass), Settings, Anki Settings.",
+ "faq": [
+  {
+   "q": "Why can't the e-reader connect to Anki?",
+   "a": "AnkiConnect only listens on the computer itself by default. Change its webBindAddress setting, for example to 0.0.0.0, and restart Anki."
+  },
+  {
+   "q": "What happens if Anki isn't running when I add a word?",
+   "a": "The note is saved on the device. You'll be reminded to send it when Anki is reachable again."
+  },
+  {
+   "q": "Why is there no audio on my cards?",
+   "a": "The plugin needs the word's language. Set it in the dictionary's information file or in the book's language, or leave the audio field empty to skip audio."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Creates Anki notes for words looked up in KOReader's dictionary; extra button on the dictionary popup",
+   "source": "anki.koplugin README intro and Usage"
+  },
+  {
+   "claim": "Needs AnkiConnect; must change webBindAddress (e.g. 0.0.0.0) and restart Anki",
+   "source": "README, Installation step 1"
+  },
+  {
+   "claim": "Folder must be named anki.koplugin",
+   "source": "README, Installation step 2"
+  },
+  {
+   "claim": "Settings under Search (looking glass) > Settings > Anki Settings: AnkiConnect URL and optional API key",
+   "source": "README, Usage"
+  },
+  {
+   "claim": "Fields: word, sentence context, translated sentence, prev/next sentence count, definition, Forvo audio, metadata (author, title, page)",
+   "source": "README, Available fields"
+  },
+  {
+   "claim": "Offline: notes saved locally, reminder when Anki available, manual sync in settings",
+   "source": "README, Offline usage"
+  },
+  {
+   "claim": "Hold button: custom tags, custom context, undo latest note, change profile",
+   "source": "README, Extra options"
+  },
+  {
+   "claim": "Profiles; non-default profile settings can be unset to fall back to default",
+   "source": "README, Configuration"
+  },
+  {
+   "claim": "Audio language from Stardict .ifo or document language; leave audio_field blank to skip",
+   "source": "README, FAQ"
+  },
+  {
+   "claim": "NOTE for owner: no GitHub release; the download is packaged from the repository",
+   "source": "catalog: latest_release none"
+  }
+ ],
+ "readme_sha": "286db3aa3c374d387e1e1d8ec414705c1931304aab1aa6955b729cca37b2e9d1",
+ "approved": true
+}

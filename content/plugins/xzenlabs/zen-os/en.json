@@ -1,0 +1,94 @@
+{
+ "id": "xzenlabs/zen-os",
+ "title": "ZenOS KOReader Plugin: A Clean, Minimal Interface",
+ "description": "ZenOS gives KOReader a cleaner face: a Home page, a new Library, a swipe-down Controls panel and one place for settings. What it changes and how to install.",
+ "tagline": "A clean, minimal interface for all of KOReader: Home page, Library, Controls panel and Launcher",
+ "summary_md": "## What ZenOS does\n\nZenOS replaces most of what you see in KOReader with a calmer, simpler interface, while KOReader keeps running underneath. Its author's rule is that every feature must either remove clutter or add something useful, with speed, stability and battery life first.\n\nThe main pieces are:\n\n- **Home**, a start page built from widgets: the date and time, a featured book, reading statistics and goals, a strip of books and quotes. You can edit widgets in place and save layouts as presets.\n- **Library**, a redesigned file browser with mosaic, list or detailed list views chosen per folder, progress badges, folder covers and automatic series folders. Holding a book lets you change its status, edit its metadata, or fetch details and covers from Hardcover, Google Books or Open Library.\n- **Navbar**, up to seven tabs along the bottom of the Library, such as favourites, authors, series, tags or statistics.\n- **Controls**, a panel you open by swiping down from anywhere, with up to nine buttons and sliders for brightness and warmth. Buttons can switch Wi-Fi or Bluetooth, rotate the screen, or run any KOReader action or menu.\n- **Launcher**, a tab in the top menu with your current book, a book switcher and pages of shortcuts.\n\nWhile reading, a swipe up opens a page browser that combines page previews, search, contents, bookmarks and font settings. Status bars at the top and bottom can be set up as you like, and light and dark themes are included.\n\n## Focus modes and schedules\n\nZen Mode cuts KOReader's top menu down to the essentials. Lockdown Mode stops accidental changes so you can just read. Incognito Mode pauses history and statistics, and can switch itself off after a while. Brightness, warmth and night mode can each follow a schedule.\n\n## Who it suits\n\nZenOS suits readers who find KOReader's many menus overwhelming and want something closer to a polished e-reader out of the box, without losing KOReader's features. Because it changes so much, it is a big step compared with a single home screen plugin. If you only want a start screen, SimpleUI or Bookshelf are smaller choices, and only one of them should open when KOReader starts.\n\n## What it needs\n\nZenOS needs KOReader 2026.03 or newer. Remove the Project: Title plugin before installing, because the two conflict; ZenOS switches off other conflicting plugins by itself. New installs start with a short setup guide and tours, which you can run again later from Zen Settings, About.\n\nAll of ZenOS's own settings, plus the KOReader settings people use most, sit in one searchable Zen Settings screen. ZenOS can also update itself from there. The interface is translated into 23 languages.",
+ "install_md": "Copy the `zenos.koplugin` folder itself, not the zip, into KOReader's plugins folder and restart KOReader. If you used Zen UI before, update from its settings page instead; it moves your setup over.",
+ "faq": [
+  {
+   "q": "Does ZenOS work together with Project: Title?",
+   "a": "No. Remove Project: Title before installing ZenOS. ZenOS turns off other conflicting plugins for you."
+  },
+  {
+   "q": "Which KOReader version do I need?",
+   "a": "KOReader 2026.03 or newer."
+  },
+  {
+   "q": "I used Zen UI. Do I need to start again?",
+   "a": "No. Update from Zen UI's settings page and your setup moves over to ZenOS."
+  },
+  {
+   "q": "Can I go back to the normal KOReader menus for a moment?",
+   "a": "KOReader stays underneath ZenOS, and Zen Settings also holds the KOReader settings people use most."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.03",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Clean, minimal interface; KOReader still underneath; Home, Library, Controls, Launcher, reader tools, one settings place",
+   "source": "zen-os README intro"
+  },
+  {
+   "claim": "Philosophy: remove clutter or add real value; performance, stability, battery",
+   "source": "README, Philosophy"
+  },
+  {
+   "claim": "Home widgets: date/time, featured book, stats, goals, book strip, quotes; edit in place; presets",
+   "source": "README, Home"
+  },
+  {
+   "claim": "Controls: swipe down, up to nine buttons, brightness and warmth sliders; Wi-Fi, Bluetooth, rotation, any action",
+   "source": "README, Controls"
+  },
+  {
+   "claim": "Library: mosaic/list/detailed list per folder, badges, folder covers, series folders; metadata from Hardcover, Google Books, Open Library",
+   "source": "README, Library"
+  },
+  {
+   "claim": "Navbar up to seven tabs",
+   "source": "README, Navbar"
+  },
+  {
+   "claim": "Launcher tab with current book, switcher, shortcut pages",
+   "source": "README, Launcher"
+  },
+  {
+   "claim": "Reader: swipe up page browser with previews, search, TOC, bookmarks, font settings; themes; status bars",
+   "source": "README, Reader"
+  },
+  {
+   "claim": "Zen Mode, Lockdown Mode, Incognito Mode (pauses history and stats, timeout)",
+   "source": "README, Focus modes"
+  },
+  {
+   "claim": "Brightness, warmth, night mode schedules",
+   "source": "README, Lighting schedules"
+  },
+  {
+   "claim": "Needs KOReader 2026.03 or newer; remove Project: Title first; disables other conflicting plugins",
+   "source": "README, Installation"
+  },
+  {
+   "claim": "Copy the zenos.koplugin folder, not the zip; Zen UI users update from its settings page",
+   "source": "README, Installation"
+  },
+  {
+   "claim": "Setup guide and tours, rerun from Zen Settings > About > Setup Guide; updates itself from Zen Settings",
+   "source": "README, Zen Settings"
+  },
+  {
+   "claim": "23 languages",
+   "source": "README, Translations"
+  },
+  {
+   "claim": "NOTE for owner: catalog zip name is still zen_ui.koplugin.zip from the 9 Dec crawl; the README now says zenos.koplugin.zip",
+   "source": "data/catalog.json vs README"
+  }
+ ],
+ "readme_sha": "12341ea403c4f6e0bd250e0a0d05469f5424e20951ebd00597ce8502ea13d51c",
+ "approved": true
+}

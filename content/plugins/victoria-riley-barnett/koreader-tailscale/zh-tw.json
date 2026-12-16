@@ -1,0 +1,23 @@
+{
+ "id": "victoria-riley-barnett/koreader-tailscale",
+ "title": "Tailscale 外掛：隨處連到你的閱讀器",
+ "description": "Tailscale 外掛讓你的閱讀器加入 tailnet，換了網路 Syncthing、SSH 和檔案傳輸照樣能用。設定方法。",
+ "tagline": "讓閱讀器加入你的 Tailscale 網路，在任何 Wi-Fi 上同步和 SSH 都照常運作",
+ "summary_md": "## Tailscale 外掛能做什麼\n\nTailscale 是一項把你自己的裝置連成私人網路（稱為 tailnet）的服務，不管每台裝置身在何處都能用。這個外掛在 KOReader 裡執行 Tailscale 用戶端，讓你的電子書閱讀器像手機或筆電一樣加入這個網路。\n\n它解決的是一個常見的麻煩。電子書閱讀器每次連上不同的 Wi-Fi 都會拿到新的位址，Syncthing 這類同步工具或 SSH 連線就得重新設定。作者正是受夠了一直查找短暫的位址，才寫了這個外掛。在 tailnet 上，閱讀器的名稱保持不變，所以不論在家、在公司或在飯店的網路，其他裝置都能找到它。\n\n外掛執行時，你可以：\n\n- 從其他裝置連到閱讀器上的服務，例如連接埠 22000 的 Syncthing，或連接埠 2222 的 KOReader SSH 伺服器；\n- 使用 Tailscale SSH；\n- 從外掛選單用 Taildrop 傳送和接收檔案；\n- 讓 KOReader 和其他 App 連到 tailnet 上其他地方的服務。\n\n你可以用 Tailscale 官方的服務，也可以用自架的 Headscale 伺服器，在 Network setup → Control plane 設定。\n\n## 連線方式\n\n裝置允許時，外掛會建立一般的網路介面，流量直接通過。做不到的裝置則會改用使用者空間模式。在這個模式下，連進來的連線仍然可用，但 KOReader 對外的流量必須經過外掛的 HTTP 代理 `127.0.0.1:1056`，你要在 KOReader 的網路設定中指定它。\n\n## 適合誰\n\n這個外掛適合已經透過網路同步或管理閱讀器，而且熟悉 Tailscale 或 Headscale 的人。作者主要在兩台 Kindle 上測試。說明文件也列出了 Kobo、PocketBook 以及 reMarkable 這類環境的資料夾位置，有人回報時作者也會修正平台問題。\n\n## 設定方式\n\n你需要一個 Tailscale 帳號或一台 Headscale 伺服器。安裝並重新啟動 KOReader 之後，到「網路 → Tailscale VPN → Plugin config」選擇「Install/Update Tailscale」下載 Tailscale 程式。接著登入：用手機掃描 QR Code（使用 Tailscale 自己的登入流程），或把驗證金鑰放進外掛的 `bin/auth.key` 檔案，再選「Use an auth key」。在 PocketBook 上，金鑰要放在另一個資料夾，這樣更新外掛時才不會被動到。\n\n從其他裝置連線時，記得加上連接埠，例如在閱讀器的 tailnet 名稱後面加上 Syncthing 的連接埠 22000。",
+ "install_md": "複製 `tailscale.koplugin` 並重新啟動 KOReader 之後，打開「網路 → Tailscale VPN → Plugin config → Install/Update Tailscale」，再用 QR Code 或驗證金鑰登入。",
+ "faq": [
+  {
+   "q": "需要 Tailscale 帳號嗎？",
+   "a": "你需要 Tailscale 帳號，或自己的 Headscale 伺服器，後者可以在外掛的網路設定中設為控制平面。"
+  },
+  {
+   "q": "為什麼在使用者空間模式下 KOReader 連不到我的伺服器？",
+   "a": "在使用者空間模式下，對外流量必須經過外掛的代理。請把 KOReader 的 HTTP 代理設為 127.0.0.1:1056。"
+  },
+  {
+   "q": "在哪些裝置上測試過？",
+   "a": "主要是 Kindle。說明文件也涵蓋 Kobo、PocketBook 和其他環境，有問題回報時會針對平台修正。"
+  }
+ ],
+ "source_sha": "4051b17cb1cfac24f0d444300e8bd29df5ae6a19b2664d119d660ad2f74915ea"
+}

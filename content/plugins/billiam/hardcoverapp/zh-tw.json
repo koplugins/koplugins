@@ -1,0 +1,23 @@
+{
+ "id": "billiam/hardcoverapp",
+ "title": "Hardcover 外掛：從 KOReader 更新閱讀狀態",
+ "description": "Hardcover 外掛把你在 KOReader 的閱讀狀態、進度、評分和摘錄送到 Hardcover.app。如何連結書籍、自動記錄進度與設定。",
+ "tagline": "從 KOReader 把閱讀狀態、進度、評分和摘錄送到 Hardcover.app",
+ "summary_md": "## Hardcover 外掛能做什麼\n\nHardcover 是一個閱讀記錄網站，可以記下想讀、正在讀和讀完的書。這個外掛把 KOReader 連上你的 Hardcover 帳號，讓你不用拿起手機也能保持記錄最新。\n\n首先，把正在讀的書連結到 Hardcover 上正確的那本書。外掛會用檔案的後設資料搜尋並列出相符的結果；如果找不到，可以手動搜尋，再選擇特定版本。你也可以讓外掛在開書時自動連結，依據 ISBN、Calibre 加上的 Hardcover 識別碼，或書名和作者。自動連結在你開啟之前不會運作。\n\n書連結好之後，你可以設定它的狀態（Want To Read、Currently Reading、Read 或 Did Not Finish）、修改目前頁數、評分、新增閱讀日誌，或把它從 Hardcover 書庫中移除。閱讀時選取一段文字，再選「Hardcover quote」，就能存成一則已填好頁碼的閱讀日誌。\n\n## 自動記錄進度\n\n為一本書開啟「Track progress」後，外掛會在你閱讀時把頁數送到 Hardcover，最多每分鐘一次，也可以更少，或每跨過一個百分比門檻就送一次，例如每 10%。讀完時，Hardcover 上也會標記為已讀。你可以把記錄設為所有新書的預設。\n\n電子書的頁數很少和紙本一致。如果檔案裡有紙本版的頁碼，外掛會送出那些頁碼；否則會把你的位置換算成該版本的總頁數比例，所以 Hardcover 上的頁數可能有點差距。\n\n另外還有「Suggest a book」按鈕，會從你的 Want To Read 清單隨機挑最多 10 本書，並在裝置上搜尋它們。\n\n## 省電\n\n在部分裝置上，外掛可以只在送出進度時打開 Wi-Fi，送完再關掉，這對電池續航可能有很大幫助。手動變更狀態時，仍需要你自己打開 Wi-Fi。\n\n## 需要什麼\n\n你需要一個 Hardcover 帳號和它的 API 金鑰。設定時有一個很多外掛沒有的額外步驟：下載的檔案裡有一個範例設定檔 `hardcover_config.example.lua`。把它改名為 `hardcover_config.lua`，再把 API 金鑰貼到 token 欄位，只保留 Bearer 這個字後面的部分。在 KOReader 2024.07 以前的版本上，外掛會自動改用較簡單的搜尋清單。",
+ "install_md": "把 `hardcoverapp.koplugin` 資料夾複製到裝置之前，先把裡面的 `hardcover_config.example.lua` 改名為 `hardcover_config.lua`，並在 token 欄位填入你的 Hardcover API 金鑰。開著書的時候，外掛選單在頂端的書籤選單裡。",
+ "faq": [
+  {
+   "q": "Hardcover 選單在哪裡？",
+   "a": "打開一本書，看螢幕頂端的書籤選單。"
+  },
+  {
+   "q": "為什麼 Hardcover 顯示的頁數和電子書閱讀器不同？",
+   "a": "電子書的頁數和紙本版本不同。檔案有紙本頁碼時外掛會送出頁碼，否則會把你的位置換算成該版本的頁數。"
+  },
+  {
+   "q": "它會自動更新 Hardcover 嗎？",
+   "a": "只會更新你已連結並開啟「Track progress」的書。你可以在設定中把記錄設為新書的預設。"
+  }
+ ],
+ "source_sha": "272d0ba01bc2a389ed6ffbd1f33dc42327ccb4f08d0dc67d7b4dbc19ead9899f"
+}

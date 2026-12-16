@@ -1,0 +1,98 @@
+{
+ "id": "zeeyado/koassistant",
+ "title": "KOAssistant: An AI Reading Assistant Inside KOReader",
+ "description": "KOAssistant brings AI into KOReader: explain or translate a highlight, an X-Ray of the book without spoilers, recaps and an AI dictionary. Setup and privacy.",
+ "tagline": "An AI assistant inside KOReader: explain, translate, X-Ray and recap, with spoiler protection",
+ "summary_md": "## What KOAssistant does\n\nKOAssistant connects KOReader to an AI model of your choice and puts it where you read. Highlight a word or passage and you can ask it to translate, explain, define, analyse or connect ideas. Short answers appear in a small popup next to your selection, and any answer can be saved into KOReader's notes.\n\nBeyond single passages, it offers a set of reading tools:\n\n- **X-Ray**, a browsable guide to the people, places, ideas and terms in the book up to where you are, kept up to date as you read, with known names underlined in the text;\n- **reading analysis**, such as a recap when you return to a book, a summary, discussion questions, chapter quizzes and a suggestion for what to read next;\n- **an AI dictionary**, with actions in KOReader's own dictionary popup and shortcuts that send a single word straight to a definition or a longer selection straight to a translation;\n- **notebooks**, one markdown notebook per book, with optional Obsidian integration;\n- **Book Groups**, which let a series share what earlier books' X-Rays already know;\n- **Research Mode**, which gives academic papers with a DOI their own analysis.\n\nSpoiler protection is on by default: the AI is kept behind your current reading position. You can also chat with it without any book, and the plugin's own interface comes in 26 languages.\n\n## Privacy\n\nKOAssistant sends text to the AI provider you pick. Your question and the selected text always go. By default it also sends the book's title and author, your reading position and the text around your selection. Your highlights, notes, notebook, the book's full text and your reading habits are only sent after the plugin asks you, once per kind, and you can allow or block each kind for all books. If you want nothing to leave your own hardware, use a local model through Ollama.\n\n## What it needs\n\nYou need a network connection and access to an AI model: an API key from one of 33 built-in providers, including Anthropic, OpenAI, Gemini, DeepSeek and Mistral, a ChatGPT plan connected with a one-time code, or a local model with Ollama, which needs no key. Each provider's prices and free tiers are its own, and sending whole books costs more, which is why the plugin tells you how much text would go.\n\n## Getting started\n\nAfter the first install, KOAssistant updates itself: new versions show their release notes with an Update Now button, and your settings are kept. Its menu is the first row of KOReader's Tools menu, and a setup wizard walks you through provider, privacy, language and gestures the first time. Try the highlight menu first, where Translate, Explain, Summarize and the dictionary actions are ready to use, then open a book's X-Ray.",
+ "install_md": "The folder must be named exactly `koassistant.koplugin`, with `main.lua` and `_meta.lua` directly inside. After restarting, open Tools, KOAssistant and follow the setup wizard, then add a key under API Keys & Auth.",
+ "faq": [
+  {
+   "q": "Which AI services does KOAssistant work with?",
+   "a": "It has 33 built-in providers, such as Anthropic, OpenAI, Gemini, DeepSeek, Mistral and OpenRouter, plus local models through Ollama and any OpenAI-compatible service you add."
+  },
+  {
+   "q": "Will the AI spoil the rest of the book?",
+   "a": "Spoiler protection is on by default and keeps the AI behind your reading position, for each book or a single chat."
+  },
+  {
+   "q": "Can I use it without sending my books to the cloud?",
+   "a": "Yes. Run a local model with Ollama, or block book text and notes in the privacy settings."
+  },
+  {
+   "q": "Do I need a computer to update it?",
+   "a": "Only for the first install. After that it updates itself from inside KOReader and keeps your settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "ai",
+ "facts": [
+  {
+   "claim": "Highlight actions: translate, explain, define, analyze, connect ideas; save into notes; popup for short answers",
+   "source": "koassistant README, What it does"
+  },
+  {
+   "claim": "X-Ray up to reading position, checkpoints, known names underlined",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Book Groups carry other books' X-Ray knowledge; Book Hub",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Reading analysis: recap, summary, discussion questions, chapter quizzes, end-of-book suggestion",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Research Mode for papers with DOI",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Spoiler protection on by default",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Dictionary actions in KOReader's popup, compact AI dictionary, bypass modes",
+   "source": "README, What it does and First steps"
+  },
+  {
+   "claim": "Markdown notebook per book, Obsidian vault integration",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "General chat; 26 UI languages",
+   "source": "README, What it does"
+  },
+  {
+   "claim": "Updates itself with Update Now, keeps settings",
+   "source": "README, Quick setup step 1"
+  },
+  {
+   "claim": "Folder must be named koassistant.koplugin with main.lua and _meta.lua inside",
+   "source": "README, Quick setup step 1"
+  },
+  {
+   "claim": "Menu at Tools > KOAssistant, first row; Setup Wizard on first open",
+   "source": "README, Quick setup step 2"
+  },
+  {
+   "claim": "API key via API Keys & Auth, apikeys.lua file, or ChatGPT plan device login",
+   "source": "README, Quick setup step 3"
+  },
+  {
+   "claim": "Privacy: always sent question + selection; default title/author, position, surrounding text; asked first: highlights, notes, notebook, book text, library, reading habits",
+   "source": "README, Privacy at a glance"
+  },
+  {
+   "claim": "33 built-in providers incl. Anthropic, OpenAI, Gemini, DeepSeek, Mistral, OpenRouter; Ollama local without key; custom OpenAI-compatible",
+   "source": "README, Supported providers"
+  },
+  {
+   "claim": "Book text raises token costs; question states how much would go",
+   "source": "README, Privacy at a glance"
+  }
+ ],
+ "readme_sha": "3e332be99fb345c95475c38b681572896e613206eed1b6964976500b563b570a",
+ "approved": true
+}

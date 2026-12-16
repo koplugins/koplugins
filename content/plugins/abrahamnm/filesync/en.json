@@ -1,0 +1,70 @@
+{
+ "id": "abrahamnm/filesync",
+ "title": "FileSync KOReader Plugin: Send Books From Your Phone",
+ "description": "FileSync runs a small web server on your e-reader: scan a QR code and add, download or organise books from your phone's browser. No cables or apps.",
+ "tagline": "Scan a QR code and manage your e-reader's books from your phone's browser, without cables",
+ "summary_md": "## What FileSync does\n\nGetting books onto an e-reader usually means finding a USB cable and a computer. FileSync removes that step. It starts a small web server on the e-reader and shows a QR code on its screen. Scan the code with your phone's camera and a file manager opens in your phone's browser, with no app to install.\n\nFrom that page you can:\n\n- browse the folders on the e-reader, with a path bar to jump back up;\n- upload books, several at once or a whole folder, by tapping or dragging them in;\n- download any file from the e-reader to your phone;\n- create folders, and rename or delete files, with a confirmation each time;\n- search the current folder and sort by name, date, size or type;\n- switch between list and grid views, in a light or dark theme.\n\nA safe mode shows only books and images and hides system files, so nothing important gets deleted by accident. The web page is translated into 10 languages and also supports right-to-left layout for Arabic.\n\n## How it works\n\nConnect the e-reader to Wi-Fi, open Network, FileSync in KOReader's top menu and tap Start file server. Your phone must be on the same Wi-Fi network. While the server is running, FileSync keeps the e-reader awake and its Wi-Fi connected, and it restores your usual sleep settings when you stop the server or leave KOReader.\n\nOn Kindle and Kobo the server uses port 80, so the address is just the e-reader's IP address. On Android and desktop computers it moves to port 8080. On many phones and computers you can also open it by name, at `http://filesync.local`, and the QR code itself always contains the IP address.\n\n## Who it suits\n\nFileSync is designed for Kindle and Kobo, and works on other devices running KOReader too. It suits anyone who gets books on their phone, from a store, email or a website, and wants them on the e-reader in a few taps. It also works on e-readers without a touch screen: its on-device screens can be used with the D-pad and buttons.\n\n## Handy shortcuts\n\nIf you use the SimpleUI plugin, FileSync adds a File server button you can place on SimpleUI's bottom bar or home screen. You can also assign Toggle FileSync server to a gesture in KOReader's gesture manager, so starting and stopping the server takes one touch. The port can be changed in the plugin's menu if 80 or 8080 clashes with something on your network.",
+ "install_md": "After copying the `filesync.koplugin` folder and restarting KOReader, you'll find it in the top menu under Network, FileSync.",
+ "faq": [
+  {
+   "q": "Do I need to install an app on my phone?",
+   "a": "No. Scan the QR code with your phone's camera and the file manager opens in the browser."
+  },
+  {
+   "q": "Why can't my phone open the page?",
+   "a": "Both devices must be on the same Wi-Fi network. Check the address under the QR code, including the port on Android or desktop."
+  },
+  {
+   "q": "Does it work on e-readers without a touch screen?",
+   "a": "Yes. The screens on the e-reader can be used with the D-pad and physical buttons."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Local web server on the e-reader with a QR code; manage files from phone browser, no apps",
+   "source": "filesync README intro"
+  },
+  {
+   "claim": "Designed for Kindle and Kobo; non-touch keypad readers supported with D-pad",
+   "source": "README intro"
+  },
+  {
+   "claim": "Features: browse, upload files and folders, download, create folders, rename, delete with confirmation, search, sort, themes, list/grid views, safe mode",
+   "source": "README, Features"
+  },
+  {
+   "claim": "10 languages; RTL for Arabic",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Network > FileSync > Start file server; same Wi-Fi",
+   "source": "README, How It Works and Usage"
+  },
+  {
+   "claim": "Sleep prevention and WiFi keepalive while running; settings restored",
+   "source": "README, Sleep Prevention"
+  },
+  {
+   "claim": "Default port 80; Android/desktop fall back to 8080; port configurable",
+   "source": "README, Changing the Port"
+  },
+  {
+   "claim": "mDNS name filesync.local; QR encodes IP",
+   "source": "README, Reaching the Server by Name"
+  },
+  {
+   "claim": "SimpleUI quick action; gesture Toggle FileSync server",
+   "source": "README, Simple UI Quick Action"
+  },
+  {
+   "claim": "Category set to tools (crawler guessed sync)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "a5bbbd8126660d5098421ed2f1ca2b5e7b7f3b2025145177c684b0a71c136589",
+ "approved": true
+}

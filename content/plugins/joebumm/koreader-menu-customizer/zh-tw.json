@@ -1,0 +1,23 @@
+{
+ "id": "joebumm/koreader-menu-customizer",
+ "title": "Menu Customizer：隱藏你不用的選單",
+ "description": "Menu Customizer（Menu Disabler）隱藏你在 KOReader 裡從不使用的選單項目，附設定檔和安全的還原方式。使用方法與出錯時如何復原。",
+ "tagline": "隱藏你從不使用的 KOReader 選單項目，附設定檔和受保護的必要項目",
+ "summary_md": "## Menu Customizer 能做什麼\n\nKOReader 幾乎無所不能，它的選單也說明了這一點：一個分頁接一個分頁，大部分的選項你永遠不會碰到。作者開玩笑說，按鈕比太空船駕駛艙還多。這個外掛安裝後名叫 Menu Disabler，讓你隱藏用不到的項目，讓選單只留下對你重要的東西。\n\n它只做隱藏這件事。沒有任何東西被刪除或關閉，你隱藏的項目隨時都能在同一個畫面恢復顯示。KOReader 照常運作，你只是看到的東西變少了。\n\n## 使用方式\n\n打開「更多工具 → Menu Disabler」。選擇要編輯檔案瀏覽器的選單，還是閱讀器（也就是書開著時看到的畫面）的選單。然後點選項目來隱藏或顯示。清單中，顯示的項目標著 X，隱藏的項目則是空括號。完成後按 Save；沒有儲存的變更不會保留。\n\n如果你想讓兩邊的版面一樣，先設定好檔案瀏覽器，再用「Apply File Manager Layout to Reader」一次複製過去。\n\n## 設定檔\n\n你可以把不同的設定存成設定檔，例如一個為專心閱讀而精簡的、一個晚上閱讀用的，或一個在 KOReader 讓人應付不來的日子用的極簡設定。與其一個個隱藏和顯示項目，不如直接切換設定檔。\n\n## 安全措施\n\n有些項目無法隱藏。作者鎖定了搜尋和設定等必要項目，所以你不會把自己鎖在復原變更所需的選項之外。\n\n如果還是出了問題，有個簡單的回頭路。先從 KOReader 的 `settings` 資料夾刪除 `filemanager_menu_order.lua` 和 `reader_menu_order.lua`。如果沒用，就刪除外掛的資料夾，KOReader 會回到正常的選單。就像任何會改動設定的工具一樣，開始前請先備份你的 KOReader 設定。\n\n## 適合誰\n\n這個外掛適合覺得 KOReader 選單太雜亂、想要更安靜簡單的選項，又不想替換整個介面的讀者。如果你想要包含新首頁和書庫的全面改造，ZenOS 這類較大的外掛做得更多；Menu Customizer 只是修剪既有的東西。",
+ "install_md": "發行版 zip 裡有一個名為 `menu_disabler.koplugin` 的資料夾：把它複製到 `koreader/plugins/` 並重新啟動 KOReader。外掛會出現在「更多工具 → Menu Disabler」。",
+ "faq": [
+  {
+   "q": "隱藏選單項目會刪除或停用它嗎？",
+   "a": "不會。它只是隱藏項目，你隨時可以在同一個畫面恢復顯示。"
+  },
+  {
+   "q": "我隱藏太多了，怎麼找回選單？",
+   "a": "從 KOReader 的 settings 資料夾刪除 filemanager_menu_order.lua 和 reader_menu_order.lua。如果沒用，就刪除外掛的資料夾。"
+  },
+  {
+   "q": "為什麼不能隱藏搜尋或設定？",
+   "a": "作者鎖定了必要項目，讓你無法隱藏復原變更時需要的選單。"
+  }
+ ],
+ "source_sha": "45e95fe4e3c2ddb7200af301b33b64c6b745589a0b9edd2739d89b2ba252b5e4"
+}

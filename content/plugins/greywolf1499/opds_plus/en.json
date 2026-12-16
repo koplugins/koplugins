@@ -1,0 +1,98 @@
+{
+ "id": "greywolf1499/opds_plus",
+ "title": "OPDS Plus KOReader Plugin: Book Catalogs With Covers",
+ "description": "OPDS Plus is a richer OPDS catalog browser for KOReader, with covers, grid view, bulk downloads, offline pages and search across catalogs. Setup and tips.",
+ "tagline": "A richer OPDS catalog browser with covers, grid view, bulk downloads and offline pages",
+ "summary_md": "## What OPDS Plus does\n\nOPDS is the standard way online libraries and home book servers such as Calibre, Komga and Kavita share their catalogs with reading apps. KOReader has a basic OPDS browser built in, which shows catalogs as plain text lists. OPDS Plus is a fuller replacement that shows book covers and adds many conveniences for people who get their books this way.\n\nYou can browse in a list with covers next to each title, in four cover sizes or one of your own, or in a grid of 2 to 4 columns, with or without borders. Fonts, sizes and weights for titles and details can be set separately. A details dialog shows the cover, all the authors, the series and number when the catalog provides them, and the publisher, date and language.\n\nIt handles both kinds of catalog in use today, the older OPDS 1 feeds and newer OPDS 2.0 feeds such as Komga's, without any setup. Several public catalogs come ready to use, including Project Gutenberg, Standard Ebooks, ManyBooks and the Internet Archive.\n\n## Features that save time\n\n- **Downloaded books are marked** with a tick, and their details offer Open so you can start reading straight away.\n- **Download many books at once**: a whole catalog page or the ones you tick, in the format you choose, skipping books you already have.\n- **Offline copies**: pages you have opened are kept on the device, open instantly next time and can be browsed with Wi-Fi off.\n- **Pinned feeds**: a favourite shelf, series or Komga's Keep Reading feed can sit at the top of your catalog list, one tap away.\n- **Search all catalogs** at once, each with its own login.\n- **Comics from Kavita and Komga** can be streamed page by page, with the next pages loaded ahead and optional progress sync with the server.\n- **Hardware keys** work for browsing on devices with buttons or a D-pad.\n- **Custom headers** let you reach a home server behind a gateway such as Cloudflare Access.\n\n## What it needs\n\nOPDS Plus needs KOReader 2025.10 or newer and a network connection for browsing. Covers only appear when a catalog provides them. Logins with a username and password or custom headers work; OAuth logins are not supported.\n\n## Privacy and updates\n\nThe plugin collects no analytics. It talks only to the catalogs you add and, for its update check, to GitHub; the weekly check can be turned off. Catalog passwords and keys are stored as plain text on the device, so avoid sending passwords over plain `http://` addresses.\n\nFrom version 1.4.0 it updates itself from Settings, Updates, with a way to roll back. On Kindle, Kobo and similar devices, versions up to 1.6.0 could not find their own folder to update, so install 1.7.0 or newer by hand once.",
+ "install_md": "The folder must be named exactly `opds_plus.koplugin`. After restarting, open the file browser's menu and choose OPDS Plus Catalog (KOReader may label it as new until you sort it into a menu).",
+ "faq": [
+  {
+   "q": "How is OPDS Plus different from KOReader's own OPDS browser?",
+   "a": "It shows covers in list and grid views, marks books you already have, downloads many books at once, keeps pages for offline browsing and can search all your catalogs together."
+  },
+  {
+   "q": "Does it work with Calibre, Komga and Kavita?",
+   "a": "Yes. It reads both OPDS 1 and OPDS 2.0 catalogs, and can stream comics page by page from Kavita and Komga."
+  },
+  {
+   "q": "Why does Check for updates fail on my Kindle or Kobo?",
+   "a": "Versions up to 1.6.0 had that problem on those devices. Install 1.7.0 or newer by hand once; later updates then work from inside KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.10",
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Enhancement of KOReader's built-in OPDS browser with covers, view modes, customization",
+   "source": "opds_plus README intro"
+  },
+  {
+   "claim": "OPDS 1 and OPDS 2.0 (e.g. Komga) with nothing to set",
+   "source": "README, Features"
+  },
+  {
+   "claim": "List view cover presets (Compact, Regular, Large, Extra Large) and custom 5-25%; grid 2-4 columns; border styles",
+   "source": "README, List View and Grid View"
+  },
+  {
+   "claim": "Separate font settings for titles and details",
+   "source": "README, Customization Options"
+  },
+  {
+   "claim": "Book Info: publisher, date, language; all authors; series and number",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Downloaded books marked with a tick, Open from details; bulk download skipping existing",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Offline copies of catalog pages; pinned feeds; search all catalogs",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Kavita/Komga page streaming with pages loaded ahead and opt-in progress sync; DiViNa comics",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Keyboard and D-pad navigation; custom HTTP headers (Cloudflare Access)",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Default catalogs: Project Gutenberg, Standard Ebooks, ManyBooks, Internet Archive, textos.info, Gallica",
+   "source": "README, Default Catalogs Included"
+  },
+  {
+   "claim": "Requires KOReader v2025.10 minimum",
+   "source": "README, Requirements"
+  },
+  {
+   "claim": "OAuth login not implemented; covers only when catalog provides them",
+   "source": "README, Known Issues"
+  },
+  {
+   "claim": "No analytics; talks only to catalogs and GitHub; weekly check can be turned off; passwords stored as plain text",
+   "source": "README, Privacy"
+  },
+  {
+   "claim": "Self-update from 1.4.0 with rollback; up to 1.6.0 update fails on Kindle/Kobo, install 1.7.0 by hand",
+   "source": "README, Updating"
+  },
+  {
+   "claim": "Menu entry 'OPDS Plus Catalog' in the file browser menu",
+   "source": "README, Installation step 4 and Usage"
+  },
+  {
+   "claim": "PIRACY CHECK: default catalogs are public-domain/legal sources; page names only those",
+   "source": "piracy policy"
+  },
+  {
+   "claim": "Category set to book-sources (crawler guessed sync)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "43b3f5df0a7b051ea34b53567deeda738881f3c37e175591d5f8b081ff9ad167",
+ "approved": true
+}

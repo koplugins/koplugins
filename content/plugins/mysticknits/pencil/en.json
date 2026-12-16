@@ -1,0 +1,86 @@
+{
+ "id": "mysticknits/pencil",
+ "title": "Pencil KOReader Plugin: Write on EPUBs With a Kobo Stylus",
+ "description": "Pencil lets you write and draw on EPUB pages in KOReader with a Kobo stylus: pen, eraser end, highlighter and undo. Devices, requirements and setup.",
+ "tagline": "Write and draw on EPUB pages with a Kobo stylus: pen, eraser end, highlighter and undo",
+ "summary_md": "## What Pencil does\n\nSome Kobo e-readers work with a stylus, but in KOReader the pen normally does nothing special. Pencil changes that for EPUB books: write in the margins, circle a word or sketch on the page, the way you would with a pencil in a paper book.\n\nThe stylus works the way you would expect:\n\n- the **tip** draws;\n- the **eraser end** removes strokes when you flip the pen over, and also removes KOReader highlights it touches;\n- holding the **side button** while dragging draws a highlighter stroke, and tapping it switches between pencil and eraser.\n\nIf your stylus reports its eraser and side button the other way round, a menu option swaps them. You can undo the last stroke or eraser action, and clear the ink from one page or the whole book. Your writing is saved with each book.\n\nPencil groups strokes that belong together into single annotations and saves a picture of each. If you rotate the device, notes written in the other orientation appear as a small badge; tap it to see what you wrote.\n\n## Experimental extras\n\nUnder the Pencil menu, Experimental, you can switch on a colour picker with 10 colours, which appears when you hold the pen still, and pen widths. Another option turns the side button into a way to make real KOReader highlights by dragging across words, even across pages. Bookmark sync adds a KOReader bookmark for each annotation, so pages you have written on appear in the Bookmarks menu.\n\n## Which devices it works on\n\nPencil currently works only on Kobo e-readers. The author has tested it on the Kobo Libra Colour with the Kobo Stylus 2. Other devices may come later on request.\n\n## Things to know before you write\n\nSet your font size and margins before you start. If you change them afterwards, your handwriting will no longer line up with the text. Keeping ink in place when the layout changes is on the author's list, along with exporting annotations.\n\nPencil 0.6.0 and newer need KOReader 2026.07 or newer, which has the stylus support built in. Older versions of Pencil replaced one of KOReader's own files, `input.lua`; updating KOReader to 2026.07 puts the original back. Version 0.6.0 also saves ink in a new, smaller format that older Pencil versions can't read, so don't go back to an older version for books you have written in, and back up the books' `.sdr` folders before switching versions.\n\nUse only one pen plugin at a time. If something doesn't work, the Pencil menu has an input debug mode that records what the stylus sends, which helps the author find the problem.",
+ "install_md": "After copying the `pencil.koplugin` folder to `.adds/koreader/plugins/` and restarting KOReader, turn it on under the top menu, More tools, Pencil, Enabled.",
+ "faq": [
+  {
+   "q": "Does Pencil work on Kindle or Boox?",
+   "a": "Not at the moment. It only works on Kobo devices, and has been tested on the Libra Colour with the Kobo Stylus 2."
+  },
+  {
+   "q": "Why is my handwriting out of place after changing the font?",
+   "a": "Pencil doesn't yet move ink when the layout changes. Set your font size and margins before you start writing."
+  },
+  {
+   "q": "Which KOReader version do I need?",
+   "a": "KOReader 2026.07 or newer for Pencil 0.6.0 and later. Release 0.5.0 and earlier are for older KOReader versions."
+  }
+ ],
+ "works_on": "Kobo",
+ "koreader_min": "2026.07",
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Tested on Kobo Libra Colour / Kobo Stylus 2 / EPUB; only Kobo devices",
+   "source": "pencil README, Information"
+  },
+  {
+   "claim": "Changing font size or margins after writing makes annotations wonky",
+   "source": "README, Information"
+  },
+  {
+   "claim": "Rotation handled with a badge that opens a saved picture",
+   "source": "README, Information"
+  },
+  {
+   "claim": "Requires KOReader 2026.07 or newer",
+   "source": "README heading and Installation step 1"
+  },
+  {
+   "claim": "Pen tip draws; eraser end erases and removes KOReader highlights; side button highlighter, tap toggles tools; swap option; undo; clear page or document; per-document storage; grouping; previews",
+   "source": "README, Features"
+  },
+  {
+   "claim": "Enable at Top menu > More tools > Pencil > Enabled; gesture actions",
+   "source": "README, Configuring"
+  },
+  {
+   "claim": "Experimental: colour picker (10 colours), pen width (3,5,7,9), text highlight with side button across pages, bookmark sync",
+   "source": "README, Experimental Features"
+  },
+  {
+   "claim": "Older releases replaced input.lua; updating KOReader to 2026.07 restores it; 0.5.0 for older KOReader",
+   "source": "README, Upgrading and Older KOReader versions"
+  },
+  {
+   "claim": "From 0.6.0 new ink format; don't go back; back up .sdr folders",
+   "source": "README, Older KOReader versions"
+  },
+  {
+   "claim": "Pipeline: export, keeping annotations in place on layout change",
+   "source": "README, Features In the Pipeline"
+  },
+  {
+   "claim": "Input debug mode",
+   "source": "README, Questions or Issues"
+  },
+  {
+   "claim": "One pen plugin at a time",
+   "source": "ink-away README, Notes (pen plugins share KOReader's pen hook)"
+  },
+  {
+   "claim": "NOTE for owner: catalog has 0.5.0 (9 Dec crawl), but 0.6.0 came out 2026-12-14 and needs KOReader 2026.07. Run crawl and releases before publishing so the download matches this text.",
+   "source": "GitHub releases"
+  },
+  {
+   "claim": "Category set to tools (crawler guessed sync)",
+   "source": "category rules"
+  }
+ ],
+ "readme_sha": "42d0247fa0e329dd8c96b8e6c9b3409ef258cbbba6bb943e241c5b76e5c76706",
+ "approved": true
+}
