@@ -2,11 +2,26 @@
  "abrahamnm/filesync": {
   "category": "tools"
  },
+ "anezih/bubblezoom": {
+  "category": "reading"
+ },
+ "artemartemenko/koreader_multiuser": {
+  "category": "tools"
+ },
+ "craftwork2720/meguru": {
+  "category": "reading"
+ },
+ "drdtr001/sidetoc": {
+  "category": "reading"
+ },
  "emirertorer/cyberui": {
   "category": "interface"
  },
  "emirertorer/ink-away": {
   "category": "tools"
+ },
+ "estela-zelin84/inkstain": {
+  "category": "sleep-screen"
  },
  "euphoriyy/appearance": {
   "category": "interface"
@@ -23,11 +38,20 @@
  "gytwo/pinyin_enhancement": {
   "category": "interface"
  },
+ "gytwo/quickui": {
+  "category": "interface"
+ },
  "ironicsans/livelight": {
   "category": "interface"
  },
  "jorgethefox/koreader-dynamic-panelzoom": {
   "category": "reading"
+ },
+ "kbarni/kinamp": {
+  "category": "tools"
+ },
+ "kitanacode/booknookcharms": {
+  "category": "interface"
  },
  "kodermike/airplanemode": {
   "category": "tools"
@@ -43,6 +67,9 @@
  },
  "lara-2-ko/aleph": {
   "category": "interface"
+ },
+ "marinov752/emailtokoreader": {
+  "category": "tools"
  },
  "merpyzf/pinyinime": {
   "category": "interface"
@@ -71,10 +98,16 @@
  "shac0x/maximum": {
   "category": "reading"
  },
+ "stevenzamora1/covercalendar": {
+  "category": "reading"
+ },
  "stevenzamora1/reading-log": {
   "category": "reading"
  },
  "ultimatejimmy/backup": {
+  "category": "tools"
+ },
+ "uttam-salamander/koreader-life-tracker": {
   "category": "tools"
  },
  "victoria-riley-barnett/koreader-tailscale": {
