@@ -1,0 +1,31 @@
+{
+ "title": "新手必裝的 KOReader 外掛：從這裡開始",
+ "description": "剛開始用 KOReader？最適合先裝的外掛：主畫面、螢幕保護、辭典和閱讀統計，以及 KOReader 本來就有的功能。",
+ "h1": "給新手的 KOReader 最佳外掛",
+ "intro_md": "你裝好了 KOReader，也能用了，但它看起來還是像個檔案管理程式，而你聽說外掛能改變這一點。外掛有好幾百個，由志工撰寫、散落在 GitHub 各處，大多數清單只是把它們堆在一起。這份指南是為你使用 KOReader 的第一個週末準備的：它本來就能做什麼、大多數新手都喜歡的幾個外掛，以及每個外掛在安裝前需要你準備什麼。\n\n## 從這裡開始\n\n如果只裝三個外掛，就裝這三個：\n\n1. **SimpleUI**：用顯示你正在讀的書的主畫面，取代檔案清單。\n2. **Customisable Sleep Screen**：放下閱讀器時，螢幕保護畫面會顯示你的書和進度。適用於 Kobo 和 Kindle。\n3. **Bookends**：閱讀時，把頁碼、剩餘時間和時鐘放在你想要的位置。\n\n下面會逐一說明，並提供不合適時的替代選擇。",
+ "body_md": "## KOReader 本來就能做的事\n\n在加任何東西之前，先看看內建了什麼。KOReader 附有幾十個自己的外掛，大多已經開啟。你可以在「工具 → 更多工具 → Plugin management」中看到全部，並逐一開關。很多新手會去找的功能，其實早就在那裡：\n\n- **用封面取代檔名：**在檔案瀏覽器中，把顯示模式設為附封面圖片的拼貼。\n- **閱讀統計：**閱讀時間和頁數，以及每天讀了什麼的月曆，在「工具 → 閱讀統計」中。\n- **進度同步：**透過 KOReader 的同步伺服器或你自己架設的伺服器，在不同裝置間保持閱讀位置。\n- **透過 Wi-Fi 從 Calibre 傳書：**KOReader 可以連接 Calibre 的無線裝置連線。\n- **免費的線上圖書館：**書目瀏覽器內建 Project Gutenberg、Standard Ebooks 和 Internet Archive，也能加入你自己的 Calibre 或 Komga 伺服器。\n- **匯出畫線：**匯出到 Markdown 等檔案，或 Readwise、Joplin 之類的服務。\n- **生詞本（Vocabulary builder）：**保存你查過的字，方便之後複習。\n\n外掛負責的是剩下的部分：KOReader 的外觀，以及它本身做不到的額外功能。\n\n## 用主畫面取代檔案清單\n\nKOReader 一打開是資料夾和檔案的清單。大多數新手想要的是以前的電子書閱讀器有的東西：正在讀的書、最近的書和封面。\n\n**我們推薦：SimpleUI。**它加入一個由你挑選的模組組成的主畫面，例如正在讀的書、最近和新加入的書以及閱讀目標，底部還有一條導覽列。它不會改變閱讀時書本的樣子，改變主意的話也能重設或關閉。它需要 KOReader 2026.03 或更新版本。\n\n**也很不錯：** **Bookshelf**，如果你想依系列、作者或類型瀏覽一排排封面和書背；它需要開啟 KOReader 的 Cover browser。**ZenOS**，如果你想讓整個 KOReader 擁有乾淨極簡的介面，包括主畫面、書庫、控制面板和啟動器；它需要 KOReader 2026.03 或更新版本。\n\n[[plugins: doctorhetfield-cmd/simpleui, andyhazz/bookshelf, xzenlabs/zen-os]]\n\n一次只試一個。它們改變的是同樣的畫面，有些還會關閉和它們衝突的外掛。\n\n## 顯示你的書的螢幕保護畫面\n\n**我們推薦：Customisable Sleep Screen。**電子書閱讀器休眠時，它會顯示封面、你在全書和章節中的進度、今天的閱讀目標或一則隨機畫線，還有可以當起點的預設組合。它適用於 Kobo 和 Kindle。在 PocketBook 和 Android 上，KOReader 自己的螢幕保護畫面不會執行，所以只能把設計匯出成圖片。\n\n**也很不錯：** **Book Card**，一張附封面、剩餘時間、連續閱讀紀錄和預計讀完日期的卡片。**Weather Lockscreen**，如果你寧願看天氣和預報。\n\n[[plugins: pxlflux/customisablesleepscreen, peterboda236/bookcard, loeffner/weatherlockscreen]]\n\n## 把頁碼、剩餘時間和時鐘放在你想要的位置\n\n**我們推薦：Bookends。**它在頁面的角落和邊緣放上你自己的資訊列：頁碼、章節剩餘時間、時鐘、電量和進度條。即時預覽和現成的預設組合讓你輕鬆上手。作者建議設定好 Bookends 後，關閉 KOReader 自己的狀態列，免得兩者重疊。\n\n**也很不錯：** **Reading Style**，如果你還想不寫 CSS 就調整 EPUB 書的段落間距、縮排、章節標題和邊距。\n\n[[plugins: andyhazz/bookends, omer-faruq/readingstyle]]\n\n## 理解字詞與學習語言\n\nKOReader 內建辭典查詢和生詞本（Vocabulary builder）。有兩個外掛能更進一步。\n\n**我們推薦：AI Dictionary。**它利用周圍的句子和書名來解釋一個字或一段文字，也能把難懂的句子改寫得更簡單。它是以英文學習者為主要對象設計的。它需要網路連線，以及 OpenAI 或 OpenRouter 等 AI 服務的 API 金鑰，該服務會依你的用量收費。\n\n**也很不錯：** **Anki**，如果你已經在用 Anki 單字卡學習。它把你查過的字連同出處的句子做成 Anki 筆記，透過你電腦上 Anki 的 AnkiConnect 外掛送出，在連得上 Anki 之前會先存在裝置上。\n\n[[plugins: sahandmalaei/ai-dictionary-koreader, ajatt-tools/anki]]\n\n## 陪你讀書的 AI 夥伴\n\n**我們推薦：KOAssistant。**畫線一段文字請它解釋或翻譯，回到一本書時請它做前情提要，或為你讀到的地方為止的人物和地點建立 X-Ray。防劇透預設開啟。它能搭配許多 AI 服務，從 Anthropic 和 OpenAI，到用 Ollama 在你自己電腦上執行的模型，線上服務各自需要帳號或金鑰。\n\n[[plugins: zeeyado/koassistant]]\n\n## 追蹤你的閱讀\n\nKOReader 自己的閱讀統計會記錄你的時間和頁數。這些外掛能讓它們發揮更大用處。\n\n**我們推薦：Reading Log。**它把這些統計變成活動圓環、圖表、目標和年度回顧，以主畫面卡片或全螢幕儀表板呈現。它可以單獨使用，也能搭配 SimpleUI、Bookshelf 和 ZenOS，並需要開啟內建的閱讀統計。\n\n**也很不錯：** **Hardcover**，如果你在 Hardcover.app 上記錄你的書。它把閱讀狀態、進度、評分和引文送到那裡，需要 Hardcover 的 API 金鑰。\n\n[[plugins: stevenzamora1/reading-log, billiam/hardcoverapp]]\n\n## 從你自己的書庫取得書\n\n**我們推薦：OPDS Plus。**它讓 KOReader 內建的書目瀏覽器更好用：清單和格狀檢視都有封面、已有的書會打勾、可以批次下載，還能保存書目頁面的離線副本。它支援 Calibre、Komga 和 Kavita，需要 KOReader 2025.10 或更新版本。\n\n[[plugins: greywolf1499/opds_plus]]\n\n## 長篇小說裡的地圖和家族樹\n\n**我們推薦：Glimpse。**奇幻和歷史小說常常以一張地圖或家族樹開場，而你讀到很後面時還會想再看。Glimpse 把這些圖片收集起來，讓你在任何地方都能查看而不會失去閱讀位置，預設只顯示到你目前章節為止的圖片。它適用於 EPUB、FB2 和 MOBI 書。\n\n[[plugins: fank1/glimpse]]\n\n## 漫畫\n\n**我們推薦：Meguru。**一個快速的 CBZ 漫畫閱讀器，有自動裁切、雙頁檢視、由右到左的日漫模式和逐格閱讀。它也能透過 KOReader 的書目瀏覽器，從你自己的漫畫伺服器串流閱讀。第一次執行後，它會成為 KOReader 的 CBZ 檔閱讀器，這可以再改。\n\n[[plugins: craftwork2720/meguru]]\n\n## 裝第一批外掛的好習慣\n\n- **一次只加一個外掛。**重新啟動 KOReader，確認它能用再加下一個，這樣就知道問題出在哪一個。\n- **確認 KOReader 版本。**有些外掛需要較新的 KOReader。如果外掛頁面這麼寫，請先更新 KOReader。\n- **備份你的設定。**在試用會改變整個介面的外掛之前，把 KOReader 的 `settings` 資料夾複製到電腦上。\n- **AI 會產生費用。**外掛是免費的，但除非你自己執行模型，否則 AI 服務會依用量收費。\n- **知道怎麼還原。**刪除外掛的資料夾並重新啟動 KOReader，就能移除它。我們的[安裝指南](/install)說明了這個資料夾在 Kobo、Kindle、PocketBook 和 Android 上的位置。\n\n## 我們如何挑選\n\n在本站寫每個外掛的頁面之前，我們都讀過它的說明文件、發布說明和變更，並挑選受歡迎、仍有維護、又適合初次設定的外掛。我們沒有在每台裝置上試過每個外掛，所以每個外掛的頁面都列出作者說明的需求。還有很多好外掛不在這份指南中；[瀏覽所有外掛](/plugins)看看其他的。",
+ "faq": [
+  {
+   "q": "應該先裝哪些 KOReader 外掛？",
+   "a": "對大多數人來說：像 SimpleUI 這樣的主畫面、像 Customisable Sleep Screen 這樣的螢幕保護，以及顯示頁碼和剩餘時間的 Bookends。一次加一個。"
+  },
+  {
+   "q": "我真的需要外掛嗎？",
+   "a": "不需要。KOReader 本來就有封面檢視、閱讀統計、進度同步、透過 Wi-Fi 連 Calibre，以及匯出畫線。外掛是用來改變外觀和增加額外功能的。"
+  },
+  {
+   "q": "可以同時用好幾個主畫面外掛嗎？",
+   "a": "一次只試一個。SimpleUI、Bookshelf 和 ZenOS 改變的是同樣的畫面，有些還會關閉和它們衝突的外掛。"
+  },
+  {
+   "q": "KOReader 外掛安全嗎？",
+   "a": "它們是志工撰寫的免費開源程式碼。如果某個外掛出問題，刪除它的資料夾並重新啟動 KOReader。做大改動前先備份設定。"
+  },
+  {
+   "q": "這些外掛能在 Kindle 上用嗎？",
+   "a": "可以，前提是 KOReader 能在你的 Kindle 上執行，而這需要越獄。少數外掛是為特定裝置設計的，它們的頁面會註明。"
+  }
+ ],
+ "checked": true,
+ "source_sha": "773175757b35128bee3f763769ad536d6dd3e41f76f0b3eb11e2e585f05dea34"
+}
