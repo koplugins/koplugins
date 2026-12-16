@@ -2,11 +2,20 @@
  "abrahamnm/filesync": {
   "category": "tools"
  },
+ "agaragou/illustrations": {
+  "category": "reading"
+ },
+ "alexferrari88/kindle-auto-brightness-bridge": {
+  "category": "tools"
+ },
  "anezih/bubblezoom": {
   "category": "reading"
  },
  "artemartemenko/koreader_multiuser": {
   "category": "tools"
+ },
+ "auri3l/leadingmangazoom": {
+  "category": "reading"
  },
  "craftwork2720/meguru": {
   "category": "reading"
@@ -26,6 +35,9 @@
  "euphoriyy/appearance": {
   "category": "interface"
  },
+ "euphoriyy/derainbowify": {
+  "category": "reading"
+ },
  "evgeniy-94/telegramdownloader": {
   "category": "tools"
  },
@@ -44,6 +56,12 @@
  "ironicsans/livelight": {
   "category": "interface"
  },
+ "j-v/remotenote": {
+  "category": "tools"
+ },
+ "jimdbh/kokomga": {
+  "category": "library"
+ },
  "jorgethefox/koreader-dynamic-panelzoom": {
   "category": "reading"
  },
@@ -52,6 +70,9 @@
  },
  "kitanacode/booknookcharms": {
   "category": "interface"
+ },
+ "kktse/dtdisplay": {
+  "category": "tools"
  },
  "kodermike/airplanemode": {
   "category": "tools"
@@ -67,6 +88,9 @@
  },
  "lara-2-ko/aleph": {
   "category": "interface"
+ },
+ "loshady/doctorbattery": {
+  "category": "tools"
  },
  "marinov752/emailtokoreader": {
   "category": "tools"
@@ -86,8 +110,20 @@
  "ogkevin/kobo": {
   "category": "library"
  },
+ "omer-faruq/readingstyle": {
+  "category": "reading"
+ },
+ "pierspad/notebook": {
+  "category": "tools"
+ },
  "prasy-loyola/notes": {
   "category": "tools"
+ },
+ "rameezk/rebind": {
+  "category": "library"
+ },
+ "sadke8465/koreader-custom-bookmark-manager": {
+  "category": "interface"
  },
  "serioushornet/vos": {
   "category": "interface"
@@ -118,6 +154,9 @@
  },
  "xusoo/shortcutstoolbar": {
   "category": "interface"
+ },
+ "xzenlabs/zen-mtp": {
+  "category": "tools"
  },
  "yuchen971/kodashboard": {
   "category": "reading"
