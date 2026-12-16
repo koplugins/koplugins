@@ -11,6 +11,9 @@
  "euphoriyy/appearance": {
   "category": "interface"
  },
+ "evgeniy-94/telegramdownloader": {
+  "category": "tools"
+ },
  "greywolf1499/opds_plus": {
   "category": "book-sources"
  },
@@ -20,11 +23,32 @@
  "gytwo/pinyin_enhancement": {
   "category": "interface"
  },
+ "ironicsans/livelight": {
+  "category": "interface"
+ },
+ "jorgethefox/koreader-dynamic-panelzoom": {
+  "category": "reading"
+ },
+ "kodermike/airplanemode": {
+  "category": "tools"
+ },
+ "korcomic/comicmeta": {
+  "category": "library"
+ },
  "kristanlaimon/panelsplus": {
   "category": "reading"
  },
  "lalocaballero/readmastery": {
   "category": "reading"
+ },
+ "lara-2-ko/aleph": {
+  "category": "interface"
+ },
+ "merpyzf/pinyinime": {
+  "category": "interface"
+ },
+ "moritz-john/homeassistant": {
+  "category": "tools"
  },
  "mysticknits/pencil": {
   "category": "tools"
@@ -35,11 +59,29 @@
  "ogkevin/kobo": {
   "category": "library"
  },
+ "prasy-loyola/notes": {
+  "category": "tools"
+ },
+ "serioushornet/vos": {
+  "category": "interface"
+ },
+ "shac0x/charactertracker": {
+  "category": "reading"
+ },
+ "shac0x/maximum": {
+  "category": "reading"
+ },
  "stevenzamora1/reading-log": {
   "category": "reading"
  },
+ "ultimatejimmy/backup": {
+  "category": "tools"
+ },
  "victoria-riley-barnett/koreader-tailscale": {
   "category": "tools"
+ },
+ "xblain/annotationsviewer": {
+  "category": "reading"
  },
  "xusoo/shortcutstoolbar": {
   "category": "interface"
