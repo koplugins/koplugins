@@ -1,1 +1,23 @@
-{}
+{
+ "abrahamnm/filesync": {
+  "category": "tools"
+ },
+ "emirertorer/ink-away": {
+  "category": "tools"
+ },
+ "euphoriyy/appearance": {
+  "category": "interface"
+ },
+ "greywolf1499/opds_plus": {
+  "category": "book-sources"
+ },
+ "mysticknits/pencil": {
+  "category": "tools"
+ },
+ "ogkevin/kobo": {
+  "category": "library"
+ },
+ "victoria-riley-barnett/koreader-tailscale": {
+  "category": "tools"
+ }
+}
