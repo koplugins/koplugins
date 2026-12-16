@@ -48,7 +48,7 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `korcomic/comicreader` (held in batch 3): its release zip ships a replacement `statistics.koplugin` that overwrites KOReader's built-in Statistics plugin.
   - `kaikozlov/acsm` (held in batch 3): its main feature is turning Adobe-DRM library loans into plain EPUB.
 - Seven category corrections are in `data/meta.json`. They take effect at the next `kop crawl`.
-- **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`.
+- **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`. Translated into Japanese and Traditional Chinese, local build passed `check_site`, deployed on 2026-12-16 (`8171b79`): live sitemaps list 69 URLs per language, and 75 new URLs were sent to IndexNow.
 
 ## Suggestions, most important first
 
