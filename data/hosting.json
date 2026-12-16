@@ -4,7 +4,10 @@
  "license_ok": [],
  "opted_out": [
   "kbarni/kinamp",
-  "artemartemenko/koreader_multiuser"
+  "artemartemenko/koreader_multiuser",
+  "1231246/kindle-clone-ui",
+  "toastiez/pagenotes",
+  "itsparassharma/pokepal-for-kindle"
  ],
  "pinned": {}
 }
