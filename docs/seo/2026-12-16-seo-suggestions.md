@@ -71,6 +71,8 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
 
 - **2026-12-17, suggestion 6 (best plugins page), owner-approved:** built as a Guides section instead of a stars ranking. Research (top Google result for "best koreader plugins" is an editorial listicle; MobileRead newcomers ask what is essential and what is built in) showed searchers want curated picks with reasons. New: `/guides` hub (groups "Best plugins for…" and "How to…"), the article `/guides/best-koreader-plugins-for-new-users` (picks by need with plugin cards placed by `[[plugins: …]]` markers), a home-page line for new users, "Featured in" links on plugin pages, and "Guides" in the top menu. Guide docs are page docs with `"guide": true`, a `date` and a `kind` (picks/howto). Ideas for next guides: best plugins for Kindle, for manga and comics, sleep screens, AI; how to send highlights to Obsidian or Readwise.
 
+- **2026-12-17, suggestion 4 (backlinks):** the owner sent the link outreach from `drafts/outreach-2026-12-17.md` (blog pitches to The eBook Reader and Good e-Reader, AppStore GitHub issue, r/koreader, MobileRead wiki and the "Essential Plugins?" thread, Show HN, Spanish forum). The owner's own 2026-12-10 MobileRead thread was left as it is. Piracy directories (FMHY, NetMegathread) are not targets. Follow up: answer replies; one polite follow-up to the blogs after about a week; check Ahrefs Backlinks → New weekly; compare "koreader plugins" (position 6.95 on Dec 15) in Search Console in 2–3 weeks.
+
 ## Suggestions, most important first
 
 ### 1. Write and approve texts for more plugins (the biggest lever)
