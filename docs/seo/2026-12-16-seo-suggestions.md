@@ -50,6 +50,11 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `kaikozlov/acsm` (held in batch 3): its main feature is turning Adobe-DRM library loans into plain EPUB.
 - Seven category corrections are in `data/meta.json`. They take effect at the next `kop crawl`.
 - **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`. Translated into Japanese and Traditional Chinese, local build passed `check_site`, deployed on 2026-12-16 (`8171b79`): live sitemaps list 69 URLs per language, and 75 new URLs were sent to IndexNow.
+- **2026-12-16, batch 4:** 25 more plugins approved (owner approved all fact sheets as written) and translated; fact sheets in `drafts/factsheets-2026-12-16-batch4.txt`; 14 more category corrections in `data/meta.json`. Local build passed `check_site` with 94 URLs per language.
+- **Skipped in batch 4, ruled OK by the owner (2026-12-16), to be written first in batch 5:**
+  - `gytwo/quickui`: one built-in quick action launches a Z-Library plugin if installed; the owner keeps it listed (like InkSurf). Write its text without mentioning that action.
+  - `kbarni/kinamp`: our hosted zip holds only the Lua plugin folder, without the native player, so it does not work. Proposed: switch it to GitHub downloads (`opted_out` in `data/hosting.json`, remove our zip on the server, Cloudflare purge) and explain the full install in its text. Waiting for the owner's go-ahead.
+  - `artemartemenko/koreader_multiuser`: needs a user patch (`1-multiuser.lua`) besides the plugin folder. Same proposal as KinAMP.
 
 ## Suggestions, most important first
 
