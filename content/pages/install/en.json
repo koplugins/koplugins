@@ -2,6 +2,7 @@
  "path": "/install",
  "guide": true,
  "date": "2026-12-09",
+ "kind": "howto",
  "title": "How to install KOReader plugins on Kobo, Kindle and more",
  "description": "How to install KOReader plugins on Kobo, Kindle, PocketBook and Android, plus how to update, turn off or remove them, and what to check if one won't load.",
  "h1": "How to install KOReader plugins",

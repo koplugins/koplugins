@@ -5,5 +5,5 @@
  "h1": "KOReader guides",
  "body_md": "These guides are for people who read with KOReader and want to get more out of it without spending an evening on forums. Each one answers a question we see often, from which plugins to install first to how to get a plugin onto a Kobo or a Kindle.\n\nWe write every guide the same way as our plugin pages. We read each plugin's documentation, release notes and changes, check what it needs and which devices it supports, and say plainly when something costs money, needs an account or comes with a risk. We haven't tested every plugin on every device, so the guides point you to each plugin's own page for the details its author gives.\n\nEach guide shows the date it was last updated, and new guides appear here as we write them. If there is a question you'd like a guide for, write to us at support@koplugins.com.",
  "faq": [],
- "approved": false
+ "approved": true
 }
