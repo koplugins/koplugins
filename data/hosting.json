@@ -1,1 +1,10 @@
-{"hidden": [], "license_forbids": [], "license_ok": [], "opted_out": [], "pinned": {}}
+{
+ "hidden": [],
+ "license_forbids": [],
+ "license_ok": [],
+ "opted_out": [
+  "kbarni/kinamp",
+  "artemartemenko/koreader_multiuser"
+ ],
+ "pinned": {}
+}
