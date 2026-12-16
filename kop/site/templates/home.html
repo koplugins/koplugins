@@ -9,6 +9,7 @@
     <input type="search" name="q" placeholder="{{ t.search_placeholder }}" aria-label="{{ t.search_placeholder }}">
     <button type="submit" class="visually-hidden">{{ t.search_button }}</button>
   </form>
+  {% if new_users_path %}<p class="hero-note"><a href="{{ prefix }}{{ new_users_path }}">{{ t.home_new_users }}</a></p>{% endif %}
 </section>
 {% if shelf %}<section class="section">
   <h2>{{ t["row_" + shelf_key] }}</h2>

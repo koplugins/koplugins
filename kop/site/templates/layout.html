@@ -27,7 +27,7 @@
     </form>{% endblock %}
     <nav class="nav" aria-label="koplugins">
       <a href="{{ prefix }}/plugins">{{ t.nav_browse }}</a>
-      {% if best_path %}<a href="{{ prefix }}{{ best_path }}">{{ t.nav_best }}</a>{% endif %}
+      {% if guides_path %}<a href="{{ prefix }}{{ guides_path }}">{{ t.nav_guides }}</a>{% endif %}
       <a href="{{ prefix }}/install">{{ t.nav_install }}</a>
       <a href="{{ prefix }}/about">{{ t.nav_about }}</a>
     </nav>

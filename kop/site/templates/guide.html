@@ -1,7 +1,9 @@
 {% extends "layout.html" %}
 {% block main %}
 <article class="prose text-page">
+  {% if guides_path %}<p class="crumb"><a href="{{ prefix }}{{ guides_path }}">{{ t.nav_guides }}</a></p>{% endif %}
   <h1>{{ h1 }}</h1>
+  {% if date %}<p class="dateline">{{ t.guide_updated.format(date=date) }}</p>{% endif %}
   {{ intro_html|safe }}
   {{ body_html|safe }}
 </article>

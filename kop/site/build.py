@@ -59,6 +59,8 @@ class Data:
 
 
 NOT_PAGES = ("/api/", "/download/", "/static/", "/auth/")
+NEW_USERS_GUIDE = "best"  # content/pages/best: the guide the home page points new users to
+GUIDES_PREFIX = "/guides/"
 PICKS_RE = re.compile(r"<p>\[\[plugins:([^\]]*)\]\]</p>")  # a paragraph that is only [[plugins: a/b, c/d]]
 
 
@@ -71,6 +73,10 @@ def md(text: str | None, lang: str = "en") -> str:
         path = m.group(1)
         return m.group(0) if path.startswith(NOT_PAGES) else f'href="{lang_path(lang, path)}"'
     return re.sub(r'href="(/(?!/)[^"]*)"', localize, html)
+
+
+def is_guide_article(en_doc: dict) -> bool:
+    return bool(en_doc.get("guide")) and en_doc.get("path", "").startswith(GUIDES_PREFIX)
 
 
 def sparkline_svg(weeks: list[int]) -> str:
@@ -115,8 +121,15 @@ class Builder:
         static = HERE / "static"
         files = sorted(static.iterdir()) if static.exists() else []
         self.static_v = hashlib.sha256(b"".join(f.read_bytes() for f in files if f.is_file())).hexdigest()[:10]
-        best = self.doc_for("page", "best", "en")
-        self.best_path = best.get("path") if best else None  # the nav links to it only once it is published
+        # Guides: approved page docs marked "guide": true. Those under /guides/ get the guide template;
+        # the hub at /guides lists them all (the install guide too). Links appear only once a page is published.
+        self.guides = [(name, doc) for name in data.content.keys("page")
+                       if (doc := self.doc_for("page", name, "en")) and doc.get("guide") and doc.get("path")]
+        self.guides.sort(key=lambda g: (g[1].get("date", ""), g[0]), reverse=True)
+        hub = self.doc_for("page", "guides", "en")
+        self.guides_path = hub.get("path") if hub else None
+        new_users = dict(self.guides).get(NEW_USERS_GUIDE)
+        self.new_users_path = new_users["path"] if new_users else None
 
     # -- helpers ------------------------------------------------------------
 
@@ -124,7 +137,8 @@ class Builder:
         t = strings(lang)
         return {"lang": lang, "html_lang": HTML_LANG[lang], "t": t, "prefix": prefix(lang), "langs": self.d.langs,
                 "lang_names": {lg: strings(lg)["lang_name"] for lg in self.d.langs}, "static_v": self.static_v,
-                "ga_id": self.d.settings.ga_id, "year": self.d.now.year, "best_path": self.best_path,
+                "ga_id": self.d.settings.ga_id, "year": self.d.now.year, "guides_path": self.guides_path,
+                "new_users_path": self.new_users_path,
                 "downloads_text": lambda n, t=t: t["downloads_one" if n == 1 else "downloads_other"].format(n=n),
                 "date_text": lambda iso, lang=lang: fmt_date(iso, lang),
                 "total": len(self.d.plugins),
@@ -338,7 +352,7 @@ class Builder:
         d = self.d
         for name in d.content.keys("page"):
             en = d.content.page(name, "en")
-            if name in ("home", "plugins", "best") or not en or not en.get("path"):
+            if name in ("home", "plugins", "guides") or not en or not en.get("path") or is_guide_article(en):
                 continue
             for lang in d.langs:
                 doc, noindex = self.page_text(name, lang)
@@ -366,30 +380,60 @@ class Builder:
 
         return PICKS_RE.sub(cards, html), shown
 
-    def best_pages(self) -> None:
-        """The editors' guide to the best plugins for new users, under its approved text.
-        Not built until that text exists; the nav links to it from then on."""
-        d, path = self.d, self.best_path
+    def guide_crumbs(self, lang: str) -> list[tuple[str, str]]:
+        t = strings(lang)
+        crumbs = [(t["breadcrumb_home"], SITE + lang_path(lang, "/"))]
+        if self.guides_path:
+            crumbs.append((t["nav_guides"], SITE + lang_path(lang, self.guides_path)))
+        return crumbs
+
+    def guide_pages(self) -> None:
+        """Articles under /guides/: approved text with plugin cards placed by [[plugins: ...]] markers."""
+        for name, en in self.guides:
+            if not is_guide_article(en):
+                continue
+            path = en["path"]
+            for lang in self.d.langs:
+                doc, noindex = self.page_text(name, lang)
+                intro_html, intro_cards = self.picks(md(doc.get("intro_md"), lang), lang)
+                body_html, body_cards = self.picks(md(doc.get("body_md"), lang), lang)
+                seen: dict[str, dict] = {}
+                for v in intro_cards + body_cards:
+                    seen.setdefault(v["id"], v)
+                h1 = doc.get("h1") or doc["title"]
+                extra = [{"@type": "Article", "headline": h1, "inLanguage": HREFLANG[lang],
+                          "datePublished": en["date"], "dateModified": en["date"],
+                          "publisher": {"@type": "Organization", "name": "koplugins", "url": SITE}}]
+                if seen:
+                    extra.append({"@type": "ItemList", "itemListElement": [
+                        {"@type": "ListItem", "position": n + 1, "name": v["name"], "url": SITE + v["url"]}
+                        for n, v in enumerate(seen.values())]})
+                page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
+                        "lastmod": en["date"], "alternates": {} if noindex else self.alternates("page", name, path),
+                        "jsonld": self.jsonld(self.guide_crumbs(lang) + [(h1, SITE + lang_path(lang, path))],
+                                              doc.get("faq"), extra)}
+                self.write("guide.html", path, lang, page, doc=doc, h1=h1, intro_html=intro_html, body_html=body_html,
+                           date=fmt_date(en["date"], lang), tiles=self.tiles(lang))
+
+    def guides_hub(self) -> None:
+        """/guides: every published guide, newest first, under the hub's own approved text."""
+        path = self.guides_path
         if not path:
             return
-        for lang in d.langs:
-            t = strings(lang)
-            doc, noindex = self.page_text("best", lang)
-            intro_html, intro_cards = self.picks(md(doc.get("intro_md"), lang), lang)
-            body_html, body_cards = self.picks(md(doc.get("body_md"), lang), lang)
-            seen: dict[str, dict] = {}
-            for v in intro_cards + body_cards:
-                seen.setdefault(v["id"], v)
-            items = [{"@type": "ListItem", "position": n + 1, "name": v["name"], "url": SITE + v["url"]}
-                     for n, v in enumerate(seen.values())]
-            h1 = doc.get("h1") or doc["title"]
+        for lang in self.d.langs:
+            doc, noindex = self.page_text("guides", lang)
+            items = []
+            for name, en in self.guides:
+                g, _ = self.page_text(name, lang)
+                items.append({"title": g.get("h1") or g["title"], "description": g["description"],
+                              "url": lang_path(lang, en["path"]), "date": fmt_date(en.get("date", ""), lang)})
             page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
-                    "alternates": {} if noindex else self.alternates("page", "best", path),
-                    "jsonld": self.jsonld([(t["breadcrumb_home"], SITE + lang_path(lang, "/")),
-                                           (h1, SITE + lang_path(lang, path))], doc.get("faq"),
-                                          [{"@type": "ItemList", "itemListElement": items}] if items else None)}
-            self.write("best.html", path, lang, page, doc=doc, h1=h1, intro_html=intro_html, body_html=body_html,
-                       tiles=self.tiles(lang))
+                    "alternates": {} if noindex else self.alternates("page", "guides", path),
+                    "jsonld": self.jsonld(self.guide_crumbs(lang), None, [{"@type": "ItemList", "itemListElement": [
+                        {"@type": "ListItem", "position": n + 1, "name": it["title"], "url": SITE + it["url"]}
+                        for n, it in enumerate(items)]}] if items else None)}
+            self.write("guides.html", path, lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
+                       body_html=md(doc.get("body_md"), lang), items=items)
 
     def not_found(self) -> None:
         t = strings("en")
@@ -467,7 +511,8 @@ def build_site(settings: Settings, out: Path, now: datetime, *, include_drafts: 
     b.browse_pages()
     b.category_pages()
     b.launch_pages()
-    b.best_pages()
+    b.guide_pages()
+    b.guides_hub()
     b.not_found()
     b.sitemaps()
     b.llms()

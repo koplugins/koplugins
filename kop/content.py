@@ -293,6 +293,8 @@ def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist:
         errs += [f"fact without a source: '{f.get('claim', '')}'" for f in facts if not f.get("claim") or not f.get("source")]
         if kind == "plugin" and doc["category"] not in CATEGORIES:
             errs.append(f"unknown category: {doc['category']}")
+        if kind == "page" and doc.get("guide") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(doc.get("date", ""))):
+            errs.append("a guide needs a date like 2026-12-17 (shown on the page and in the guides list)")
     return errs
 
 

@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block main %}
+<article class="prose text-page">
+  <h1>{{ h1 }}</h1>
+  {{ body_html|safe }}
+</article>
+<ul class="guide-list">{% for it in items %}
+  <li><a href="{{ it.url }}"><span class="guide-title">{{ it.title }}</span></a>
+    <p class="row-tag">{{ it.description }}</p>
+    {% if it.date %}<p class="row-meta"><span>{{ t.guide_updated.format(date=it.date) }}</span></p>{% endif %}</li>
+{% endfor %}</ul>
+{% endblock %}
