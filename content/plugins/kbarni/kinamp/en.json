@@ -1,0 +1,78 @@
+{
+ "id": "kbarni/kinamp",
+ "title": "KinAMP KOReader Plugin: Music and Radio While You Read",
+ "description": "KinAMP is a music and internet radio player for Kindle, with a KOReader plugin so you can listen while you read. Formats, Bluetooth, battery and setup.",
+ "tagline": "A music and internet radio player for Kindle, with a floating player inside KOReader",
+ "summary_md": "## What KinAMP does\n\nNewer Kindles can play sound through Bluetooth headphones or speakers, but Amazon's software only uses that for audiobooks. KinAMP is a music and internet radio player for jailbroken Kindles. It runs as a standalone app and, more conveniently for KOReader users, as a plugin that shows a small floating player on top of your book, so the music keeps going while you read. Its name and tagline are a nod to the classic Winamp player.\n\n## What it plays\n\nIn music mode it plays your own files: MP3, FLAC, WAV, OGG and AAC, with their song information. In radio mode it plays internet radio stations. A built-in directory offers tens of thousands of stations to search and add to your favourites, or you can enter a station's address yourself.\n\n## The KOReader plugin\n\nSince version 3, the plugin is the recommended way to use KinAMP. Open it from the Tools menu and a floating player appears with play, pause, skip, repeat, shuffle and volume. One button opens the playlist editor, where you can save and load playlists; another opens the radio stations. A menu holds the playback order, Bluetooth connection management and an option to shut the player down completely. Assign \"KinAMP: show player\" to a corner tap and the player is always one tap away.\n\nThe player was built to save battery: it redraws the e-ink screen as little as possible, and with the front light and screen updates off, playback uses only about 4 to 5% of the battery per hour. It can stop by itself after a set time or at the end of the playlist.\n\n## Installing\n\nKinAMP is more than a KOReader plugin: on a Kindle, the plugin needs the player program that comes with the full release. That is why our download button sends you to the author's files instead of a repackaged plugin folder. On a Kindle, download the Kindle package and unzip it to the root of the device, or install it with the KindleTweaks package manager. There is also experimental Kobo support, plugin only: unzip the Kobo package to the root of the Kobo, and pair your headphones in the Kobo's own settings before starting KOReader, since on Kobo the plugin does not manage Bluetooth.\n\n## Things to know\n\nYou need a jailbroken Kindle with Bluetooth audio. The current version 3 is described as a beta, so expect some bugs.\n\n## Who it suits\n\nIt suits Kindle tinkerers who like background music or radio while reading and would rather not carry a phone for it.",
+ "install_md": "Use the author's release, not just the plugin folder. On a Kindle, unzip the Kindle package to the root of the device; on a Kobo, unzip `kinamp-kobo.zip` to the root. Restart KOReader and open Tools, KinAMP.",
+ "faq": [
+  {
+   "q": "Why does the download go to the author's site?",
+   "a": "On a Kindle the plugin needs the player program from the full release, so a plugin folder alone would not play anything."
+  },
+  {
+   "q": "Which audio formats does it play?",
+   "a": "MP3, FLAC, WAV, OGG and AAC, plus internet radio streams."
+  },
+  {
+   "q": "Does it work on Kobo?",
+   "a": "Experimentally, as a KOReader plugin only. Pair your headphones in the Kobo's settings before starting KOReader."
+  },
+  {
+   "q": "How much battery does it use?",
+   "a": "About 4 to 5% per hour with the front light and screen updates off."
+  }
+ ],
+ "works_on": "Kindle, Kobo",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Native music and internet radio player for jailbroken Kindles; standalone app or KOReader plugin",
+   "source": "README intro"
+  },
+  {
+   "claim": "Formats MP3, FLAC, WAV, OGG (Vorbis), AAC; metadata support",
+   "source": "README Features; 3.0.0 notes"
+  },
+  {
+   "claim": "Radio mode with station list; add from provided list (over 45000 stations) or manually",
+   "source": "README Using radio mode"
+  },
+  {
+   "claim": "Since version 3 the KOReader plugin is the streamlined way; floating player in Tools menu; playlist editor, radio, save/load playlists; menu with playback order, Bluetooth, Quit player",
+   "source": "README Koreader plugin"
+  },
+  {
+   "claim": "Gesture: KinAMP: show player on a corner tap",
+   "source": "README Quick access"
+  },
+  {
+   "claim": "Low power: 4-5% per hour with frontlight and display updates off; sleep timer / end of playlist",
+   "source": "README Features"
+  },
+  {
+   "claim": "Kindle install: unzip release to root or KindleTweaks kpm; Kobo experimental, plugin only, kinamp-kobo.zip to root, pair headphones in Kobo settings first",
+   "source": "README Installation; Kobo"
+  },
+  {
+   "claim": "KinAMP3 is a Beta",
+   "source": "README important note"
+  },
+  {
+   "claim": "Our hosted zip only had the Lua plugin folder; downloads now go to GitHub (hosting opted out 2026-12-16)",
+   "source": "Server zip contents; data/hosting.json (cb4f501)"
+  },
+  {
+   "claim": "Name nod to Winamp",
+   "source": "README title ('It really whips the llama's ass!'); please confirm wording"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "79274462770731abf390260b531b2b2e2aeb69d1d63f4c3fd785384626f9de4b",
+ "approved": true
+}

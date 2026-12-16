@@ -1,0 +1,78 @@
+{
+ "id": "uttam-salamander/koreader-life-tracker",
+ "title": "Life Tracker KOReader Plugin: A Bullet Journal on E-ink",
+ "description": "Life Tracker turns KOReader into a bullet-journal planner: daily, weekly and monthly goals with streaks, reminders, a mood journal and reading stats.",
+ "tagline": "A bullet-journal planner in KOReader: goals with streaks, reminders, mood journal and reading stats",
+ "summary_md": "## What Life Tracker does\n\nMany people already pick up their e-reader every day, so it is a natural place for a small daily planner. Life Tracker adds one to KOReader in the style of a bullet journal: goals to tick off, habits to keep up, a note of how you feel, and your reading alongside it all. It works offline on the device, with no account and no app on your phone.\n\n## The dashboard\n\nOpen Tools, Life Tracker, and you start on the dashboard. Each morning you record your energy level with a tap. The dashboard also shows a daily quote, which you can change, the reminders due today, and today's goals at a glance.\n\n## Quests\n\nGoals are called quests and come in three kinds: daily ones that reset every day, such as habits and routines; weekly ones for bigger tasks; and monthly ones for major goals. Each quest keeps a streak of how often in a row you completed it. Countable goals, such as drinking eight glasses of water, track progress towards the number. Quests can be sorted into categories such as health, learning, creativity, mindfulness and productivity. If you need a day off, you can skip a quest without breaking its streak.\n\n## Reminders\n\nSet reminders for a time of day and choose the days they repeat: every day, weekdays, weekends or days you pick. They can be switched on and off, and the dashboard lists the ones still to come today.\n\n## Journal and insights\n\nThe journal looks back over your week: how many quests you completed, your best days, a graph of your energy levels and a spider chart that shows how balanced your effort was across categories. There is room for notes on goals and ideas, and for a short reflection each day.\n\n## Reading and the sleep screen\n\nA reading page pulls from KOReader's history and statistics: total books, pages and reading time, figures for today and this week, and your recent books with covers, with shortcuts to continue reading. Optionally, the sleep screen can show your dashboard, with the time, the daily quote, your quests as a checklist and your reading figures, so the day's plan is the first thing you see.\n\n## Who it suits\n\nIt suits readers who like journaling or habit tracking and would rather do it on a calm e-ink screen than on a phone full of notifications. The current release is an early version.",
+ "install_md": "Copy the `lifetracker.koplugin` folder into KOReader's plugins directory and restart KOReader. Open Tools, Life Tracker.",
+ "faq": [
+  {
+   "q": "Does it need an account or the internet?",
+   "a": "No. Everything is stored and works on the device."
+  },
+  {
+   "q": "Can I skip a habit without losing my streak?",
+   "a": "Yes. Mark the quest as skipped for that day."
+  },
+  {
+   "q": "Can my plan appear on the sleep screen?",
+   "a": "Yes. Turn on the sleep screen option to show your dashboard when the device sleeps."
+  },
+  {
+   "q": "Does it use my KOReader reading statistics?",
+   "a": "Yes. The reading page shows books, pages and reading time from KOReader's history and statistics."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Bullet-journal style planner: quests, habits, mood, reading stats",
+   "source": "README intro"
+  },
+  {
+   "claim": "Dashboard: morning energy check-in, daily quote (customizable), today's reminders and quests",
+   "source": "README Dashboard"
+  },
+  {
+   "claim": "Quests daily/weekly/monthly; streaks; progress for countable goals; categories Health, Learning, Creativity, Mindfulness, Productivity; skip without breaking streak",
+   "source": "README Quests"
+  },
+  {
+   "claim": "Reminders: time (24-hour), repeat days, toggle",
+   "source": "README Reminders"
+  },
+  {
+   "claim": "Journal: weekly stats, mood graph, category spider chart, notes, reflections",
+   "source": "README Journal & Insights"
+  },
+  {
+   "claim": "Reading stats: books, pages, time, today/this week, recent books with covers, continue reading",
+   "source": "README Reading Stats"
+  },
+  {
+   "claim": "Optional sleep screen with time, quote, energy, quest checklist, reading stats",
+   "source": "README Sleep Screen"
+  },
+  {
+   "claim": "Menu Tools > Life Tracker",
+   "source": "README Verify Installation"
+  },
+  {
+   "claim": "Offline, no account",
+   "source": "Inference (no network or account mentioned); please confirm"
+  },
+  {
+   "claim": "Latest release v0.1.0",
+   "source": "GitHub releases"
+  },
+  {
+   "claim": "Category changed from interface to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "782c20aa9603f3507f85a7e08bc4154c9de593f5d9ca5665cfda9914e14d4309",
+ "approved": true
+}

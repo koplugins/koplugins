@@ -1,0 +1,74 @@
+{
+ "id": "omer-faruq/memobook",
+ "title": "MemoBook KOReader Plugin: Your Own In-Book Dictionary",
+ "description": "MemoBook lets you attach notes to words and phrases while reading in KOReader, building a personal dictionary per book. Aliases, browsing, export and tips.",
+ "tagline": "Attach notes to words and phrases while reading and build your own dictionary for each book",
+ "summary_md": "## What MemoBook does\n\nKOReader's highlights and notes are tied to a place on a page. Sometimes you want something different: a note tied to a word. The name of a character and who they are, a term from a fantasy world, a foreign word and what you think it means, a concept that keeps coming back. MemoBook keeps such notes, which it calls memos, as a personal dictionary for each book. Whenever the word comes up again, your notes are one tap away.\n\n## Adding memos\n\nA Memo button appears in two places. In the dictionary popup, tap it to save the word you looked up, or your selection, as a memo; hold it to open the list of memos for this book without leaving the lookup. In the menu that appears when you select text, tap Memo and the editor opens with the selected text ready for your note. You can also create a memo by hand from the list by typing the word.\n\nA memo can hold several notes, added over time as you learn more. Open one and its notes are shown as a list; tap a note to read or edit it full screen, or hold it to delete it.\n\n## Aliases\n\nAn alias is another word that leads to the same memo. Use aliases for different spellings, plural or declined forms, translations, or a character's nicknames, so everything ends up in one place. When you add a memo from the dictionary popup and the dictionary's headword differs from the text you selected, MemoBook offers the headword as an alias. If you start a memo for a word that really belongs to an existing one, you can attach it to that memo as an alias instead.\n\n## Browsing and exporting\n\nThe Memo Book entry in the reader menu lists the memos for the current book, grouped by their main word, with search across words and aliases. Outside a book, the same entry shows all memos from every book, with the book's name beside each. You can rename a memo, see its details, or delete it. Memos can be exported to a JSON file, for the current book or all of them.\n\nMemos belong to a book file. If you have several versions of the same work, such as an EPUB and a PDF or editions in different languages, a small mapping file lets them share their memos.\n\n## Good to know\n\nMemos are stored in a local database on the device. In newer KOReader versions you may need to allow more buttons per row in the dictionary settings to see the Memo button. The author notes that the plugin was made with the help of an AI coding tool.\n\n## Who it suits\n\nIt suits language learners, readers of fantasy and long series, and anyone who wants their own glossary for a book.",
+ "install_md": "Copy the `memobook.koplugin` folder into KOReader's plugins folder and restart KOReader. Use the Memo button in the dictionary or selection popup, and Memo Book in the menu to browse.",
+ "faq": [
+  {
+   "q": "How is a memo different from a highlight note?",
+   "a": "A memo is tied to a word, not a page, so all your notes on that word gather in one place."
+  },
+  {
+   "q": "Can different spellings share one memo?",
+   "a": "Yes. Add them as aliases of the same memo."
+  },
+  {
+   "q": "I cannot see the Memo button in the dictionary popup. Why?",
+   "a": "In newer KOReader versions, raise the number of buttons per row in the dictionary settings."
+  },
+  {
+   "q": "Can I export my memos?",
+   "a": "Yes. Export them to a JSON file for the current book or for all books."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Notes tied to words or phrases, stored in local SQLite, scoped to the document; global browsing",
+   "source": "README Purpose"
+  },
+  {
+   "claim": "Dictionary popup: tap Memo saves term/selection (offers alias); hold opens memo list",
+   "source": "README Dictionary popup"
+  },
+  {
+   "claim": "Highlight popup: tap Memo opens editor with selection",
+   "source": "README Highlight popup"
+  },
+  {
+   "claim": "Memo Book entry in reader menu (current book) and main menu (all books); search, New memo, Export JSON; rename, details, delete",
+   "source": "README Reader top menu; Main menu; Renaming"
+  },
+  {
+   "claim": "Several notes per memo; tap to edit full screen; hold to delete",
+   "source": "README Memo pop-up"
+  },
+  {
+   "claim": "Aliases; attach a selection to an existing memo",
+   "source": "README Working with Alias names; Attaching"
+  },
+  {
+   "claim": "document_map.json links versions of a work",
+   "source": "README Understanding document_map.json"
+  },
+  {
+   "claim": "memobook.sqlite in KOReader data dir; Export JSON",
+   "source": "README Data location & export"
+  },
+  {
+   "claim": "KOReader 2026.05+: increase Max buttons in row to see the button",
+   "source": "README Dictionary popup note"
+  },
+  {
+   "claim": "Created with Windsurf (AI)",
+   "source": "README Credits"
+  }
+ ],
+ "readme_sha": "b2da62b7dbbaa96781a57ebeea86ee0d08bda48e167d22f8b45030c210a1664b",
+ "approved": true
+}

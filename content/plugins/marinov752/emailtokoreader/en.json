@@ -1,0 +1,86 @@
+{
+ "id": "marinov752/emailtokoreader",
+ "title": "Email to KOReader Plugin: Send Books by Email",
+ "description": "Email to KOReader checks your mailbox and downloads book attachments, such as EPUB, PDF or CBZ, straight onto your e-reader. Setup, Gmail tips and limits.",
+ "tagline": "Email a book to yourself and download the attachment straight onto your e-reader",
+ "summary_md": "## What Email to KOReader does\n\nKindles have a \"send to Kindle\" email address; KOReader has nothing like it. This plugin fills the gap with your own mailbox. Email a book to yourself, or ask a friend to, and the plugin collects the attachment and saves it on your e-reader. There is no cable, no cloud folder and no extra service involved: it talks directly to your email provider.\n\nOpen Tools, Email to KOReader, and choose Check Inbox. The plugin lists the books waiting in your mailbox and lets you pick which to download. Messages that carry no suitable attachment are left alone, neither fetched nor marked read, so pointing it at your normal inbox is safe. A gesture or a quick menu entry can run the check for you.\n\n## Built for small devices\n\nE-readers have little memory, and email is an awkward format for large files. The plugin writes attachments to storage in small pieces instead of holding them in memory, so even large EPUBs download reliably on devices such as the Kindle Paperwhite. It understands nested emails, such as text plus HTML plus attachment, and odd file names. If the connection drops or the storage fills up mid-download, the partial file is discarded, you see an error, and the email stays unread so the next check tries again. You never end up with half a book.\n\nIf Wi-Fi is off when you check, KOReader's usual Wi-Fi handling takes over and the check continues once you are online.\n\n## Setting it up\n\nUnder Settings in the plugin's menu, enter your email address, password, the IMAP server and port, whether to use SSL, and the mail folder to check. For Gmail, create an app password rather than using your normal one. You can choose the download folder with KOReader's folder picker, and tick which file types to fetch: EPUB, PDF, MOBI, CBZ and ACSM.\n\nA useful trick with Gmail: send books to an address like you+books@gmail.com, add a filter that labels those emails \"Books\", and tell the plugin to check that label. Your main inbox stays untouched, and checks are faster.\n\n## Things to know\n\nYour account details are saved in a `config.lua` file inside the plugin folder, readable by anyone with access to the device, which is another reason to use an app password. Replacing the plugin folder during an update also replaces that file, so keep a copy. ACSM files are Adobe download tokens, not books; KOReader cannot open them.\n\n## Who it suits\n\nIt suits anyone who already emails files around and wants a simple, cable-free way to get books onto KOReader.",
+ "install_md": "Copy the `emailtokoreader.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Enter your mail account under Tools, Email to KOReader, Settings.",
+ "faq": [
+  {
+   "q": "Does it work with Gmail?",
+   "a": "Yes. Use an app password, and optionally a label for books so your main inbox is not checked."
+  },
+  {
+   "q": "Will it mark my other emails as read?",
+   "a": "No. Messages without a book attachment of a type you chose are left alone."
+  },
+  {
+   "q": "What if the download is interrupted?",
+   "a": "The partial file is deleted and the email stays unread, so the next check downloads it again."
+  },
+  {
+   "q": "Where is my password stored?",
+   "a": "In config.lua inside the plugin folder. Use an app password and keep a copy before updating the plugin."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Downloads book attachments from email over IMAP",
+   "source": "README intro; How it works"
+  },
+  {
+   "claim": "Streams attachments to disk; large EPUBs on low-memory devices like Kindle Paperwhite",
+   "source": "README How it works"
+  },
+  {
+   "claim": "Nested multipart and encoded file names handled",
+   "source": "README How it works"
+  },
+  {
+   "claim": "Partial files discarded on failure; email stays unread",
+   "source": "README No half books"
+  },
+  {
+   "claim": "Tools > Email to KOReader: Settings, Download folder, File extensions (.epub, .acsm, .pdf, .mobi, .cbz), Check Inbox",
+   "source": "README Configuration"
+  },
+  {
+   "claim": "Check Inbox lists books and lets you choose",
+   "source": "README Configuration"
+  },
+  {
+   "claim": "Emails without a matching attachment are not downloaded or marked read",
+   "source": "README Gmail section"
+  },
+  {
+   "claim": "Gmail app password; +address and label filter trick",
+   "source": "README Installation 3; Gmail labels"
+  },
+  {
+   "claim": "Credentials saved in config.lua inside the plugin folder; replaced on update",
+   "source": "README Account settings note"
+  },
+  {
+   "claim": "ACSM are Adobe DRM tokens KOReader cannot open",
+   "source": "README Note on .acsm"
+  },
+  {
+   "claim": "Wi-Fi handling follows KOReader setting; check resumes when online",
+   "source": "README Wi-Fi"
+  },
+  {
+   "claim": "Dispatcher action Email to KOReader: check inbox",
+   "source": "README Gestures & profiles"
+  },
+  {
+   "claim": "Category changed from book-sources to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "d6689f1d5a4b65f62e8386099cd1948ac58818d24c7cef573c40398123caa93a",
+ "approved": true
+}

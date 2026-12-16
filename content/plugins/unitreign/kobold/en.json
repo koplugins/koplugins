@@ -1,0 +1,86 @@
+{
+ "id": "unitreign/kobold",
+ "title": "Kobold KOReader Plugin: A Calm, Familiar Home Screen",
+ "description": "Kobold gives KOReader a home screen in the style of e-reader software: current books up front, a library by author, series and collection, and quick settings.",
+ "tagline": "A calm home screen in the style of e-reader software: current books, library, collections and quick settings",
+ "summary_md": "## What Kobold does\n\nKOReader starts in a file browser, which is powerful but feels more like a computer than a bookshop. Many readers miss the home screen of their e-reader's original software: the books you are reading at the front, your library a tap away, and nothing else in the way. Kobold gives KOReader that kind of home screen, with a calm look modelled on the stock reader software, as on a Kobo.\n\n## Home\n\nThe home screen shows the books you are currently reading, your library and a collection at a glance, together with your reading statistics. You can remove a book from the reading row or bring an older one back. Widgets on the home screen can show a series or collection of your choice, and the text on them can include live values such as the time, your reading streak or the battery level.\n\n## My Books\n\nThe library has tabs for Books, Authors, Series and Collections, each in a list or grid. Filter and sort by status, date added or title, and search by title, author or series, with recent searches remembered. Collections work like those in the stock reader software: create and rename them, add books with filters and search, and keep a separate view for each.\n\nTap a book for its menu or a details page with the cover, synopsis and file details. From there you can read it, add it to a collection, mark it as finished or unread, or reset it.\n\n## Quick settings and your own buttons\n\nTapping the status bar opens quick settings in the style of stock e-reader software: brightness and warmth, with an automatic warmth option, Wi-Fi, the battery with an estimate of time left, and a clock with the date and the auto-sleep timer. The toolbar and navigation bar are yours to arrange: add, remove and reorder items, or create buttons with your own icon that run any KOReader action or plugin.\n\n## Practical details\n\nCovers and book information are cached, so screens open quickly. Kobold needs KOReader's Cover Browser plugin, which ships with KOReader and is normally on. To use Kobold all the time, set it as the start screen under Start with, Kobold Home. An activity tab with reading time and sessions is planned.\n\n## Who it suits\n\nIt suits readers who want KOReader's power with the simple, familiar home screen of a store-bought e-reader.",
+ "install_md": "Copy the `Kobold.koplugin` folder into KOReader's plugins folder and restart KOReader. Open Kobold from the file browser menu, or set Start with, Kobold Home.",
+ "faq": [
+  {
+   "q": "Does Kobold replace the file browser?",
+   "a": "It adds a home screen on top. The file browser is still there, and you choose which one KOReader starts with."
+  },
+  {
+   "q": "What does it need?",
+   "a": "A recent KOReader with the built-in Cover Browser plugin enabled, for book covers."
+  },
+  {
+   "q": "Can I add my own buttons?",
+   "a": "Yes. Arrange the toolbar and navigation bar, and create buttons that run any KOReader action or plugin."
+  },
+  {
+   "q": "Can I browse by author or series?",
+   "a": "Yes. My Books has Books, Authors, Series and Collections tabs."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Home screen with the look of the e-reader's original software",
+   "source": "README tagline; intro"
+  },
+  {
+   "claim": "Home: current books, library, a collection, reading stats; remove from row / Show in Home",
+   "source": "README Features"
+  },
+  {
+   "claim": "My Books: Books, Authors, Series, Collections tabs; list or grid; filter and sort by status, date added, title",
+   "source": "README Features"
+  },
+  {
+   "claim": "Collections like the stock reader: create, rename, add with filter/sort/search, per-collection view",
+   "source": "README Features"
+  },
+  {
+   "claim": "Search by title, author, series with recent searches",
+   "source": "README Features"
+  },
+  {
+   "claim": "Book menu and details: Read now, View Details, Add to collection, cover, synopsis, file details; mark finished/unread, reset",
+   "source": "README Features"
+  },
+  {
+   "claim": "Quick settings from the status bar: brightness, natural light with auto warmth, Wi-Fi, battery time left, clock with date and auto-sleep",
+   "source": "README Features"
+  },
+  {
+   "claim": "Custom toolbar and nav bar; custom actions with own icon",
+   "source": "README Features"
+  },
+  {
+   "claim": "Home widgets; live text tokens like [time], [streak], [battery]",
+   "source": "README Features"
+  },
+  {
+   "claim": "Covers and info cached",
+   "source": "README Features"
+  },
+  {
+   "claim": "Requires Cover Browser plugin",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Start with > Kobold Home",
+   "source": "README Installation 5"
+  },
+  {
+   "claim": "Activity tab planned",
+   "source": "README Planned"
+  }
+ ],
+ "readme_sha": "423f0011d1f91c5449fa7a68a7aeecddeb1c3728553b794c4d3558e37deed3ab",
+ "approved": true
+}

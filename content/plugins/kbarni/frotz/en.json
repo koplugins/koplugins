@@ -1,0 +1,90 @@
+{
+ "id": "kbarni/frotz",
+ "title": "Frotz KOReader Plugin: Play Interactive Fiction on E-ink",
+ "description": "Frotz lets you play text adventures and other interactive fiction in KOReader: Z-machine, Glulx and Twine games, with saves and a built-in game finder.",
+ "tagline": "Play classic text adventures and modern interactive fiction in KOReader, with saves and a game finder",
+ "summary_md": "## What Frotz does\n\nInteractive fiction is a kind of game told entirely in text. The story describes where you are, and you answer with short commands such as `look`, `go north` or `take the lamp`. It was a major genre on early home computers, from Colossal Cave Adventure to the Infocom classics, and it has lived on ever since in an enthusiastic community that still writes new games every year. Text on a page is exactly what an e-reader does best, which makes it a natural home for these games. This plugin lets you play them in KOReader.\n\n## Games it plays\n\n- **Z-machine** games, the most common format, including the Infocom-era classics and many modern games.\n- **Glulx** games, made with the modern Inform 7 system.\n- **Twine** stories, where you pick links instead of typing commands. These run on a small built-in JavaScript engine. Twine support is still experimental: around three in four of the most popular Twine games work, while stories with their own code, complex styling or animation may not.\n\nThe game appears in KOReader's own interface, with a real status line, styled text and proper input for single keys or whole lines. Pictures in a game show as links that open in KOReader's image viewer. You can look up words in your dictionaries or Wikipedia as in a book, change the font size, and hide the on-screen keyboard if you use a physical one.\n\n## Finding and keeping games\n\nA built-in browser for IFDB, the Interactive Fiction Database, lists top-rated, most-rated, new and short games, or picks one at random. You can search by title, author or tags, read a game's description and rating, and download it in one tap. Games you have played appear in a recent games list. Progress is saved per game, with save slots and an automatic save when you close.\n\nIf you are new to the genre, the author includes a beginner's tutorial covering the commands worth knowing and how to get unstuck.\n\n## Devices\n\nThe plugin includes ready-made interpreter programs for the processors used in most e-readers and for desktop Linux, and picks the right one itself. On some devices you may need to make them executable once, and a built-in diagnosis helps when a game will not start. It does not work on Android, where the system does not allow these programs to run. With Simple UI or ZenUI, Frotz can also appear as a quick action or a home-screen widget.\n\n## Who it suits\n\nIt suits anyone who enjoys words and puzzles, players returning to the text adventures of their youth, and the curious who have never tried one.",
+ "install_md": "Copy the contents of the release into the `koreader/plugins` folder and restart KOReader. Open Tools, Interactive fiction.",
+ "faq": [
+  {
+   "q": "Where do I get games?",
+   "a": "Use the built-in IFDB browser to find and download them, or copy game files to your device yourself."
+  },
+  {
+   "q": "Does it work on Android?",
+   "a": "No. Android does not allow the plugin's interpreter programs to run."
+  },
+  {
+   "q": "Can I save my progress?",
+   "a": "Yes. Each game has save slots, and the plugin saves automatically when you close a game."
+  },
+  {
+   "q": "I have never played interactive fiction. Where do I start?",
+   "a": "Read the beginner's tutorial that comes with the plugin, then try a short game from the IFDB browser."
+  }
+ ],
+ "works_on": "Kindle, Kobo, PocketBook",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Plays interactive fiction; RemGlk interpreters; native KOReader UI (status bar, styled text, single-key and line input)",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Bocfel for Z-machine (.z1-.z8, .zblorb...), Git for Glulx (Inform 7), Twine via QuickJS",
+   "source": "README intro"
+  },
+  {
+   "claim": "Twine experimental: about three quarters of most-rated Twine games play well",
+   "source": "README About Twine games"
+  },
+  {
+   "claim": "Illustrations open in image viewer; dictionary/Wikipedia lookup; hide on-screen keyboard; font size",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "IFDB game finder: lists, search with filters, description, rating, download; zip unpacked",
+   "source": "README Finding games"
+  },
+  {
+   "claim": "Save/restore per game with slots; autosave on close; recent games list",
+   "source": "README Features"
+  },
+  {
+   "claim": "Beginner's tutorial included",
+   "source": "README Features"
+  },
+  {
+   "claim": "Binaries for armhf, armel, aarch64, x86_64; picked automatically; may need chmod; Diagnose interpreter",
+   "source": "README Interpreter binaries; When a game won't start"
+  },
+  {
+   "claim": "Does not run on Android",
+   "source": "README Interpreter binaries"
+  },
+  {
+   "claim": "Simple UI / ZenUI quick action and homescreen widget",
+   "source": "README Installation and running"
+  },
+  {
+   "claim": "Menu Tools > Interactive fiction",
+   "source": "README Installation and running"
+  },
+  {
+   "claim": "TADS listed in README features, but our hosted v3.0.1 zip has no tadsr binary, so TADS is not mentioned",
+   "source": "README Features; server zip listing"
+  },
+  {
+   "claim": "Our hosted zip includes the interpreter binaries (complete download)",
+   "source": "Server zip listing"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "8ffb072be046d654d6f2de419d95363a518e1feb3fb06e7d8a4c71050626f657",
+ "approved": true
+}

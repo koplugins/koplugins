@@ -1,0 +1,78 @@
+{
+ "id": "craftwork2720/meguru",
+ "title": "Meguru KOReader Plugin: A Fast Manga Reader for CBZ",
+ "description": "Meguru is a manga reader for KOReader: faster on large CBZ files, with auto-crop, manga mode, two-page view, panel reading and streaming from your own server.",
+ "tagline": "A fast manga reader for CBZ files with auto-crop, two-page view, panels and streaming from your server",
+ "summary_md": "## What Meguru does\n\nKOReader opens CBZ comics with its general document engine, which can be slow on large files and was not designed with manga in mind. Meguru is a dedicated manga reader inside KOReader. It is faster on big CBZ files and adds the features manga readers usually want. It works on files on your device and, optionally, streams chapters from your own server without downloading them first.\n\n## The reader\n\n- **Auto-crop** trims empty margins and removes printed page numbers, so the art fills more of the screen.\n- **Fit** to the full page, the width or the height.\n- **Two pages** side by side, and **manga mode** for right-to-left page turns.\n- **Auto-rotate** turns the screen for wide double-page spreads.\n- **Night mode** shows natural colours instead of a harsh negative image, and a **derainbow** option removes the shimmer that colour e-ink screens can show.\n- The status bar can be hidden for a cleaner page.\n\nTap a setting to apply it to the current book, or long-press it to make it the default for new books.\n\n## Panel reading\n\nLong-press, or tap with two fingers if you prefer, to read panel by panel. There are three views: each panel on its own, a window moving over the whole page panel by panel, or free zooming with pinch and drag. A gesture or a remote button can switch panel view on and off. Meguru also works with the Panels+ plugin, which adds text recognition for word lookup, and with Magnifier, a companion plugin for enlarging speech bubbles.\n\n## Files and series\n\nOpen a CBZ with Open with, Meguru. If the file contains comic metadata, its title, author and summary are used. On first run Meguru becomes the default reader for CBZ, but only if you had not chosen another one; you can change that in its settings. From its menu you can open the next or previous chapter, and it can open the next one by itself when you finish, including in a local folder of numbered files.\n\n## Streaming from your server\n\nIf you run a manga server such as Kavita or Komga, Meguru can stream from it through KOReader's built-in OPDS catalogue. Browse to a series and choose to read it in Meguru. Unlike KOReader's own page streaming, a Meguru stream behaves like a real book: it appears in your history, keeps your progress and can sync it with the server, while taking up almost no space.\n\n## Who it suits\n\nIt suits manga readers with large collections of CBZ files or their own manga server.",
+ "install_md": "Copy the `meguru.koplugin` folder into `koreader/plugins/` and restart KOReader. Open a CBZ file with Open with, Meguru.",
+ "faq": [
+  {
+   "q": "Does it replace KOReader's reader for CBZ files?",
+   "a": "On first run it becomes the default for CBZ, unless you already chose another reader. You can change that in its settings."
+  },
+  {
+   "q": "Can it read panel by panel?",
+   "a": "Yes. Long-press or two-finger tap opens panel reading, with three views."
+  },
+  {
+   "q": "Can I read from my manga server without downloading?",
+   "a": "Yes. Through KOReader's OPDS catalogue, Meguru streams from servers such as Kavita or Komga."
+  },
+  {
+   "q": "Does it support right-to-left manga?",
+   "a": "Yes. Turn on manga mode for right-to-left page turns."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Manga reader faster than stock MuPDF on large files; opens .cbz and streams from Kavita, Suwayomi, Komga via OPDS",
+   "source": "README intro"
+  },
+  {
+   "claim": "Auto-crop, fit modes, two pages, manga mode, auto-rotate, night mode with natural colours, derainbow, hidden status bar",
+   "source": "README The reader"
+  },
+  {
+   "claim": "Tap applies to current book, long-press sets default",
+   "source": "README tip"
+  },
+  {
+   "claim": "Panel reading via long-press or two-finger tap: Panel Cut, Pan & Zoom, Free View; gesture/remote toggle",
+   "source": "README Panel reading"
+  },
+  {
+   "claim": "Works with Panels+ (OCR) and Magnifier",
+   "source": "README Panels+; Magnifier"
+  },
+  {
+   "claim": "Open with > Meguru; ComicInfo.xml title, author, summary",
+   "source": "README Opening .cbz files"
+  },
+  {
+   "claim": "Becomes default CBZ reader once on first run unless another reader chosen",
+   "source": "README important note"
+  },
+  {
+   "claim": "Next/previous chapter; auto-open next; local folders in natural order",
+   "source": "README Moving through a series"
+  },
+  {
+   "claim": "OPDS streams: '▶ Meguru this series'; stream appears in History, keeps progress, can sync; .meguru pointer file",
+   "source": "README OPDS streaming"
+  },
+  {
+   "claim": "Suwayomi (a server for manga source extensions) is not named in the text; Kavita and Komga are",
+   "source": "Editorial choice under the piracy rule; please confirm"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "ce492cb0963cad4c4793d3e5e63fb9be4b7c902118ac902a8e2551bb7844f1e2",
+ "approved": true
+}

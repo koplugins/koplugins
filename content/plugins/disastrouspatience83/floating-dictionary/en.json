@@ -1,0 +1,82 @@
+{
+ "id": "disastrouspatience83/floating-dictionary",
+ "title": "Floating Dictionary KOReader Plugin: A Compact Lookup Card",
+ "description": "Floating Dictionary replaces KOReader's dictionary window with a small floating card, with Kobo and Kindle styles, chained lookups and word review. Features.",
+ "tagline": "A compact floating card instead of KOReader's dictionary window, with chained lookups and word review",
+ "summary_md": "## What Floating Dictionary does\n\nWhen you look up a word in KOReader, the dictionary opens as a large window that covers much of the page. Floating Dictionary replaces it with a compact card that floats near the word, showing the definition, the dictionary it came from, buttons to move between results and a row of actions. You keep your place on the page in view.\n\nThe card comes in three styles: Classic, Kobo and Kindle, so it can look like the e-reader software you are used to. Font, size, card height, borders, position and animations can all be adjusted.\n\n## Looking things up\n\n- **Several results:** when more than one dictionary has the word, a counter such as 1/3 and arrows let you move between them. You decide which dictionary is searched first.\n- **Chained lookups:** tap a word inside a definition to open a new card for it. A breadcrumb trail lets you step back through the chain.\n- **Action buttons:** Highlight, Wikipedia, Translate, full-text search and Save for review. You can hide, reorder and rename them, and give them icons. Buttons that other plugins add, such as X-Ray or AI assistants, can appear on the card too.\n- **FastDict:** a built-in StarDict lookup engine that makes exact-word lookups faster.\n\n## When you select more than a word\n\nA small selection menu shows up to five actions of your choice instead of KOReader's usual one. An optional Smart Highlight turns any selection of two or more words straight into a highlight, without opening the dictionary at all.\n\n## Learning words\n\nSave words while you read, and review them later, book by book. If you use KOReader's Vocabulary Builder, saved words can be sent there as well.\n\n## What it needs\n\nYou need at least one StarDict dictionary installed in KOReader, as for KOReader's own lookups. Wikipedia and Translate need an internet connection. The plugin runs on any device KOReader supports, and it can check for its own updates.\n\nAfter installing, open a book and long-press a word; the card should appear. The plugin's menu, Floating Dictionary, is under KOReader's settings, where you can choose the popup style and the buttons on the card.\n\n## Who it suits\n\nIt suits readers who look up words often and find the standard window too big or too slow, language learners who want to collect vocabulary, and people who miss the dictionary popup on their Kobo or Kindle.",
+ "install_md": "Copy the plugin's `.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open a book, long-press a word, and set the style under Floating Dictionary in the settings menu.",
+ "faq": [
+  {
+   "q": "Do I need to install dictionaries?",
+   "a": "Yes. You need at least one StarDict dictionary installed in KOReader."
+  },
+  {
+   "q": "Can it look like the Kindle or Kobo dictionary?",
+   "a": "Yes. Choose the Kindle or Kobo popup style under Appearance."
+  },
+  {
+   "q": "Can I look up a word inside a definition?",
+   "a": "Yes. Tap it to open a new card; a breadcrumb trail leads back."
+  },
+  {
+   "q": "Can I collect words to learn?",
+   "a": "Yes. Save words for review per book, and optionally send them to KOReader's Vocabulary Builder."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Replaces the standard dictionary window with a compact floating card",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Popup styles Classic, Kobo, Kindle; appearance controls (font, size, card height, border, position, animations)",
+   "source": "README Features"
+  },
+  {
+   "claim": "Multiple results with counter and arrows; dictionary order",
+   "source": "README Features"
+  },
+  {
+   "claim": "Cascade lookups with breadcrumb trail",
+   "source": "README Features"
+  },
+  {
+   "claim": "Footer buttons Highlight, Wikipedia, Translate, Fulltext search, Save for review; show/hide, reorder, rename, icons; other plugins' buttons (X-Ray, AI)",
+   "source": "README Features"
+  },
+  {
+   "claim": "Small selection menu up to five actions; Smart Highlight for 2+ words",
+   "source": "README Features"
+  },
+  {
+   "claim": "Word Review per book; Vocabulary Builder integration",
+   "source": "README Features"
+  },
+  {
+   "claim": "FastDict in-process StarDict engine",
+   "source": "README Features"
+  },
+  {
+   "claim": "Requires a StarDict dictionary; internet for Wikipedia and Translate",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Built-in updater",
+   "source": "README Features"
+  },
+  {
+   "claim": "Menu Floating Dictionary in settings; Enable Floating Dictionary",
+   "source": "README First Steps"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "7d38f4810e644faf1d263243b6e80bdf61b185f4160350ecb09ff5b25b6ededc",
+ "approved": true
+}

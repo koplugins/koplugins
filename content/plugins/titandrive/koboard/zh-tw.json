@@ -1,0 +1,27 @@
+{
+ "id": "titandrive/koboard",
+ "title": "KOBoard：改用你的 Android 鍵盤",
+ "description": "KOBoard 讓 Android 上的 KOReader 使用你手機原本的鍵盤，例如 Gboard 或 SwiftKey，附預測和自動修正。運作方式與限制。",
+ "tagline": "用附預測和自動修正的 Android 鍵盤，取代 KOReader 內建的鍵盤",
+ "summary_md": "## KOBoard 能做什麼\n\nKOReader 會自己畫出螢幕鍵盤。在沒有其他鍵盤的電子紙裝置上這很合理，但在 Android 上，不論是手機、平板還是像 Boox 這樣的 Android 電子書閱讀器，這就代表要放棄你早已熟悉的鍵盤。KOReader 的鍵盤沒有文字預測、沒有自動修正，也用不到你的任何設定。KOBoard 把它換成 Android 系統鍵盤，讓你輸入搜尋、筆記或書名時，感覺就和在其他 App 裡一樣。\n\n開啟後，每當有輸入框打開，KOBoard 就會接手。你可以使用鍵盤的建議和自動修正、現代鍵盤使用的組字功能，以及一般的退格鍵。作者還特別為 Microsoft SwiftKey，以及用特殊方式送出某些字元的 Boox 鍵盤等加入了修正。\n\n## 只適用於 Android\n\n在 Kindle、Kobo、PocketBook 等非 Android 裝置上，這個外掛不會有任何作用。請只裝在 Android 版的 KOReader 上。\n\n## 使用方式\n\n外掛在「工具 → KOBoard」有一個小選單：\n\n- **Enable KOBoard** 開關 Android 鍵盤。想暫時改回 KOReader 自己的鍵盤時就關掉它。\n- **Notify on wake when update available** 會在背景檢查新版本。\n- 已安裝版本的項目會到 GitHub 檢查更新，並用內建的更新工具安裝。\n\n另外有三個手勢動作，可以啟用、停用或切換 KOBoard。\n\n## 運作方式與限制\n\nAndroid 鍵盤通常透過一套 KOReader 沒有使用的標準介面和 App 溝通。KOBoard 內含一個小型的已編譯 Android 元件，會在外掛啟動時載入，接收你輸入的內容，再透過一個檔案傳給 KOReader。這個元件的原始碼放在儲存庫中，也附有自行建置的說明。\n\n作者把這個外掛定位為實驗性質。打字、退格、建議和自動修正都能用，但選取文字和移動游標的行為，可能因裝置、Android 版本、KOReader 版本和鍵盤 App 而不同。\n\n## 適合誰\n\n適合在 Android 手機、平板或電子書閱讀器上使用 KOReader，而且常常打字、懷念平常用的鍵盤的人。README 註明採用 MIT 授權，但儲存庫中沒有另外的授權檔案。",
+ "install_md": "把 `koboard.koplugin` 資料夾複製到 Android 裝置上的 `/sdcard/koreader/plugins/`，然後重新啟動 KOReader。接著在「工具 → KOBoard」開啟 Enable KOBoard。",
+ "faq": [
+  {
+   "q": "在 Kindle 或 Kobo 上能用嗎？",
+   "a": "不能。KOBoard 只能在 Android 裝置上的 KOReader 使用。"
+  },
+  {
+   "q": "可以換回 KOReader 的鍵盤嗎？",
+   "a": "可以。在「工具 → KOBoard」關閉 Enable KOBoard，或使用切換手勢。"
+  },
+  {
+   "q": "能和 SwiftKey 一起用嗎？",
+   "a": "可以。作者特別為 Microsoft SwiftKey 和 Boox 鍵盤等加入了修正。"
+  },
+  {
+   "q": "為什麼游標有時候怪怪的？",
+   "a": "選取和游標移動會因裝置和鍵盤 App 而不同。這個外掛仍在實驗階段。"
+  }
+ ],
+ "source_sha": "7b6ae7fa66a96a60effb26db769f9615410a45a53cc142cd024dad2a919b83e1"
+}

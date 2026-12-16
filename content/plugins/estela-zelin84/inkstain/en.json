@@ -1,0 +1,86 @@
+{
+ "id": "estela-zelin84/inkstain",
+ "title": "Ink Stain KOReader Plugin: A Reading Receipt Sleep Screen",
+ "description": "Ink Stain turns your KOReader reading statistics into a receipt-style sleep screen wallpaper with top books, reading time and a trend chart, plus a stats panel.",
+ "tagline": "Turns your reading statistics into a receipt-style sleep screen with top books and reading time",
+ "summary_md": "## What Ink Stain does\n\nKOReader records how long you read and which books, but the numbers stay hidden in its statistics menus. Ink Stain turns them into a picture for your sleep screen, designed like a printed receipt for your reading. Each time the device goes to sleep, it shows what you have been reading lately.\n\nThe wallpaper has four parts:\n\n- **Header:** a serial number, the period covered, the data source, your total reading time and how many books are listed.\n- **Book list:** up to five books, with author, progress and reading time in the period.\n- **Chart:** a daily reading trend line, or a heat map of the last 26 weeks.\n- **Footer:** a QR code, a barcode, a random quote and the designer's name.\n\nYou can choose how many top books to show, a plain or custom background, an optional ink-blot texture, the font, and whether progress means your total position in the book or pages read in the period. The wallpaper text can be in Simplified Chinese, Traditional Chinese (Hong Kong) or English, independently of KOReader's language. A light mode lowers the resolution and skips heavy work for devices with little memory.\n\n## Keeping it current\n\nThe plugin can regenerate the wallpaper just before the device goes to sleep, so it always shows up-to-date numbers, and it clears out old images as it goes. Before it takes over the sleep screen, it backs up your existing sleep-screen settings and restores them when you turn it off. It can also be limited so it does not interfere with sleep-screen settings you made for individual books.\n\n## The stats panel\n\nBesides the wallpaper, there is a full-screen statistics panel in the same style, with up to nine books and a one-year overview by default. Open it from the plugin's menu, a gesture, or the navigation bar of Simple UI or ZenOS.\n\n## Data sources and setup\n\nInk Stain reads KOReader's built-in reading statistics, so turn those on and read for a while first. It can also use the bookshelf data of a WeRead plugin, or both together. Open the plugin from the top menu, where its entry is called 墨痕壁纸, and choose to generate the wallpaper and set it as the sleep screen. The plugin can update itself, checking each download.\n\nThe author has only tested it on a Kindle Paperwhite 4 and suggests backing up your KOReader settings before trying it on other devices.\n\n## Who it suits\n\nIt suits readers who like to see their reading habits, especially fans of the receipt-style reading summaries popular in Chinese reading apps.",
+ "install_md": "Copy the `inkstain.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Turn on Reading statistics, then use the 墨痕壁纸 entry in the top menu to generate the wallpaper.",
+ "faq": [
+  {
+   "q": "Where do the numbers come from?",
+   "a": "From KOReader's built-in reading statistics, optionally combined with a WeRead plugin's bookshelf data."
+  },
+  {
+   "q": "Will it overwrite my sleep screen settings?",
+   "a": "It backs them up before taking over and restores them when you turn it off."
+  },
+  {
+   "q": "Can the wallpaper be in English?",
+   "a": "Yes. Choose Simplified Chinese, Traditional Chinese (Hong Kong) or English for the wallpaper text."
+  },
+  {
+   "q": "Which devices has it been tested on?",
+   "a": "Only a Kindle Paperwhite 4. Back up your settings before trying it elsewhere."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "sleep-screen",
+ "facts": [
+  {
+   "claim": "Reads statistics.sqlite3 and generates an ink-stain style 'reading receipt' PNG; sets it as sleep screen",
+   "source": "README_en intro; Usage"
+  },
+  {
+   "claim": "Layout: header (serial, period, source, total time, count), up to 5 books, trend line or 26-week heatmap, QR code, barcode, quote, signature",
+   "source": "README_en Preview"
+  },
+  {
+   "claim": "Options: Top 2-5 books, custom background, ink stain effect (off by default), font, progress mode, lightweight mode",
+   "source": "README_en Features"
+  },
+  {
+   "claim": "Wallpaper language Simplified Chinese, Traditional Chinese (HK) or English, independent of UI",
+   "source": "README_en Features"
+  },
+  {
+   "claim": "Auto refresh before suspend; old image cleanup",
+   "source": "README_en Features"
+  },
+  {
+   "claim": "Backs up and restores original screensaver settings; scope control",
+   "source": "README_en Features"
+  },
+  {
+   "claim": "Full-screen stats panel, up to 9 books, one-year default; menu, gesture, simpleui or ZenOS navbar",
+   "source": "README_en Stats Panel"
+  },
+  {
+   "claim": "Data sources: KOReader statistics, MiuRead (WeRead) shelf, or both",
+   "source": "README_en intro; Features"
+  },
+  {
+   "claim": "Menu entry 墨痕壁纸; 生成并设为休眠壁纸",
+   "source": "README_en Usage"
+  },
+  {
+   "claim": "OTA update with SHA256 check; optional GitHub mirrors",
+   "source": "README_en Features"
+  },
+  {
+   "claim": "Only tested on Kindle Paperwhite 4",
+   "source": "README_en Feedback"
+  },
+  {
+   "claim": "cjk set to supported (Chinese wallpaper output and fonts)",
+   "source": "Editorial; please confirm"
+  },
+  {
+   "claim": "Category changed from reading to sleep-screen (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "fe52ad5b006c033078274d7306a9fc8c1412caca22d978ae7c8a53cb43017516",
+ "approved": true
+}

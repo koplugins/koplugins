@@ -1,0 +1,27 @@
+{
+ "id": "komadorirobin/library-sync",
+ "title": "Library Sync：從自架書庫下載",
+ "description": "Library Sync 從 Grimmory 或 BookOrbit 伺服器抓取電子書閱讀器上還沒有的 EPUB 書和 CBZ 漫畫，整理好並更新詮釋資料。",
+ "tagline": "從你的 Grimmory 或 BookOrbit 伺服器下載缺少的書和漫畫，並整理好",
+ "summary_md": "## Library Sync 能做什麼\n\nGrimmory 和 BookOrbit 是自架的書庫伺服器：你把電子書和漫畫放在家裡，從任何裝置都能閱讀。要把這個書庫的一大部分放進電子書閱讀器，通常得一本一本下載。Library Sync 幫你完成。指定整個書庫，或某個較小的書架或書單，它就會下載裝置上還沒有的 EPUB 書和 CBZ 漫畫，已經有的就跳過。\n\n只要一般的 KOReader 就夠了：不需要 Bookshelf 或 SimpleUI 之類的主畫面外掛。你真正需要的，是這兩種伺服器之一，以及它的 OPDS 登入資料。\n\n## 只下載缺少的\n\n下載前，外掛會在本機資料夾中掃描 EPUB 和 CBZ 檔，即使檔名略有不同，也能認出你已經有的書。只有缺少的書才會被抓取。最近下載的紀錄會告訴你送來了哪些書。\n\n預設情況下它就只做這些。另外兩種行為是選用的，在你開啟前都是關閉的：\n\n- **鏡像模式**會把伺服器上已從所選書架移除的書，移到本機的垃圾桶資料夾，讓裝置跟著伺服器走。\n- **詮釋資料更新**會在書名、作者等資訊於伺服器上變動時，於啟動時或依排程更新裝置上已有的書。它可以只更新 KOReader 自己對這本書的紀錄，不動到檔案本身。\n\n## 你的資料夾，你的命名\n\n資料夾分類和檔案命名都能設定：例如依作者，或依類型或標籤。也可以為 Bookshelf 外掛下載作者照片。\n\n## 搭配 BookOrbit 的官方外掛\n\nLibrary Sync 不會同步閱讀進度或畫線。在 BookOrbit 上，這部分請和 Library Sync 一起使用它的官方 KOReader 外掛。兩者都安裝時，Library Sync 下載的書會登記到 BookOrbit 外掛中，馬上就能被認出來。一個選用的實驗性設定，還能把 Library Sync 的資料夾和命名規則，套用到從 BookOrbit 自己的書目開始的下載。\n\n## 它不是什麼\n\n作者把它的範圍說得很清楚：它不是給所有 OPDS 伺服器用的用戶端，也不是線上漫畫網站的下載器；它只和你自己的 Grimmory 或 BookOrbit 書庫搭配。更新可以在外掛內安裝。選單有英文和瑞典文。它以前叫做 Grimmory Sync。\n\n## 適合誰\n\n適合架設了 Grimmory 或 BookOrbit、想把書庫中選定的部分放進電子書閱讀器，又不想手動管理檔案的人。",
+ "install_md": "把 `library-sync.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。接著在外掛設定中輸入伺服器網址和 OPDS 登入資料，並選擇書庫或書架。",
+ "faq": [
+  {
+   "q": "支援哪些伺服器？",
+   "a": "Grimmory 和 BookOrbit。它不是其他 OPDS 伺服器的通用用戶端。"
+  },
+  {
+   "q": "會下載我已經有的書嗎？",
+   "a": "不會。它會先掃描你的資料夾，只下載缺少的書。"
+  },
+  {
+   "q": "會同步閱讀進度嗎？",
+   "a": "不會。在 BookOrbit 上，請另外搭配它的官方 KOReader 外掛來同步進度。"
+  },
+  {
+   "q": "它會刪除我裝置上的書嗎？",
+   "a": "只有在預設關閉的鏡像模式下才會，而且書會被移到本機的垃圾桶資料夾。"
+  }
+ ],
+ "source_sha": "9070972704b49b23f2da8f9e4cba2662c9821dc7bff81e1c70c68be88a1c3ed7"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "renandeivison/quicksettings",
+ "title": "QuickSettings KOReader Plugin: A Control Panel Tab",
+ "description": "QuickSettings adds a control panel tab to KOReader's menu, with one-tap buttons for Wi-Fi, night mode and more, light sliders and a Focus Mode for menus.",
+ "tagline": "A control panel tab with one-tap buttons, light sliders and a Focus Mode that hides unused menu tabs",
+ "summary_md": "## What QuickSettings does\n\nOn a phone, you swipe down for a panel of quick toggles. KOReader has nothing quite like it: Wi-Fi, night mode, rotation and the light live in different menus. QuickSettings adds a dedicated tab to KOReader's main menu, in the file browser and while reading, with a grid of round buttons for the things you change most, and sliders for the front light.\n\n## The buttons\n\nOut of the box there are buttons for Wi-Fi, night mode, the front light, rotation and the rotation sensor, USB connection, restart, exit, sleep, file search and cloud storage. A filled circle shows when something is switched on. Buttons for other plugins appear automatically, but only when those plugins are installed: for example Calibre, Reading Streak, LocalSend, QuickRSS, OPDS, progress sync, KOReader's reading statistics and several puzzle games.\n\nSince version 1.3 you can also create your own buttons, choosing an icon and an action. Long-press a button, or use Arrange buttons in the settings, to reorder or hide buttons.\n\nThe brightness and warmth sliders are pill-shaped and respond to taps, drags and swipes. They can be hidden if you prefer buttons only. When you turn Wi-Fi on, the panel can show the available networks straight away, and you can make QuickSettings the tab that always opens first.\n\n## Focus Mode\n\nKOReader's menu gains tabs as you install plugins. Focus Mode tidies it up: tap its button, tick the tabs you want to hide, and apply. KOReader restarts and the menu shows only what you use, both in the file browser and while reading. The QuickSettings tab itself is never hidden, so you can always get back and undo it, and in the reader the tab that leads back to your library always stays too. Your choice is remembered across restarts.\n\n## Good to know\n\nThe plugin's icons are copied into KOReader's icon folder when it starts, which needs a restart the first time. It builds on ideas from other quick-settings work in the community, which the author credits.\n\n## Who it suits\n\nIt suits readers who toggle Wi-Fi, the light or rotation often and want one familiar panel for it, and anyone whose menu has grown crowded with plugins.",
+ "install_md": "Copy the folder into KOReader's `plugins` directory, named `quicksettings.koplugin`, and restart KOReader. A QuickSettings tab appears in the main menu.",
+ "faq": [
+  {
+   "q": "Which buttons are available without other plugins?",
+   "a": "Wi-Fi, night mode, front light, rotation, USB, restart, exit, sleep, file search and cloud storage."
+  },
+  {
+   "q": "Can I hide menu tabs I never use?",
+   "a": "Yes. Focus Mode hides the tabs you tick. QuickSettings itself always stays, so you can undo it."
+  },
+  {
+   "q": "Can I add my own buttons?",
+   "a": "Yes. Since version 1.3 you can create buttons with your own icon and action."
+  },
+  {
+   "q": "Why do buttons for some plugins not appear?",
+   "a": "Those buttons only show when the matching plugin is installed."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Dedicated QuickSettings tab with a grid of circular buttons in file manager and reader menus",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Built-in buttons: Wi-Fi, night mode, frontlight, rotation, rotation sensor, USB, restart, exit, sleep, search, cloud storage",
+   "source": "README Smart integrations; icon table"
+  },
+  {
+   "claim": "Plugin buttons appear only when plugins are installed (Calibre, Reading Streak, LocalSend, statistics, QuickRSS, OPDS, puzzles, KOSync, etc.)",
+   "source": "README Smart integrations"
+  },
+  {
+   "claim": "One integration is a Z-Lib button shown only with a zlibrary plugin installed; same treatment as QuickUI (owner ruling 2026-12-16): not mentioned",
+   "source": "README Smart integrations table"
+  },
+  {
+   "claim": "Custom buttons with icon picker and action selector (v1.3.0)",
+   "source": "v1.3.0 release notes"
+  },
+  {
+   "claim": "Reorder/hide buttons via long-press or Arrange buttons",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Pill-shaped brightness/warmth sliders with tap, drag, swipe; can be hidden",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Show networks when turning Wi-Fi on; always open first",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Focus Mode hides tabs; Apply & Restart; QuickSettings tab and reader back tab never hidden; remembered",
+   "source": "README Focus Mode"
+  },
+  {
+   "claim": "Icons imported into KOReader's icon folder on startup; restart needed",
+   "source": "v1.3.0 release notes"
+  },
+  {
+   "claim": "Credits to AnthonyGress and qewer33",
+   "source": "README Credits"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "eea25aa1ca2b699f5277a7be5b4304233c4361b2807f6538922fc3e7e660d720",
+ "approved": true
+}

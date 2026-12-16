@@ -1,0 +1,82 @@
+{
+ "id": "drdtr001/sidetoc",
+ "title": "SideTOC KOReader Plugin: Contents in a Side Panel",
+ "description": "SideTOC opens a side panel in KOReader with the table of contents, your bookmarks, a font switcher and reading profiles, without leaving the page. Features.",
+ "tagline": "A side panel with the table of contents, bookmarks, font switcher and profiles, next to the page",
+ "summary_md": "## What SideTOC does\n\nIn KOReader, the table of contents and bookmarks open as full-screen lists that hide the page you are on. SideTOC puts them in a slim panel that slides in from the side of the screen instead, with your book still visible beside it. It is light, designed for e-ink, and brings together four things you reach for often while reading.\n\n## Table of contents\n\nThe panel shows the book's contents with the current chapter highlighted in bold and scrolled into view. Tap a chapter to jump to it. Levels can be expanded and collapsed, and long tables of contents are split into pages. Move between pages with the arrows or by swiping; long-press an arrow to jump ten pages, or the page number to go to a specific page. Swiping in the panel only moves the contents list, never the book.\n\n## Bookmarks\n\nA second section shows your KOReader bookmarks, the same ones KOReader keeps itself, so nothing is duplicated. Tap one to go there, long-press to delete it.\n\n## Fonts and profiles\n\nA font list lets you switch the book's font with a tap, with a preview, instead of going through the typesetting menu. The author offers two editions that differ only here: one lists just the fonts placed directly in the `fonts` folder, the other lists every font KOReader knows, including built-in fonts and subfolders. Pick whichever matches how you store your fonts.\n\nThe panel also lists your saved KOReader profiles. Tap one to apply it, use the plus button to add the current settings as a new profile, and long-press to delete one.\n\n## Using it\n\nThe panel can sit on the left or the right of the screen, to suit the hand you read with, and it remembers your choice. Close it with its X button or by tapping outside it. The plugin's entry is on the reading progress page, but the author recommends binding the open and close action to a gesture; it is listed among the reader gestures. You need a recent version of KOReader.\n\nThe plugin's menus and documentation are in Chinese.\n\n## Who it suits\n\nIt suits readers who jump around in books, such as textbooks, reference works or long novels with many chapters, and want the contents and bookmarks one gesture away without losing sight of the page.",
+ "install_md": "Copy the `sidetoc.koplugin` folder into `koreader/plugins/` so that `main.lua` sits directly inside it, then restart KOReader. Bind the open and close action to a gesture.",
+ "faq": [
+  {
+   "q": "Does the panel cover the whole page?",
+   "a": "No. It slides in from the side, so the page stays visible."
+  },
+  {
+   "q": "Can I put the panel on the left?",
+   "a": "Yes. Choose left or right; the choice is remembered."
+  },
+  {
+   "q": "Why are some of my fonts missing?",
+   "a": "One edition lists only fonts directly in the fonts folder. Use the other edition to see every font KOReader knows."
+  },
+  {
+   "q": "Does it use KOReader's own bookmarks?",
+   "a": "Yes. It shows and manages KOReader's existing bookmarks."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Lightweight e-ink side panel: TOC navigation, bookmarks, font switching, profiles",
+   "source": "README intro"
+  },
+  {
+   "claim": "TOC: current chapter in bold, expand/collapse, pagination; page arrows, long-press jumps ten, long-press page number; swipe only affects the panel",
+   "source": "README 侧边目录; 智能目录分页; 滑动操作说明"
+  },
+  {
+   "claim": "Bookmarks: KOReader's native bookmarks; tap to jump, long-press to delete",
+   "source": "README 书签管理"
+  },
+  {
+   "claim": "Font list with preview; two editions: fonts root only vs all fonts",
+   "source": "README 快捷字体切换; 两个版本说明"
+  },
+  {
+   "claim": "Profiles: read existing configs, tap to apply, + to add, long-press to delete",
+   "source": "README 配置文件"
+  },
+  {
+   "claim": "Left or right side, remembered",
+   "source": "README 自定义侧边栏位置"
+  },
+  {
+   "claim": "Close via X or tapping outside",
+   "source": "README 便捷关闭方式"
+  },
+  {
+   "claim": "Entry on the reading progress screen; recommended gesture binding (reader gestures)",
+   "source": "README intro"
+  },
+  {
+   "claim": "Needs latest KOReader",
+   "source": "README title note"
+  },
+  {
+   "claim": "Menus and README in Chinese",
+   "source": "README"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "3023b1f57f0f6edbf6633ee85fb8ebc24ad1833b7510dea349cc25589067247f",
+ "approved": true
+}

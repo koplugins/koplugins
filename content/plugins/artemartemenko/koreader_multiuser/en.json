@@ -1,0 +1,86 @@
+{
+ "id": "artemartemenko/koreader_multiuser",
+ "title": "MultiUser KOReader Plugin: Separate Profiles on One Reader",
+ "description": "MultiUser adds user profiles to KOReader, each with its own settings, history, reading statistics and plugins, so a family can share one e-reader.",
+ "tagline": "Separate KOReader profiles on one device, each with its own settings, history and statistics",
+ "summary_md": "## What MultiUser does\n\nE-readers are personal devices, but in many homes one reader is shared: between partners, or between a parent and a child. KOReader has no notion of users, so everyone ends up in the same history, the same statistics and the same settings. MultiUser adds profiles. Each profile has its own settings, reading history, cache, screenshots and reading statistics, kept apart from the others.\n\n## Using profiles\n\nAfter installation, a Users entry appears in the menu, and a \"Switch user…\" shortcut sits in the main menu. Create a profile for each person and switch between them whenever the reader changes hands. Each profile also remembers its own front-light brightness and warmth.\n\nThe profile picker can be a list or a grid of tiles, and each profile can have an avatar picture; square images, around 512 by 512 pixels in PNG or JPEG, work best. You can also have the device ask who is reading when it wakes up, after it has been idle for a set time.\n\n## Plugins and books\n\nPlugins installed in KOReader's normal plugins folder are available to every profile. A profile can also have extra plugins of its own, loaded on top of the shared ones. Patches can differ per profile too.\n\nBooks are a different matter. KOReader tracks reading position, bookmarks and highlights by the book's file, so if two people read the very same file, they share one position. To keep progress separate, give each person their own copy of the book in their own folder.\n\nThe existing KOReader setup becomes the default profile, so nothing you already have is lost, and you can rename it.\n\n## Installing: two parts\n\nMultiUser needs both a plugin and a user patch. The patch runs before KOReader's interface starts and points it at the right profile's data; the plugin provides the menu and profile management. Our download button takes you to the author's repository, which contains both. Copy the `multiuser.koplugin` folder into KOReader's plugins folder and the `1-multiuser.lua` file into KOReader's patches folder, then restart.\n\n## If something goes wrong\n\nIf KOReader does not start properly after you create a profile, remove the `users` folder and the `users.lua` file from KOReader's main folder and restart. KOReader is then back to a single user.\n\n## Who it suits\n\nIt suits households that share one e-reader and want everyone's history and statistics kept apart. The author has tested it on Kindle and Android.",
+ "install_md": "Copy the `multiuser.koplugin` folder into KOReader's plugins folder and `1-multiuser.lua` into KOReader's `patches` folder. Both are in the author's repository. Restart KOReader and open Users in the menu.",
+ "faq": [
+  {
+   "q": "Do two people reading the same book keep separate places?",
+   "a": "Only if each has their own copy of the file. Reading positions and highlights are tied to the book file."
+  },
+  {
+   "q": "Why are there two parts to install?",
+   "a": "The patch points KOReader at the right profile's data before it starts; the plugin provides the menu. Both are needed."
+  },
+  {
+   "q": "Will I lose my current settings?",
+   "a": "No. Your existing setup becomes the default profile."
+  },
+  {
+   "q": "How do I undo it if KOReader stops starting?",
+   "a": "Delete the users folder and users.lua file from KOReader's main folder and restart."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Plugin and patch for isolated user profiles: settings, history, cache, screenshots, statistics, patches; plugins shared plus per-profile extras",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Per-profile frontlight brightness and warmth",
+   "source": "README Features"
+  },
+  {
+   "claim": "User picker list or tile grid; avatars (square, 512×512, PNG/JPEG)",
+   "source": "README Features; Profile avatars"
+  },
+  {
+   "claim": "Unlock screen asks for user on wake with idle timeout",
+   "source": "README Features"
+  },
+  {
+   "claim": "'Switch user…' shortcut in the main menu; Users entry",
+   "source": "README Features; Installation"
+  },
+  {
+   "claim": "Two parts: 1-multiuser.lua in patches, multiuser.koplugin in plugins; both required",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Default profile uses the standard data directory; can be renamed",
+   "source": "README Profile data layout"
+  },
+  {
+   "claim": "Position, bookmarks, highlights tracked per file path; separate copies for separate progress",
+   "source": "README Profile data layout note"
+  },
+  {
+   "claim": "Troubleshooting: remove users/ folder and users.lua",
+   "source": "README Troubleshooting"
+  },
+  {
+   "claim": "Tested on Kindle and Android",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Downloads go to the author's GitHub (hosting opted out on 2026-12-16)",
+   "source": "data/hosting.json (cb4f501)"
+  },
+  {
+   "claim": "Licence GPL-3.0 (GitHub shows NOASSERTION)",
+   "source": "LICENSE file"
+  },
+  {
+   "claim": "Category changed from interface to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "d6971cfe178febe306f1b48135c5b630ee853360d56d44e64054edb2b36870f5",
+ "approved": true
+}

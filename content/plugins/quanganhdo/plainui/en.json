@@ -1,0 +1,74 @@
+{
+ "id": "quanganhdo/plainui",
+ "title": "Plain UI KOReader Plugin: A Minimal Library and Reader",
+ "description": "Plain UI gives KOReader a minimal library by book, series, author and tag, plus swipe-down reading tools, typography profiles and a page preview. Features.",
+ "tagline": "A minimal library by book, series, author and tag, with simple swipe-in reading controls",
+ "summary_md": "## What Plain UI does\n\nPlain UI replaces KOReader's library and reading controls with a quieter, simpler interface, while keeping KOReader underneath. It takes ideas from the Simple UI and Project: Title plugins, and its reading toolbar is modelled on the reading menu of Kobo's own software. KOReader's full menus stay one tap away through small arrows at the screen edges.\n\n## The library\n\nBrowse your books by Books, Series, Authors and Tags, either as a grid of covers or as a detailed list. Tapping the current tab again opens filters for reading status and the sort order; Last read lists your most recent books first and unread ones last, and you can leave out folders you do not want to see. When looking at an author, series or tag, you can add more filters to narrow the results.\n\n## While reading\n\n- **Swipe down** for the reading toolbar: typography, recently read books, reading statistics, front light, Wi-Fi, battery and more.\n- **Swipe up from the bottom edge** for navigation: a page preview you can drag or swipe through without losing your place, chapters, bookmarks, the table of contents and search. A Return link takes you back, and Back and Forward links let you retrace your jumps.\n\nBookmarks can be added or removed from the preview without leaving your page.\n\n## Typography profiles\n\nThree typography profiles hold your preferred fonts and spacing. Pick one for a book, adjust it, and the changes are remembered for that book; an asterisk shows which settings differ from the profile. You can update the profile for other books, or reset a book to it. Profiles apply to reflowable books such as EPUB; PDFs and other fixed-page documents use the same toolbar and navigation.\n\n## Setting it up\n\nTurn off any other plugin that replaces the library or reader interface, make sure KOReader's built-in Cover Browser is on, and restart. Reading statistics, battery statistics, progress sync and cloud storage are optional and add their features to Plain UI when enabled. The author tested this release with KOReader 2026.03. A full user guide comes with the download and is also online.\n\n## Who it suits\n\nIt suits readers who find KOReader's menus busy and want a clean, book-first interface without giving up what KOReader can do.",
+ "install_md": "Copy the `plainui.koplugin` folder into KOReader's `plugins` folder, disable other library or reader interface replacements, keep Cover Browser enabled and restart KOReader.",
+ "faq": [
+  {
+   "q": "Can I still reach KOReader's own menus?",
+   "a": "Yes. The arrows at the screen edges open KOReader's native menus."
+  },
+  {
+   "q": "Does it work with Simple UI or Project: Title?",
+   "a": "Turn off other library or reader interface replacements before using Plain UI."
+  },
+  {
+   "q": "Do typography profiles work with PDFs?",
+   "a": "No. Profiles apply to reflowable books such as EPUB. PDFs still get the toolbar and navigation."
+  },
+  {
+   "q": "Which KOReader version was it tested with?",
+   "a": "KOReader 2026.03. Other versions may work but are not verified."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Minimal library and reading interface; inspired by SimpleUI and Project: Title; toolbar inspired by Kobo Nickel",
+   "source": "README intro; Credits"
+  },
+  {
+   "claim": "Native menus via the edge chevrons",
+   "source": "README Features"
+  },
+  {
+   "claim": "Books, Series, Authors, Tags in cover grids or lists; filters and sorting; Exclude folders; Last read",
+   "source": "README Features; Quick controls"
+  },
+  {
+   "claim": "Swipe down while reading: typography, recent books, reading stats, other tools",
+   "source": "README Features"
+  },
+  {
+   "claim": "Swipe up from bottom: page preview, chapters, bookmarks, TOC, search; Return; Back/Forward links",
+   "source": "README Features; Quick controls"
+  },
+  {
+   "claim": "Three typography profiles; per-book adjustments; asterisk marks saved adjustments; Save profile; Reset",
+   "source": "README Features; Quick controls"
+  },
+  {
+   "claim": "Profiles apply to reflowable books; fixed-page documents supported",
+   "source": "README Features"
+  },
+  {
+   "claim": "Disable other UI replacements; Cover browser required; optional Reading statistics, Battery statistics, Progress sync, Cloud storage",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Tested with KOReader v2026.03-81",
+   "source": "README Installation"
+  },
+  {
+   "claim": "User guide online and in the ZIP (docs/index.html)",
+   "source": "README intro"
+  }
+ ],
+ "readme_sha": "61863b20ac015ac20c86ce8fc93cd19bdc16493e0945db3d2791e1c998be9fdd",
+ "approved": true
+}

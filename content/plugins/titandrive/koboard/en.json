@@ -1,0 +1,74 @@
+{
+ "id": "titandrive/koboard",
+ "title": "KOBoard KOReader Plugin: Your Android Keyboard in KOReader",
+ "description": "KOBoard lets KOReader on Android use your phone's own keyboard, such as Gboard or SwiftKey, with predictions and autocorrect. How it works and limits.",
+ "tagline": "Use your Android keyboard, with predictions and autocorrect, instead of KOReader's built-in one",
+ "summary_md": "## What KOBoard does\n\nKOReader draws its own on-screen keyboard. On an e-ink reader with no other keyboard that makes sense, but on Android, whether a phone, a tablet or an Android e-reader such as a Boox, it means giving up the keyboard you already know. KOReader's keyboard has no word predictions, no autocorrect and none of your settings. KOBoard replaces it with the Android system keyboard, so typing a search, a note or a book title feels the same as in any other app.\n\nOnce switched on, KOBoard takes over whenever a text field opens. You get your keyboard's suggestions and autocorrection, the composing text modern keyboards use, and normal backspace. The author has added specific fixes for Microsoft SwiftKey and for keyboards such as the Boox keyboard, which send some characters in an unusual way.\n\n## Only for Android\n\nThis plugin does nothing on Kindle, Kobo, PocketBook or other devices that are not Android. Install it only on an Android copy of KOReader.\n\n## Using it\n\nThe plugin has a small menu under Tools, KOBoard:\n\n- **Enable KOBoard** turns the Android keyboard on or off. Turn it off to go back to KOReader's own keyboard for a while.\n- **Notify on wake when update available** checks for new versions in the background.\n- The installed version entry checks GitHub for an update, and the built-in updater installs it.\n\nThere are also three gesture actions to enable, disable or toggle KOBoard.\n\n## How it works, and its limits\n\nAndroid keyboards normally talk to apps through a standard interface that KOReader does not use. KOBoard includes a small compiled Android component, loaded when the plugin starts, that receives what you type and passes it to KOReader through a file. The source for that component is in the repository, with instructions to build it yourself.\n\nThe author calls the plugin experimental. Typing, backspace, suggestions and autocorrect work, but selecting text and moving the cursor may behave differently depending on your device, Android version, KOReader version and keyboard app.\n\n## Who it suits\n\nIt suits people who use KOReader on an Android phone, tablet or e-reader and type often enough to miss their usual keyboard. The README states the MIT licence, though the repository has no separate licence file.",
+ "install_md": "Copy the `koboard.koplugin` folder to `/sdcard/koreader/plugins/` on your Android device and restart KOReader. Then turn on Enable KOBoard under Tools, KOBoard.",
+ "faq": [
+  {
+   "q": "Does it work on Kindle or Kobo?",
+   "a": "No. KOBoard only works with KOReader on Android devices."
+  },
+  {
+   "q": "Can I switch back to KOReader's keyboard?",
+   "a": "Yes. Turn off Enable KOBoard under Tools, KOBoard, or use the toggle gesture."
+  },
+  {
+   "q": "Does it work with SwiftKey?",
+   "a": "Yes. The author has added specific fixes for Microsoft SwiftKey and for keyboards such as the Boox keyboard."
+  },
+  {
+   "q": "Why does the cursor sometimes behave oddly?",
+   "a": "Selection and cursor movement depend on the device and keyboard app. The plugin is still experimental."
+  }
+ ],
+ "works_on": "Android",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Replaces KOReader's built-in keyboard with the Android system IME",
+   "source": "README intro"
+  },
+  {
+   "claim": "Android only; does nothing on Kindle, Kobo or other non-Android devices",
+   "source": "README note"
+  },
+  {
+   "claim": "Experimental; behaviour may vary",
+   "source": "README note; Limitations"
+  },
+  {
+   "claim": "Predictive text, autocorrect, SwiftKey compatibility, composing text, backspace",
+   "source": "README Features"
+  },
+  {
+   "claim": "Fix for keyboards (e.g. Boox) sending characters as key presses",
+   "source": "v0.6.6 release notes"
+  },
+  {
+   "claim": "Tools > KOBoard: Enable KOBoard, Notify on wake when update available, Installed version check",
+   "source": "README Menu and updates"
+  },
+  {
+   "claim": "Dispatcher actions koboard_enable, koboard_disable, koboard_toggle",
+   "source": "README Menu and updates"
+  },
+  {
+   "claim": "Embeds a compiled Java component (DexClassLoader); input passed via a file bridge; source and build instructions included",
+   "source": "README How it works; Building from source"
+  },
+  {
+   "claim": "Selection and cursor movement may vary",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "README says MIT; no LICENSE file in repo",
+   "source": "README License; GitHub metadata"
+  }
+ ],
+ "readme_sha": "19b5940e786a46670d7defc05a4710868e80d4cdeb698364d1f257adac94da77",
+ "approved": true
+}

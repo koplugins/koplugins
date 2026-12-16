@@ -1,0 +1,74 @@
+{
+ "id": "karpushchenko/fastreader",
+ "title": "FastReader KOReader Plugin: Speed Reading One Word at a Time",
+ "description": "FastReader adds RSVP speed reading to KOReader: words flash one at a time in a fixed spot, at a speed you choose. Settings, e-ink limits and tips.",
+ "tagline": "Speed reading with RSVP: words shown one at a time in a fixed spot, at the speed you choose",
+ "summary_md": "## What FastReader does\n\nWhen you read normally, your eyes jump along each line, and much of the time goes into those jumps. Rapid serial visual presentation, or RSVP, does it differently: the words appear one after another in the same spot, so your eyes stay still. Many people find they can read faster this way, at least for some kinds of text. FastReader brings RSVP to KOReader.\n\nTurn on tap-to-launch, tap any text on the page, and the reading window starts showing the book from that point, word by word. Tap the window, or press Back, to stop. When you start again on the same page, the plugin remembers where you stopped and can mark the spot. At the end of a page it carries on with the next one by itself.\n\n## Settings\n\n- **Speed:** anything from 1 to 1,000 words per minute, with presets from 100 to 500. Arrow buttons adjust it one word at a time, or by 25 when held.\n- **Preview words:** show between one and ten words at once, which gives more context. The author suggests three to five.\n- **Optimal alignment:** each word can be placed so that its focus point sits on a crosshair, which helps your eye find it, or simply be centred.\n- **Stable width:** the reading window keeps the same size, so it does not jump about between words.\n\nIt works with EPUB, MOBI, PDF and other formats with real text, in any language KOReader can show. Scanned PDFs without a text layer will not work.\n\n## On e-ink\n\nE-ink screens refresh slowly, and that sets a real limit. On e-ink, the plugin hides presets above 250 words per minute. To go faster, you first try a sample at that speed and confirm that you can read it. A reader on a Kindle Paperwhite reported that words became unclear at 250 or above. The author's advice is to start at 200 words per minute or lower and adjust to your screen. If the screen flashes often, KOReader's full-refresh setting can help, at the cost of more ghosting. On Android phones and tablets with ordinary screens, all speeds are available.\n\n## Tips from the author\n\nBegin slowly, around 150 to 200 words per minute, and increase gradually. Make sure you still understand what you read, since speed without comprehension is pointless. Take breaks; the plugin will resume where you left off.\n\n## Who it suits\n\nIt suits readers curious about speed reading, people who want to get through articles or non-fiction faster, and anyone who finds RSVP easier on the eyes.",
+ "install_md": "Extract the release into KOReader's `plugins/` directory so you have the `fastreader.koplugin` folder, then restart KOReader. Turn on Tap on Text to Launch RSVP under Settings, FastReader.",
+ "faq": [
+  {
+   "q": "What is RSVP?",
+   "a": "Rapid serial visual presentation: words appear one by one in a fixed spot, so your eyes do not have to move along the line."
+  },
+  {
+   "q": "How fast can I read on an e-ink screen?",
+   "a": "Start at 200 words per minute or lower. Above 250, many e-ink screens cannot refresh fast enough to show words clearly."
+  },
+  {
+   "q": "Can I see more than one word at a time?",
+   "a": "Yes. Show between one and ten words at once."
+  },
+  {
+   "q": "Does it work with PDFs?",
+   "a": "Yes, if the PDF has real text. Scanned PDFs without a text layer will not work."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "RSVP speed reading in KOReader; tap on text to launch; tap widget or Back to stop",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Resume position per page; position indicator; continues to next page",
+   "source": "README Features"
+  },
+  {
+   "claim": "Speed 1-1000 WPM; presets 100-500; arrows ±1, hold ±25; saved across restarts",
+   "source": "README Speed Presets; custom speed"
+  },
+  {
+   "claim": "Preview 1-10 words; author tip 3-5",
+   "source": "README Features; Tips"
+  },
+  {
+   "claim": "Optimal View Point alignment on a crosshair, or centred",
+   "source": "README Features; Main Settings"
+  },
+  {
+   "claim": "Fixed-width widget",
+   "source": "README Features"
+  },
+  {
+   "claim": "E-ink: presets above 250 WPM hidden; Test speed and Keep this speed within 10 s; warning at ≥250",
+   "source": "README E-ink screens"
+  },
+  {
+   "claim": "Kindle Paperwhite report: words unclear at ≥250 WPM; start at 200 or lower; full refresh workaround",
+   "source": "README E-ink screens; Performance Issues"
+  },
+  {
+   "claim": "PDF, EPUB, MOBI and other text formats; non-extractable PDFs fail; UTF-8",
+   "source": "README Technical Details; Troubleshooting"
+  },
+  {
+   "claim": "Enable in Settings > More Tools > Plugins; Settings > FastReader",
+   "source": "README Installation; Quick Start"
+  }
+ ],
+ "readme_sha": "301f1103472d03190882c7e928f940bf2ffda314b9f23137e796f4d6891cb8a1",
+ "approved": true
+}

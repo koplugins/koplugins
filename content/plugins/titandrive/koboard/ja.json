@@ -1,0 +1,27 @@
+{
+ "id": "titandrive/koboard",
+ "title": "KOBoard：Android のキーボードを使う",
+ "description": "KOBoard は、Android 版 KOReader でいつもの Gboard や SwiftKey などのキーボードを、予測変換や自動修正つきで使えるようにします。仕組みと制限。",
+ "tagline": "KOReader 内蔵のキーボードの代わりに、予測変換と自動修正つきの Android キーボードを",
+ "summary_md": "## KOBoard でできること\n\nKOReader は画面のキーボードを自分で描いています。ほかにキーボードのない電子ペーパーの端末ならそれで筋が通りますが、Android ではスマートフォンでもタブレットでも Boox のような Android の電子書籍リーダーでも、使い慣れたキーボードを手放すことになります。KOReader のキーボードには予測変換も自動修正もなく、自分の設定も使えません。KOBoard はそれを Android のシステムキーボードに置き換えるので、検索、メモ、本のタイトルの入力が、ほかのアプリと同じ感覚になります。\n\nオンにすると、入力欄が開くたびに KOBoard が引き受けます。キーボードの候補と自動修正、最近のキーボードが使う変換中の文字、いつものバックスペースが使えます。作者は Microsoft SwiftKey や、一部の文字を変わった方法で送る Boox のキーボードなどのために、個別の修正を加えています。\n\n## Android 専用\n\nこのプラグインは、Kindle、Kobo、PocketBook など Android ではない端末では何もしません。Android 版の KOReader にだけ入れてください。\n\n## 使い方\n\nツール → KOBoard に小さなメニューがあります。\n\n- **Enable KOBoard** で Android のキーボードをオン・オフします。しばらく KOReader 自身のキーボードに戻したいときはオフにします。\n- **Notify on wake when update available** で、裏で新しい版を確認します。\n- インストール済みのバージョンの項目で GitHub の更新を確認し、内蔵のアップデーターで入れられます。\n\nKOBoard を有効、無効、切り替えにする三つのジェスチャー操作もあります。\n\n## 仕組みと制限\n\nAndroid のキーボードは普通、KOReader が使っていない標準の仕組みでアプリとやりとりします。KOBoard には、プラグインの起動時に読み込まれる小さなコンパイル済みの Android 部品が入っていて、入力を受け取り、ファイルを通して KOReader に渡します。その部品のソースはリポジトリにあり、自分でビルドする手順もあります。\n\n作者はこのプラグインを試験的なものとしています。入力、バックスペース、候補、自動修正は動きますが、文字の選択やカーソルの移動は、端末、Android の版、KOReader の版、キーボードアプリによって動きが違うことがあります。\n\n## 向いている人\n\nAndroid のスマートフォン、タブレット、電子書籍リーダーで KOReader を使っていて、いつものキーボードが恋しくなるほど入力する人に向いています。README には MIT ライセンスと書かれていますが、リポジトリに別のライセンスファイルはありません。",
+ "install_md": "`koboard.koplugin` フォルダーを Android 端末の `/sdcard/koreader/plugins/` にコピーし、KOReader を再起動します。次に ツール → KOBoard で Enable KOBoard をオンにします。",
+ "faq": [
+  {
+   "q": "Kindle や Kobo で使えますか？",
+   "a": "いいえ。KOBoard は Android 端末の KOReader でだけ動きます。"
+  },
+  {
+   "q": "KOReader のキーボードに戻せますか？",
+   "a": "はい。ツール → KOBoard で Enable KOBoard をオフにするか、切り替えのジェスチャーを使います。"
+  },
+  {
+   "q": "SwiftKey で使えますか？",
+   "a": "はい。作者は Microsoft SwiftKey や Boox のキーボードなどのための個別の修正を加えています。"
+  },
+  {
+   "q": "カーソルの動きがときどきおかしいのはなぜですか？",
+   "a": "選択とカーソルの動きは端末とキーボードアプリによって変わります。プラグインはまだ試験的です。"
+  }
+ ],
+ "source_sha": "7b6ae7fa66a96a60effb26db769f9615410a45a53cc142cd024dad2a919b83e1"
+}

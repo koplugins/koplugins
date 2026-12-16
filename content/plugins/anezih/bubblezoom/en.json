@@ -1,0 +1,70 @@
+{
+ "id": "anezih/bubblezoom",
+ "title": "Bubble Zoom KOReader Plugin: Enlarge Speech Bubbles",
+ "description": "Bubble Zoom magnifies a single speech bubble on a comic or manga page when you tap it, and can translate it offline on some devices. How it works and settings.",
+ "tagline": "Tap a speech bubble in a comic or manga to see it enlarged, with optional offline translation",
+ "summary_md": "## What Bubble Zoom does\n\nOn a small e-reader, a whole comic or manga page fits on the screen, but the lettering in the speech bubbles is often too small to read comfortably. Zooming the whole page means scrolling around and losing the layout. Bubble Zoom takes a lighter approach: tap or long-press a speech bubble, and that bubble alone appears enlarged in an overlay on top of the page. Close it and you are back on the full page, exactly where you were.\n\n## How it finds the bubble\n\nThe plugin has no list of bubble positions; it works them out from the image at the moment you tap. It turns the area around your finger into black and white with an adaptive method that copes with uneven shading, fills outward from where you tapped to find the edges of the bubble, and closes small gaps in the outline. A full-shape mode can capture irregular bubbles more completely. If it cannot find a bubble at that spot, it tells you.\n\nYou can change how large the overlay shows the bubble, how much margin is added around it, and the width of the outline. Advanced settings expose the detection parameters, such as contrast, window size and the minimum size of a bubble, with an explanation of each on a long press and a button to restore the defaults. Most readers will not need them, but they help with unusual art styles.\n\n## Offline translation\n\nTogether with the same author's Offline Translator plugin, Bubble Zoom can read the text in an enlarged bubble and translate it on the device, without an internet connection. It can translate every bubble automatically, or only when you long-press an enlarged one. You choose the language direction and the text recognition engine: PPOCR is usually best for comics and mixed text, Manga OCR for Japanese manga with vertical text, and Tesseract is a small fallback. This part works only on desktop Linux and 64-bit Android builds of KOReader, and the translator and its data files are installed separately.\n\n## Using it\n\nThe settings are in the typesetting menu, the second from the left, while a comic is open. The author notes that the image processing was first designed by hand and then adapted with the help of an AI model.\n\n## Who it suits\n\nIt suits comic and manga readers who like seeing the whole page but need help with small lettering, and language learners reading manga in another language.",
+ "install_md": "Copy the `bubblezoom.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open a comic and find Bubble Zoom in the typesetting menu.",
+ "faq": [
+  {
+   "q": "Do I need to prepare my comics?",
+   "a": "No. Bubbles are detected from the image when you tap them."
+  },
+  {
+   "q": "Can it translate speech bubbles?",
+   "a": "Yes, with the Offline Translator plugin installed, on desktop Linux and 64-bit Android only."
+  },
+  {
+   "q": "Why does it say no bubble was found?",
+   "a": "Detection works best on clearly outlined bubbles. Try tapping nearer the middle of the bubble, or adjust the advanced settings."
+  },
+  {
+   "q": "Which OCR engine should I use for Japanese manga?",
+   "a": "The author recommends Manga OCR for vertical, multi-line Japanese bubbles."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Magnifies a speech bubble by tapping or long-pressing it; settings in the Typesetting menu (second from left)",
+   "source": "README intro"
+  },
+  {
+   "claim": "Detection: Sauvola thresholding, flood fill, morphological closing; full shape extraction option",
+   "source": "README Disclosure; source strings; v1.1.0 notes"
+  },
+  {
+   "claim": "Overlay zoom factor, padding ratio, outline width; advanced parameters with long-press help and reset",
+   "source": "Source strings"
+  },
+  {
+   "claim": "'No bubble found' message",
+   "source": "Source strings"
+  },
+  {
+   "claim": "Offline Translator integration: automatic translation or on long-press; direction; OCR engines PPOCR, Manga OCR, Tesseract",
+   "source": "README Offline Translator Integration; source strings"
+  },
+  {
+   "claim": "Translator integration only on Linux x86_64 and Android arm64-v8a; installed separately",
+   "source": "README Offline Translator Integration"
+  },
+  {
+   "claim": "Image processing designed as a C# proof of concept, adapted with ChatGPT",
+   "source": "README Disclosure"
+  },
+  {
+   "claim": "Updated for KOReader 2026.07",
+   "source": "v1.2.1 notes"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "b422466b8ccfd80a23e1bc111a453ed241bba53e9269263f729713729a3fe67c",
+ "approved": true
+}

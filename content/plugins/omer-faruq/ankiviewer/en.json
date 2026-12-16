@@ -1,0 +1,82 @@
+{
+ "id": "omer-faruq/ankiviewer",
+ "title": "Anki Viewer KOReader Plugin: Study Flashcards on E-ink",
+ "description": "Anki Viewer imports Anki decks (.apkg) into KOReader and lets you review the flashcards offline with spaced repetition. Importing, field mapping and settings.",
+ "tagline": "Import Anki decks and review the flashcards offline on your e-reader, with spaced repetition",
+ "summary_md": "## What Anki Viewer does\n\nAnki is a popular flashcard program that shows each card just before you are likely to forget it, a method called spaced repetition. It is widely used for languages, medicine and exam preparation. Anki Viewer lets you study Anki decks on your e-reader. Your eyes get a break from the phone screen, and you can review anywhere, without a connection.\n\n## Getting your decks in\n\nExport one or more decks from Anki on your computer or phone as `.apkg` files, or download shared decks from AnkiWeb, and copy them into the plugin's shared folder in KOReader's data folder. The plugin creates that folder itself on first run. Open Tools, Anki Viewer, tap Import and pick a file. The cards are converted into a local deck on the device.\n\nWhen you update a deck in Anki and import it again, you can merge it and keep your progress: new cards are added and edited cards get their new text. You can also merge and remove cards you deleted in Anki, or replace the deck and start over. The deck stays on the device even if you delete the original file.\n\n## Studying\n\nChoose a deck, look at the front of a card, tap Show answer, and rate yourself: Again, Hard, Good or Easy. The rating decides when the card comes back. Tap a long card to read it in full in a scrollable window, and delete cards you no longer want.\n\nAnki decks can have many fields, such as the word, a translation, an example and a hint. A field mapping dialog lets you choose which fields appear on the front and which on the back, deck by deck, without losing your progress.\n\n## Settings\n\n- **Full-screen mode** for more room on the card.\n- **Minimum interval** of one, three, seven or fourteen days, so cards do not come back too often.\n- **Daily new card limit** to control how many new cards you see each day.\n- **Random order** for cards due on the same day.\n- Larger tap areas for the rating buttons.\n\n## Limits\n\nThe plugin is for studying on the device only: progress is not synced back to Anki. Advanced Anki features such as complex card templates, add-ons and custom schedulers are not reproduced; cards become simple front and back pairs suited to e-ink. The author notes that the plugin was made with the help of an AI coding tool.\n\n## Who it suits\n\nIt suits Anki users who want to do their reviews on a calmer screen, and readers learning vocabulary alongside their books.",
+ "install_md": "Copy the `ankiviewer.koplugin` folder into KOReader's plugins folder and restart KOReader. Put your `.apkg` files in the plugin's shared folder, then open Tools, Anki Viewer and tap Import.",
+ "faq": [
+  {
+   "q": "Does it sync with Anki?",
+   "a": "No. You import decks from .apkg files and study on the device. Progress is not sent back to Anki."
+  },
+  {
+   "q": "Can I update a deck without losing my progress?",
+   "a": "Yes. Import the new export and choose Merge (keep progress)."
+  },
+  {
+   "q": "Which fields appear on the cards?",
+   "a": "You choose. The field mapping dialog sets which fields show on the front and back of each deck."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "No. Once imported, decks are studied offline."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Imports Anki .apkg exports into a local database; offline study",
+   "source": "README Overview"
+  },
+  {
+   "claim": "Files go in the ankiviewer/shared folder in KOReader's data directory; created on first run",
+   "source": "README Where to put .apkg files"
+  },
+  {
+   "claim": "Tools > Anki Viewer > Import lists .apkg files",
+   "source": "README Basic usage 2-3"
+  },
+  {
+   "claim": "Re-import options: Merge (keep progress), Merge and remove cards not in file, Replace (reset progress)",
+   "source": "README Basic usage 3"
+  },
+  {
+   "claim": "Field mapping for front and back; keeps progress",
+   "source": "README Basic usage 4"
+  },
+  {
+   "claim": "Study: Decks, Show answer, Again/Hard/Good/Easy, delete cards, tap for full text",
+   "source": "README Basic usage 5"
+  },
+  {
+   "claim": "Deck stays after removing the .apkg",
+   "source": "README Basic usage"
+  },
+  {
+   "claim": "Fullscreen mode, minimum interval 1d/3d/7d/14d, randomize, daily new card limit, larger touch areas",
+   "source": "README Features"
+  },
+  {
+   "claim": "Local study focus; advanced Anki features not reproduced; simple front/back",
+   "source": "README Notes and limitations"
+  },
+  {
+   "claim": "Prepared with Windsurf (AI)",
+   "source": "README Credits"
+  },
+  {
+   "claim": "No sync back to Anki",
+   "source": "README (local study only); please confirm"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "5cb68e7925851a711200005a45e34d6057e2464a94073bdfc6bef59d00fbaf13",
+ "approved": true
+}

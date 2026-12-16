@@ -1,0 +1,78 @@
+{
+ "id": "kitanacode/booknookcharms",
+ "title": "Book Nook Charms KOReader Plugin: Decorative Bookmarks",
+ "description": "Book Nook Charms replaces KOReader's plain corner bookmark with ribbon and dog-ear charms, in colour, night and grayscale e-ink styles. Charm Studio and tips.",
+ "tagline": "Swap KOReader's plain corner bookmark for ribbon and dog-ear charms, in colour or grayscale",
+ "summary_md": "## What Book Nook Charms does\n\nWhen you bookmark a page in KOReader, a small triangle appears in the top corner. It does its job, but it is plain. Book Nook Charms lets you replace it with something prettier: a hanging ribbon, a folded dog-ear corner, in a choice of colours and designs. It is a small, cosy plugin for people who like their reading screen to feel a little more like a paper book.\n\n## The charms\n\nCharms come in four kinds:\n\n- **Ribbons:** long bookmark ribbons hanging from the top of the page.\n- **Dog-ears:** folded page corners.\n- **Night charms:** designs made for dark pages and night mode.\n- **E-ink charms:** grey-only designs for screens without colour.\n\nThe e-ink set deserves a word. On a black-and-white screen, colours such as cream, gold or blush that differ only in warmth can look identical. So the e-ink charms use six clearly different grey shades, from very light Frost to near-black Obsidian, each as a ribbon, a dog-ear and matching night versions. Colour charms are there for colour e-readers.\n\n## Charm Studio\n\nCharm Studio is where you set up the current charm. Pick a charm, change its size in small steps, and nudge it down from the top or in from the right edge. Quick presets place it as a corner, a ribbon or a smaller \"tucked\" look. From the Studio you can also save the charm for the current book, make it your default for all books, or store it as your day or night charm. Cancel puts everything back, and Reset returns to KOReader's original corner bookmark.\n\n## Everyday use\n\nSave favourite charms and cycle through them from the menu or with a gesture. A day and night pair switches charm automatically with KOReader's night mode. Each book can have its own charm, with a default for the rest. Menus show small symbols next to each name, so you can tell ribbons, dog-ears and grey shades apart at a glance. You can also add your own charm images; starter templates are included.\n\nThe menu appears in KOReader's typesetting menu, the second button at the top, while a book is open.\n\n## Compatibility\n\nThe author designed it with Kobo readers in mind. It may also work on Kindle and older Kobo models, depending on the KOReader version; older versions may lack some menus or gesture actions.\n\n## Who it suits\n\nIt suits readers who enjoy small decorative touches and want their bookmarks to look like the real thing.",
+ "install_md": "Copy the `booknookcharms.koplugin` folder into `koreader/plugins/` and restart KOReader. Open a book and find Book Nook Charms in the typesetting menu.",
+ "faq": [
+  {
+   "q": "Where is the menu?",
+   "a": "In KOReader's typesetting menu, the second button at the top. It only appears while a book is open."
+  },
+  {
+   "q": "Which charms suit a black-and-white screen?",
+   "a": "The e-ink charms. They use six clearly different grey shades instead of colours."
+  },
+  {
+   "q": "Can each book have its own charm?",
+   "a": "Yes. Save a charm for one book, or set a default for all the others."
+  },
+  {
+   "q": "Can I go back to KOReader's normal bookmark?",
+   "a": "Yes. Use Reset in Charm Studio."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Decorates the reading screen with bookmark charms (ribbons, dog-ears) replacing the corner bookmark",
+   "source": "README intro; Charm Studio (Reset restores original corner bookmark)"
+  },
+  {
+   "claim": "Charm types: Ribbon, Corner (dog-ear), Night, E-ink",
+   "source": "README Charm Types"
+  },
+  {
+   "claim": "E-ink grayscale shades Frost, Pearl, Smoke, Dither, Oil Slick, Obsidian; ribbon, dog-ear and night versions",
+   "source": "README About E-ink Charms"
+  },
+  {
+   "claim": "Charm Studio: choose mark, size in 0.1x steps, placement, presets Corner/Ribbon/Tucked, Save, Set Day/Night, Default, Reset, Cancel",
+   "source": "README Charm Studio"
+  },
+  {
+   "claim": "Favourites; cycle via menu or Reader gesture; per-book or default charm; day/night pair",
+   "source": "README What You Can Do"
+  },
+  {
+   "claim": "Menu symbols as previews",
+   "source": "README Charm Menu Symbols"
+  },
+  {
+   "claim": "Own charms in custom_icons/; SVG templates included",
+   "source": "README Folders; Adding Your Own Charms"
+  },
+  {
+   "claim": "Menu in the Typesetting menu (second button) when a book is open",
+   "source": "README Installation 5"
+  },
+  {
+   "claim": "Designed with Kobo in mind; may work on Kindle and older Kobo depending on KOReader version",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Day/night pair switches with night mode",
+   "source": "Inference from 'Day/Night Pair'; please confirm"
+  },
+  {
+   "claim": "Category changed from other to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "6bb0923ebff4811ffbcff18351d0c14d83063ff2b1e06ebf6954740c2d85c7d3",
+ "approved": true
+}

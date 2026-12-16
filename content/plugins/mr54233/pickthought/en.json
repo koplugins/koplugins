@@ -1,0 +1,78 @@
+{
+ "id": "mr54233/pickthought",
+ "title": "PickThought KOReader Plugin: WeRead Thoughts in Your Books",
+ "description": "PickThought brings highlights and readers' public thoughts from WeRead (微信读书) into your own EPUB books in KOReader, with comments in a popup. How it works.",
+ "tagline": "Brings WeRead's popular highlights and readers' public thoughts into your own EPUB books",
+ "summary_md": "## What PickThought does\n\nWeRead (微信读书) is one of China's biggest reading apps, and much of its charm is social: readers underline passages, and others leave short \"thoughts\" on them, which turn popular books into long conversations in the margins. If you read the same book as an EPUB in KOReader, all of that is missing. PickThought brings it over. Its motto is that the book is yours and the thoughts belong to the community, and the plugin puts the second into the first.\n\n## How it works\n\nSign in to your WeRead account by scanning a QR code, then link a book on your device to the same book on WeRead. The plugin downloads the book's highlights and readers' public thoughts, matches each quoted passage to the text in your EPUB, and marks it with a dotted underline. Tap an underline and a popup shows the thoughts on that passage. Long-press a thought to read its comments, with author and likes.\n\nTo do this, the plugin writes the marks into your EPUB file and replaces it in place. Your reading position is kept, and the original is saved as a `.orig` backup that you can restore with one tap, for one book or all of them.\n\n## Practical details\n\n- Syncing runs in the background, resumes after interruptions, keeps the device awake while it works, and splits very large books into batches.\n- The style of the underlines can be changed while reading: default, thin solid, thin dotted, or hidden.\n- Once a book is linked, its marks can be rebuilt offline.\n- The popup opens instantly, can sit in the centre or at the bottom of the screen, pages through long thoughts with the page buttons or taps, and can be resized. Fonts follow the book or stay fixed, with a fallback font for emoji.\n- Comment counts are fetched in the background once a list is shown, cached for a time you choose, and marked with a ❝ symbol.\n\n## Things to know\n\nThis is an unofficial plugin, not made by WeRead, and it needs a WeRead account. It needs KOReader 2026.03 or newer. It builds on two earlier WeRead plugins for KOReader. The menus and documentation are in Chinese; its menu entry is called 撷思 under Tools.\n\n## Who it suits\n\nIt suits WeRead users who prefer reading EPUBs in KOReader but miss the community's highlights and thoughts, especially for popular Chinese books.",
+ "install_md": "Copy the `pickthought.koplugin` folder into `koreader/plugins/` and fully restart KOReader. Open 撷思 under Tools, sign in with the QR code, link a book and sync.",
+ "faq": [
+  {
+   "q": "Does it change my EPUB files?",
+   "a": "Yes. It writes the marks into the book, but keeps a .orig backup that you can restore with one tap."
+  },
+  {
+   "q": "Do I need a WeRead account?",
+   "a": "Yes. You sign in by scanning a QR code with WeRead."
+  },
+  {
+   "q": "Can I hide the underlines?",
+   "a": "Yes. Switch the underline style to hidden while reading."
+  },
+  {
+   "q": "Is it an official WeRead plugin?",
+   "a": "No. It is an unofficial plugin made by a community developer."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.03",
+ "cjk": true,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Unofficial plugin: pulls highlights (underlines) and public thoughts (readreviews) from WeRead, aligns quotes and injects them into local EPUB",
+   "source": "README intro; 划线与想法"
+  },
+  {
+   "claim": "Replaces the original book in place; progress kept; .orig backup with one-tap restore; reset one or all",
+   "source": "README 划线与想法"
+  },
+  {
+   "claim": "Underline styles default / thin solid / thin dotted / hidden",
+   "source": "README 划线与想法"
+  },
+  {
+   "claim": "Background sync, resume, keeps device awake, batches of 200 chapters for large books",
+   "source": "README 划线与想法"
+  },
+  {
+   "claim": "Re-inject offline for bound books",
+   "source": "README 划线与想法"
+  },
+  {
+   "claim": "Popup: centre or bottom; pagination; size, font, contrast adjustable; emoji fallback font",
+   "source": "README 想法弹窗"
+  },
+  {
+   "claim": "Long-press a thought for comments (author, likes, text); comment counts lazily fetched and cached, marked ❝",
+   "source": "README 想法评论"
+  },
+  {
+   "claim": "Requires KOReader ≥ v2026.03",
+   "source": "README 环境"
+  },
+  {
+   "claim": "Tools > 撷思; QR login; bind book; sync",
+   "source": "README 安装"
+  },
+  {
+   "claim": "Derived from miuread-koreader and weread.koplugin; AGPL-3.0",
+   "source": "README 致谢"
+  },
+  {
+   "claim": "Batching is described as avoiding WeRead's risk controls (防风控); not mentioned in the text",
+   "source": "README 划线与想法; please confirm you are fine listing this"
+  }
+ ],
+ "readme_sha": "2fbc3a767727fdfa409c75a8b6519abc149e5c528945b83e0051ea3b6b37061c",
+ "approved": true
+}

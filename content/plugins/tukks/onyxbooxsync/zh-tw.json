@@ -1,0 +1,27 @@
+{
+ "id": "tukks/onyxbooxsync",
+ "title": "Onyx Progress Sync：在 Boox 書庫顯示進度",
+ "description": "Onyx Progress Sync 透過一個小型輔助 App，把你在 KOReader 的閱讀進度和閱讀時間顯示在 Onyx Boox 書庫和帳號中。設定與限制。",
+ "tagline": "把 KOReader 的進度、狀態和閱讀時間顯示在 Onyx Boox 書庫和帳號中",
+ "summary_md": "## Onyx Progress Sync 能做什麼\n\nOnyx Boox 電子書閱讀器執行的是 Android，很多 Boox 使用者會安裝 KOReader 當作閱讀 App。問題在於，Boox 自己的書庫完全不知道你在 KOReader 裡讀了什麼：書一直是「未開啟」，進度停在零，閱讀時間也不會算進 Boox 的統計或你的 Onyx 帳號。這個外掛解決了這個問題。你在 KOReader 閱讀時，它會把進度和閱讀時間傳給 Boox 系統，讓 Onyx 書庫顯示正確的百分比和狀態，你的書也會出現在 Boox 的「今日閱讀」和閱讀月曆中。\n\n## 同步哪些內容\n\n- **進度：**目前頁數和總頁數，在你翻頁幾秒後傳送，闔上書、裝置進入睡眠或讀到結尾時也會傳送。\n- **狀態：**閱讀中、未開啟或已讀完。讀到最後一頁，或在 KOReader 中把書標為已讀完，就會設為已讀完。\n- **閱讀時間：**每次翻頁都會記錄你在那一頁花了多少時間。此外，KOReader 自己的統計中已有的閱讀紀錄也會逐步補上，所以以前的閱讀也會出現，而且不會重複。\n\n不論有沒有登入 Onyx 帳號都能運作。\n\n檔案瀏覽器中的一個選單項目會掃描目前資料夾，一次更新裡面每本書的進度和紀錄。如果之後這些書沒有出現在 Onyx 書庫中，請在書庫設定中重新掃描資料夾，再執行一次。\n\n## 輔助 App\n\nKOReader 本身無法可靠地寫入 Boox 的書庫資料庫，所以外掛會把更新傳給一個小型的輔助 App，由它代為寫入。這個 App 沒有自己的畫面。安裝後，請長按它的圖示並選「Unfreeze」，因為 Boox 預設會凍結新安裝的 App。接著打開它一次，授予存取所有檔案的權限，它需要這個權限來讀取 KOReader 的統計。當 App 需要更新時，外掛會通知你。\n\n## 限制\n\n這個外掛只在 Android 的 Boox 裝置上有作用，在 Boox Go 7 上測試過。如果你也曾用 Boox 自己的閱讀器打開過同一本書，Onyx 帳號中的閱讀時間可能會和 KOReader 的統計略有不同。\n\n## 適合誰\n\n適合在 KOReader 裡閱讀、但希望 Boox 書庫和帳號也能反映自己閱讀狀況的 Boox 使用者。",
+ "install_md": "從作者的發行版安裝 `onyx-sync.apk`，解除凍結並打開一次以授予檔案存取權。接著把外掛複製到 `koreader/plugins/onyxbooxsync.koplugin`，然後重新啟動 KOReader。",
+ "faq": [
+  {
+   "q": "為什麼要另外裝一個 App？",
+   "a": "KOReader 本身無法可靠地寫入 Boox 的書庫資料庫，所以由一個小型輔助 App 代為寫入更新。"
+  },
+  {
+   "q": "需要 Onyx 帳號嗎？",
+   "a": "不需要。不論有沒有登入，進度和統計都會顯示在 Boox 書庫中。"
+  },
+  {
+   "q": "以前的閱讀會出現嗎？",
+   "a": "會。KOReader 統計中的閱讀紀錄會逐步補上，而且不會重複。"
+  },
+  {
+   "q": "在其他 Android 閱讀器上能用嗎？",
+   "a": "不能。它是為 Onyx Boox 裝置設計的，在 Boox Go 7 上測試過。"
+  }
+ ],
+ "source_sha": "f6f401ecaf126c8416174953ff8be587907d84e1ed47296b81405dd40db8bd63"
+}

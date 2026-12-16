@@ -1,0 +1,90 @@
+{
+ "id": "d0nizam/syncery",
+ "title": "Syncery KOReader Plugin: Sync Progress and Notes Everywhere",
+ "description": "Syncery syncs reading position, highlights, notes and book details between your KOReader devices through Syncthing or your own cloud storage, with no account.",
+ "tagline": "Syncs position, highlights, notes and book details between KOReader devices, via Syncthing or your cloud",
+ "summary_md": "## What Syncery does\n\nKOReader's built-in progress sync only carries your reading position, and it needs a sync server. If you read on more than one device, say an e-reader in bed and a phone on the bus, you probably want more to follow you: your highlights and notes, which books you finished, your ratings. Syncery syncs all of that between your KOReader devices, with no account and no third-party server in the middle.\n\n## What travels with you\n\n- **Reading position.** When another device is further ahead in a book, Syncery can jump you there automatically, ask first, or leave it to you.\n- **Highlights, notes and bookmarks.** Anything you delete lands in a trash bin, so it can be brought back.\n- **Book details:** whether you are reading, pausing or done with it, your stars, the collections it belongs to, your own summary, any title or author you changed, and a table of contents you made yourself.\n- **Font and layout** per book, if you want. This is off by default, because a size that suits a phone is wrong on a large e-reader.\n- **Reading statistics and vocabulary:** Syncery can trigger KOReader's own Statistics and Vocabulary Builder plugins to sync their data through your cloud storage on the same schedule.\n\nWhen two devices change the same book, the changes are merged rather than one overwriting the other. The one real clash, such as finished on one device and on hold on the other, is handled by a clear rule. A device that has been offline for weeks catches up when it reconnects.\n\n## How it moves data\n\nSyncery writes small plain-text files and leaves the copying to a transport you choose: **Syncthing**, which syncs directly between your devices, for example with the same author's KOSyncthing+ plugin, or your own **cloud storage** through KOReader's cloud storage feature: Dropbox, WebDAV or FTP. Because it only writes files, any device that runs a recent KOReader and one of those transports can take part, Android included.\n\n## Seeing it all\n\nA Sync Now button sends and fetches every book with a pending change, not just the open one, and discovers books your other devices have read that this one has never opened. A progress browser shows how far each device has got in every book and can take you to any of those positions, and an annotations view collects notes across devices. The plugin can update itself.\n\n## Who it suits\n\nIt suits people who read the same books on several devices and want their notes and status to follow them, while keeping their data on their own devices or storage.",
+ "install_md": "Copy the `syncery.koplugin` folder into KOReader's plugins directory and restart KOReader. Open Tools, Syncery and follow the setup guide for Syncthing or cloud storage.",
+ "faq": [
+  {
+   "q": "Do I need an account or a sync server?",
+   "a": "No. Syncery uses Syncthing between your devices, or your own Dropbox, WebDAV or FTP storage."
+  },
+  {
+   "q": "What happens if I change the same book on two devices?",
+   "a": "The changes are merged instead of overwriting each other. A rare true conflict is settled by a clear rule."
+  },
+  {
+   "q": "Does it sync font and margins?",
+   "a": "Only if you turn it on. It is off by default, since sizes that suit one device rarely suit another."
+  },
+  {
+   "q": "Does it work on Android?",
+   "a": "Yes. Any device with a recent KOReader and Syncthing or cloud storage can take part."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs reading progress, annotations, metadata and render settings across KOReader devices via Syncthing or cloud (Dropbox/WebDAV/FTP); no account or third-party server",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Position: jump to a device further ahead automatically, ask, or manual",
+   "source": "README Features"
+  },
+  {
+   "claim": "Highlights, notes, bookmarks; deleted ones go to a restorable Trash Bin",
+   "source": "README Features"
+  },
+  {
+   "claim": "Book details: status, star rating, collections, summary note, custom title/author, handmade TOC",
+   "source": "README Features"
+  },
+  {
+   "claim": "Font & layout sync optional, off by default",
+   "source": "README Features"
+  },
+  {
+   "claim": "Edits merge; Finished vs On hold clash handled",
+   "source": "README Features"
+  },
+  {
+   "claim": "Works offline; catches up on reconnect",
+   "source": "README Features"
+  },
+  {
+   "claim": "Whole-library Sync Now; discovers books from other devices",
+   "source": "README Features"
+  },
+  {
+   "claim": "Triggers KOReader Statistics and Vocabulary Builder sync via cloud storage",
+   "source": "README Features"
+  },
+  {
+   "claim": "Progress Browser across devices; annotations view",
+   "source": "README Features"
+  },
+  {
+   "claim": "Writes plain JSON; transports Syncthing (e.g. KOSyncthing+) or Cloud storage+; any device with recent KOReader",
+   "source": "README Supported devices; Dependencies"
+  },
+  {
+   "claim": "Menu Tools > Syncery; Check for plugin updates",
+   "source": "README Installation; Updating"
+  },
+  {
+   "claim": "Licence AGPL with attribution preamble (GitHub shows NOASSERTION)",
+   "source": "LICENSE file"
+  },
+  {
+   "claim": "The exact rule for the Finished vs On hold clash is not described in the text",
+   "source": "README Features (truncated); please confirm wording"
+  }
+ ],
+ "readme_sha": "59e85e88dbf5775b79bac12321e37753fbb57d111782becdbcac4f2426b72957",
+ "approved": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "renandeivison/quicksettings",
+ "title": "QuickSettings：控制面板分頁",
+ "description": "QuickSettings 在 KOReader 選單加上一個控制面板分頁，有 Wi-Fi、夜間模式等一鍵按鈕、燈光滑桿，以及整理選單的 Focus Mode。",
+ "tagline": "控制面板分頁：一鍵按鈕、燈光滑桿，以及隱藏用不到分頁的 Focus Mode",
+ "summary_md": "## QuickSettings 能做什麼\n\n在手機上，往下一滑就有一排快速開關。KOReader 沒有完全一樣的東西：Wi-Fi、夜間模式、旋轉和燈光分散在不同的選單裡。QuickSettings 在 KOReader 的主選單加上一個專屬分頁，不論在檔案瀏覽器或閱讀中，都放著你最常調整項目的圓形按鈕格，以及前光滑桿。\n\n## 按鈕\n\n內建就有 Wi-Fi、夜間模式、前光、旋轉和旋轉感應器、USB 連線、重新啟動、離開、睡眠、檔案搜尋和雲端儲存的按鈕。開啟中的項目會以實心圓圈表示。其他外掛的按鈕會自動出現，但只限於已安裝那些外掛時：例如 Calibre、Reading Streak、LocalSend、QuickRSS、OPDS、進度同步、KOReader 的閱讀統計，以及幾款益智遊戲。\n\n從 1.3 版開始，你也能自己建立按鈕，選擇圖示和動作。長按按鈕，或使用設定中的 Arrange buttons，就能重新排序或隱藏按鈕。\n\n亮度和色溫滑桿是膠囊形的，支援點擊、拖曳和滑動。如果你只想要按鈕，也可以把它們隱藏。打開 Wi-Fi 時，面板可以直接顯示可用的網路，你也可以讓 QuickSettings 成為每次最先打開的分頁。\n\n## Focus Mode\n\n每裝一個外掛，KOReader 的選單就可能多一個分頁。Focus Mode 幫你整理：點它的按鈕，勾選想隱藏的分頁，然後套用。KOReader 會重新啟動，之後不論在檔案瀏覽器或閱讀中，選單都只顯示你會用到的東西。QuickSettings 分頁本身永遠不會被隱藏，所以你隨時都能回來復原；閱讀時，回到書庫的分頁也一定會保留。你的選擇在重新啟動後仍會記住。\n\n## 注意事項\n\n外掛的圖示會在啟動時複製到 KOReader 的圖示資料夾，第一次需要重新啟動。它建立在社群中其他快速設定作品的構想上，作者也列名致謝。\n\n## 適合誰\n\n適合常常切換 Wi-Fi、燈光或螢幕方向，希望用一個熟悉的面板搞定的讀者，以及選單已經被外掛塞滿的人。",
+ "install_md": "把資料夾以 `quicksettings.koplugin` 的名稱複製到 KOReader 的 `plugins` 目錄，然後重新啟動 KOReader。主選單中會出現 QuickSettings 分頁。",
+ "faq": [
+  {
+   "q": "不裝其他外掛時有哪些按鈕？",
+   "a": "Wi-Fi、夜間模式、前光、旋轉、USB、重新啟動、離開、睡眠、檔案搜尋和雲端儲存。"
+  },
+  {
+   "q": "可以隱藏用不到的選單分頁嗎？",
+   "a": "可以。Focus Mode 會隱藏你勾選的分頁。QuickSettings 本身一直都在，所以可以復原。"
+  },
+  {
+   "q": "可以加入自己的按鈕嗎？",
+   "a": "可以。從 1.3 版開始，你可以建立有自己圖示和動作的按鈕。"
+  },
+  {
+   "q": "為什麼有些外掛的按鈕沒有出現？",
+   "a": "這些按鈕只有在安裝了對應的外掛時才會顯示。"
+  }
+ ],
+ "source_sha": "77499be494a4c008aedb05ec74cd1dfcb8d254551bbef558cdfb3fc8fc795714"
+}

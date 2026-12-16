@@ -1,0 +1,74 @@
+{
+ "id": "tukks/onyxbooxsync",
+ "title": "Onyx Progress Sync KOReader Plugin: Progress in Boox Library",
+ "description": "Onyx Progress Sync shows your KOReader reading progress and reading time in the Onyx Boox library and account, with a small companion app. Setup and limits.",
+ "tagline": "Shows KOReader progress, status and reading time in the Onyx Boox library and account",
+ "summary_md": "## What Onyx Progress Sync does\n\nOnyx Boox e-readers run Android, and many Boox owners install KOReader as their reading app. The catch is that Boox's own library knows nothing about what you read in KOReader: books stay \"unopened\", progress stays at zero and your reading time does not count in Boox's statistics or your Onyx account. This plugin fixes that. While you read in KOReader, it passes your progress and reading time to the Boox system, so the Onyx library shows the right percentage and status, and your books appear in Boox's \"Today's Read\" and reading calendar.\n\n## What gets synced\n\n- **Progress:** the current page and total pages, sent a few seconds after you turn a page, and also when you close a book, put the device to sleep or reach the end.\n- **Status:** reading, unopened or finished. Reaching the last page, or marking the book as finished in KOReader, sets it to finished.\n- **Reading time:** every page turn is recorded with how long you spent on the page. On top of that, the reading history that KOReader's own statistics already hold is added gradually, so older reading shows up too, without duplicates.\n\nIt works with or without a logged-in Onyx account.\n\nA menu entry in the file browser scans the current folder and updates progress and history for every book in it at once. If those books do not show up in the Onyx library afterwards, rescan your folders in the library's settings and run the scan again.\n\n## The companion app\n\nKOReader cannot write to Boox's library database reliably by itself, so the plugin sends its updates to a small companion app, which writes them for it. The app has no screen of its own. After installing it, long-press its icon and choose Unfreeze, because Boox freezes newly installed apps by default. Then open it once and grant it access to all files, which it needs to read KOReader's statistics. When the app needs an update, the plugin tells you.\n\n## Limits\n\nThe plugin only does something on Android Boox devices and has been tested on a Boox Go 7. Reading time in your Onyx account can differ slightly from KOReader's own statistics if you also opened the book in Boox's own reader.\n\n## Who it suits\n\nIt suits Boox owners who read in KOReader but want the Boox library and account to reflect their reading.",
+ "install_md": "Install `onyx-sync.apk` from the author's release, unfreeze it and open it once to grant file access. Then copy the plugin into `koreader/plugins/onyxbooxsync.koplugin` and restart KOReader.",
+ "faq": [
+  {
+   "q": "Why is there a separate app?",
+   "a": "KOReader cannot reliably write to the Boox library database on its own, so a small companion app writes the updates for it."
+  },
+  {
+   "q": "Do I need an Onyx account?",
+   "a": "No. Progress and statistics show in the Boox library with or without a logged-in account."
+  },
+  {
+   "q": "Will my earlier reading show up?",
+   "a": "Yes. Reading history from KOReader's statistics is added gradually, without duplicates."
+  },
+  {
+   "q": "Does it work on other Android readers?",
+   "a": "No. It is made for Onyx Boox devices and tested on a Boox Go 7."
+  }
+ ],
+ "works_on": "Android",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs KOReader progress and statistics into the Onyx Boox library and account",
+   "source": "README intro"
+  },
+  {
+   "claim": "Updates page/total pages; status reading/unopened/finished; last access",
+   "source": "README Features"
+  },
+  {
+   "claim": "Records reading time per page; backfills history from statistics database; no duplicates",
+   "source": "README Features; Reading Statistics"
+  },
+  {
+   "claim": "Books show in Onyx 'Today's Read' and reading calendar, with or without Onyx account",
+   "source": "README Features"
+  },
+  {
+   "claim": "Sync triggers: page updates (~3 s debounce), close, settings save, suspend, end of book",
+   "source": "README When It Syncs"
+  },
+  {
+   "claim": "Bulk: Scan and update all books in current directory (file browser menu); rescan library if needed",
+   "source": "README Bulk Update; Troubleshooting"
+  },
+  {
+   "claim": "Companion app onyx-sync.apk receives broadcasts; unfreeze; launch once; All files access permission",
+   "source": "README How It Works; Installation 1"
+  },
+  {
+   "claim": "Plugin prompts to update APK when older than required",
+   "source": "README Release with a new companion APK"
+  },
+  {
+   "claim": "Android only; tested on Boox Go 7",
+   "source": "README Notes"
+  },
+  {
+   "claim": "Reading time may differ if book opened in native Onyx reader",
+   "source": "README Notes"
+  }
+ ],
+ "readme_sha": "f17421fae0720bbf809e29d5fe84c8b4eb1c57a8bf07592aa1375d63679ec3f1",
+ "approved": true
+}

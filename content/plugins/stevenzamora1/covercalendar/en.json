@@ -1,0 +1,78 @@
+{
+ "id": "stevenzamora1/covercalendar",
+ "title": "Cover Calendar KOReader Plugin: Your Reading in Covers",
+ "description": "Cover Calendar shows your KOReader reading history as a monthly calendar of book covers, plus a yearly overview of everything you read or finished. Features.",
+ "tagline": "Your reading history as a monthly calendar of book covers, with a yearly overview",
+ "summary_md": "## What Cover Calendar does\n\nKOReader's own reading calendar marks the days you read with bars and numbers. Cover Calendar shows the same history in a more visual way: a monthly calendar where each day carries the cover of the book you read that day. A month of reading becomes a little mosaic of your books. The flat, cover-first design was inspired by a calendar a reader shared on Reddit.\n\n## The monthly calendar\n\nTap a day to see what you read: the title, author and series, how long you read, how many pages and how far you got. If you read more than one book that day, arrows in the popup let you flip between them. Each day can also show a small badge with your reading time. Move between months with the arrows or by swiping, and a Today button takes you back to the current month.\n\n## The yearly overview\n\nThe Year button opens twelve rows, one per month, each with the covers of the books from that month. Showing six months at a time gives you noticeably larger covers. Tap a month to jump to its calendar.\n\nA switch decides what the rows show. In finished mode, a book appears in the month you finished it. In read mode, a book appears in every month you actually read it, so a long book read over three months shows up three times. You can set how long you must have read a book in a month for it to count, from five minutes to an hour.\n\n## Your numbers\n\nBoth the monthly calendar and the yearly overview have three stat slots that you fill yourself. Choose from books finished, time read, average minutes per day, active days, your current streak and your longest streak.\n\n## What it needs\n\nThe reading history comes from KOReader's built-in reading statistics, so those must be switched on; the calendar can only show reading recorded while they were on. Covers come from KOReader's own cover cache, with nothing extra to set up. Open the calendar from Tools, Cover Calendar, or add it as a quick action, for example to the bottom bar of the Simple UI home screen.\n\n## Who it suits\n\nIt suits readers who enjoy seeing their reading life at a glance, and anyone who likes the look of a shelf of covers more than a table of numbers. The same author makes the larger Reading Log dashboard plugin.",
+ "install_md": "Copy the `covercalendar.koplugin` folder into KOReader's plugins folder (on a Kobo, `.adds/koreader/plugins/`) and restart KOReader. Open Tools, Cover Calendar.",
+ "faq": [
+  {
+   "q": "Where does the reading history come from?",
+   "a": "From KOReader's built-in reading statistics, which must be switched on."
+  },
+  {
+   "q": "Can I see a whole year at once?",
+   "a": "Yes. The Year button shows twelve rows of covers, or six at a time with bigger covers."
+  },
+  {
+   "q": "What is the difference between finished and read mode?",
+   "a": "Finished shows a book in the month you finished it. Read shows it in every month you read it."
+  },
+  {
+   "q": "Does it work with Simple UI?",
+   "a": "Yes. It registers a quick action that you can add to Simple UI's bottom bar."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Monthly calendar with book cover thumbnails plus yearly overview",
+   "source": "README intro"
+  },
+  {
+   "claim": "Design inspired by u/ReadinGadgets",
+   "source": "README Monthly calendar"
+  },
+  {
+   "claim": "Tap a day: title, author, series, reading time, pages, progress; arrows for multiple books; reading time badge; Today button; arrows or swipe",
+   "source": "README Monthly calendar"
+  },
+  {
+   "claim": "Year button: twelve month rows of finished books; 12 or 6 months; tap a row to jump",
+   "source": "README Yearly overview"
+  },
+  {
+   "claim": "Finished / Read modes; minimum time 5 min, 30 min or 1 hour",
+   "source": "README Finished / Read modes"
+  },
+  {
+   "claim": "Three configurable stat slots: books finished, time read, average minutes/day, days active, current and longest streak",
+   "source": "README Configurable stats"
+  },
+  {
+   "claim": "Requires Statistics plugin; covers from book info cache",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Tools > Cover Calendar > Open Cover Calendar; SimpleUI Quick Action",
+   "source": "README Opening the plugin; intro"
+  },
+  {
+   "claim": "Same author as Reading Log",
+   "source": "Catalog (stevenzamora1/reading-log)"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from library to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "39357e35aebb31538cca8a37ab5090be760d809b8616ebbf0b41b7391398bd46",
+ "approved": true
+}

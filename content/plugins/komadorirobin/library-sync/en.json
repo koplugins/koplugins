@@ -1,0 +1,74 @@
+{
+ "id": "komadorirobin/library-sync",
+ "title": "Library Sync KOReader Plugin: Grimmory and BookOrbit",
+ "description": "Library Sync fetches the EPUB books and CBZ comics missing from your e-reader from a Grimmory or BookOrbit server, sorts them and refreshes metadata.",
+ "tagline": "Downloads missing books and comics from your Grimmory or BookOrbit server and keeps them organised",
+ "summary_md": "## What Library Sync does\n\nGrimmory and BookOrbit are self-hosted library servers: you keep your ebooks and comics at home and read them from any device. Getting a large part of that library onto an e-reader usually means downloading books one by one. Library Sync does it for you. Point it at a whole library, or a smaller shelf or collection, and it downloads the EPUB books and CBZ comics that are not on your device yet, skipping the ones you already have.\n\nPlain KOReader is enough: home-screen plugins like Bookshelf or SimpleUI are not required. What you do need is one of those two servers and an OPDS login for it.\n\n## Downloading only what is missing\n\nBefore downloading, the plugin scans your local folders for EPUB and CBZ files and recognises books you already have, even when the file names differ a little. Only the missing ones are fetched. A history of recent downloads shows what arrived.\n\nBy default that is all it does. Two further behaviours are optional and off until you turn them on:\n\n- **Mirror mode** moves books that were removed from the chosen shelf on the server into a local trash folder, so the device follows the server.\n- **Metadata refresh** updates titles, authors and other details of books already on the device when they change on the server, at start-up or on a schedule. It can update only KOReader's own record of a book, leaving the file untouched.\n\n## Your folders, your names\n\nFolder routing and file naming are configurable: for example, by author, or by genre or tag. Author pictures can be downloaded for the Bookshelf plugin.\n\n## Working with BookOrbit's own plugin\n\nLibrary Sync does not sync reading progress or highlights. For BookOrbit, use its official KOReader plugin for that, alongside Library Sync. When both are installed, the books Library Sync downloads are registered with the BookOrbit plugin so they are recognised straight away. An optional, experimental setting also applies Library Sync's folder and naming rules to downloads started in BookOrbit's own catalogue.\n\n## What it is not\n\nThe author is clear about its scope: it is not a client for every OPDS server and not a downloader for online manga sites; it only works with your own Grimmory or BookOrbit library. Updates can be installed from within the plugin. Menus are in English and Swedish. It was previously called Grimmory Sync.\n\n## Who it suits\n\nIt suits people who run Grimmory or BookOrbit and want a chosen part of their library on the e-reader without managing files by hand.",
+ "install_md": "Copy the `library-sync.koplugin` folder into KOReader's plugins folder and restart KOReader. Then enter your server address and OPDS login in the plugin's settings and choose a library or shelf.",
+ "faq": [
+  {
+   "q": "Which servers does it work with?",
+   "a": "Grimmory and BookOrbit. It is not a general client for other OPDS servers."
+  },
+  {
+   "q": "Will it download books I already have?",
+   "a": "No. It scans your folders first and only downloads books that are missing."
+  },
+  {
+   "q": "Does it sync reading progress?",
+   "a": "No. For BookOrbit, use its official KOReader plugin for progress alongside Library Sync."
+  },
+  {
+   "q": "Will it delete books from my device?",
+   "a": "Only in mirror mode, which is off by default. Even then, books go to a local trash folder."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Downloads missing EPUB and CBZ from Grimmory or BookOrbit; whole library or shelf/collection",
+   "source": "README intro"
+  },
+  {
+   "claim": "Works with ordinary KOReader; Bookshelf, OrbitUI, SimpleUI optional; needs server and OPDS credentials",
+   "source": "README intro"
+  },
+  {
+   "claim": "Recursive local scan with fuzzy duplicate detection; downloads only missing books; recent-download history",
+   "source": "README Features"
+  },
+  {
+   "claim": "Mirror mode and automatic metadata refresh are opt-in; removed books go to local trash",
+   "source": "README Is this for you?; Features"
+  },
+  {
+   "claim": "Metadata refresh; optional KOReader-only metadata updates keeping files unchanged",
+   "source": "README Features"
+  },
+  {
+   "claim": "Configurable folder routing and file naming; Bookshelf author images",
+   "source": "README Features"
+  },
+  {
+   "claim": "Not a general OPDS client, not an online manga downloader, not a progress sync service; use BookOrbit's plugin for progress",
+   "source": "README Is this for you?"
+  },
+  {
+   "claim": "Registers downloads in BookOrbit's local matching state; optional experimental rules for BookOrbit downloads (0.7.6, off by default)",
+   "source": "README Server Support"
+  },
+  {
+   "claim": "English/Swedish; OTA updates; formerly grimmory-sync.koplugin",
+   "source": "README Server Support; Features; intro"
+  },
+  {
+   "claim": "Folder name library-sync.koplugin",
+   "source": "README intro (new installations)"
+  }
+ ],
+ "readme_sha": "4dd74819ecc89f000e425e5141677881051c8e1b51381e3f7e80db8165af64e6",
+ "approved": true
+}

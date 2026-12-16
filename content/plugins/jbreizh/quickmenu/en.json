@@ -1,0 +1,78 @@
+{
+ "id": "jbreizh/quickmenu",
+ "title": "Quick Menu KOReader Plugin: All Your Settings in One Place",
+ "description": "Quick Menu gives KOReader one panel with toggles, front-light controls, shortcuts, reading navigation and a status bar, each button with tap and hold actions.",
+ "tagline": "One panel for toggles, light controls, shortcuts and reading navigation, with tap and hold actions",
+ "summary_md": "## What Quick Menu does\n\nKOReader's settings are spread over many tabs and submenus. Quick Menu gathers the things you change most often into one panel that opens over the screen, in the file browser and while reading. It grew out of a popular quick-settings patch and borrows ideas from several other plugins, which the author credits.\n\n## The sections\n\n- **Exit:** a tab that closes the menu with a tap. Held, it quits KOReader in the file browser, or closes the book and returns to the library while reading. It replaces KOReader's usual button for leaving a book, and can be switched off.\n- **Actions:** one-tap toggles for things like Wi-Fi, orientation lock, power options and USB connection. Holding often opens a related choice; for Wi-Fi, holding shows the network picker.\n- **Front light:** buttons for brightness and warmth. A tap changes brightness by 1% or warmth by 10%; holding jumps to off or maximum.\n- **Shortcuts:** a grid of buttons for your library, collections, search, dictionary, cloud storage and more.\n- **Reading:** while a book is open, step page by page, chapter by chapter or bookmark by bookmark; holding jumps to the first or last. The middle buttons open the table of contents, the book map, a go-to-page dialog or your bookmarks, and can take you back to where you started.\n- **Footer:** a status line with processor use, free storage, the time and battery level.\n\n## Making it your own\n\nHold the house icon, or go to Settings, Quick menu, for the main options. Each section has a gear icon by its title for its own options, and sections can be hidden or reordered. A custom actions engine lets you add your own buttons, pick an icon from a large built-in set and choose what a tap and a hold should do. Changes show up straight away.\n\nOne warning from the author: if you hide a section's title or turn the section off, its gear icon disappears with it. You can still reach its options under Settings, Quick menu.\n\n## Compatibility\n\nQuick Menu is designed and tested to work best with the Bookshelf plugin. It does not work with ZenOS, Simple UI or other plugins that offer a similar menu, so choose one of them.\n\n## Who it suits\n\nIt suits readers who change the light, Wi-Fi or orientation often and want everything in one predictable place, especially Bookshelf users.",
+ "install_md": "Copy the `quickmenu.koplugin` folder into KOReader's plugins directory and restart KOReader. Hold the house icon in Quick Menu, or open Settings, Quick menu, to set it up.",
+ "faq": [
+  {
+   "q": "Does it work with Simple UI or ZenOS?",
+   "a": "No. It conflicts with ZenOS, Simple UI and similar menu plugins. It is designed to work with Bookshelf."
+  },
+  {
+   "q": "Why can I no longer find a section's settings?",
+   "a": "Hiding a section's title also hides its gear icon. Open Settings, Quick menu and the section's name."
+  },
+  {
+   "q": "Can I add my own buttons?",
+   "a": "Yes. The custom actions engine lets you add buttons with your own icon, tap action and hold action."
+  },
+  {
+   "q": "How do I get KOReader's normal exit button back?",
+   "a": "Turn off Add exit tab under Settings, Quick menu, Quick menu."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Central menu for actions, light settings and shortcuts",
+   "source": "README intro"
+  },
+  {
+   "claim": "Designed for Bookshelf; incompatible with ZenOS, SimpleUI and similar plugins",
+   "source": "README warning"
+  },
+  {
+   "claim": "Exit tab: tap closes, hold quits KOReader or the reader; replaces the native exit button; can be disabled (Add exit tab)",
+   "source": "README Core Sections, Exit"
+  },
+  {
+   "claim": "Actions: Wi-Fi, orientation lock, power, USB; Wi-Fi hold shows picker",
+   "source": "README Actions; Actions list"
+  },
+  {
+   "claim": "Frontlight: intensity ±1%, warmth ±10%; hold sets 0% or 100%",
+   "source": "README Frontlight table"
+  },
+  {
+   "claim": "Shortcuts grid: Library, Collections, Search, Dictionary, Cloud",
+   "source": "README Shortcuts"
+  },
+  {
+   "claim": "Reading: page, chapter, bookmark steps; hold to first/last; TOC/book map; go-to-page; back to original page",
+   "source": "README Reading table"
+  },
+  {
+   "claim": "Footer: CPU usage, storage, time, battery",
+   "source": "README Footer"
+  },
+  {
+   "claim": "Global settings via holding the house icon or Settings > Quick menu; section gear icons; hidden title hides gear",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Custom actions engine with icon library and tap/hold mapping",
+   "source": "README Custom Actions"
+  },
+  {
+   "claim": "Credits: qewer33 quick-settings patch, Bookshelf, SimpleUI, ZenOS, quick-menu-fork",
+   "source": "README Credits"
+  }
+ ],
+ "readme_sha": "f9f365d9b03f50d8d3b607f710c360ae648570017d51be6ecfc78baef1d6ed9c",
+ "approved": true
+}
