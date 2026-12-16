@@ -1,0 +1,86 @@
+{
+ "id": "yuchen971/kodashboard",
+ "title": "KoDashboard KOReader Plugin: Your Reading Stats in a Browser",
+ "description": "KoDashboard runs a small web server in KOReader so you can see your library, reading stats, calendar and highlights on a phone or computer. How to use it.",
+ "tagline": "Browse your KOReader library, reading stats, calendar and highlights from a phone or computer on your Wi-Fi",
+ "summary_md": "## What KoDashboard does\n\nKOReader keeps a detailed record of your reading: which books you opened, how long you read each day, how far you got and every highlight and note you made. Looking at all of that on a small e-ink screen is not much fun. KoDashboard starts a small web server inside KOReader, and you look at the same data in a web browser on your phone, tablet or laptop instead.\n\nThe dashboard has four main views. **Books** shows your library with reading progress. **Calendar** shows the days you read and which books. **Stats** charts your reading time by hour, weekday and month, along with your top books. **Highlights** collects your highlights and notes, with search, filters and sorting.\n\n## Using it\n\nIn KOReader, open the KoDashboard menu and tap Start dashboard server. KOReader shows an address such as `http://192.168.1.23:8686`; type it into a browser on a device connected to the same Wi-Fi network. It is quicker to tap Show QR code and scan it with your phone. The port can be changed if 8686 is already in use. On a Kindle, the plugin opens and closes the firewall for you when the server starts and stops. When you are done, stop the server from KOReader or with the Disconnect button in the web page.\n\nThe author is clear that this is meant for short sessions, not a server left running all day. Wi-Fi is one of the biggest drains on an e-reader's battery, so start it, look at what you need, and stop it again.\n\n## Covers and highlights\n\nBook covers are not shown at first. If you want them, press Pull Covers on the Books page. The plugin first tries to take each cover from the book file, then looks it up online at Open Library. The download runs on the e-reader, which needs internet access for it, and can be paused and resumed. Covers are saved in a compact image format, about 1 MB for 50 books in the author's test. Books with poor title or author details may not find a match.\n\nIn the Highlights view, you can copy a single highlight with its book, chapter, page and date, or download all of them as a JSON file.\n\n## Things to know\n\nThe server is visible to every device on your network while it runs, and has no password, so use it on a network you trust. The repository has no licence file.",
+ "install_md": "Copy the `kodashboard.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open the KoDashboard menu and tap Start dashboard server.",
+ "faq": [
+  {
+   "q": "Do I need to install anything on my phone or computer?",
+   "a": "No. Any web browser on the same Wi-Fi network will do."
+  },
+  {
+   "q": "Can I leave the server running?",
+   "a": "The author advises against it. Wi-Fi drains the battery, so start the server, check what you need and stop it."
+  },
+  {
+   "q": "Why are there no book covers?",
+   "a": "Covers are optional. Press Pull Covers on the Books page to fetch them; the e-reader needs internet access for that."
+  },
+  {
+   "q": "Can I export my highlights?",
+   "a": "Yes. Download all highlights as a JSON file from the Highlights page, or copy single highlights."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Starts a local web server in KOReader; dashboard opened from any device on the same network",
+   "source": "README KoDashboard intro"
+  },
+  {
+   "claim": "Views: Books, Calendar, Stats, Highlights",
+   "source": "README Screenshots"
+  },
+  {
+   "claim": "Stats: hourly/monthly/weekday/top-book ranges",
+   "source": "v1.2.3 release notes"
+  },
+  {
+   "claim": "Menu: Start/Stop dashboard server, Show QR code, Port (default 8686)",
+   "source": "README Usage; Features"
+  },
+  {
+   "claim": "Kindle: opens/closes firewall rules on start/stop",
+   "source": "README Features"
+  },
+  {
+   "claim": "Disconnect button in web UI stops the server",
+   "source": "v1.2.4 release notes"
+  },
+  {
+   "claim": "Meant for short on-demand sessions; networking is a big battery drain",
+   "source": "README Important Clarification"
+  },
+  {
+   "claim": "Covers off by default; Pull Covers extracts local covers then falls back to Open Library; pause/resume; WebP, ~50 covers ~1.1 MB",
+   "source": "README Important Clarification; Cover Fetching"
+  },
+  {
+   "claim": "Fetch runs on the device, which needs network; matching depends on metadata",
+   "source": "README Cover Fetching caveats"
+  },
+  {
+   "claim": "Copy a single annotation; export all highlights as JSON",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Server binds to all interfaces; no authentication mentioned",
+   "source": "README Notes (no auth described); please confirm"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from sync to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1df0a68156326b43fc6fcfe320b679bbf7ca96e591ba7136d86c8186b304cba6",
+ "approved": true
+}

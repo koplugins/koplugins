@@ -1,0 +1,78 @@
+{
+ "id": "xusoo/shortcutstoolbar",
+ "title": "Shortcuts Toolbar KOReader Plugin: One-Tap Actions",
+ "description": "Shortcuts Toolbar adds a row of icon shortcuts to KOReader's reader and file browser menus, with your own custom actions. What it offers and how to set it up.",
+ "tagline": "A configurable row of one-tap shortcuts in KOReader's reader menu, file browser and Simple UI home",
+ "summary_md": "## What Shortcuts Toolbar does\n\nKOReader can do a great deal, but many everyday actions are buried a few menus deep. Changing the font, opening the table of contents or turning on Wi-Fi can take several taps through tabs and submenus. Shortcuts Toolbar puts the actions you use most in a row of icons at the top of the menu, so each one is a single tap away.\n\nIt adds one toolbar to the reader menu, which you see while a book is open, and another to the file browser. You choose which shortcuts appear in each, in what order, and you can switch any of them off. Spacers help you group them.\n\n## Shortcuts included\n\n- **While reading:** font settings, bookmarks, search, table of contents, the page browser and the book's status.\n- **In the file browser:** cloud storage, OPDS catalogues, favourites, collections and file search.\n- **In both:** front light, night mode, Wi-Fi, the time, battery, the calendar view of your reading statistics, and restart KOReader.\n\nIn the reader, the toolbar can also show information about the current book, the time and battery level, and a button that takes you back to the library. In the file browser, the toolbar can sit inside the menu or stay at the top of the screen all the time.\n\n## Your own shortcuts\n\nYou can add custom shortcuts with their own name and icon, picked from an icon browser with a search bar. A custom shortcut can do one of three things:\n\n- run one of KOReader's standard actions, the same list you use for gestures;\n- repeat a path through the menus that the plugin records for you, which works for almost any menu item but can break if a KOReader update moves things around;\n- call a function from a user patch, for people who are happy to write a little Lua.\n\n## With Simple UI\n\nIf you use the Simple UI home screen, Shortcuts Toolbar adds a module for it: a row of shortcuts on your home screen, with its own icon size and its own selection. It shares the list of custom shortcuts with the file browser. When Simple UI is installed, the back button in the reader returns to its home screen.\n\n## Who it suits\n\nIt suits readers who keep opening the same few menus and want them closer at hand. The plugin is young and its version numbers are still low, so expect some rough edges.",
+ "install_md": "Copy the `shortcutstoolbar.koplugin` folder into KOReader's plugins folder and restart KOReader. Choose and order your shortcuts under Configure shortcuts.",
+ "faq": [
+  {
+   "q": "Can I add a shortcut for any menu item?",
+   "a": "Yes. A custom shortcut can record and replay a menu path. It may stop working if a KOReader update changes the menus."
+  },
+  {
+   "q": "Does it work with Simple UI?",
+   "a": "Yes. It adds a Shortcuts Toolbar module to the Simple UI home screen, with its own settings."
+  },
+  {
+   "q": "Do I need to write code?",
+   "a": "No. Code is only needed for the patch option; standard actions and recorded menu paths need none."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Adds a toolbar to the reader menu and to the file browser (in the menu or as a persistent top bar)",
+   "source": "README What the plugin does"
+  },
+  {
+   "claim": "Reader shortcuts: font family, bookmarks, search, TOC, page browser, book status",
+   "source": "README Available shortcuts"
+  },
+  {
+   "claim": "Shared: frontlight, night mode, Wi-Fi, time, battery, calendar statistics, restart, spacer",
+   "source": "README Available shortcuts"
+  },
+  {
+   "claim": "File browser: cloud storage, OPDS, favorites, collections, file search",
+   "source": "README Available shortcuts"
+  },
+  {
+   "claim": "Reader can show book info, time, battery, back-to-library button",
+   "source": "README What the plugin does"
+  },
+  {
+   "claim": "Enable, disable and reorder shortcuts",
+   "source": "README What the plugin does"
+  },
+  {
+   "claim": "Custom shortcuts: System action, Menu action (can break on menu changes), Patch callback",
+   "source": "README Custom shortcuts"
+  },
+  {
+   "claim": "Icon browser with filter bar",
+   "source": "v0.0.2 release notes"
+  },
+  {
+   "claim": "SimpleUI module: own icon size and selection, shares custom list with file browser",
+   "source": "README SimpleUI integration"
+  },
+  {
+   "claim": "Back goes to SimpleUI home when enabled, otherwise file manager",
+   "source": "v0.0.2 release notes"
+  },
+  {
+   "claim": "Latest release v0.0.2",
+   "source": "GitHub releases"
+  },
+  {
+   "claim": "Category changed from tools to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "33563f4a3cadf508c2f8c7ca5146cd96ad4b020331cbbbb84a7ddf1445b40612",
+ "approved": true
+}

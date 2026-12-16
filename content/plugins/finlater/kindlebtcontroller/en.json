@@ -1,0 +1,74 @@
+{
+ "id": "finlater/kindlebtcontroller",
+ "title": "Kindle Bluetooth Controller: Page Turners for KOReader",
+ "description": "Kindle Bluetooth Controller lets a Bluetooth gamepad or remote turn pages, change brightness and more in KOReader on newer Kindles. Setup steps and limits.",
+ "tagline": "Use a Bluetooth gamepad or remote to turn pages, jump chapters and adjust the light on a Kindle",
+ "summary_md": "## What this plugin does\n\nA small Bluetooth remote or game controller makes a good page turner: you can read with the Kindle on a stand, under a blanket or while eating, without touching the screen. Newer Kindles have Bluetooth, but their own software only connects audio devices. This plugin, together with a one-time pairing setup, lets KOReader take input from a Bluetooth controller.\n\nOnce a controller is connected, each button can do one or more things: turn the page, skip ten pages, jump to the next or previous chapter, move between bookmarks, add a bookmark, change brightness or warmth, change the font size, switch night mode, show or hide the status bar, force a full screen refresh, go to the home screen, or sync your reading position and statistics. A joystick or D-pad works too.\n\nA Key Tester shows the code of each button as you press it, and you can tap a detected key to assign an action right there. Mappings can also be edited in the Key Config menu and are kept across restarts. If the controller drops out and comes back, the plugin notices within a few seconds and picks it up again. Bluetooth can be switched on and off from the plugin's menu under Tools, or from a gesture.\n\n## Which Kindles work\n\nThe author has tested it on the Kindle 2024, the Kindle Paperwhite 11 and the Kindle Paperwhite 12. Newer Bluetooth Kindles should work as well. Older models such as the Oasis 1 and Paperwhite 3 are not supported, and the author warns not to run the pairing steps on them. The controller must use classic Bluetooth; Bluetooth Low Energy devices do not work.\n\n## The setup is the hard part\n\nInstalling the plugin is the easy bit. Before it can do anything, the controller has to be paired from the Kindle's command line. That means an SSH session to a jailbroken Kindle, making the system partition writable, adding a detection script and a device rule, pairing with Amazon's Bluetooth tool and turning off some crash logging that disconnects would otherwise trigger. The README walks through every command, but you are changing system files, so follow it carefully and only on a supported model.\n\n## Who it suits\n\nIt suits Kindle owners who are comfortable with a terminal and want a cheap physical page turner. The plugin's menus are in Chinese by default and switch to English when KOReader is set to English.",
+ "install_md": "First pair your controller by following the README's command-line steps. Then copy the `kindlebtcontroller.koplugin` folder to `/mnt/us/koreader/plugins/`, restart KOReader and open Tools, Bluetooth Controller.",
+ "faq": [
+  {
+   "q": "Does it work with any Bluetooth controller?",
+   "a": "It works with Bluetooth gamepads and remotes that use classic Bluetooth. Bluetooth Low Energy devices are not supported."
+  },
+  {
+   "q": "Does it work on Kobo or on older Kindles?",
+   "a": "No. It is made for Kindles with Bluetooth, tested on the Kindle 2024 and Paperwhite 11 and 12. Older models such as the Oasis 1 and Paperwhite 3 are not supported."
+  },
+  {
+   "q": "Why do I need SSH?",
+   "a": "The Kindle's own software only pairs audio devices, so the controller has to be paired from the command line before the plugin can use it."
+  }
+ ],
+ "works_on": "Kindle",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Actions: page forward/back, skip 10 pages, chapters, bookmarks, brightness, warmth, font size, night mode, status bar, full refresh, home, KOSync push/pull, stats sync",
+   "source": "README Supported Actions"
+  },
+  {
+   "claim": "Multiple actions per button; joystick/D-pad axes mappable",
+   "source": "README Features; Default Config"
+  },
+  {
+   "claim": "Key Tester and Key Config; user mappings saved in settings/kindlebtcontroller.lua",
+   "source": "README Customizing Mappings; Key Detection Mode"
+  },
+  {
+   "claim": "Auto reconnect within about 3 seconds (watcher polls every 2 s)",
+   "source": "README Features; How It Works"
+  },
+  {
+   "claim": "Bluetooth toggle in menu under Tools > Bluetooth Controller; gesture actions",
+   "source": "README Usage; Gesture Bindings"
+  },
+  {
+   "claim": "Verified on Kindle 2024, Paperwhite 11 (KPW5), Paperwhite 12 (KPW6); older models like Oasis 1 and KPW3 not supported",
+   "source": "README Supported Devices"
+  },
+  {
+   "claim": "Classic BR/EDR Bluetooth only; BLE not supported",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Pairing via SSH: mntroot rw, dev_is_keyboard.sh, udev rule, ace_bt_cli pair, disable core dump logging",
+   "source": "README Before You Install, steps 1-3"
+  },
+  {
+   "claim": "SSH on a Kindle requires a jailbreak",
+   "source": "General knowledge (README assumes SSH access); please confirm"
+  },
+  {
+   "claim": "Default language Chinese; switches to English with KOReader's UI language",
+   "source": "README Localization"
+  },
+  {
+   "claim": "Folder kindlebtcontroller.koplugin copied to /mnt/us/koreader/plugins/",
+   "source": "README Install the Plugin"
+  }
+ ],
+ "readme_sha": "f10aaa0cc2b09c3a0245470b3a74ac76e905526119de3c7df000655b27dc4760",
+ "approved": true
+}

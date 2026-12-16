@@ -1,0 +1,23 @@
+{
+ "id": "finlater/kindlebtcontroller",
+ "title": "Kindle BT Controller：藍牙翻頁遙控器",
+ "description": "Kindle Bluetooth Controller 讓藍牙手把或遙控器在新款 Kindle 的 KOReader 裡翻頁、調整亮度等。設定步驟與限制。",
+ "tagline": "用藍牙手把或遙控器在 Kindle 上翻頁、跳章、調整燈光",
+ "summary_md": "## 這個外掛能做什麼\n\n小小的藍牙遙控器或遊戲手把就是很好用的翻頁器：Kindle 放在架子上、窩在被子裡或邊吃飯邊讀，都不必碰螢幕。新款 Kindle 有藍牙，但它內建的軟體只會連接音訊裝置。這個外掛加上一次性的配對設定，就能讓 KOReader 接收藍牙控制器的輸入。\n\n控制器連上之後，每個按鍵都可以指定一個或多個動作：下一頁或上一頁、一次跳十頁、跳到上一章或下一章、在書籤之間移動、加書籤、調整亮度或色溫、改變字級、切換夜間模式、顯示或隱藏狀態列、強制整頁刷新、回到主畫面，或同步閱讀位置與統計資料。搖桿和十字鍵也能用。\n\nKey Tester 會在你按下按鍵時顯示它的代碼，點一下偵測到的按鍵就能當場指定動作。對應設定也可以在 Key Config 選單裡編輯，重新啟動後仍會保留。控制器斷線又重新連上時，外掛會在幾秒內察覺並重新接上。藍牙可以從「工具」裡的外掛選單或手勢開關。\n\n## 支援哪些 Kindle\n\n作者在 Kindle 2024、Kindle Paperwhite 11 和 Kindle Paperwhite 12 上測試過。更新款、有藍牙的 Kindle 應該也能用。較舊的機型，例如 Oasis 1 和 Paperwhite 3，不在支援範圍內，作者也警告不要在這些機型上執行配對步驟。控制器必須使用傳統藍牙；藍牙低功耗（BLE）裝置無法使用。\n\n## 難的是設定\n\n安裝外掛很簡單。在它能做任何事之前，必須先從 Kindle 的命令列配對控制器。這表示要用 SSH 連進已越獄的 Kindle，把系統分割區改成可寫入，加入一個偵測腳本和一條裝置規則，用 Amazon 的藍牙工具配對，並關閉斷線時會觸發的部分當機紀錄。README 列出了每一道指令，但你是在修改系統檔案，請小心照做，而且只在支援的機型上進行。\n\n## 適合誰\n\n適合熟悉終端機、想要一個便宜實體翻頁器的 Kindle 使用者。外掛的選單預設是中文，KOReader 設成英文時會切換成英文。",
+ "install_md": "先依照 README 的命令列步驟配對你的控制器。然後把 `kindlebtcontroller.koplugin` 資料夾複製到 `/mnt/us/koreader/plugins/`，重新啟動 KOReader，打開「工具 → Bluetooth Controller」。",
+ "faq": [
+  {
+   "q": "任何藍牙控制器都能用嗎？",
+   "a": "使用傳統藍牙的手把和遙控器都可以。不支援藍牙低功耗（BLE）裝置。"
+  },
+  {
+   "q": "Kobo 或舊款 Kindle 能用嗎？",
+   "a": "不能。它是為有藍牙的 Kindle 設計的，在 Kindle 2024 與 Paperwhite 11、12 上測試過。Oasis 1 和 Paperwhite 3 等舊機型不支援。"
+  },
+  {
+   "q": "為什麼需要 SSH？",
+   "a": "Kindle 內建的軟體只會配對音訊裝置，所以必須先從命令列配對控制器，外掛才能使用它。"
+  }
+ ],
+ "source_sha": "9152ae8032f9238bde71ca9222dd1be71c1aa244a8ef103413fd81d6184b23c3"
+}

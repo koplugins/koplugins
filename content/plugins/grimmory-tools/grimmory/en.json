@@ -1,0 +1,78 @@
+{
+ "id": "grimmory-tools/grimmory",
+ "title": "Grimmory KOReader Plugin: Sync With Your Grimmory Library",
+ "description": "The Grimmory plugin downloads books from your Grimmory library's shelves into KOReader and syncs progress, notes and reading time back. Early alpha software.",
+ "tagline": "Downloads books from your Grimmory shelves and syncs progress, notes and reading time back to the server",
+ "summary_md": "## What the Grimmory plugin does\n\nGrimmory is a self-hosted library for ebooks, comics and audiobooks: you run it on your own server, and it organises your collection with covers, metadata and shelves. This plugin, made by the Grimmory team, connects KOReader to that library. It brings books from Grimmory onto your e-reader and sends what you do with them back to the server.\n\nPlease read the author's warning first. The plugin is alpha software. The developers say it will have bugs and that you may at some point need to wipe data on your device or on your Grimmory server. Treat it as something to test, and keep backups of anything you care about.\n\n## What it syncs\n\nAfter you enter your server details under Connection Settings, the plugin works with your Grimmory shelves:\n\n- **Books:** choose which shelves to take books from, and the plugin downloads them into a folder you pick. Shelves can also be mirrored on the device. Books removed from Grimmory can be removed from the e-reader too, and there is a setting for deleting them permanently.\n- **Reading progress:** your position in each book goes to Grimmory, and progress made elsewhere can be taken over.\n- **Annotations:** highlights and notes can be synced.\n- **Reading sessions:** the plugin records when and how long you read and sends those sessions to the server. You can set thresholds so very short sessions are ignored.\n\nEach of these can be switched on or off separately.\n\n## When it syncs\n\nYou can sync everything at once, or only the book you have open. Automatic sync can run when you close a book, when the device goes to sleep or powers off, or every few minutes, and the plugin can turn on Wi-Fi when it needs to. A sync that is running can be interrupted.\n\n## Updates\n\nThe plugin can update itself. Go to Tools, Grimmory, About Grimmory Sync and choose Check for Updates. An update takes effect after you restart KOReader. Updates have been frequent, as is normal for a project at this stage.\n\n## Who it suits\n\nIt suits people who already run a Grimmory server and want their e-reader to be part of it, and who are happy to test early software. If you need something stable today, wait for later versions, or use KOReader's own progress sync, which Grimmory also supports.",
+ "install_md": "Extract the release so that the `grimmory.koplugin` folder is in KOReader's plugin folder, then restart KOReader. Set up your server under Tools, Grimmory, Connection Settings.",
+ "faq": [
+  {
+   "q": "Is the plugin stable?",
+   "a": "No. The developers call it alpha software and warn that it may require you to erase data on the device or the server."
+  },
+  {
+   "q": "Do I need a Grimmory server?",
+   "a": "Yes. The plugin connects KOReader to a Grimmory library that you host."
+  },
+  {
+   "q": "Can it sync automatically?",
+   "a": "Yes. It can sync when you close a book, when the device sleeps or powers off, or at a set interval."
+  },
+  {
+   "q": "How do I update it?",
+   "a": "Use Tools, Grimmory, About Grimmory Sync, Check for Updates, then restart KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "ALPHA software; will have bugs; may require erasing data on the device or Grimmory server",
+   "source": "README warning"
+  },
+  {
+   "claim": "Read books from Grimmory, sync shelves, track reading progress automatically",
+   "source": "README intro"
+  },
+  {
+   "claim": "Menu under Tools; updater at Tools > Grimmory > About Grimmory Sync > Check for Updates; restart to apply",
+   "source": "README Installation; Updating"
+  },
+  {
+   "claim": "Grimmory: self-hosted library for ebooks, comics and audiobooks; plugin is in the grimmory-tools org",
+   "source": "grimmory-tools/grimmory repo description"
+  },
+  {
+   "claim": "Menu items: Connection Settings, Download Books, Set Download Directory, Source Shelves, Sync Shelves, Sync Empty Shelves, Permanently Delete Removed Books",
+   "source": "grimmory/ui/menu.lua strings"
+  },
+  {
+   "claim": "Sync Reading Progress, Sync Annotations, Sync Reading Sessions, Reading Session Thresholds",
+   "source": "grimmory/ui/menu.lua strings"
+  },
+  {
+   "claim": "Automatic Sync: On Close Document, On Suspend, On Power Off, Periodically Sync (frequency in minutes); Enable WiFi",
+   "source": "grimmory/ui/menu.lua strings"
+  },
+  {
+   "claim": "Sync Everything Now, Sync Open Book Now, Interrupt Current Sync",
+   "source": "grimmory/ui/menu.lua strings"
+  },
+  {
+   "claim": "Pull/push progress and annotations; push reading sessions; adopt progress",
+   "source": "synchronize.lua functions; v0.0.27 notes"
+  },
+  {
+   "claim": "Grimmory also supports KOReader's built-in progress sync (KOSync)",
+   "source": "grimmory-docs: integration/koreader.mdx"
+  },
+  {
+   "claim": "Category changed from other to sync (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "872a0163e19340ecf6eaa7953309cebdef4fc6f8c71ca25f50422591eca47501",
+ "approved": true
+}

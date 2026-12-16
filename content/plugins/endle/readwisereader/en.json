@@ -1,0 +1,94 @@
+{
+ "id": "endle/readwisereader",
+ "title": "Readwise Reader KOReader Plugin: Read Later on E-ink",
+ "description": "The Readwise Reader plugin downloads your saved articles to KOReader and sends your highlights back to Readwise. How syncing works, what you need and limits.",
+ "tagline": "Downloads your Readwise Reader articles to KOReader and sends your highlights back to Readwise",
+ "summary_md": "## What the plugin does\n\nReadwise Reader is a paid read-later service: you save articles from the web during the day and read them later. Readwise, from the same company, collects highlights from all your reading. This plugin connects both to KOReader, so the articles you saved arrive on your e-reader and the passages you highlight there end up in Readwise.\n\n## How syncing works\n\nChoose Sync from the plugin's menu. Articles you saved in Reader's Inbox, Later or Shortlist are downloaded into a folder you pick, as web pages with their images where possible. You can also have each article's preview picture used as its cover in KOReader's library; that option is off by default.\n\nOnce you have read an article, set its status to finished in KOReader. The next time you sync, its highlights are sent to Readwise, the article moves to the Archive in Reader and it is removed from the e-reader. Articles you archive in Reader are removed from KOReader too. Deleting an article in KOReader instead leaves it untouched in Reader and stops it from downloading again, but any highlights you had not sent yet are lost.\n\nYou can limit how many articles each sync downloads, leave out some article types, locations or tags, or sync only articles you tagged \"koreader\" in Readwise.\n\n## Highlights\n\nSending highlights is off by default; switch it on in the settings. Highlights made in a downloaded article are attached to the original article in Reader. Highlights from your other books go to Readwise as usual. There is also an option to only send highlights without the rest of the sync.\n\nSome limits are worth knowing. Syncing only goes one way: highlights you make in Reader on other devices do not appear in KOReader, because Readwise does not provide the position data KOReader would need. Each highlight is sent once, so editing its note later does not update Readwise. If sending fails, the plugin still downloads new articles but removes nothing, so no notes are lost; just sync again later.\n\n## What you need\n\nA Readwise subscription and its access token. Typing the long token on an e-reader keyboard is error-prone, so the README shows how to paste it into a settings file from a computer instead.\n\nVery image-heavy articles can be too much for some e-readers and may crash KOReader. A setting lets you limit image downloads.",
+ "install_md": "Copy the whole `readwisereader.koplugin` folder, including the `readwisereader` folder inside it, to `koreader/plugins` and restart KOReader. Set a download folder and your access token in the plugin's settings, then choose Sync.",
+ "faq": [
+  {
+   "q": "Do I need a Readwise subscription?",
+   "a": "Yes. The plugin needs a Readwise access token, which only subscribers can get."
+  },
+  {
+   "q": "Will highlights I make in Reader on my phone appear in KOReader?",
+   "a": "No. Highlights only go from KOReader to Readwise, because the Readwise API does not provide the positions KOReader needs."
+  },
+  {
+   "q": "What happens when I finish an article?",
+   "a": "Mark it as finished. At the next sync its highlights are sent, it is archived in Reader and removed from the e-reader."
+  },
+  {
+   "q": "Why does the menu entry start with NEW:?",
+   "a": "KOReader adds that to plugins it has no menu position for. You can move it by editing KOReader's menu order file."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Integration with Readwise and Readwise Reader; subscription required",
+   "source": "README intro"
+  },
+  {
+   "claim": "Articles in Inbox, Later or Shortlist download as HTML with images where possible",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Optional article covers, off by default (Settings > Image Download > Download article covers)",
+   "source": "README Key features; v2.6 notes"
+  },
+  {
+   "claim": "Mark finished: next sync exports highlights, archives in Reader, deletes locally",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Deleting locally: not re-downloaded, stays in Reader, unexported highlights lost",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Archived in Reader: deleted from KOReader at sync",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Exclude types, locations, tags; only 'koreader' tag option (off); limit per sync (default unlimited)",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Highlight export off by default; Reader-article highlights attach to the original (v3 API)",
+   "source": "README Key features; v2.6 notes"
+  },
+  {
+   "claim": "Advanced Sync: export highlights only",
+   "source": "v2.5 release notes"
+  },
+  {
+   "claim": "No two-way highlight sync (API lacks location data)",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "Each highlight exported once; later note changes not sent",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "If export fails, new articles download but nothing is removed or archived",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "Image-heavy files may crash KOReader; setting to limit",
+   "source": "README Key features"
+  },
+  {
+   "claim": "Needs access token; can paste into koreader/settings/readwisereader.lua; menu shows NEW: prefix, movable via filemanager_menu_order",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Copy readwisereader.koplugin including its readwisereader subdirectory",
+   "source": "README Installation"
+  }
+ ],
+ "readme_sha": "2af996b04f36007fac2c1bea4db9d3375469e2946f28b10bfa5cf5d9f7229fcd",
+ "approved": true
+}

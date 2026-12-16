@@ -1,0 +1,27 @@
+{
+ "id": "omer-faruq/simpleui_ext",
+ "title": "SimpleUI Extra：更多主畫面模組",
+ "description": "SimpleUI Extra 為 Simple UI 外掛加上新的主畫面卡片，例如大型的正在閱讀卡片、連續閱讀紀錄和年度統計，還有額外選項。",
+ "tagline": "為 Simple UI 主畫面加上更多卡片和調整：大型正在閱讀卡片、連續紀錄、閱讀速度等",
+ "summary_md": "## SimpleUI Extra 能做什麼\n\nSimple UI 是一個熱門的 KOReader 外掛，用由模組組成的主畫面取代檔案瀏覽器：你正在讀的書、最近讀的書、時鐘等等。SimpleUI Extra 是它的擴充套件，單獨使用時沒有作用；裝了 Simple UI 之後，它會讓你有更多模組可以放在主畫面上，並提供一些調整現有模組的選用功能。\n\n## 新的主畫面卡片\n\n- **Hero Currently Reading**：為你正在讀的書做的大卡片，有封面、書名、作者、簡短介紹，以及顯示剩餘頁數和預估剩餘時間的進度條。點一下就能繼續讀。\n- **Recent Book Stats**：為你最近讀的書顯示兩個小面板：讀到哪裡、花了多少時間，以及你的速度，例如每分鐘頁數和還要幾天讀完。\n- **Reading Streaks**：以天和週為單位，顯示你目前和最佳的連續紀錄。\n- **Reading Insights**：顯示今年每個月讀了幾天或幾小時，以及全年的總計。\n- **Currently Reading (with Pace)**：Simple UI 內建「正在閱讀」模組的加強版，多了每天平均時間、每分鐘頁數和每天進度。\n\n大部分卡片都能縮放、加框或加上實色背景；搭配 Simple UI 3.0 或更新版本，還能選擇字型和字級。你也可以排除某些資料夾，例如存放下載新聞文章的資料夾，讓它們永遠不會被當成你「正在讀」的書。時間和速度的數字來自 KOReader 的閱讀統計外掛。\n\n## 選用的調整\n\n這些調整預設關閉，要在「工具 → SimpleUI Extra → Patches」開啟，並在重新啟動後生效。內容包括：最近讀的書最多顯示四列而不是一列、把同一個模組放在主畫面的多個頁面、為 Cover Deck 模組加上簡介列，以及讓時鐘使用中式日期格式。還有兩項會改變睡眠畫面：一項在裝置睡眠時顯示你的 Simple UI 主畫面，另一項顯示你的閱讀統計。\n\n如果某項調整在 Simple UI 更新後失效，它會被略過，其他功能照常運作。\n\n## 適合誰\n\n適合想要更豐富主畫面的 Simple UI 使用者，特別是喜歡看自己閱讀速度和連續紀錄的人。沒有 Simple UI 的話它就沒有用處。它同時支援舊版和目前版本的 Simple UI。",
+ "install_md": "先安裝 Simple UI。接著把 `simpleui_ext.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，重新啟動 KOReader，再從 Simple UI 的模組設定加入新模組。",
+ "faq": [
+  {
+   "q": "需要 Simple UI 嗎？",
+   "a": "需要。SimpleUI Extra 只會為 Simple UI 主畫面加上模組和調整。"
+  },
+  {
+   "q": "剩餘閱讀時間的預估從哪裡來？",
+   "a": "來自 KOReader 的閱讀統計外掛。沒有它就不會顯示剩餘時間的預估。"
+  },
+  {
+   "q": "Simple UI 更新會讓它壞掉嗎？",
+   "a": "不再適用的調整會被略過，其餘照常運作。"
+  },
+  {
+   "q": "可以在裝置睡眠時顯示主畫面嗎？",
+   "a": "可以。在「工具 → SimpleUI Extra → Patches」開啟 SimpleUI Home Screen on Sleep Screen。"
+  }
+ ],
+ "source_sha": "6bcba52c51dc9a72ca9290380d45daaa780c0db2d8f37e531c7e40d1f7c072d7"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "advokatb/updatesmanager",
+ "title": "Updates Manager KOReader Plugin: Update Patches and Plugins",
+ "description": "Updates Manager checks GitHub for new versions of the KOReader patches and plugins you use and installs the ones you pick, with backups. How it works.",
+ "tagline": "Checks GitHub for newer versions of your patches and plugins and installs the ones you tick",
+ "summary_md": "## What Updates Manager does\n\nOnce you have a handful of KOReader plugins and user patches, keeping them current becomes a chore. Each one lives in its own GitHub repository, and updating usually means downloading a zip on a computer and copying folders across. Updates Manager does the checking for you, from inside KOReader.\n\nOpen it from the menu and choose Check for Updates. The plugin looks through a list of GitHub repositories, compares what is on your device with the latest version there, and shows what can be updated. Tick the patches and plugins you want, then tap Update Selected. For a plugin you can long-press to see its details and the release notes for the new version before deciding.\n\n## How it decides what is new\n\nFor plugins, it reads the version number in the plugin's own `_meta.lua` file and compares it with the latest GitHub release. If a plugin does not declare a version, it will always look out of date, which is the plugin author's problem rather than yours. For patches, it compares the files themselves.\n\nThe plugin ships with a default list of popular patch and plugin repositories that the author keeps adding to. You can add your own in a settings file, `updatesmanager_config.json`, in KOReader's settings folder.\n\n## Safety\n\nBefore replacing anything, it keeps a backup of the old file with an `.old` ending. Downloads are checked against checksums. For plugins that keep personal files, such as a configuration with an API key, a repository entry can list files to keep, so an update does not wipe your settings.\n\nOne thing to know: if you edited a patch yourself, updating it replaces your changes. Put such patches on the ignore list, a simple text file in the settings folder with one patch name per line.\n\n## Checking in the background\n\nYou can let it check your installed plugins on its own, at most once every 12 or 24 hours. It only does this when Wi-Fi is already on, never turns Wi-Fi on itself and leaves patches to manual checks. When it finds something, it offers to show the list or remind you later.\n\n## Who it suits\n\nIt suits people who have collected several plugins or patches and want one place to keep them current. It updates what you already have; it is not a store for finding new plugins.",
+ "install_md": "Copy the `updatesmanager.koplugin` folder into KOReader's plugins folder and restart KOReader. Your own repositories go in `KOReader/settings/updatesmanager_config.json`.",
+ "faq": [
+  {
+   "q": "Can it install plugins I do not have yet?",
+   "a": "No. It checks and updates patches and plugins from the repositories in its list. To find new plugins, use a catalog or store."
+  },
+  {
+   "q": "Will an update overwrite my own changes to a patch?",
+   "a": "Yes. It keeps a backup with an .old ending, but to keep your edits, add the patch to the ignore list."
+  },
+  {
+   "q": "Why does a plugin always show an update?",
+   "a": "That plugin's _meta.lua has no version number, so Updates Manager cannot tell which version you have."
+  },
+  {
+   "q": "Does it turn on Wi-Fi by itself?",
+   "a": "No. The optional background check runs only when Wi-Fi is already on."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Checks updates for patches and plugins from multiple GitHub repositories; select with checkboxes; Update Selected",
+   "source": "README Features; Checking for Patch/Plugin Updates"
+  },
+  {
+   "claim": "Long-press shows details and release notes; changelog preview",
+   "source": "README Managing Plugins, steps 5-6"
+  },
+  {
+   "claim": "Plugin version read from _meta.lua and compared with latest GitHub Release; missing version always shows an update",
+   "source": "README Version Management"
+  },
+  {
+   "claim": "Default repo lists DEFAULT_PATCH_REPOS / DEFAULT_PLUGIN_REPOS; new repos added in releases",
+   "source": "README For Authors; v1.6.1/v1.6.2 notes"
+  },
+  {
+   "claim": "User config at KOReader/settings/updatesmanager_config.json",
+   "source": "README Repository Configuration"
+  },
+  {
+   "claim": "Backs up existing files (.old) before updating; MD5 verification",
+   "source": "README Features; Important Warnings"
+  },
+  {
+   "claim": "preserve_files keeps user config/API keys on plugin update",
+   "source": "README Features; preserve_files section"
+  },
+  {
+   "claim": "Updating a patch overwrites local modifications; ignore list in KOReader/settings/updatesmanager_ignored_patches.txt",
+   "source": "README Important Warnings; Ignoring Patch Updates"
+  },
+  {
+   "claim": "Optional background check for installed plugins only, every 12 or 24 hours, only when Wi-Fi is already on, patches excluded; View or Later",
+   "source": "README Menu Structure; v1.6.0 notes"
+  },
+  {
+   "claim": "Folder updatesmanager.koplugin",
+   "source": "README Installation"
+  }
+ ],
+ "readme_sha": "341ce8ff2e89da63e03ff522bbe11371a4d7a82ca6d3c2d872f0d3a7222d696d",
+ "approved": true
+}

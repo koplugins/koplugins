@@ -1,0 +1,86 @@
+{
+ "id": "omer-faruq/simpleui_ext",
+ "title": "SimpleUI Extra KOReader Plugin: More Home Screen Modules",
+ "description": "SimpleUI Extra adds new home screen cards to the Simple UI plugin, such as a large current-book card, reading streaks and yearly stats, plus extra options.",
+ "tagline": "Extra cards and tweaks for the Simple UI home screen: a big current-book card, streaks, pace and more",
+ "summary_md": "## What SimpleUI Extra does\n\nSimple UI is a popular KOReader plugin that replaces the file browser with a home screen made of modules: your current book, recent books, a clock and so on. SimpleUI Extra is an add-on for it. It does nothing on its own; with Simple UI installed, it gives you more modules to place on your home screen and a set of optional tweaks to existing ones.\n\n## New home screen cards\n\n- **Hero Currently Reading** is a large card for the book you are reading, with its cover, title, author, a short description and a progress bar showing the pages left and an estimate of the time remaining. Tap it to continue reading.\n- **Recent Book Stats** shows two small panels for your latest book: how far you are and how long you have spent, and your pace, such as pages per minute and days left to finish.\n- **Reading Streaks** shows your current and best streaks, counted in days and in weeks.\n- **Reading Insights** shows the days or hours you read each month of the year, with totals for the year.\n- **Currently Reading (with Pace)** is a version of Simple UI's own current-book module with added figures: average time per day, pages per minute and progress per day.\n\nMost cards can be scaled, framed or given a solid background, and with Simple UI 3.0 or newer you can choose fonts and sizes. You can also exclude folders, such as one for downloaded news articles, so they never show up as your \"current\" book. The time and pace figures come from KOReader's Reading statistics plugin.\n\n## Optional tweaks\n\nTweaks are off until you switch them on under Tools, SimpleUI Extra, Patches, and take effect after a restart. They include showing up to four rows of recent books instead of one, placing the same module on more than one home screen page, a description strip for the Cover Deck module, and a Chinese date format for the clock. Two tweaks change the sleep screen: one shows your Simple UI home screen while the device sleeps, the other shows your reading statistics.\n\nIf a tweak stops working after a Simple UI update, it is skipped and everything else keeps working.\n\n## Who it suits\n\nIt suits Simple UI users who want a richer home screen, especially those who like seeing their reading pace and streaks. Without Simple UI it has no use. It supports both older and current Simple UI versions.",
+ "install_md": "Install Simple UI first. Then copy the `simpleui_ext.koplugin` folder into KOReader's plugins folder, restart KOReader and add the new modules from Simple UI's module settings.",
+ "faq": [
+  {
+   "q": "Do I need Simple UI?",
+   "a": "Yes. SimpleUI Extra only adds modules and tweaks to the Simple UI home screen."
+  },
+  {
+   "q": "Where does the reading-time estimate come from?",
+   "a": "From KOReader's Reading statistics plugin. Without it, the time-remaining estimate is not shown."
+  },
+  {
+   "q": "Will a Simple UI update break it?",
+   "a": "A tweak that no longer fits is skipped, and the rest keep working."
+  },
+  {
+   "q": "Can I show my home screen while the device sleeps?",
+   "a": "Yes. Turn on the SimpleUI Home Screen on Sleep Screen tweak under Tools, SimpleUI Extra, Patches."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Extra homescreen modules and patches for SimpleUI",
+   "source": "README intro"
+  },
+  {
+   "claim": "Hero Currently Reading: cover, title, author, description, progress bar, time remaining; tap to open",
+   "source": "README Hero Currently Reading"
+  },
+  {
+   "claim": "Recent Book Stats: BOOK and PACE panels (progress, pages, time, days, pages/min)",
+   "source": "README Recent Book Stats"
+  },
+  {
+   "claim": "Reading Streaks: current/best weeks and days",
+   "source": "README Reading Streaks"
+  },
+  {
+   "claim": "Reading Insights: yearly days/pages, monthly chart days or hours",
+   "source": "README Reading Insights"
+  },
+  {
+   "claim": "Currently Reading (with Pace): avg time/day, pages/min, %/day",
+   "source": "README Currently Reading (with Pace)"
+  },
+  {
+   "claim": "Scale, frame, solid background; Text settings with SimpleUI 3.0+; Exclude Paths from Recent",
+   "source": "README module settings tables"
+  },
+  {
+   "claim": "Statistics plugin gives time-remaining estimates",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Patches: Recent Books extra options (1-4 rows), Cover Deck exclude paths and description strip, Module Copies, Chinese clock date, Home Screen on Sleep Screen, Reading Insights on Sleep Screen",
+   "source": "README Built-in Patches; Managing Patches"
+  },
+  {
+   "claim": "Patches enabled via Tools > SimpleUI Extra > Patches (sleep-screen insights opt-in)",
+   "source": "README Reading Insights on Sleep Screen note"
+  },
+  {
+   "claim": "Failed patches are skipped silently; others continue",
+   "source": "README intro"
+  },
+  {
+   "claim": "SimpleUI required; pre-2.5 and 2.5+ layouts supported",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Patches are disabled by default; enable under Tools > SimpleUI Extra > Patches, then restart KOReader",
+   "source": "README Managing Patches"
+  }
+ ],
+ "readme_sha": "a937a41801338dc164c4047c42bd96d5f86d8aef3e86b3ef480e64efdecf4347",
+ "approved": true
+}

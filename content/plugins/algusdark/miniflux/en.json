@@ -1,0 +1,74 @@
+{
+ "id": "algusdark/miniflux",
+ "title": "Miniflux KOReader Plugin: Read Your RSS Feeds Offline",
+ "description": "The Miniflux plugin connects KOReader to your Miniflux server so you can browse feeds, download entries and read them offline, with read status synced.",
+ "tagline": "Browse your Miniflux feeds in KOReader, download entries and read them offline",
+ "summary_md": "## What the Miniflux plugin does\n\nMiniflux is a small, self-hosted feed reader that many people run on a home server or rent as a hosted service. This plugin connects KOReader to your Miniflux account, so the articles from your feeds become something you can read comfortably on e-ink rather than on a phone.\n\nAfter you enter your server address and login in the plugin's settings, you can browse what Miniflux knows: your feeds, your categories and your unread entries. Pick an entry and the plugin downloads it, text and images together, and opens it as a normal document in KOReader. When you finish, you can go straight to the next or previous entry in the same list, so reading a whole feed feels like turning pages rather than going back to a menu each time.\n\n## Reading offline\n\nThe plugin is built for the way e-readers are used: often away from Wi-Fi. Long-press an entry to switch to selection mode and download several entries at once, then read them later without a connection. Opening an entry marks it as read. You can also mark entries read or unread by hand, and doing so keeps the downloaded copy on the device.\n\nIf you are offline when you change an entry's status, the plugin remembers the change and sends it to your server once you are back online, or reminds you to sync. Your read state on the e-reader and in Miniflux's web view stays the same.\n\n## Images on e-ink\n\nLarge web images can be slow to download and wasteful on a small grayscale screen. The plugin can send images through a proxy that resizes them for your reader before they are downloaded.\n\n## What is not there yet\n\nThe author lists several features as planned rather than done: deleting old entries by age, showing how much storage the downloads use, removing only the images, downloading entries ahead of time, full-text search and starred entries. You can delete selected entries by hand today.\n\n## Who it suits\n\nIt suits people who already use Miniflux and want their feeds on an e-reader. If you use a different feed service, or none, a general RSS plugin may suit you better.",
+ "install_md": "Copy the `miniflux.koplugin` folder into KOReader's plugins folder, restart KOReader and enter your Miniflux server address and login in the plugin's settings.",
+ "faq": [
+  {
+   "q": "Do I need my own Miniflux server?",
+   "a": "You need a Miniflux account, either on a server you run yourself or on a hosted Miniflux service."
+  },
+  {
+   "q": "Can I read entries without Wi-Fi?",
+   "a": "Yes. Download entries one by one or in batches, then read them offline. Status changes are sent to your server later."
+  },
+  {
+   "q": "Can I search or star entries?",
+   "a": "Not yet. Full-text search and starred entries are on the author's list of planned features."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Browse feeds, categories and entries (by feed, category or unread) from a Miniflux server",
+   "source": "README Features; Core Features"
+  },
+  {
+   "claim": "Configure server URL and credentials in settings",
+   "source": "README Usage step 1"
+  },
+  {
+   "claim": "Entries download with text and images and open after downloading",
+   "source": "README Usage step 3; Entry Management"
+  },
+  {
+   "claim": "Next/previous navigation within the current view after finishing an entry",
+   "source": "README Features, Context-Aware Navigation"
+  },
+  {
+   "claim": "Long-press for selection mode and batch download",
+   "source": "README Usage step 4"
+  },
+  {
+   "claim": "Auto-mark read on open; mark read/unread without deleting local files",
+   "source": "README Status Management"
+  },
+  {
+   "claim": "Offline status changes are queued and synced later, with a reminder",
+   "source": "README Features, Status Synchronization; Usage step 5"
+  },
+  {
+   "claim": "Images can be proxied and resized for e-ink",
+   "source": "README Features, E-ink Optimized"
+  },
+  {
+   "claim": "Planned, not done: delete by date range, storage reporting, image-only deletion, prefetching, full-text search, starred entries",
+   "source": "README Development Status (unchecked items)"
+  },
+  {
+   "claim": "Delete selected entries is done",
+   "source": "README Bulk Entry Deletion (checked)"
+  },
+  {
+   "claim": "Miniflux is self-hosted; hosted service exists",
+   "source": "General knowledge; please confirm"
+  }
+ ],
+ "readme_sha": "15ad9b03904111e4c6425bca0f3226485f45c5123b5cf3842eb7d3f93ab5008a",
+ "approved": true
+}

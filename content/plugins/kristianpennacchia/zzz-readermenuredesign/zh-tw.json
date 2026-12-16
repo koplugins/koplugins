@@ -1,0 +1,23 @@
+{
+ "id": "kristianpennacchia/zzz-readermenuredesign",
+ "title": "Reader Menu Redesign：圖示化選單",
+ "description": "Reader Menu Redesign 把 KOReader 的文字選取彈窗和辭典彈窗，改成精簡的一列圖示。改了哪些地方、設定，以及圖示問題的修正方法。",
+ "tagline": "把選取與辭典彈窗裡的文字按鈕，換成精簡的一列圖示",
+ "summary_md": "## Reader Menu Redesign 能做什麼\n\n在 KOReader 裡選取文字時，會跳出一個疊滿文字按鈕的彈窗：Select、Highlight、Dictionary、Wikipedia、Translate、Search 等等。你每裝一個外掛，就可能多一個按鈕，彈窗也越長越高，蓋住大半個頁面。這個外掛重新設計了這個彈窗和辭典彈窗，讓它們更省空間，一眼就看得懂。\n\n## 選取彈窗\n\n在重新設計的彈窗裡，主要動作變成同一列的圖示：選取、畫線、Wikipedia、辭典、翻譯和搜尋。如果你有用某些其他外掛，它們的按鈕也會在同一列變成圖示：支援 WordReference、AI Assistant 外掛和 X-Ray。只會顯示當下能用的動作。\n\n重新設計不認得的外掛按鈕，預設仍會保留，以每列兩個的方式排在圖示下方。如果你從來不用它們，關閉 Show Unknown Buttons，彈窗就會縮成只有一列圖示。\n\n## 辭典彈窗\n\n查字時開啟的快速查詢視窗也一樣改造：畫線、搜尋、Wikipedia、翻譯和關閉的按鈕都變成圖示。在辭典和 Wikipedia 結果之間切換的按鈕預設是隱藏的，因為在觸控螢幕上可以左右滑動。在電腦上滑動不方便，可以用 Show Nav Buttons In Dict Quick Lookup 把它們打開。\n\n## 設定\n\n這兩個選項都在「工具 → 更多工具 → Reader Menu Redesign」。沒有其他需要設定的地方。\n\n## 圖示不對時\n\n外掛需要把自己的圖示放進 KOReader 的圖示資料夾。從 1.0.5 版開始，它會自動複製過去。如果每個按鈕都顯示警告三角形，請手動把外掛資料夾裡的圖示複製到 `/koreader/resources/icons`。如果完全看不到圖示（這曾發生在部分使用舊版的裝置上），請從 `/koreader/resources/icons/mdlight` 刪除這個外掛的 SVG 圖示，改用最新發行版裡的 PNG 圖示。\n\n## 適合誰\n\n適合常用選取彈窗的讀者，特別是裝了好幾個查詢類外掛、想讓頁面清爽一點的人。如果你比較喜歡清楚的文字標籤而不是圖示，KOReader 原本的彈窗可能更適合你。",
+ "install_md": "把 `zzz-readermenuredesign.koplugin` 資料夾複製到 KOReader 的 `plugins` 目錄，然後重新啟動 KOReader。資料夾名稱請保持原樣。",
+ "faq": [
+  {
+   "q": "我其他外掛的按鈕會消失嗎？",
+   "a": "預設不會。外掛不認得的按鈕會顯示在圖示列下方，你可以用 Show Unknown Buttons 把它們隱藏。"
+  },
+  {
+   "q": "為什麼所有按鈕都顯示警告符號？",
+   "a": "圖示沒有被複製到 KOReader 的圖示資料夾。請把它們從外掛資料夾複製到 koreader/resources/icons。"
+  },
+  {
+   "q": "在查詢彈窗裡怎麼切換辭典？",
+   "a": "左右滑動，或打開 Show Nav Buttons In Dict Quick Lookup 來顯示按鈕。"
+  }
+ ],
+ "source_sha": "84224fbd4b536ae5e11496e998ba2f0a23e187be3c027302ce09ccf19aea91fe"
+}

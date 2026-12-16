@@ -1,0 +1,78 @@
+{
+ "id": "0xmiki/telegramhighlights",
+ "title": "Telegram Highlights KOReader Plugin: Quotes to Telegram",
+ "description": "Telegram Highlights sends your KOReader highlights and screenshots to a Telegram bot that turns them into shareable quote images. How it works and privacy.",
+ "tagline": "Sends highlights and screenshots from KOReader to a Telegram bot that turns them into quote images",
+ "summary_md": "## What Telegram Highlights does\n\nYou find a line worth keeping or sharing, and on an e-reader there is no easy way to get it off the device. Telegram Highlights sends it to Telegram. Select some text, choose Send to Bot, and a few seconds later the passage arrives in a chat with the plugin's bot, @bookshotsbot, as a neat quote image that you can forward to friends or post elsewhere. Everything you send also builds a collection of your highlights in the bot's mini app inside Telegram.\n\n## Ways to send\n\n- **New text:** select a passage, then choose Send to Bot to send it, or Save & Send to keep it as a highlight in KOReader as well.\n- **Existing highlights:** tap a highlight, open the three-dot menu and choose one of the same two options.\n- **A whole book:** from the bookmarks list of a book, use the menu at the top left to send all your bookmarks and highlights at once. The mini app can then remove duplicates in one go.\n- **Single bookmarks:** long-press a bookmark in the list and choose Send to Bot.\n- **Screenshots:** take a screenshot, for example with a diagonal swipe on a Kindle, and send it from the dialog that appears.\n\nIn the mini app you can restyle a quote image, with your own colours or a background photo from Unsplash.\n\n## Setting it up\n\nYou need a Telegram account and Wi-Fi when sending. Start a chat with @bookshotsbot to get a verification code, then enter it in KOReader under Tools, Telegram Highlights, Set verification code. If you set KOReader's network options to turn Wi-Fi on and off as needed, the plugin connects only to send and disconnects afterwards. This may not work on Android-based e-readers.\n\n## Privacy\n\nYour highlights do not go straight to your own Telegram account: they go through the bot, a service run by the plugin's author on Deno Deploy, which stores your preferences and user ID. The code for the bot and the mini app is public, but you are trusting the author's service with the passages you send. Keep that in mind for personal notes.\n\n## Who it suits\n\nIt suits readers who share quotes or collect them in one place, and who already use Telegram. The repository has no licence file.",
+ "install_md": "Copy the `telegramhighlights.koplugin` folder from the release zip into KOReader's `plugins` directory and restart KOReader. The plugin is under Tools, Telegram Highlights.",
+ "faq": [
+  {
+   "q": "Do I need a Telegram account?",
+   "a": "Yes. You get a verification code from @bookshotsbot and enter it in the plugin."
+  },
+  {
+   "q": "Where do my highlights go?",
+   "a": "To the @bookshotsbot bot, run by the plugin's author on Deno Deploy, which sends them back to you in Telegram as quote images."
+  },
+  {
+   "q": "Can I send all the highlights of a book at once?",
+   "a": "Yes. In the book's bookmarks list, open the top-left menu and choose Send all to Bot."
+  },
+  {
+   "q": "Can I change how the quote images look?",
+   "a": "Yes. In the bot's mini app, tap Customize under a quote to change colours or pick an Unsplash background."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Sends highlights and screenshots to the Telegram bot @bookshotsbot",
+   "source": "README intro"
+  },
+  {
+   "claim": "Send to Bot (text with image quote) and Save & Send (saves highlight too)",
+   "source": "README Features"
+  },
+  {
+   "claim": "Existing highlight: tap, three dots, Send to Bot / Save & Send",
+   "source": "README How to Use 2"
+  },
+  {
+   "claim": "Bulk send all bookmarks from the bookmarks menu (top-left); delete duplicates in the miniapp",
+   "source": "README Features; How to Use 3"
+  },
+  {
+   "claim": "Long-press a bookmark to send it individually",
+   "source": "README How to Use 4"
+  },
+  {
+   "claim": "Screenshots: diagonal swipe on Kindle, then Send to Bot",
+   "source": "README How to Use 5"
+  },
+  {
+   "claim": "Customize quote images in the miniapp: colours, Unsplash presets and search",
+   "source": "README How to Use 6"
+  },
+  {
+   "claim": "Needs Telegram account and Wi-Fi; verification code from the bot set under Tools > Telegram Highlights > Set verification code",
+   "source": "README Requirements; How to Use 1"
+  },
+  {
+   "claim": "Auto Wi-Fi on/off via KOReader network settings; may not work on Android-based e-readers",
+   "source": "README Features"
+  },
+  {
+   "claim": "Bot hosted on Deno Deploy using Deno KV for preferences and IDs; bot and miniapp code public",
+   "source": "README About the Bot; repo bot/ folder"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "f08f2494231b1c0297dfac49617c7c3d92831539556a2e02c063ce454b8acd92",
+ "approved": true
+}

@@ -1,0 +1,78 @@
+{
+ "id": "introvertedmage/ao3downloader",
+ "title": "AO3 Downloader KOReader Plugin: Fan Fiction on E-ink",
+ "description": "AO3 Downloader lets you search Archive of Our Own from KOReader, download works as books and keep them updated. What it does and how to find its menu.",
+ "tagline": "Search Archive of Our Own, download works and keep them up to date, all from KOReader",
+ "summary_md": "## What AO3 Downloader does\n\nArchive of Our Own, usually called AO3, is a large non-profit archive of fan fiction and other fan works. Its authors post their stories there for free, and the site already offers downloads for offline reading. This plugin brings that archive into KOReader, so you can find a story, download it and start reading on your e-reader without a computer or a phone in between.\n\nYou can search in two ways. A quick search takes a single tag, such as a fandom, a pairing or a trope. A filter search lets you narrow things down the way the AO3 website does. If you already know which work you want, you can also download it by its ID number.\n\nAuthors are covered too. Search for a user, open their profile and download their works, series, collections, bookmarks or gifted works. You can also jump to a profile from the search results by tapping the author.\n\n## Keeping up with stories that are still being written\n\nMany fan works are published chapter by chapter. The plugin keeps a list of what you have downloaded, and from that list you can update a work to fetch new chapters or delete it when you are done. If you open a work through the plugin's menu, it keeps track of which chapters you have read and can open the book at a particular chapter.\n\n## Using your AO3 account\n\nSigning in is optional. With an account, the plugin can show your reading history and your Marked for Later list, and you can leave kudos and comments from the e-reader.\n\n## Who it suits\n\nThis plugin is for fan fiction readers who would rather read long works on e-ink than on a phone, and who are tired of downloading files on a computer and copying them across. The author describes it as a personal project, so expect a practical tool rather than a polished app.\n\n## Finding the menu\n\nThe menu is easy to miss. Open the file browser, tap the magnifying glass in the top menu and go to its second page, where you will find AO3 Downloader. It does not appear while a book is open.",
+ "install_md": "Copy the `AO3Downloader.koplugin` folder into KOReader's plugins folder and restart KOReader. The menu is under the magnifying glass in the file browser, on the second page.",
+ "faq": [
+  {
+   "q": "Is downloading from AO3 allowed?",
+   "a": "Yes. AO3 offers downloads of its works for offline reading. The plugin fetches works from the AO3 website, the same way your browser does."
+  },
+  {
+   "q": "Do I need an AO3 account?",
+   "a": "No. You can search and download without one. Signing in adds your history, Marked for Later, kudos and comments."
+  },
+  {
+   "q": "Where is the plugin's menu?",
+   "a": "In the file browser, under the magnifying glass in the top menu, on its second page. It is not shown while a book is open."
+  },
+  {
+   "q": "Can it fetch new chapters of a work I already downloaded?",
+   "a": "Yes. Open the downloaded works list and update the work to get the latest chapters."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Unofficial plugin to download and read works hosted on Archive of Our Own; the author calls it a personal project",
+   "source": "README intro"
+  },
+  {
+   "claim": "Browse and download by a single tag or by a detailed filter",
+   "source": "README Features"
+  },
+  {
+   "claim": "Download works by their ID",
+   "source": "README Features"
+  },
+  {
+   "claim": "Update and delete downloaded works from the downloads menu",
+   "source": "README Features"
+  },
+  {
+   "claim": "Opening works through the plugin menu tracks read chapters and can open a work at a given chapter",
+   "source": "README Features"
+  },
+  {
+   "claim": "Search users' profiles and download their works, series, collections, bookmarks and gifted works; open a profile by tapping the author in search results",
+   "source": "README Features"
+  },
+  {
+   "claim": "Supports an AO3 account; kudos and comments from the plugin are done",
+   "source": "README 'Features I want to work on' (struck-through items)"
+  },
+  {
+   "claim": "When logged in, browse account history and Marked for Later",
+   "source": "v0.5.0 release notes; v0.5.2 fixes"
+  },
+  {
+   "claim": "Menu is under the search tab (magnifying glass) in the top menu, second page, only while the file manager is open",
+   "source": "README intro and install step 4"
+  },
+  {
+   "claim": "Folder name AO3Downloader.koplugin",
+   "source": "README install step 2"
+  },
+  {
+   "claim": "AO3 is non-profit and offers downloads for offline reading",
+   "source": "General knowledge about AO3 (not from the README); please confirm"
+  }
+ ],
+ "readme_sha": "51a17378637006106984b786ce3663daa3577346a4e3307e2f182e4675ab8206",
+ "approved": true
+}

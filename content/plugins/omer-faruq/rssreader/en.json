@@ -1,0 +1,86 @@
+{
+ "id": "omer-faruq/rssreader",
+ "title": "RSS Reader KOReader Plugin: Feeds and Offline Articles",
+ "description": "RSS Reader brings your feeds into KOReader, from CommaFeed, FreshRSS, Miniflux, Feedbin and more, with an offline mode and EPUB saves. Accounts and setup.",
+ "tagline": "Read RSS feeds from your own feed service or local lists, online or downloaded for offline reading",
+ "summary_md": "## What RSS Reader does\n\nRSS Reader turns KOReader into a feed reader. You follow news sites, blogs and newsletters from one screen, open an article and read it as a properly laid-out page instead of a cramped web view.\n\nYou can use it in two ways. **Local feeds** are lists of feed addresses kept in a file on the device, with no account needed. **Accounts** connect to a feed service you already use: CommaFeed, FreshRSS, Miniflux, NewsBlur, Feedbin or any service with a Fever-compatible API. With an account, what you read on the e-reader is marked as read on the service too. The author recommends CommaFeed, which has a free hosted plan, and gets the most complete support, including tags.\n\n## Reading articles\n\nTap a story to see a preview, open it, save it, or add it to a reading list. You choose which of these a single tap does. Feeds often carry only a summary, so the plugin can fetch the full article and strip away menus, ads and scripts, using one or more cleanup services you set up. Articles open as normal KOReader documents. A small button in a corner of the page, or the Back key on devices that have one, takes you back to the list, and the page-turn keys can carry on to the next article.\n\nSaved articles become EPUB books with the author, a short description, a table of contents and a cover the plugin designs from the article's lead image.\n\n## Offline mode\n\nThis is the part many e-ink readers will like most. Pick the feeds you care about, then download their latest stories in one go: 5, 10, 20 or 50 per feed, with or without images, and only the unread ones if you like. You can have Wi-Fi switched off afterwards. Read on the train, and when the device comes back online, the stories you read are marked as read on your feed service.\n\n## Other details\n\n- Combined \"All Feeds\" and \"All Unread\" views on most services.\n- Starring on CommaFeed, FreshRSS and Feedbin.\n- A reading list of up to 500 stories that can be saved in one batch.\n- Works on devices with buttons only, such as older Kindles.\n\n## Who it suits\n\nIt suits anyone who reads a lot of online articles and would rather do it on e-ink. Setup is done in two Lua files rather than menus, so expect a few minutes with a text editor before the first use.",
+ "install_md": "Copy the `rssreader.koplugin` folder into KOReader's plugins folder. Inside it, rename `rssreader_configuration.sample.lua` to `rssreader_configuration.lua` and add your accounts, and rename `rssreader_local_defaults.sample.lua` to `rssreader_local_defaults.lua` for local feeds. Open RSS Reader from the search menu.",
+ "faq": [
+  {
+   "q": "Do I need a feed service account?",
+   "a": "No. Local feeds work without an account. An account adds read states that sync with your other devices."
+  },
+  {
+   "q": "Which feed services work?",
+   "a": "CommaFeed, FreshRSS, Miniflux, NewsBlur, Feedbin and services with a Fever-compatible API. NewsBlur needs a premium subscription for full access."
+  },
+  {
+   "q": "Can I read without Wi-Fi?",
+   "a": "Yes. Offline mode downloads stories from the feeds you pick. Read states are sent to your feed service the next time you are online."
+  },
+  {
+   "q": "Why do some articles show only a short summary?",
+   "a": "Some feeds carry only a summary. Set up a cleanup service so the plugin can fetch the full article, or choose full article when downloading for offline use."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Account types: Local, NewsBlur (premium for full access), CommaFeed (recommended), FreshRSS, Miniflux, Feedbin, Fever API",
+   "source": "README Supported Account Types"
+  },
+  {
+   "claim": "CommaFeed has a free tier; tags supported only on CommaFeed",
+   "source": "README Why CommaFeed; Tags (CommaFeed)"
+  },
+  {
+   "claim": "Starring on CommaFeed, FreshRSS and Feedbin",
+   "source": "README Starring Articles"
+  },
+  {
+   "claim": "Virtual All Feeds / All Unread views on NewsBlur, CommaFeed, Miniflux, Feedbin, Fever",
+   "source": "README Virtual All Feeds"
+  },
+  {
+   "claim": "Tap action: Show preview, Open directly, Save only, Add to list",
+   "source": "README Tap Action on Feed Items"
+  },
+  {
+   "claim": "Full-article cleanup via sanitizers (FiveFilters, Diffbot, Instaparser, etc.)",
+   "source": "README Offline Mode, Content; Web Browser README"
+  },
+  {
+   "claim": "Corner RSS button, Back key and end-of-article dialog return to the list; page keys move to next/previous article",
+   "source": "README Returning to RSS; Moving Between Articles"
+  },
+  {
+   "claim": "Saved EPUBs get author, description, cover, designed cover (on by default), table of contents",
+   "source": "README EPUB Book Metadata"
+  },
+  {
+   "claim": "Offline mode: 5/10/20/50 stories per feed, only unread, full article or feed text, images on/off, turn Wi-Fi off when done",
+   "source": "README Offline Mode, Downloading"
+  },
+  {
+   "claim": "Read states sync back to the server (automatic by default)",
+   "source": "README Syncing Read States"
+  },
+  {
+   "claim": "Reading list up to 500 stories, Save All",
+   "source": "README Reading List"
+  },
+  {
+   "claim": "Works on key-only devices (Kindle 3/4, key-based Kobo/PocketBook)",
+   "source": "README Devices Without a Touchscreen"
+  },
+  {
+   "claim": "Two config files renamed from .sample.lua; opened from the main menu's Search part",
+   "source": "README Files You Need to Edit; Quick Start"
+  }
+ ],
+ "readme_sha": "a70799e3c892ce7c37324ee0ab15d45a21adf3a77c5d66e05d08c59bcc80397e",
+ "approved": true
+}

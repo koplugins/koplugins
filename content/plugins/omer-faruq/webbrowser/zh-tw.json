@@ -1,0 +1,23 @@
+{
+ "id": "omer-faruq/webbrowser",
+ "title": "Web Browser：在 KOReader 裡搜尋和閱讀網頁",
+ "description": "Web Browser 為 KOReader 加上網頁搜尋和以文字為主的網頁檢視，附書籤、離線儲存和多種搜尋引擎。設定、引擎與限制。",
+ "tagline": "搜尋網路，並在 KOReader 裡把網頁當成乾淨的文字來讀",
+ "summary_md": "## Web Browser 能做什麼\n\nKOReader 沒有真正的網頁瀏覽器，而且就算有，在電子紙上也會又慢又累。這個外掛換了一種做法。你在 KOReader 裡的對話框中搜尋，得到一份附有簡短摘要的簡單結果清單，再把想看的網頁打開，以 KOReader 能像書一樣排版的文字顯示。連結照樣能用，可以一頁接一頁點下去；指向 EPUB、PDF、DjVu 或 CBZ 檔案的連結，會直接在 KOReader 的閱讀器中開啟。\n\n## 三種顯示網頁的方式\n\n- **Markdown**：把網頁送到線上轉換服務（Jina AI），顯示乾淨的文字版本。這是最輕量的方式，但轉換服務每分鐘大約只接受 20 頁。\n- **CRE**：把網頁載入 KOReader 的 EPUB 引擎，可以正常翻頁和縮放。想要接近上網的感覺，作者推薦這個模式。\n- **MuPDF**：連同圖片和樣式一起下載網頁，版面更接近原貌。\n\n有些網站會阻擋轉換。如果網頁在 Markdown 模式下是空白的，請改用 CRE 或 MuPDF。\n\n## 選擇搜尋引擎\n\nDuckDuckGo 不需要任何金鑰，但重複搜尋一陣子之後常會被擋。日常使用的話，作者建議用 Brave 的搜尋 API 搭配你自己的免費金鑰。外掛也支援 Tavily、Exa 和 SpecStream，各有自己的金鑰和選項，你還可以設定好幾組使用不同金鑰的設定檔。Google 的自訂搜尋正逐步停止服務，不建議新使用者使用。\n\n也有離線的選擇：把外掛指向一台存放了已下載典藏（例如 Wikipedia）的 Kiwix 伺服器，就能在關閉 Wi-Fi 的狀態下搜尋和閱讀。\n\n## 其他實用功能\n\n- 搜尋紀錄，以及管理常用網頁的書籤功能。\n- 把網頁存成 Markdown，之後沒有網路也能讀。\n- 文字選取彈窗中可選用的 Web Search 按鈕，位在 Search 和 Wikipedia 旁邊。\n- 若同時安裝同一位作者的 RSS Reader 外掛，長按搜尋結果就能把文章整理乾淨後開啟，或存成含圖片的 EPUB。\n\n## 適合誰\n\n適合想查資料、讀文章或確認出處，又不想離開電子書閱讀器，而且不介意以文字為主的檢視方式的人。它無法取代完整的瀏覽器：登入、影片和複雜的網頁應用程式都無法使用。",
+ "install_md": "如有需要，把下載的資料夾改名為 `webbrowser.koplugin`，再複製到 KOReader 的 plugins 資料夾。若要更換搜尋引擎或金鑰，請在同一個資料夾裡把 `webbrowser_configuration.sample.lua` 複製成 `webbrowser_configuration.lua` 再編輯。之後 Web Browser 會出現在 KOReader 的搜尋選單中。",
+ "faq": [
+  {
+   "q": "需要 API 金鑰嗎？",
+   "a": "不需要。DuckDuckGo 不用金鑰。但 DuckDuckGo 常會限制重複的搜尋，若要每天穩定使用，作者建議申請免費的 Brave Search API 金鑰。"
+  },
+  {
+   "q": "沒有網路也能用嗎？",
+   "a": "可以，透過 Kiwix。架一台放有已下載典藏（例如 Wikipedia）的 Kiwix 伺服器，並把搜尋引擎設為 Kiwix。"
+  },
+  {
+   "q": "為什麼網頁是空白或亂掉的？",
+   "a": "有些網站會阻擋 Markdown 轉換。把顯示模式切到 CRE 或 MuPDF，再重新開啟網頁。"
+  }
+ ],
+ "source_sha": "b7eba22d97da60e504990e294e7dd9e39257c46c2567b8d5634169798d6aa3a4"
+}

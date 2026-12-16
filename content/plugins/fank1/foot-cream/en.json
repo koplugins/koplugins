@@ -1,0 +1,86 @@
+{
+ "id": "fank1/foot-cream",
+ "title": "Footcream KOReader Plugin: Convert Units While You Read",
+ "description": "Footcream finds feet, pounds, miles and other measurements in English books and converts them to metric or imperial, on the device. Modes, options and limits.",
+ "tagline": "Converts the measurements in English books to metric or imperial, offline, as you read",
+ "summary_md": "## What Footcream does\n\nA character is \"six foot four\", it is \"ninety degrees\" outside, and the town is \"twelve miles\" away. If you think in metres and Celsius, numbers like these pull you out of the story. Footcream scans an English book once, finds its measurements and converts them into the units you know. It also works the other way, from metric into US or UK imperial, so \"1.8 m\" can become 5 ft 11 in.\n\nEverything happens on the e-reader. There is no account, no internet connection and no AI service involved. On a recent Kobo a novel takes well under half a minute to scan, and the scan runs in the background while you read. Results are stored next to the book, so reopening it is instant.\n\n## Three ways to show the result\n\nYou choose one per book, and a preview shows the same sentence in each style before you decide:\n\n- **Underline and tap:** measurements are underlined, and a tap shows the conversion in a small popup. The book file is not changed.\n- **Alongside the original:** the converted value appears in brackets after the original.\n- **Converted only:** the original is replaced. You can switch on underlines that show what the book really said.\n\nThe last two modes rewrite the book file, but one menu entry removes everything Footcream added and restores the text.\n\n## It reads the context\n\nMost of the work goes into converting the right things and leaving the rest alone. Pounds near words like paid or coins, or next to a £ sign, are treated as money; pounds near heavy or cargo are treated as weight. Compound heights, ranges, fractions and dimensions such as \"twenty feet by ten\" are read as single measurements. Vague amounts stay vague, so \"a few hundred pounds\" becomes a rough range in kilograms. Idioms like \"a foot in the door\", pints in a pub, stone as rock and screen sizes are left alone. Tons are never converted, because it is impossible to know which ton the author meant.\n\n## Settings worth knowing\n\nLength, weight, volume, temperature, speed and area can each be switched on or off. The underline style, thickness and popup size are adjustable. Auto-scan can handle every new book, and books not in English are skipped. You can also turn it off for a single book.\n\nIf you spot a wrong conversion, you can flag it from the page. Sending flags to the developer is an opt-in setting and anonymous; otherwise they stay in a file on the device.",
+ "install_md": "Copy the `foot-cream.koplugin` folder into KOReader's `plugins/` directory and restart KOReader. Then open Settings, Footcream, choose your units and a mode. Later updates can be installed from the plugin's menu.",
+ "faq": [
+  {
+   "q": "Does Footcream change my book files?",
+   "a": "Only in the two in-text modes, and the change can be undone completely. Underline and tap leaves the file as it is."
+  },
+  {
+   "q": "Does it work with books in other languages?",
+   "a": "No. It handles English books only, and other books are detected and skipped. The menus, though, are available in 30 languages."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "No. Scanning and converting happen on the device. Only the optional error reports and update checks use the network."
+  },
+  {
+   "q": "Why are tons not converted?",
+   "a": "Long, short and metric tons differ by more than 100 kg, so the plugin leaves them alone rather than guess."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Scans a book once and converts measurements imperial to metric or metric to imperial (US/UK)",
+   "source": "README intro; Supported units"
+  },
+  {
+   "claim": "Runs on the device: no account, network or API; a novel scans in 15-30 s on a recent Kobo, in the background",
+   "source": "README intro"
+  },
+  {
+   "claim": "Per-book cache in a sidecar file; fast reopen",
+   "source": "README Good to know; How it works"
+  },
+  {
+   "claim": "Three modes: Underline & tap (no file change), Alongside original, Converted only (file changed, reversible); Show original units option",
+   "source": "README Three modes"
+  },
+  {
+   "claim": "Remove Footcream data from this book undoes in-text modes",
+   "source": "README Three modes"
+  },
+  {
+   "claim": "Pounds as money vs weight by context; £ always money",
+   "source": "README It reads context"
+  },
+  {
+   "claim": "Compounds, ranges, fractions, vague amounts as ranges, dimensions",
+   "source": "README It reads context"
+  },
+  {
+   "claim": "Ignores idioms, stone as rock, pints in a pub, screen sizes, coordinates, headings",
+   "source": "README It reads context"
+  },
+  {
+   "claim": "Tons deliberately not converted",
+   "source": "README Supported units"
+  },
+  {
+   "claim": "Per-category toggles; underline styling; Auto-scan; non-English books skipped; per-book off switch",
+   "source": "README Install; Good to know"
+  },
+  {
+   "claim": "English-language books only; interface in 30 languages",
+   "source": "README Good to know; Limitations"
+  },
+  {
+   "claim": "Opt-in anonymous error flags to the developer; otherwise saved to flagged_errors.txt on the device",
+   "source": "README Help make it better"
+  },
+  {
+   "claim": "Folder foot-cream.koplugin; Settings > Footcream; Check for updates in plugin",
+   "source": "README Install"
+  }
+ ],
+ "readme_sha": "778e6d223cfeaccfdf9350c1ecdb56057ca9398d04820651e9f5cbbf5e95c469",
+ "approved": true
+}

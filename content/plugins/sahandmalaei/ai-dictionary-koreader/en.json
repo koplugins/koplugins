@@ -1,0 +1,86 @@
+{
+ "id": "sahandmalaei/ai-dictionary-koreader",
+ "title": "AI Dictionary KOReader Plugin: Words Explained in Context",
+ "description": "AI Dictionary defines words, idioms and references using the sentence and book you are reading, and can simplify hard passages. Setup, costs and features.",
+ "tagline": "Context-aware definitions, explanations and simpler rewrites, powered by an AI model you choose",
+ "summary_md": "## What AI Dictionary does\n\nA normal e-reader dictionary gives you every meaning of a word and leaves you to guess which one fits. AI Dictionary sends the words you selected, the text around them and the book's title, author and chapter to an AI model, and asks for the meaning that fits this sentence in this book. It also handles what dictionaries often cannot: idioms, phrases, slang and words invented for a fictional world.\n\nSelect some text and you get three new actions:\n\n- **AI Dictionary** gives the meaning in context, with pronunciation, usage notes, an example, synonyms, a plainer paraphrase and where the word comes from.\n- **AI Explain** tells you who a character is, what a place or concept means, or what an allusion refers to, in relation to the book.\n- **AI Simplify** rewrites a difficult passage in simpler words.\n\nInside an answer you can tap another word to look that up, go back and forward through earlier answers, or ask again for a fresh answer. Answers can show a picture from Wikipedia when one fits. On Android, an optional voice setting reads the pronunciation aloud.\n\n## Word Sense and vocabulary reports\n\nWord Sense is an optional mode that scans the page and puts a light wavy underline under words and expressions that may be hard for you. Tap one to see a short meaning beside the text. You choose a reading level, Basic, Intermediate or Advanced, and the plugin marks fewer words the more advanced you are. It is off by default.\n\nThe plugin also remembers your lookups. From the search menu you can ask for a report over a period, from today to all time, and get up to ten fill-in-the-blank exercises based on the words you looked up.\n\n## What it needs\n\nYou need a network connection and an API key from OpenAI, OpenRouter or another service that offers OpenAI-compatible chat with streaming. Each lookup costs a small amount on your provider's account; the price depends on the model you pick. Settings can be changed from the plugin's menu or in a `configuration.lua` file.\n\n## Who it suits\n\nThe author built it around learning English, including American pronunciation, and it is a strong fit for language learners and anyone reading older or specialist books. Answers for Dictionary and Explain can come in another language if you prefer. Remember that the answers are written by an AI, so they can be wrong now and then.",
+ "install_md": "Copy the `AI_Dictionary.koplugin` folder into `koreader/plugins`, restart KOReader and add your API key in the plugin's settings. If KOReader's own dictionary pops up first on a single word, open the Taps and gestures settings, go to Long-press on text and turn off Dictionary on single word selection.",
+ "faq": [
+  {
+   "q": "Is AI Dictionary free?",
+   "a": "The plugin is free and open source, but every lookup uses your own API key, so your provider charges you for what you use."
+  },
+  {
+   "q": "Can I get answers in a language other than English?",
+   "a": "Yes. Set the output language for Dictionary and Explain answers. Simplify and the vocabulary reports are not affected by that setting."
+  },
+  {
+   "q": "Will AI Explain spoil the plot?",
+   "a": "Its instructions ask the AI to avoid spoilers, but the author says this cannot be guaranteed."
+  },
+  {
+   "q": "Do updates erase my settings?",
+   "a": "No. The built-in updater keeps your configuration and your saved lookups."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "ai",
+ "facts": [
+  {
+   "claim": "Uses the selection, nearby text and the book's title, author and chapter (when available)",
+   "source": "README intro"
+  },
+  {
+   "claim": "Three actions: AI Dictionary (context meaning, pronunciation, usage tags, example, synonyms, paraphrase, etymology), AI Explain, AI Simplify",
+   "source": "README Features table"
+  },
+  {
+   "claim": "Answer popup: regenerate, tap or select to look up further, back/forward through answers",
+   "source": "README Features, 'Inside the answer popup'"
+  },
+  {
+   "claim": "Can show a Wikipedia image in Dictionary and Explain",
+   "source": "README Features"
+  },
+  {
+   "claim": "Voice pronunciation on Android only, with a configured voice endpoint",
+   "source": "README Features; Pronunciation on Android"
+  },
+  {
+   "claim": "Built around learning English incl. American pronunciation; other output languages possible for Dictionary and Explain, not Simplify or reports",
+   "source": "README Features (last paragraph)"
+  },
+  {
+   "claim": "Needs network and an API key from OpenAI, OpenRouter or another streaming OpenAI-compatible Chat Completions provider; costs depend on provider",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Settings in configuration.lua or the plugin menu",
+   "source": "README Installation step 3"
+  },
+  {
+   "claim": "Word Sense: wavy underlines on difficult words, tap for meaning; levels Basic/Intermediate/Advanced; off by default",
+   "source": "README Word Sense"
+  },
+  {
+   "claim": "Lookups report under Search > AI Dictionary Lookups Report, Today to All Time, up to ten fill-in-the-blank exercises",
+   "source": "README Vocabulary reports"
+  },
+  {
+   "claim": "Built-in updater keeps configuration.lua and Lookups/",
+   "source": "README Updates and saved data"
+  },
+  {
+   "claim": "Explain prompt asks to avoid spoilers but cannot guarantee it; answers are AI-generated",
+   "source": "README Troubleshooting"
+  },
+  {
+   "claim": "Folder AI_Dictionary.koplugin; disable 'Dictionary on single word selection' under Settings > Taps and gestures > Long-press on text",
+   "source": "README Installation step 2 and Tip"
+  }
+ ],
+ "readme_sha": "3f0e51f5ff806a40bc63c7be3cd0d799fb2251c9a37df8e02f755cd6bd2eb11c",
+ "approved": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "endle/readwisereader",
+ "title": "Readwise Reader：在電子紙上稍後閱讀",
+ "description": "Readwise Reader 外掛把你存下的文章下載到 KOReader，並把你的畫線傳回 Readwise。同步方式、需要什麼和限制。",
+ "tagline": "把 Readwise Reader 的文章下載到 KOReader，再把畫線傳回 Readwise",
+ "summary_md": "## 這個外掛能做什麼\n\nReadwise Reader 是付費的稍後閱讀服務：白天在網路上看到文章就存起來，之後再讀。同一家公司的 Readwise 則會收集你所有閱讀中的畫線。這個外掛把兩者都接上 KOReader，讓你存下的文章出現在電子書閱讀器上，而你在那裡畫的重點會進到 Readwise。\n\n## 同步方式\n\n在外掛選單中選「Sync」。你存在 Reader 的 Inbox、Later 或 Shortlist 的文章，會以網頁的形式下載到你指定的資料夾，並盡可能附上圖片。你也可以讓每篇文章的預覽圖成為它在 KOReader 書庫裡的封面；這個選項預設是關閉的。\n\n讀完一篇文章後，在 KOReader 把它的狀態設為已讀完。下次同步時，它的畫線會傳到 Readwise，文章會移到 Reader 的封存，並從電子書閱讀器上移除。你在 Reader 裡封存的文章，也會從 KOReader 移除。如果改成直接在 KOReader 刪除文章，它在 Reader 裡會保持原狀，也不會再被下載，但還沒傳出去的畫線就會遺失。\n\n你可以限制每次同步下載的文章數量，排除某些文章類型、位置或標籤，或只同步在 Readwise 加上「koreader」標籤的文章。\n\n## 畫線\n\n傳送畫線預設是關閉的，請在設定中開啟。在下載的文章裡畫的線，會連結到 Reader 中的原文章。你其他書的畫線則照常送到 Readwise。也有一個選項，只傳送畫線而不做其他同步動作。\n\n有些限制值得知道。同步只有單向：你在其他裝置的 Reader 裡畫的線，不會出現在 KOReader，因為 Readwise 沒有提供 KOReader 需要的位置資料。每條畫線只會傳一次，之後再修改筆記也不會更新到 Readwise。傳送失敗時，外掛仍會下載新文章，但不會移除任何東西，所以筆記不會遺失；稍後再同步一次就好。\n\n## 需要什麼\n\nReadwise 訂閱和它的存取權杖。在電子書閱讀器的鍵盤上輸入那串長長的權杖很容易打錯，所以 README 說明了如何從電腦把它貼進設定檔。\n\n圖片很多的文章對某些電子書閱讀器來說可能太重，可能讓 KOReader 當掉。有一個設定可以限制圖片下載。",
+ "install_md": "把整個 `readwisereader.koplugin` 資料夾，包括裡面的 `readwisereader` 資料夾，複製到 `koreader/plugins`，然後重新啟動 KOReader。在外掛設定中指定下載資料夾和存取權杖，再選「Sync」。",
+ "faq": [
+  {
+   "q": "需要 Readwise 訂閱嗎？",
+   "a": "需要。外掛需要 Readwise 的存取權杖，只有訂閱者才能取得。"
+  },
+  {
+   "q": "我在手機的 Reader 上畫的線會出現在 KOReader 嗎？",
+   "a": "不會。畫線只會從 KOReader 傳到 Readwise，因為 Readwise 的 API 沒有提供 KOReader 需要的位置。"
+  },
+  {
+   "q": "讀完一篇文章後會怎樣？",
+   "a": "把它標為已讀完。下次同步時，畫線會傳出去，文章會在 Reader 封存，並從電子書閱讀器上移除。"
+  },
+  {
+   "q": "為什麼選單項目開頭有 NEW:？",
+   "a": "KOReader 會替沒有指定選單位置的外掛加上這個字。你可以編輯 KOReader 的選單順序檔來移動它。"
+  }
+ ],
+ "source_sha": "92a4cda8614ad5255f7ccd5524ff058a58baad0f584cc5f5af5f2c4cc2bb5993"
+}

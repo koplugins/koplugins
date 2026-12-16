@@ -1,0 +1,27 @@
+{
+ "id": "oleasteo/koreader-screenlockpin",
+ "title": "ScreenLockPin：用 PIN 碼鎖住 KOReader",
+ "description": "ScreenLockPin 在 KOReader 喚醒或啟動時顯示 PIN 碼鎖定畫面，附聯絡資訊、電量與時間。選項、限制，以及忘記時怎麼辦。",
+ "tagline": "喚醒或啟動時的 PIN 碼鎖定畫面，附遺失時的聯絡資訊",
+ "summary_md": "## ScreenLockPin 能做什麼\n\n電子書閱讀器通常完全沒有鎖。任何人拿起你的閱讀器，都能看到你在讀什麼、你的筆記和書庫。ScreenLockPin 為 KOReader 加上 PIN 碼鎖定畫面，可以在裝置從睡眠喚醒時、KOReader 啟動時，或兩者都出現。\n\n鎖定畫面只顯示你的睡眠畫面桌布和 PIN 碼鍵盤，看不到任何跟書有關的資訊。它也可以顯示時間和電量。PIN 碼可以是 3 到 12 位數，輸入正確的瞬間就會解鎖，不需要額外的確認鍵。連續輸錯會被強制等待一段時間。\n\n## 實用的小設計\n\n- **聯絡資訊：**加上一行像是你的電子郵件，撿到遺失裝置的人就知道怎麼歸還。也可以讓它一直顯示。\n- **前光：**點 PIN 碼框的上方或下方可以調亮或調暗燈光，長按則設為最亮或關閉。在黑暗中喚醒閱讀器時很方便。\n- **配置：**鍵盤可以調整成方便單手使用。\n- **短暫小睡：**可選擇在裝置只睡了一下時略過鎖定，或用手勢略過下一次鎖定。\n\n鎖定畫面使用你在「螢幕 → 睡眠畫面 → 桌布」選的桌布。\n\n## 它防不了什麼\n\n作者明白表示，這是為了隱私和一般的防護，不是真正的安全機制。你的檔案沒有加密，任何人把裝置接上電腦都還是讀得到。在 Android 和 PocketBook 上，KOReader 無法阻止你離開 App，也擋不了強制重新開機。作者建議同時開啟裝置本身的鎖定畫面（如果有的話）。\n\n## 忘記 PIN 碼時\n\n沒有開啟啟動時鎖定的話，重新啟動裝置，在 KOReader 裡更改 PIN 碼即可。有開啟啟動時鎖定的話，你需要透過 USB 或 SSH 存取檔案：編輯 koreader 資料夾裡的 `settings.reader.lua`，修改 `screenlockpin_pin` 的值，然後重新啟動。開啟啟動時鎖定之前，請先確認你有這樣的管道。\n\n## 適合誰\n\n適合在公共場所閱讀、和家人同住，或閱讀器裡存有私人筆記的人。它是為 KOReader 2025.08 及更新版本設計的，據回報可在 Kindle、Kobo、PocketBook、Android 和桌面版上使用。",
+ "install_md": "把 `screenlockpin.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。在「螢幕 → 鎖定畫面」設定你的 PIN 碼。",
+ "faq": [
+  {
+   "q": "PIN 碼會加密我的書嗎？",
+   "a": "不會。它只是把 KOReader 藏在鎖定畫面後面。能透過 USB 存取裝置的人，仍然讀得到檔案。"
+  },
+  {
+   "q": "我忘了 PIN 碼，怎麼辦？",
+   "a": "沒開啟動時鎖定的話，重新啟動裝置後更改即可。有開的話，透過 USB 或 SSH 編輯 settings.reader.lua 裡的 screenlockpin_pin，再重新啟動。"
+  },
+  {
+   "q": "可以換鎖定畫面的背景嗎？",
+   "a": "可以。它使用睡眠畫面的桌布，在「螢幕 → 睡眠畫面 → 桌布」設定。"
+  },
+  {
+   "q": "在 Android 或 PocketBook 上會鎖住整台裝置嗎？",
+   "a": "不會。它無法阻止你在那些裝置上離開 KOReader，所以也請使用裝置本身的鎖定畫面。"
+  }
+ ],
+ "source_sha": "aab8650db42aa19e2a7684f129911ba7a4e77c7247385110c8bbc9daef369c76"
+}

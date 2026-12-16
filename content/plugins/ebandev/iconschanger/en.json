@@ -1,0 +1,70 @@
+{
+ "id": "ebandev/iconschanger",
+ "title": "Icon Pack Changer KOReader Plugin: New Icons for KOReader",
+ "description": "Icon Pack Changer swaps KOReader's icons for a pack such as Lucide or Feather, downloaded from Iconify, with a backup to undo it. How it works and caveats.",
+ "tagline": "Swap KOReader's built-in icons for an open-source icon pack such as Lucide, Feather or Phosphor",
+ "summary_md": "## What Icon Pack Changer does\n\nKOReader's menus, toolbars and dialogs all use one set of built-in icons. They are clear, but some readers find them dated or simply want a different look. Icon Pack Changer replaces them with icons from another set, for example Lucide, Feather, Heroicons, Phosphor or Material Design Icons.\n\nThe icons come from Iconify, a free online service that collects more than 200,000 icons from over 150 open-source icon sets. You type the name of a set, the plugin works out which new icon best matches each of KOReader's icons, downloads them and puts them in place. After a restart, KOReader shows the new pack.\n\n## How to use it\n\nEverything is under More tools, Icon Pack Changer:\n\n- **Download Icon Pack** asks for the name of a set, such as \"lucide\", and prepares a matching list for it.\n- **Change Icon Pack** lets you pick one of the packs you downloaded and applies it.\n- **Restore Original Icons** puts KOReader's standard icons back.\n\nNot every icon has a counterpart in every set. Where the plugin finds no good match, the original KOReader icon stays. If you want to control the matches yourself, you can write a small file that says which new icon replaces which KOReader icon.\n\n## With Simple UI\n\nIf you use the Simple UI home screen, the plugin can also build a matching icon pack for it, so the home screen and the rest of KOReader look alike. It also downloads the chosen set's icons for Simple UI's icon picker.\n\n## What to know before you try it\n\nUnlike most plugins, this one changes files that belong to KOReader itself: it replaces the icons in KOReader's own icon folder. It backs up the originals first, in KOReader's settings folder, and the restore option brings them back. A KOReader update may also bring back the standard icons, after which you can apply your pack again.\n\nYou need an internet connection while downloading and applying a pack. If Iconify is briefly unavailable, try again later. The plugin has no tagged releases; you install it from the repository. The README says it uses the same licence as KOReader, but the repository has no licence file.\n\n## Who it suits\n\nIt suits readers who enjoy customising the look of their e-reader and are comfortable restarting KOReader a few times to get it right.",
+ "install_md": "Copy the `iconschanger.koplugin` folder into KOReader's `plugins` directory and restart KOReader. The plugin appears under More tools as Icon Pack Changer.",
+ "faq": [
+  {
+   "q": "Can I go back to the normal icons?",
+   "a": "Yes. Choose Restore Original Icons. The plugin backs up KOReader's icons before changing them."
+  },
+  {
+   "q": "Why do some icons stay the same?",
+   "a": "The chosen set has no good match for them, so the original KOReader icon is kept."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "Yes, while downloading and applying a pack. The icons come from the Iconify service."
+  },
+  {
+   "q": "The new icons do not appear. What now?",
+   "a": "Restart KOReader completely. If they still do not show, check that the icons were downloaded into KOReader's icon folder."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Changes KOReader's icon pack using icons from the Iconify API (200k+ icons, 150+ sets)",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Packs such as Lucide, Feather, Heroicons, Material Design Icons, Phosphor",
+   "source": "README Features; Popular Icon Packs"
+  },
+  {
+   "claim": "Menu: More tools > Icon Pack Changer > Download Icon Pack / Change Icon Pack / Restore Original Icons; restart needed",
+   "source": "README Installation; Basic Usage"
+  },
+  {
+   "claim": "Automatic mapping; original icon stays if no match; custom JSON mappings in iconpacks",
+   "source": "README Basic Usage; Troubleshooting; Custom Icon Mappings"
+  },
+  {
+   "claim": "SimpleUI: generates matching pack and downloads icon catalog for Quick Actions picker",
+   "source": "README SimpleUI Integration"
+  },
+  {
+   "claim": "Writes icons into resources/icons/mdlight/; backs up originals to settings dir iconschanger_backup",
+   "source": "README How It Works; Backup and Safety; Troubleshooting"
+  },
+  {
+   "claim": "A KOReader update may restore the standard icons",
+   "source": "Inference (updates replace resources/); please confirm or remove"
+  },
+  {
+   "claim": "No releases on GitHub; no LICENSE file; README claims AGPL-3.0",
+   "source": "GitHub repo metadata; README License"
+  },
+  {
+   "claim": "Iconify is a free online service",
+   "source": "General knowledge; please confirm"
+  }
+ ],
+ "readme_sha": "a04cd5f836ce100a6fd762a491765e08bf518892bda4e55a03af42c140bdfde8",
+ "approved": true
+}

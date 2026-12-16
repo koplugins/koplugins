@@ -1,0 +1,86 @@
+{
+ "id": "oleasteo/koreader-screenlockpin",
+ "title": "ScreenLockPin KOReader Plugin: Lock Your Reader With a PIN",
+ "description": "ScreenLockPin puts a PIN lock screen on KOReader at wake-up or start-up, with contact notes, battery and time. Options, limits and what to do if you forget.",
+ "tagline": "A PIN lock screen for KOReader on wake-up or start-up, with contact notes for a lost device",
+ "summary_md": "## What ScreenLockPin does\n\nE-readers usually have no lock at all. Anyone who picks yours up can see what you are reading, your notes and your library. ScreenLockPin adds a PIN lock screen to KOReader. It can appear when the device wakes from sleep, when KOReader starts, or both.\n\nThe lock screen shows only your sleep-screen wallpaper and a PIN pad, so nothing about your books is visible. It can also show the time and battery level. The PIN can be 3 to 12 digits long, and the device unlocks as soon as you type the right one, without an extra confirm button. Repeated wrong guesses lead to forced waiting times.\n\n## Practical touches\n\n- **Contact notes:** add a line such as your email address, so whoever finds a lost device knows how to return it. It can stay visible at all times.\n- **Front light:** tap above or below the PIN frame to make the light brighter or dimmer, or long-press to set it to full or off. Useful when you wake the reader in the dark.\n- **Layout:** the pad can be arranged for one-handed use.\n- **Short naps:** optionally skip the lock if the device only slept for a short time, or skip just the next lock with a gesture.\n\nThe lock screen uses the wallpaper you chose under Screen, Sleep screen, Wallpaper.\n\n## What it does not protect against\n\nThe author is clear that this is for privacy and casual protection, not real security. Your files are not encrypted, and anyone who connects the device to a computer can still read them. On Android and PocketBook, KOReader cannot stop you from leaving the app, and nothing stops a forced reboot. The author suggests also turning on your device's own lock screen if it has one.\n\n## If you forget the PIN\n\nWithout lock on boot, restart the device and change the PIN in KOReader. With lock on boot, you need file access over USB or SSH: edit `settings.reader.lua` in the koreader folder, change the `screenlockpin_pin` value, then restart. Before turning on lock on boot, make sure you have such a way in.\n\n## Who it suits\n\nIt suits anyone who reads in public, shares a home, or carries a reader that holds private notes. It is designed for KOReader 2025.08 and newer and has been reported to work on Kindle, Kobo, PocketBook, Android and desktop.",
+ "install_md": "Copy the `screenlockpin.koplugin` folder into KOReader's plugins folder and restart KOReader. Set your PIN under Screen, Lock screen.",
+ "faq": [
+  {
+   "q": "Does the PIN encrypt my books?",
+   "a": "No. It hides KOReader behind a lock screen. Anyone with USB access to the device can still read the files."
+  },
+  {
+   "q": "I forgot my PIN. What now?",
+   "a": "Without lock on boot, restart the device and change it. With lock on boot, edit screenlockpin_pin in settings.reader.lua over USB or SSH, then restart."
+  },
+  {
+   "q": "Can I change the lock screen background?",
+   "a": "Yes. It uses your sleep-screen wallpaper, set under Screen, Sleep screen, Wallpaper."
+  },
+  {
+   "q": "Does it lock the whole device on Android or PocketBook?",
+   "a": "No. It cannot stop you from leaving KOReader there, so also use the device's own lock screen."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.08",
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Lock on wake-up and/or on boot",
+   "source": "README Features"
+  },
+  {
+   "claim": "Shows only the wallpaper; time and battery on the lock screen",
+   "source": "README Features"
+  },
+  {
+   "claim": "PIN 3 to 12 digits; instant unlock; rate limit after failed attempts",
+   "source": "README Features"
+  },
+  {
+   "claim": "Contact notes, can be always visible",
+   "source": "README Features; v2026.09 notes"
+  },
+  {
+   "claim": "Frontlight: tap upper/lower half to raise/lower; long-press for max/off",
+   "source": "README Frontlight Control"
+  },
+  {
+   "claim": "Layout configurable for single-handed use",
+   "source": "README Features"
+  },
+  {
+   "claim": "Deferred locking for short sleep; gesture to bypass the next lock",
+   "source": "README Features; v2026.10 notes"
+  },
+  {
+   "claim": "Background is the sleep-screen wallpaper (Screen > Sleep screen > Wallpaper)",
+   "source": "README FAQ"
+  },
+  {
+   "claim": "Privacy and casual protection, not cryptographic security",
+   "source": "README Features (closing note)"
+  },
+  {
+   "claim": "Cannot keep KOReader in the foreground on Android/PocketBook or block forced reboot; enable OEM lock",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Lost PIN: hard reboot without lock on boot; otherwise edit screenlockpin_pin in settings.reader.lua via USB/SSH",
+   "source": "README FAQ"
+  },
+  {
+   "claim": "Designed for KOReader v2025.08+; reported on Kindle, Kobo, Desktop, Android, PocketBook",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Folder screenlockpin.koplugin; menu Screen > Lock screen",
+   "source": "README Installation; Usage"
+  }
+ ],
+ "readme_sha": "3956b184697f45f892034c3dcc3f1adebb90708e4dda8b25cbe638361a5bb724",
+ "approved": true
+}

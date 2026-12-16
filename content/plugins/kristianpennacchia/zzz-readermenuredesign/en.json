@@ -1,0 +1,66 @@
+{
+ "id": "kristianpennacchia/zzz-readermenuredesign",
+ "title": "Reader Menu Redesign KOReader Plugin: Icon Menus",
+ "description": "Reader Menu Redesign turns KOReader's text selection popup and dictionary popup into compact rows of icons. What changes, the settings and icon fixes.",
+ "tagline": "Replaces the text buttons in KOReader's selection and dictionary popups with a compact row of icons",
+ "summary_md": "## What Reader Menu Redesign does\n\nWhen you select text in KOReader, a popup appears with a stack of text buttons: Select, Highlight, Dictionary, Wikipedia, Translate, Search and more. Each plugin you install can add its own button, and the popup grows into a tall grid that covers much of the page. This plugin redesigns that popup, and the dictionary popup, so they take less space and are quicker to read at a glance.\n\n## The selection popup\n\nIn the redesigned popup, the main actions become icons in a single row: select, highlight, Wikipedia, dictionary, translate and search. If you use certain other plugins, their buttons get icons in the same row too: WordReference, the AI Assistant plugin and X-Ray are supported. Only the actions available at that moment are shown.\n\nButtons added by plugins the redesign does not know about are kept by default, laid out in rows of two below the icons. If you never use them, turn off Show Unknown Buttons and the popup shrinks to the single row of icons.\n\n## The dictionary popup\n\nThe quick lookup window that opens when you look up a word gets the same treatment. Its buttons for highlighting, searching, Wikipedia, translating and closing become icons. The buttons for moving between dictionaries and Wikipedia results are hidden by default, because on a touch screen you can swipe sideways instead. On a computer, where swiping is awkward, you can switch them back on with Show Nav Buttons In Dict Quick Lookup.\n\n## Settings\n\nBoth options are under Tools, More tools, Reader Menu Redesign. There is nothing else to configure.\n\n## If the icons look wrong\n\nThe plugin needs its own icons in KOReader's icons folder. Since version 1.0.5 it copies them there by itself. If every button shows a warning triangle, copy the icons from the plugin folder into `/koreader/resources/icons` by hand. If no icons show at all, which happened on some devices with older versions, delete the plugin's SVG icons from `/koreader/resources/icons/mdlight` and use the PNG icons from the latest release.\n\n## Who it suits\n\nIt suits readers who use the selection popup a lot, especially with several lookup plugins installed, and want a cleaner page. If you prefer clear text labels to icons, the standard KOReader popup may suit you better.",
+ "install_md": "Copy the `zzz-readermenuredesign.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Keep the folder name exactly as it is.",
+ "faq": [
+  {
+   "q": "Will buttons from my other plugins disappear?",
+   "a": "No, not by default. Buttons the plugin does not know are shown below the icon row. You can hide them with Show Unknown Buttons."
+  },
+  {
+   "q": "Why do all the buttons show a warning symbol?",
+   "a": "The icons were not copied into KOReader's icons folder. Copy them from the plugin folder into /koreader/resources/icons."
+  },
+  {
+   "q": "How do I switch between dictionaries in the lookup popup?",
+   "a": "Swipe sideways, or turn on Show Nav Buttons In Dict Quick Lookup to get buttons."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Redesigns the reader highlight (selection) menu and the Dictionary Quick Lookup popup",
+   "source": "README intro"
+  },
+  {
+   "claim": "Primary buttons become icons in one row: select, highlight, Wikipedia, WordReference, dictionary, translate, AI assistant, X-Ray, search",
+   "source": "main.lua onShowHighlightMenu (primaryButtons)"
+  },
+  {
+   "claim": "Unknown buttons shown by default in rows of two; toggle Show Unknown Buttons In Reader Highlight Menu",
+   "source": "README Settings; main.lua (nilOrTrue, maxRowLength = 2)"
+  },
+  {
+   "claim": "Custom UI for WordReference and AI Assistant plugins; X-Ray button added in v1.0.7",
+   "source": "README; v1.0.7 notes"
+  },
+  {
+   "claim": "Dict Quick Lookup buttons become icons (highlight, search, Wikipedia, translate, close)",
+   "source": "main.lua customizeDictButtons"
+  },
+  {
+   "claim": "Nav buttons hidden by default; swipe instead; option Show Nav Buttons In Dict Quick Lookup",
+   "source": "README Settings; main.lua (isTrue = off by default)"
+  },
+  {
+   "claim": "Settings under Tools > More tools > Reader Menu Redesign",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Icons installed automatically since v1.0.5; manual fixes for hazard icons and missing icons",
+   "source": "README Troubleshooting; v1.0.5 notes"
+  },
+  {
+   "claim": "Folder zzz-readermenuredesign.koplugin",
+   "source": "README Install"
+  }
+ ],
+ "readme_sha": "7a43685148793c679af493b29b1f29cdf594da99e83929e03952dd68e5c35429",
+ "approved": true
+}

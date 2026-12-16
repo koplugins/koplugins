@@ -1,0 +1,82 @@
+{
+ "id": "qewer33/quickrss",
+ "title": "QuickRSS KOReader Plugin: A Simple Offline RSS Reader",
+ "description": "QuickRSS is a standalone RSS reader for KOReader: add feeds, fetch articles with pictures and read them offline. No account or server needed. How it works.",
+ "tagline": "A standalone RSS reader with picture cards, full-text articles and offline reading, no account needed",
+ "summary_md": "## What QuickRSS does\n\nQuickRSS is an RSS reader that lives entirely inside KOReader. You do not need an account with a feed service or a server of your own: add the web addresses of the feeds you follow, tap Fetch Articles, and the latest posts arrive on your e-reader to read whenever you like, with or without Wi-Fi.\n\nThe article list looks more like a news app than a file list. Each article gets a card with a wide picture, a bold title, the source and date, and a few lines of preview. Unread articles have bold titles, and you can filter by feed, show only unread articles, show only saved ones, or combine these.\n\n## Reading\n\nTap a card to open the article in QuickRSS's own reader. It shows a banner image, the title, the source, the date and an estimate of the reading time, followed by the article with its paragraphs, lists and pictures. Swipe sideways or use the arrow buttons to move to the next article. Opening an article marks it as read. Tapping a link lets you copy it or show it as a QR code, so you can continue on your phone. Tapping a picture shows it full screen. You can change the font, the size (up to 64 point) and the line spacing.\n\nMany feeds include only a short summary. QuickRSS can fetch the full article text through the FiveFilters extraction service, or through your own copy of it. You can turn this off if you prefer speed or privacy.\n\n## Offline and storage\n\nArticles and their pictures are downloaded when you fetch, so the list and the articles open instantly and work offline. By default it keeps 20 articles per feed for 10 days; both can be changed. Articles you save are never removed by clean-ups. Delete Read clears what you have finished and makes sure those articles do not come back on the next fetch.\n\nYour feeds are kept in a standard OPML file, so you can import the list exported from another feed reader, or edit it on a computer.\n\n## A known fix\n\nIf pictures fail to load on some devices even though Wi-Fi works, notably on Kobo, turn on Custom DNS routing in the settings.\n\n## Who it suits\n\nIt suits readers who want a handful of news sites and blogs on their e-reader without signing up for anything. If you already use a feed service and want read states kept in sync with your other devices, a plugin that connects to that service is a better fit.",
+ "install_md": "Copy the `quickrss.koplugin` folder into KOReader's plugins folder and restart KOReader. Open QuickRSS from the search menu, then add feeds under ≡, Feeds.",
+ "faq": [
+  {
+   "q": "Do I need an account?",
+   "a": "No. QuickRSS fetches the feeds directly. Add feed addresses in the app or in an OPML file."
+  },
+  {
+   "q": "Can I import my feeds from another reader?",
+   "a": "Yes. Export them as an OPML file and copy it to koreader/quickrss/feeds.opml."
+  },
+  {
+   "q": "Why do articles show only a summary?",
+   "a": "Some feeds include only a summary. Make sure full-text extraction is switched on in the settings."
+  },
+  {
+   "q": "Does it sync read states with other devices?",
+   "a": "No. Read and saved states are kept on the e-reader only."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Standalone RSS reader plugin; no account needed (fetches feeds directly)",
+   "source": "README intro; Usage, Adding feeds"
+  },
+  {
+   "claim": "Cards with 16:9 image, bold title, source and date, snippet; bold = unread",
+   "source": "README Feed list view"
+  },
+  {
+   "claim": "Filters: by feed, unread only, saved only, combinable",
+   "source": "README Filtering articles"
+  },
+  {
+   "claim": "Article reader: banner, title, source, date, reading time; swipe or footer buttons; auto mark read",
+   "source": "README Article reader"
+  },
+  {
+   "claim": "Links: copy or QR code; images full-screen",
+   "source": "README Article reader"
+  },
+  {
+   "claim": "Font picker, size up to 64 pt, line spacing",
+   "source": "README Reader customisation"
+  },
+  {
+   "claim": "Full-text extraction via FiveFilters, toggle, custom URL",
+   "source": "README Full-text extraction"
+  },
+  {
+   "claim": "Offline cache; default 20 items per feed and 10 days",
+   "source": "README Offline-first; Settings"
+  },
+  {
+   "claim": "Saved articles survive Delete Read, Delete All Cache and expiry; deleted read links not re-fetched",
+   "source": "README Saving articles; Deleting articles"
+  },
+  {
+   "claim": "Feeds in OPML at koreader/quickrss/feeds.opml; import from other readers",
+   "source": "README OPML support; Editing feeds on a computer"
+  },
+  {
+   "claim": "Custom DNS routing fixes missing images on some devices (notably Kobo)",
+   "source": "README Custom DNS routing"
+  },
+  {
+   "claim": "Opened from the search menu; feeds under ≡ > Feeds",
+   "source": "README Installation step 3; Adding feeds"
+  }
+ ],
+ "readme_sha": "7c8636776ef5768ff017a743218b72f669e92759ddf2242790638afe4c3e062a",
+ "approved": true
+}

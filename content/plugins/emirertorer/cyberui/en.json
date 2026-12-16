@@ -1,0 +1,82 @@
+{
+ "id": "emirertorer/cyberui",
+ "title": "CyberUI KOReader Plugin: A Cyberpunk Home Screen",
+ "description": "CyberUI gives KOReader a fast cyberpunk home screen with ASCII covers, a library, reading streaks and a playful reward system for unread books. What it offers.",
+ "tagline": "A fast cyberpunk home screen for KOReader, with ASCII covers, a library and rewards for reading",
+ "summary_md": "## What CyberUI does\n\nCyberUI replaces the screen you see when KOReader starts, and when you close a book, with a home screen in a cyberpunk style: neon colours, terminal-like readouts and book covers drawn as ASCII art. It is built for e-ink, and the author's goal is that home returns the moment you close a book, in a single screen refresh.\n\nThe home screen shows the book you are reading with a Resume button, your recent books, your reading streak, a highlight from your notes and a launcher you can edit. Swipe down from the top and you get KOReader's own menu, restyled to match, with a Deck tab of controls. Almost everything has more options on a long press.\n\n## A library to work in\n\nCyberUI has its own library view, in a grid or a list, with folders, filters, search and collections. You can rename, move and delete books from there, and your reading progress and notes go with them. Deleted items wait in a trash for 30 days before they are gone. A reading log shows your streaks, a calendar and your goal. Otherwise, CyberUI only reads your files in order to show them.\n\n## A game for your backlog\n\nThe playful part is optional but central to the idea. You get an \"operator\" ID card with a rank based on your reading hours. Books you have never opened turn into Gigs, which pay a made-up currency, eddies, when you read them. You can spend eddies in a shop on twenty new looks. Your highlights appear as collectable \"data shards\". If you have a long list of unread books, it gives you a light-hearted push.\n\n## Making it yours\n\nThere are seven colour schemes plus your own, fourteen font sets, ASCII covers and sleep screens, its own icons and ten languages. A gesture can take you home from inside a book. CyberUI can update itself from its System menu. When the Ink Away plugin is installed, an Annotate button appears in the menu.\n\n## Who it suits\n\nIt suits readers who like the style and want a home screen that feels like a game rather than a file list. The author tests it with KOReader 2026.07.1 or later on a Kindle Paperwhite, a Kindle Scribe and an Android tablet. If you prefer a quiet, plain look, a calmer home screen plugin will suit you better.",
+ "install_md": "Copy the `CyberUI.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Then open the top menu's first tab, choose Start with and pick CyberUI.",
+ "faq": [
+  {
+   "q": "Does CyberUI change my book files?",
+   "a": "Only when you rename, move or delete something in its library. Deleted items stay in its trash for 30 days."
+  },
+  {
+   "q": "Which KOReader version does it need?",
+   "a": "It is tested on KOReader 2026.07.1 and newer."
+  },
+  {
+   "q": "How do I get back to home from a book?",
+   "a": "Close the book, or set up the CyberUI home gesture in the gesture manager while a book is open."
+  },
+  {
+   "q": "Do I have to use the gigs and eddies?",
+   "a": "No. They are an extra layer on top of the home screen and library."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.07",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Cyberpunk home screen; home returns on closing a book in a single refresh",
+   "source": "README intro"
+  },
+  {
+   "claim": "Home: active book with Resume, banner, status readouts, recent books, launcher, recovered highlight",
+   "source": "README What's inside; screenshots captions"
+  },
+  {
+   "claim": "Swipe down for KOReader's menu restyled; Deck tab with operator ID and controls",
+   "source": "README Start step 2"
+  },
+  {
+   "claim": "Library: folders, grid/list, filters, search, collections, 30-day trash, reading log; rename/move/delete keep reading data",
+   "source": "README intro; What's inside; Notes"
+  },
+  {
+   "claim": "Operator ID card with rank from reading hours; Gigs pay eddies for never-opened books; shop with twenty looks; highlights as data shards",
+   "source": "README What's inside"
+  },
+  {
+   "claim": "Seven colour schemes plus own, fourteen font sets, ASCII covers and sleep screens, ten languages",
+   "source": "README intro; What's inside"
+  },
+  {
+   "claim": "Start with > CyberUI in the file browser tab; self-update in System > About > Updates",
+   "source": "README Install"
+  },
+  {
+   "claim": "CyberUI home gesture under General in Gesture manager",
+   "source": "README Start"
+  },
+  {
+   "claim": "Annotate button when Ink Away is installed",
+   "source": "README What's inside"
+  },
+  {
+   "claim": "Tested on KOReader 2026.07.1+, Kindle Paperwhite, Kindle Scribe, Android tablet",
+   "source": "README Notes"
+  },
+  {
+   "claim": "koreader_min set to 2026.07 from 'tested on 2026.07.1 and newer'",
+   "source": "README Notes; please confirm"
+  },
+  {
+   "claim": "Category changed from library to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "03b230cae7d6575c270980c3b1210467a88fe35ef11da78a7247e207b309b467",
+ "approved": true
+}

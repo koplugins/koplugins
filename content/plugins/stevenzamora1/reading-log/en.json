@@ -1,0 +1,82 @@
+{
+ "id": "stevenzamora1/reading-log",
+ "title": "Reading Log KOReader Plugin: Reading Stats Dashboard",
+ "description": "Reading Log adds 46 reading-stats cards and a full dashboard to KOReader, for Simple UI, Bookshelf, ZenOS or on its own. Cards, styles and setup.",
+ "tagline": "Activity rings, charts, goals and covers from your reading stats, as home-screen cards or a dashboard",
+ "summary_md": "## What Reading Log does\n\nKOReader quietly records how long and how much you read, but its statistics screens are plain lists and numbers. Reading Log turns those same numbers into a dashboard: activity rings for today, monthly and yearly charts, your reading streak, the time of day you read most, a wall of the covers you finished this year, this week against last, and much more. All the figures come from KOReader's built-in Reading statistics plugin, which is on by default.\n\nThe plugin offers 46 cards in total. Besides the charts, there are goals for the year, the month or a page count, a book club tracker, a to-be-read plan for the year, a book picked at random from the ones you have not read yet, a line from one of your highlights, a calendar showing the cover of whatever you read each day, a 12-page year in review, and a device card with battery, storage and the light. A few decorative \"ornaments\", such as a streak flame or a letter board with your own words, sit directly on the wallpaper.\n\n## Where the cards appear\n\nOne plugin covers several home screens. With Simple UI, the cards appear as modules you add in its layout editor. With Bookshelf they appear in its module list, and with ZenOS as home widgets. Without any home screen plugin, open the full-screen Dashboard from Tools, Reading Log, or from a gesture. The Dashboard groups cards into tabbed pages, such as Today, Yearly, Monthly, Trends, Library and Calendar, and you can add your own pages. A Mini dashboard fits at the top of a home screen, and an optional panel shows today's numbers when you open the reader's menu.\n\n## Styles\n\nThe look is part of the fun. Besides the default, built-in styles include Cute, with hearts instead of rings, Cyber in neon colours, and Dark Academia in parchment and brass. More can be downloaded from the plugin's menu, such as Christmas, Forest, Ocean and Space. It was made on a colour Kobo, but works on black-and-white screens too, with the colours shown as greys.\n\n## Practical details\n\nYou decide what counts as a finished book, and you can fix a book's start or finish date when it is wrong. Settings are kept outside the plugin folder, so updates do not reset them. The plugin can check for updates and install them when you agree.\n\n## Who it suits\n\nIt suits readers who like to see their habits, keep a streak or chase a yearly goal. If you never look at statistics, it has little to offer you.",
+ "install_md": "Copy the `readinglog.koplugin` folder into KOReader's `plugins` folder and restart KOReader. Keep Reading statistics switched on. With Simple UI 2.7.5 or newer, add cards in its Layout Editor; with Bookshelf, use version 6.0 or newer.",
+ "faq": [
+  {
+   "q": "Do I need Simple UI, Bookshelf or ZenOS?",
+   "a": "No. They are optional. Without them, open the full-screen Dashboard from Tools, Reading Log."
+  },
+  {
+   "q": "Where do the numbers come from?",
+   "a": "From KOReader's built-in Reading statistics plugin, which must stay switched on."
+  },
+  {
+   "q": "Does it need a colour screen?",
+   "a": "No. On a black-and-white screen the colours show as shades of grey."
+  },
+  {
+   "q": "Will an update erase my settings?",
+   "a": "No. Settings are stored in koreader/settings/readinglog.lua, outside the plugin folder."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "46 cards, plus a reader panel, a Dashboard with tabbed pages (Today, Yearly, Monthly, Trends, Library, Calendar, own pages) and a Mini dashboard",
+   "source": "README intro"
+  },
+  {
+   "claim": "Cards include activity rings, monthly/yearly charts, time of day, year in covers, book club, trends, monthly challenge, random unread pick, highlight quote, cover calendar, device card, ornaments",
+   "source": "README intro"
+  },
+  {
+   "claim": "Year in review (12 pages), TBR year, book club whole year in 1.5.3",
+   "source": "README New in 1.5.3"
+  },
+  {
+   "claim": "Works with Simple UI (2.7.5+), Bookshelf (6.0+), ZenOS, or none (full-screen Dashboard)",
+   "source": "README What you need"
+  },
+  {
+   "claim": "Needs KOReader's Reading statistics plugin (on by default)",
+   "source": "README What you need"
+  },
+  {
+   "claim": "Dashboard via Tools > Reading Log > Open the dashboard, or a gesture",
+   "source": "README New in 1.5"
+  },
+  {
+   "claim": "Built-in styles Default, Cute, Cyber, Dark Academia; downloadable Christmas, Gothic, Forest, Ocean, Space, Honey, Winter",
+   "source": "README Styles to download"
+  },
+  {
+   "claim": "Made on a Kobo Libra Colour; greys on black-and-white screens",
+   "source": "README intro; What you need"
+  },
+  {
+   "claim": "Choose what counts as finished; change a book's dates",
+   "source": "README New in 1.5"
+  },
+  {
+   "claim": "Settings in koreader/settings/readinglog.lua, kept across updates; Check for updates installs when you say so",
+   "source": "README Install; Updates"
+  },
+  {
+   "claim": "Folder readinglog.koplugin",
+   "source": "README Install"
+  },
+  {
+   "claim": "Category changed from library to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1274a736ec5d6fa97ab02c73240fd9d465687b2f9e8c972b1296266f8a23ef48",
+ "approved": true
+}

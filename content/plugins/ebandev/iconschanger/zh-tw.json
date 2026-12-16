@@ -1,0 +1,27 @@
+{
+ "id": "ebandev/iconschanger",
+ "title": "Icon Pack Changer：替 KOReader 換圖示",
+ "description": "Icon Pack Changer 把 KOReader 的圖示換成從 Iconify 下載的圖示集，例如 Lucide 或 Feather，並保留備份可還原。運作方式與注意事項。",
+ "tagline": "把 KOReader 內建圖示換成 Lucide、Feather、Phosphor 等開源圖示集",
+ "summary_md": "## Icon Pack Changer 能做什麼\n\nKOReader 的選單、工具列和對話框都使用同一組內建圖示。它們很清楚，但有些讀者覺得太舊，或只是想換個樣子。Icon Pack Changer 會把它們換成另一組圖示，例如 Lucide、Feather、Heroicons、Phosphor 或 Material Design Icons。\n\n圖示來自 Iconify，這是一個免費的線上服務，收集了超過 150 套開源圖示集、共 200,000 多個圖示。你輸入一套圖示集的名稱，外掛就會替 KOReader 的每個圖示找出最相符的新圖示，下載後放到位。重新啟動後，KOReader 就會顯示新的圖示集。\n\n## 使用方式\n\n所有功能都在「更多工具 → Icon Pack Changer」：\n\n- **Download Icon Pack** 會詢問圖示集名稱，例如「lucide」，並為它準備對照表。\n- **Change Icon Pack** 讓你從下載過的圖示集中挑一套套用。\n- **Restore Original Icons** 會換回 KOReader 的標準圖示。\n\n不是每一套圖示集都能對應到所有圖示。找不到合適的對應時，會保留原本的 KOReader 圖示。如果你想自己決定對應關係，可以寫一個小檔案，指定哪個新圖示取代哪個 KOReader 圖示。\n\n## 搭配 Simple UI\n\n如果你使用 Simple UI 主畫面，外掛也能為它產生一套相符的圖示，讓主畫面和 KOReader 其他部分看起來一致。它還會下載所選圖示集的圖示，供 Simple UI 的圖示選擇器使用。\n\n## 試用前要知道的事\n\n和大多數外掛不同，它會改動 KOReader 本身的檔案：它會取代 KOReader 圖示資料夾裡的圖示。它會先把原始圖示備份到 KOReader 的設定資料夾，還原選項可以把它們換回來。KOReader 更新後也可能恢復標準圖示，這時再套用一次你的圖示集即可。\n\n下載和套用圖示集時需要網路連線。如果 Iconify 暫時無法使用，請稍後再試。這個外掛沒有標記版本的發行版，要從儲存庫安裝。README 說它採用和 KOReader 相同的授權，但儲存庫裡沒有授權檔案。\n\n## 適合誰\n\n適合喜歡自訂電子書閱讀器外觀、也不介意為了調到滿意而重新啟動 KOReader 幾次的讀者。",
+ "install_md": "把 `iconschanger.koplugin` 資料夾複製到 KOReader 的 `plugins` 目錄，然後重新啟動 KOReader。外掛會以 Icon Pack Changer 的名稱出現在「更多工具」裡。",
+ "faq": [
+  {
+   "q": "可以換回原本的圖示嗎？",
+   "a": "可以。選擇 Restore Original Icons。外掛在變更前會先備份 KOReader 的圖示。"
+  },
+  {
+   "q": "為什麼有些圖示沒變？",
+   "a": "所選的圖示集裡沒有合適的對應，所以保留了原本的 KOReader 圖示。"
+  },
+  {
+   "q": "需要網路嗎？",
+   "a": "需要，在下載和套用圖示集時。圖示來自 Iconify 服務。"
+  },
+  {
+   "q": "新圖示沒有出現，怎麼辦？",
+   "a": "請完全重新啟動 KOReader。如果還是沒出現，檢查圖示是否已下載到 KOReader 的圖示資料夾。"
+  }
+ ],
+ "source_sha": "fe8837dcf7bb7fb411f1cca3f094d9e4c1212205f1e062ff8a1302b53bc8f1dc"
+}

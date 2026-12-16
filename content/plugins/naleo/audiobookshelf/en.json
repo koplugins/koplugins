@@ -1,0 +1,74 @@
+{
+ "id": "naleo/audiobookshelf",
+ "title": "Audiobookshelf KOReader Plugin: Ebooks From Your Server",
+ "description": "The Audiobookshelf plugin lets KOReader browse your Audiobookshelf server's libraries and download the ebook files stored there. Setup and how it works.",
+ "tagline": "Browse your Audiobookshelf libraries from KOReader and download the ebooks stored there",
+ "summary_md": "## What the plugin does\n\nAudiobookshelf is a free, self-hosted server for audiobooks and podcasts. Many people also keep ebooks in it, often next to the audiobook of the same title, because it organises books neatly with covers, authors and series. This plugin lets KOReader talk to your Audiobookshelf server, so you can pick an ebook from your own collection and download it straight onto the e-reader, without a computer or USB cable.\n\n## Browsing your server\n\nThe Audiobookshelf Browser is in KOReader's Tools menu. It opens on the list of libraries your user can see. Choose one, and you get its books. Only items that contain at least one ebook file appear, so audiobook-only items do not clutter the list. There is also a search.\n\nTap a book to open its details page. It shows the title, series, author and description, along with the genres, language, publishing year and publisher when your server has them. Below that is the list of files you can download.\n\n## Downloading\n\nTap a file and a dialog shows its name, size and where it will be saved. You can change the file name and choose a different folder before downloading. If a file with the same name already exists, the plugin asks before replacing it. When the download finishes, it offers to open the book right away.\n\n## Setting it up\n\nThe plugin needs two things: your server's address and an API key for your Audiobookshelf user. You find the key in Audiobookshelf's web interface under Settings, Users, by clicking your user name. Put both into the plugin's configuration file, which you create by copying the example file in the plugin folder. Leave off the slash at the end of the server address.\n\nBecause the server runs on your own network or behind your own domain, your e-reader needs to be able to reach it. At home on the same Wi-Fi that is usually no problem; away from home it depends on how you have made your server available.\n\n## Who it suits\n\nIt suits people who already run Audiobookshelf and keep ebooks there. It downloads ebook files only: it does not play audiobooks, and it does not sync reading progress back to the server. If you keep your books in Calibre or another library instead, look for a plugin made for that.",
+ "install_md": "Unzip the release into KOReader's plugins folder. Copy `audiobookshelf_config.example.lua` to `audiobookshelf_config.lua`, add your server address as `server` and your API key as `token`, then restart KOReader.",
+ "faq": [
+  {
+   "q": "Can it play audiobooks?",
+   "a": "No. It only lists and downloads ebook files from your Audiobookshelf libraries."
+  },
+  {
+   "q": "Why are some of my books missing?",
+   "a": "The plugin shows only items that contain at least one ebook file. Audiobook-only items are left out."
+  },
+  {
+   "q": "Where do I find the API key?",
+   "a": "In Audiobookshelf's web interface, under Settings, Users, after clicking your user name."
+  },
+  {
+   "q": "Does it sync my reading progress?",
+   "a": "No. It downloads books; progress stays in KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Browse and download books from an Audiobookshelf server",
+   "source": "README intro"
+  },
+  {
+   "claim": "Browser in the Tools menu; lists libraries, then books",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Only items with at least one ebook file are listed",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Search in the browser",
+   "source": "audiobookshelfbrowser.lua ('Search', 'Search failed')"
+  },
+  {
+   "claim": "Details page: title, series, author, description, genres, language, publish year, publisher; downloadable files",
+   "source": "README Usage; bookdetailswidget.lua"
+  },
+  {
+   "claim": "Download dialog: filename, size, folder; change filename; choose folder; overwrite prompt; offer to open after download",
+   "source": "ebookfilewidget.lua strings"
+  },
+  {
+   "claim": "Config: copy audiobookshelf_config.example.lua to audiobookshelf_config.lua; token = API key from Settings > Users > username; server URL without trailing slash",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Audiobookshelf is a free self-hosted audiobook and podcast server",
+   "source": "General knowledge; please confirm"
+  },
+  {
+   "claim": "No audio playback and no progress sync in the plugin",
+   "source": "README and code (no such features found); please confirm"
+  },
+  {
+   "claim": "Category changed from library to book-sources (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "3f855b96b3421156e73d461214d4efce99585c8c65c759e0435156982dc2642a",
+ "approved": true
+}

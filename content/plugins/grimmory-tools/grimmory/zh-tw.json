@@ -1,0 +1,27 @@
+{
+ "id": "grimmory-tools/grimmory",
+ "title": "Grimmory：與你的 Grimmory 書庫同步",
+ "description": "Grimmory 外掛把 Grimmory 書庫書架上的書下載到 KOReader，並把閱讀進度、筆記和閱讀時間傳回去。這是早期的 Alpha 版軟體。",
+ "tagline": "從 Grimmory 書架下載書，把進度、筆記和閱讀時間同步回伺服器",
+ "summary_md": "## Grimmory 外掛能做什麼\n\nGrimmory 是一套自架的書庫，可以存放電子書、漫畫和有聲書：你在自己的伺服器上執行它，它會用封面、詮釋資料和書架整理你的收藏。這個由 Grimmory 團隊製作的外掛，把 KOReader 連上那個書庫。它會把 Grimmory 的書帶到你的電子書閱讀器上，再把你對這些書做的事傳回伺服器。\n\n請先看作者的警告。這個外掛是 Alpha 版軟體。開發者說它一定會有錯誤，而且某個時候你可能需要清除裝置或 Grimmory 伺服器上的資料。請把它當成測試用的東西，重要的資料務必備份。\n\n## 同步哪些東西\n\n在 Connection Settings 填入伺服器資料後，外掛就能處理你的 Grimmory 書架：\n\n- **書：**選擇要從哪些書架取書，外掛會把它們下載到你指定的資料夾。書架也可以在裝置上同步呈現。從 Grimmory 移除的書，也能從電子書閱讀器上移除，另外有一個設定決定是否永久刪除。\n- **閱讀進度：**每本書讀到哪裡會傳到 Grimmory，在其他地方讀的進度也能接手。\n- **註記：**畫線和筆記可以同步。\n- **閱讀紀錄：**外掛會記錄你何時讀、讀了多久，並把這些紀錄傳到伺服器。你可以設定門檻，忽略很短的閱讀時段。\n\n以上每一項都能個別開關。\n\n## 何時同步\n\n你可以一次同步全部，或只同步正在讀的那本書。自動同步可以在闔上書時、裝置進入睡眠或關機時，或每隔幾分鐘執行，必要時外掛會自己打開 Wi-Fi。正在進行的同步可以中斷。\n\n## 更新\n\n外掛可以自行更新。到「工具 → Grimmory → About Grimmory Sync」選「Check for Updates」。重新啟動 KOReader 後更新才會生效。更新相當頻繁，對這個階段的專案來說很正常。\n\n## 適合誰\n\n適合已經架好 Grimmory 伺服器、想讓電子書閱讀器也成為其中一部分，而且樂於測試早期軟體的人。如果你現在就需要穩定的東西，請等之後的版本，或使用 KOReader 內建的進度同步，Grimmory 也支援它。",
+ "install_md": "解壓縮發行版，讓 `grimmory.koplugin` 資料夾位於 KOReader 的 plugins 資料夾中，然後重新啟動 KOReader。在「工具 → Grimmory → Connection Settings」設定你的伺服器。",
+ "faq": [
+  {
+   "q": "這個外掛穩定嗎？",
+   "a": "不穩定。開發者稱它為 Alpha 版，並警告可能需要清除裝置或伺服器上的資料。"
+  },
+  {
+   "q": "需要 Grimmory 伺服器嗎？",
+   "a": "需要。這個外掛是把 KOReader 連到你自架的 Grimmory 書庫。"
+  },
+  {
+   "q": "可以自動同步嗎？",
+   "a": "可以。它能在闔上書、裝置睡眠或關機時，或依你設定的間隔同步。"
+  },
+  {
+   "q": "怎麼更新？",
+   "a": "使用「工具 → Grimmory → About Grimmory Sync → Check for Updates」，然後重新啟動 KOReader。"
+  }
+ ],
+ "source_sha": "b39552b777bb1128b3b172e52dddb46d73c7b886f3852b1c5789739a1ed5ff96"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "kristanlaimon/panelsplus",
+ "title": "Panels+ KOReader Plugin: Manga and Comics Panel by Panel",
+ "description": "Panels+ reads manga and comics in KOReader one panel at a time, with smooth zoom, reading order and word lookup in speech bubbles. Editions, setup and tips.",
+ "tagline": "Reads manga and comics one panel at a time, with direction-aware zoom and word lookup in bubbles",
+ "summary_md": "## What Panels+ does\n\nA full manga or comic page shrunk onto a six- or seven-inch e-reader often leaves the text in speech bubbles too small to read. KOReader can zoom into a single panel, but then you have to zoom out, move on and zoom in again for every panel. Panels+ replaces that routine with a proper panel reader: open a panel with a long press or a two-finger tap, then swipe or tap the edge of the screen to move to the next panel in reading order, and on to the next page when the page is done.\n\nPanels are found as you read, with no preparation, no scripts and no extra files. That includes pages with dark backgrounds. Reading order is configurable, so right-to-left manga and left-to-right comics both flow correctly.\n\n## Three ways to move between panels\n\n- **Animated** fades between panels and is made for e-ink screens.\n- **Smooth** glides the zoomed view from one panel to the next, with adjustable speed. It works best on Android and computers.\n- **Classic** jumps straight to the next panel with no effect.\n\nMost settings sit right in the zoomed view, so you can adjust cropping, margins, swipe direction and rotation while you read. You can rotate just the panel view or the whole device. The author's own favourite setup is landscape with strict cropping, classic movement on e-ink and smooth movement elsewhere.\n\n## Word lookup in speech bubbles\n\nPanels+ can read the text inside a zoomed panel with OCR, so you can long-press a word in a speech bubble and look it up in your dictionary, as you would in an ordinary book. You need at least one dictionary installed. Hand-lettered and stylised text will not always be recognised correctly.\n\nThe plugin comes in two editions with the same features. The plain edition has no OCR language data; you add the languages you need yourself. The other edition includes ready-made English and Spanish models. Install only one of them.\n\n## Formats and devices\n\nIt reads CBZ, CBR and PDF files, and the images inside EPUB, KEPUB and MOBI books. It has been tested on KOReader 2025.04 to 2026.07 and on Kindle and Kobo, and it works with physical page buttons and Bluetooth page turners. It also cooperates with several other plugins, such as Ink-away. You can take a screenshot of just the zoomed panel, for example to use as a sleep screen.",
+ "install_md": "Download one edition from the releases page and copy the whole `panelsplus.koplugin` folder into KOReader's `plugins` directory, then restart KOReader. Some zip tools add an extra folder level; make sure the folder inside `plugins` is the one that contains the plugin files.",
+ "faq": [
+  {
+   "q": "Which edition should I choose?",
+   "a": "For word lookup in English or Spanish comics, pick the edition that includes OCR models. For anything else, pick the plain edition. Never install both."
+  },
+  {
+   "q": "Does it work with right-to-left manga?",
+   "a": "Yes. The reading order is configurable, so panels follow manga or comic order."
+  },
+  {
+   "q": "Do I need to prepare my files?",
+   "a": "No. Panels are detected as you read, without any preparation."
+  },
+  {
+   "q": "Why does word lookup not work?",
+   "a": "Install at least one dictionary, and make sure OCR data for the language is available."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.04",
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Replaces KOReader's single-panel zoom flow with a direction-aware panel reader with live panel scanning; no pre-scanning setup",
+   "source": "README overview"
+  },
+  {
+   "claim": "Open panels with long press or two-finger tap; swipe or tap edges",
+   "source": "README Features"
+  },
+  {
+   "claim": "Panel finding on dark-background pages",
+   "source": "README Features"
+  },
+  {
+   "claim": "Transition modes Animated (e-ink only), Smooth (better on non-e-ink), Classic",
+   "source": "README Features"
+  },
+  {
+   "claim": "Config in the zoomed view; crop, margin, swipe direction; rotate panel view or device",
+   "source": "README Configuration & Usage; Features"
+  },
+  {
+   "claim": "Author recommends landscape + strict crop, classic on e-ink, smooth on Android",
+   "source": "README Showcase"
+  },
+  {
+   "claim": "OCR word lookup inside zoomed panels across CBZ, CBR, PDF, MOBI, EPUB, KEPUB; needs a dictionary; not perfect on stylised text",
+   "source": "README OCR Word Lookup Setup"
+  },
+  {
+   "claim": "Two editions: Vanilla (no OCR data) and bundled OCR (fine-tuned English, Spanish); install only one",
+   "source": "README Choose your edition"
+  },
+  {
+   "claim": "Formats: .cbr, .cbz, .pdf; embedded images in .epub/.kepub/.mobi",
+   "source": "README File types"
+  },
+  {
+   "claim": "Tested KOReader v2025.04 to v2026.07.1 and newer",
+   "source": "README KOReader versions"
+  },
+  {
+   "claim": "Tested on Kindle 12th Gen; works on Kobo; physical buttons and Bluetooth page turners with kobo.koplugin 0.4.1+",
+   "source": "README Contributions; Kobo Compatibility"
+  },
+  {
+   "claim": "Compatible with Ink-away, Meguru, kobo.koplugin, LiveLight",
+   "source": "README Ecosystem; v1.7.0 notes"
+  },
+  {
+   "claim": "Zoom-friendly screenshots of a panel",
+   "source": "README Features; Why This Exists"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "04914b2c259427de7302fdb6f34066b6a8c746cfbf91b9729adc1a9e90ca4121",
+ "approved": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "omer-faruq/rssreader",
+ "title": "RSS Reader：訂閱與離線閱讀文章",
+ "description": "RSS Reader 把你在 CommaFeed、FreshRSS、Miniflux、Feedbin 等服務的訂閱帶進 KOReader，附離線模式和 EPUB 儲存。帳號與設定。",
+ "tagline": "從你的訂閱服務或本機清單讀 RSS，線上或離線都行",
+ "summary_md": "## RSS Reader 能做什麼\n\nRSS Reader 把 KOReader 變成一個訂閱閱讀器。你可以在同一個畫面追蹤新聞網站、部落格和電子報，打開文章時看到的是排版完整的頁面，而不是擠在一起的網頁畫面。\n\n用法有兩種。**本機訂閱**是把訂閱網址列在裝置上的一個檔案裡，不需要帳號。**帳號**則是連到你已經在用的訂閱服務：CommaFeed、FreshRSS、Miniflux、NewsBlur、Feedbin，或任何提供 Fever 相容 API 的服務。使用帳號時，你在電子書閱讀器上讀過的文章，在服務那邊也會標為已讀。作者推薦有免費託管方案的 CommaFeed，它的支援最完整，包括標籤。\n\n## 閱讀文章\n\n點一篇文章，可以預覽、開啟、儲存或加入閱讀清單；點一下要執行哪一個由你決定。訂閱內容常常只有摘要，所以外掛可以抓取完整文章，並去掉選單、廣告和程式碼，前提是你設定好一個或多個整理服務。文章會以一般的 KOReader 文件開啟。頁面角落有個小按鈕，有 Back 鍵的裝置也可以按 Back 鍵回到清單；翻頁鍵還能一路翻到下一篇文章。\n\n儲存的文章會變成 EPUB 書，附上作者、簡短說明、目錄，以及外掛用文章主圖設計的封面。\n\n## 離線模式\n\n這大概是電子紙讀者最喜歡的部分。選好你在意的訂閱，一次下載它們最新的文章：每個訂閱 5、10、20 或 50 篇，可選擇要不要圖片，也可以只下載未讀的。下載完可以讓 Wi-Fi 自動關閉。在火車上讀，等裝置重新連上網路，你讀過的文章也會在訂閱服務上標為已讀。\n\n## 其他細節\n\n- 大多數服務都有合併的「All Feeds」和「All Unread」檢視。\n- 在 CommaFeed、FreshRSS 和 Feedbin 上可以加星號。\n- 最多可放 500 篇文章的閱讀清單，可以一次全部儲存。\n- 只有按鍵的裝置也能用，例如舊款 Kindle。\n\n## 適合誰\n\n適合大量閱讀網路文章、又想在電子紙上讀的人。設定是寫在兩個 Lua 檔案裡，而不是用選單，所以第一次使用前，請預留幾分鐘用文字編輯器設定。",
+ "install_md": "把 `rssreader.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾。在資料夾裡把 `rssreader_configuration.sample.lua` 改名為 `rssreader_configuration.lua` 並填入你的帳號；若要用本機訂閱，再把 `rssreader_local_defaults.sample.lua` 改名為 `rssreader_local_defaults.lua`。從搜尋選單開啟 RSS Reader。",
+ "faq": [
+  {
+   "q": "需要訂閱服務的帳號嗎？",
+   "a": "不需要。本機訂閱不用帳號。使用帳號可以讓已讀狀態和你的其他裝置同步。"
+  },
+  {
+   "q": "支援哪些訂閱服務？",
+   "a": "CommaFeed、FreshRSS、Miniflux、NewsBlur、Feedbin，以及提供 Fever 相容 API 的服務。NewsBlur 需要付費方案才能完整使用。"
+  },
+  {
+   "q": "沒有 Wi-Fi 也能讀嗎？",
+   "a": "可以。離線模式會下載你選的訂閱的文章。已讀狀態會在下次連上網路時傳回訂閱服務。"
+  },
+  {
+   "q": "為什麼有些文章只有簡短摘要？",
+   "a": "有些訂閱只提供摘要。設定一個整理服務讓外掛抓取完整文章，或在離線下載時選擇完整文章。"
+  }
+ ],
+ "source_sha": "2c91e75d02fafa3100619e1db709cd65cd463ede19ddd51c75fba36d37ff1575"
+}

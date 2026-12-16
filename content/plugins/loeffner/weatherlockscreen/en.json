@@ -1,0 +1,82 @@
+{
+ "id": "loeffner/weatherlockscreen",
+ "title": "Weather Lockscreen KOReader Plugin: Weather on Sleep Screen",
+ "description": "Weather Lockscreen shows the current weather and forecast on KOReader's sleep screen, in several layouts, and can refresh it while the device sleeps. Setup.",
+ "tagline": "Shows the weather and forecast on your e-reader's sleep screen, in several layouts",
+ "summary_md": "## What Weather Lockscreen does\n\nAn e-reader spends most of its life asleep, showing a picture on its screen. Weather Lockscreen turns that picture into something useful: the current weather and the forecast for your town, with icons, temperatures and a short description. Because e-ink keeps its image without power, the weather stays visible while the device sleeps, a bit like a small weather station on your bedside table.\n\n## Layouts\n\nThere are several designs to choose from. Today & Tomorrow shows a short forecast, Today focuses on the current day, and Current shows only what is happening right now. Retro Analog draws the weather like an old instrument. Two Cover layouts, one dark and one light, combine the weather with the cover of the book you are reading, and Night Owl is meant for the evening. The lock screen can also show your battery level, as a bar along the bottom or as an icon at the top; this is off by default.\n\n## Setting it up\n\nOpen Tools, Weather Lockscreen. Enter your location as a city, an airport code, a US postcode or coordinates, and pick the right match from the list. Choose Celsius or Fahrenheit and a layout. Then go to KOReader's sleep screen settings, under Screen, Sleep screen, Wallpaper, and choose to show the weather. On Kindles with special offers, this sleep screen option only appears if the ads are turned off.\n\nWeather data comes from WeatherAPI.com. The plugin uses the author's own key, so the author asks users to be considerate; you can also create a free account and use your own. Data is kept for a while, so the last forecast still shows when there is no connection.\n\n## Keeping it current\n\nA forecast from last night is not much use in the morning. On Kindle and Kobo, Active Sleep wakes the device at an interval you set, refreshes the weather and puts it back to sleep. This uses a little more battery, and it stops by itself when the battery falls below 20 percent, or a level you choose. For it to work, KOReader must be allowed to turn on Wi-Fi by itself.\n\nOn other devices, including Android, a full-screen Dashboard shows live weather with the backlight off until you tap the screen. It uses more power than Active Sleep.\n\n## Languages and updates\n\nWeather descriptions come in more than 40 languages. The menus are translated into German, Spanish, Turkish, Simplified Chinese, Hungarian and Japanese. Since version 1.2.0 the plugin can check for updates and install them itself.",
+ "install_md": "Copy the `weatherlockscreen.koplugin` folder into KOReader's plugins directory and restart KOReader. Set your location under Tools, Weather Lockscreen, then choose the weather under Screen, Sleep screen, Wallpaper.",
+ "faq": [
+  {
+   "q": "Why can't I find the sleep screen settings on my Kindle?",
+   "a": "KOReader only offers its own sleep screen on Kindles with the ads turned off."
+  },
+  {
+   "q": "Does the weather update while the device sleeps?",
+   "a": "On Kindle and Kobo, yes, with Active Sleep. Set an interval and allow KOReader to turn on Wi-Fi."
+  },
+  {
+   "q": "Do I need my own weather API key?",
+   "a": "No. The plugin uses the author's WeatherAPI.com key, but you can use your own free key."
+  },
+  {
+   "q": "Will it drain the battery?",
+   "a": "Active Sleep uses a little more power and stops below 20 percent battery by default. The Dashboard uses more."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sleep-screen",
+ "facts": [
+  {
+   "claim": "Weather on the sleep screen: icons, temperature, descriptions",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Layouts: Today & Tomorrow, Today, Current, Retro Analog, Cover (Dark), Cover (Light), Night Owl",
+   "source": "README Display Modes"
+  },
+  {
+   "claim": "Cover layouts show the book cover with weather",
+   "source": "Inference from layout names and screenshots; please confirm"
+  },
+  {
+   "claim": "Battery indicator (bar or header icon), off by default",
+   "source": "v1.2.0 release notes"
+  },
+  {
+   "claim": "Location: city, airport code, US postal code or coordinates; choose from results; °C/°F",
+   "source": "README Initial Setup"
+  },
+  {
+   "claim": "Enable under Settings > Screen > Sleep Screen > Wallpaper > Show weather on sleep screen; option only exposed with ads disabled",
+   "source": "README Initial Setup"
+  },
+  {
+   "claim": "WeatherAPI.com forecast endpoint with the author's key; own key possible",
+   "source": "README API Information"
+  },
+  {
+   "claim": "Caching; cached data used offline",
+   "source": "README Features"
+  },
+  {
+   "claim": "Active Sleep on Kindle and Kobo; needs 'Action when Wi-Fi is off' = Turn on; stops below battery threshold (default 20%)",
+   "source": "README Active Sleep"
+  },
+  {
+   "claim": "Dashboard on all devices; backlight off; tap to dismiss; uses more battery",
+   "source": "README Dashboard"
+  },
+  {
+   "claim": "Weather conditions in 40+ languages; UI in German, Spanish, Turkish, Chinese (Simplified), Hungarian, Japanese",
+   "source": "README Localization; v1.2.0 notes"
+  },
+  {
+   "claim": "Automatic update checks from v1.2.0",
+   "source": "v1.2.0 release notes"
+  }
+ ],
+ "readme_sha": "fc4cbabb83247d876550ee8d94dc5610e3736b1be1161fcf46fbbd8568ec9a75",
+ "approved": true
+}

@@ -1,0 +1,82 @@
+{
+ "id": "gytwo/pinyin_enhancement",
+ "title": "Pinyin Enhancement KOReader Plugin: Faster Chinese Typing",
+ "description": "Pinyin Enhancement adds a candidate bar above KOReader's pinyin keyboard, so you tap a word instead of cycling through characters. Options and word lists.",
+ "tagline": "A tap-to-choose candidate bar for KOReader's pinyin keyboard, with word frequency and extra word lists",
+ "summary_md": "## What Pinyin Enhancement does\n\nKOReader has a pinyin keyboard for typing Chinese, but choosing the right characters on it is slow. This plugin adds a candidate bar above the keyboard, the way phone and computer input methods work. As you type pinyin, the bar shows matching characters and words, and you tap the one you want. It makes searching a Chinese book, naming a collection or writing a note in Chinese much less tedious.\n\nOn the left of the bar, a pinyin key shows what you have typed so far. Tap it to enter the pinyin letters themselves, or long-press it to clear them and start again.\n\n## Typing the way you are used to\n\nYou can choose how the keys behave. The space key can enter the first candidate, with a long press entering the plain pinyin instead. The Enter key can do the opposite. You can also move through the candidates with the arrow keys. Word frequency sorting is optional: when it is on, the plugin learns which words you pick most and puts them first, and you can clear that history at any time.\n\nInitials work as well. Type `bb` and you get words such as 爸爸 and 八百, which saves a lot of typing for common words.\n\n## Matching and display\n\nA precise mode shows only exact matches. A broader mode adds words that start with what you typed. By default the bar shows up to 56 candidates; you can lift that limit, at some cost in speed. Candidate keys can keep a fixed text size and grow in width, or keep a fixed width and shrink the text. The key background can be white or light grey.\n\n## Extra word lists\n\nBesides KOReader's own pinyin data, the plugin ships optional word lists for classical poetry, idioms, sayings, finance, law, new words and other subjects. You can add your own lists in the same format. The author gives a clear warning here: loading many or very large lists uses a lot of memory and can freeze an e-reader, so back up your whole `koreader` folder before turning them on, and keep custom lists under about 1 MB.\n\n## Who it suits\n\nIt suits anyone who types Chinese in KOReader with pinyin. The plugin's menus and instructions are in Chinese. It does not add Zhuyin or other input methods.",
+ "install_md": "Copy the `pinyin_enhancement.koplugin` folder into `koreader/plugins` and restart KOReader. The options are in the settings menu under 拼音输入法增强; the candidate bar is on by default.",
+ "faq": [
+  {
+   "q": "Does it add a new keyboard?",
+   "a": "No. It adds a candidate bar to KOReader's existing pinyin keyboard."
+  },
+  {
+   "q": "Does it support Zhuyin?",
+   "a": "No. It works with pinyin only."
+  },
+  {
+   "q": "Why did my device freeze after turning on extra word lists?",
+   "a": "Large word lists use a lot of memory. Turn them off, and before trying again back up your koreader folder and enable only the lists you need."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Shows a candidate bar above KOReader's pinyin keyboard; tap to enter characters",
+   "source": "README 介绍"
+  },
+  {
+   "claim": "Settings > 拼音输入法增强; candidates on by default; gesture toggle",
+   "source": "README 使用说明 1"
+  },
+  {
+   "claim": "Pinyin key: tap enters pinyin and clears; long-press clears",
+   "source": "README 使用说明 2; v1.5.3 notes"
+  },
+  {
+   "claim": "Space key enters first candidate (long-press pinyin); Enter key enters pinyin (long-press first candidate); arrow keys move through candidates",
+   "source": "README config table"
+  },
+  {
+   "claim": "Key background white or light grey",
+   "source": "README config table"
+  },
+  {
+   "claim": "Precise and full (prefix) matching modes",
+   "source": "README config table"
+  },
+  {
+   "claim": "Candidate limit 56 by default, can be removed (may affect performance)",
+   "source": "README config table"
+  },
+  {
+   "claim": "Dynamic or fixed key width",
+   "source": "README config table"
+  },
+  {
+   "claim": "Optional word-frequency sorting; clear history restores order",
+   "source": "README config table"
+  },
+  {
+   "claim": "Initials table, e.g. bb gives 爸爸, 八百",
+   "source": "README 首字母拼音码表说明"
+  },
+  {
+   "claim": "Extended lexicons (classical poetry, finance, idioms, law, neologisms, sayings, etc.); custom lists in lexicon folder",
+   "source": "README 扩展码表说明"
+  },
+  {
+   "claim": "Warning: large lexicons can freeze the device; back up the koreader folder; custom lists under 1M",
+   "source": "README 扩展码表说明 warnings"
+  },
+  {
+   "claim": "Menus and README in Chinese; pinyin only",
+   "source": "README (whole document)"
+  }
+ ],
+ "readme_sha": "7e438f2de06cfc708d8b17af1c64f24d3b5d0288f48df6c9b1fdefc43820b2e5",
+ "approved": true
+}

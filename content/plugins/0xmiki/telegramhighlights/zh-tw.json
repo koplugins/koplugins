@@ -1,0 +1,27 @@
+{
+ "id": "0xmiki/telegramhighlights",
+ "title": "Telegram Highlights：傳送引文",
+ "description": "Telegram Highlights 把你在 KOReader 的畫線和截圖傳給 Telegram 機器人，轉成可以分享的引文圖片。運作方式與隱私。",
+ "tagline": "把畫線和截圖從 KOReader 傳給 Telegram 機器人，轉成引文圖片",
+ "summary_md": "## Telegram Highlights 能做什麼\n\n你讀到一句值得保留或分享的話，但在電子書閱讀器上沒有簡單的方法把它拿出來。Telegram Highlights 會把它傳到 Telegram。選取文字，選「Send to Bot」，幾秒後那段文字就會以一張整齊的引文圖片，出現在你和外掛機器人 @bookshotsbot 的對話中，你可以轉給朋友，或貼到其他地方。你傳過的所有內容，也會在 Telegram 裡機器人的小程式中累積成你的畫線收藏。\n\n## 傳送方式\n\n- **新選取的文字：**選一段文字，選「Send to Bot」直接傳送，或選「Save & Send」同時在 KOReader 裡保留為畫線。\n- **已有的畫線：**點一條畫線，打開三點選單，選擇同樣的兩個選項之一。\n- **整本書：**在一本書的書籤清單中，用左上角的選單一次傳送所有書籤和畫線。小程式可以一鍵移除重複的項目。\n- **單一書籤：**在清單中長按一個書籤，選「Send to Bot」。\n- **截圖：**截一張圖，例如在 Kindle 上斜向滑動，再從跳出的對話框傳送。\n\n在小程式裡，你可以用自己的顏色或 Unsplash 的背景照片，重新設計引文圖片。\n\n## 設定方式\n\n你需要一個 Telegram 帳號，傳送時也需要 Wi-Fi。和 @bookshotsbot 開始對話取得驗證碼，然後在 KOReader 的「工具 → Telegram Highlights → Set verification code」輸入。如果你在 KOReader 的網路設定中讓 Wi-Fi 依需要開關，外掛只會在傳送時連線，之後就斷線。在以 Android 為基礎的電子書閱讀器上，這可能無法運作。\n\n## 隱私\n\n你的畫線不是直接送到你自己的 Telegram 帳號，而是經過機器人：那是外掛作者在 Deno Deploy 上執行的服務，會儲存你的偏好設定和使用者 ID。機器人和小程式的程式碼是公開的，但你等於是把傳送的段落交給作者的服務。傳送私人筆記時請記得這一點。\n\n## 適合誰\n\n適合會分享引文、或想把引文收集在一處，而且已經在用 Telegram 的讀者。這個儲存庫沒有授權檔案。",
+ "install_md": "從發行版的 zip 中，把 `telegramhighlights.koplugin` 資料夾複製到 KOReader 的 `plugins` 目錄，然後重新啟動 KOReader。外掛在「工具 → Telegram Highlights」。",
+ "faq": [
+  {
+   "q": "需要 Telegram 帳號嗎？",
+   "a": "需要。你要從 @bookshotsbot 取得驗證碼，並輸入到外掛中。"
+  },
+  {
+   "q": "我的畫線會被送到哪裡？",
+   "a": "送到外掛作者在 Deno Deploy 上執行的 @bookshotsbot 機器人，它會在 Telegram 裡把它們以引文圖片傳回給你。"
+  },
+  {
+   "q": "可以一次傳送一本書的所有畫線嗎？",
+   "a": "可以。在該書的書籤清單中打開左上角的選單，選 Send all to Bot。"
+  },
+  {
+   "q": "可以改變引文圖片的樣子嗎？",
+   "a": "可以。在機器人的小程式中點引文下方的 Customize，就能換顏色或挑選 Unsplash 背景。"
+  }
+ ],
+ "source_sha": "9ba3973fdfb2116e646c599bd101787055f7556db8f3eda920d3c884b35af39a"
+}

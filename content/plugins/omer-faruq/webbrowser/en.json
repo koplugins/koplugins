@@ -1,0 +1,78 @@
+{
+ "id": "omer-faruq/webbrowser",
+ "title": "Web Browser KOReader Plugin: Search and Read the Web",
+ "description": "Web Browser adds web search and a text-first page viewer to KOReader, with bookmarks, offline saves and several search engines. Setup, engines and limits.",
+ "tagline": "Search the web and read pages as clean text inside KOReader, with bookmarks and offline saves",
+ "summary_md": "## What Web Browser does\n\nKOReader has no real web browser, and a full browser would be slow and tiring on e-ink anyway. This plugin takes a different route. You search from a dialog inside KOReader, get a plain list of results with short summaries, and open the page you want as text that KOReader can lay out like a book. Links keep working, so you can follow them from page to page, and links to EPUB, PDF, DjVu or CBZ files open straight in KOReader's own reader.\n\n## Three ways to show a page\n\n- **Markdown** sends the page through an online converter (Jina AI) and shows a clean text version. It is the lightest option, but the converter allows about 20 pages a minute.\n- **CRE** loads the page into KOReader's EPUB engine, with normal pagination and zoom. The author recommends it if you want something close to a web feel.\n- **MuPDF** downloads the page with its images and styles for a layout closer to the original.\n\nSome sites block conversion. If a page comes out empty in Markdown, try CRE or MuPDF.\n\n## Choosing a search engine\n\nDuckDuckGo works without any key, but it tends to block repeated searches after a while. For regular use the author recommends Brave's search API with your own free key. Tavily, Exa and SpecStream are also supported, each with its own key and options, and you can keep several profiles with different keys. Google's custom search is being retired and is not recommended for new users.\n\nThere is also an offline option: point the plugin at a Kiwix server holding downloaded archives such as Wikipedia, and you can search and read them with Wi-Fi off.\n\n## Other useful parts\n\n- A search history and a bookmark manager for pages you come back to.\n- Save a page as Markdown to read later without a connection.\n- An optional Web Search button in the text selection popup, next to Search and Wikipedia.\n- With the same author's RSS Reader plugin installed, a long-press on a result can clean up the article and open it, or save it as an EPUB with images.\n\n## Who it suits\n\nIt suits readers who want to look something up, read an article or check a reference without leaving the e-reader, and who do not mind a text-first view. It is not a replacement for a full browser: logins, videos and complex web apps will not work.",
+ "install_md": "Rename the downloaded folder to `webbrowser.koplugin` if needed and copy it into KOReader's plugins folder. To change engines or keys, copy `webbrowser_configuration.sample.lua` to `webbrowser_configuration.lua` in the same folder and edit it. Web Browser then appears in KOReader's search menu.",
+ "faq": [
+  {
+   "q": "Do I need an API key?",
+   "a": "No. DuckDuckGo works without one. For steady daily use the author recommends a free Brave Search API key, because DuckDuckGo often throttles repeated searches."
+  },
+  {
+   "q": "Can I use it without the internet?",
+   "a": "Yes, with Kiwix. Run a Kiwix server with downloaded archives, such as Wikipedia, and pick Kiwix as the search engine."
+  },
+  {
+   "q": "Why is a page empty or broken?",
+   "a": "Some sites block the Markdown converter. Switch the render mode to CRE or MuPDF and open the page again."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Render modes Markdown (via Jina AI gateway), CRE and MuPDF; CRE recommended for a web feel",
+   "source": "README Rendering Modes"
+  },
+  {
+   "claim": "Jina AI gateway allows about 20 pages per minute",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "Some sites block conversion; CRE or MuPDF as workaround",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "Links to EPUB, PDF, DJVU, CBZ open in KOReader's viewer",
+   "source": "README Features, Expanded format support"
+  },
+  {
+   "claim": "Engines: DuckDuckGo (prone to throttling), Brave API (recommended), Tavily, Exa, SpecStream, Kiwix offline, Google Custom Search (deprecated)",
+   "source": "README Services Used; Search Engine Reliability"
+  },
+  {
+   "claim": "Multiple engine profiles with different keys",
+   "source": "README Multiple Engine Profiles"
+  },
+  {
+   "claim": "Kiwix: search .zim archives via kiwix-serve; works with Wi-Fi off when the server runs on the device",
+   "source": "README Offline search with Kiwix"
+  },
+  {
+   "claim": "Search history and bookmark manager",
+   "source": "README Features"
+  },
+  {
+   "claim": "Save rendered Markdown for offline reading",
+   "source": "README Features, Offline-ready saves"
+  },
+  {
+   "claim": "Optional Web Search button in the selection popup (search_highlighted_text, off by default)",
+   "source": "README Features"
+  },
+  {
+   "claim": "With RSS Reader installed: Open sanitized / Save sanitized (EPUB with images or HTML)",
+   "source": "README RSS Reader Integration"
+  },
+  {
+   "claim": "Folder webbrowser.koplugin; config webbrowser_configuration.lua copied from the sample; opened from the main menu's search category",
+   "source": "README Getting Started"
+  }
+ ],
+ "readme_sha": "3caf18962bbc6a28dd48bdbf959c5cb04529213730fd431585c3648ae29ead46",
+ "approved": true
+}

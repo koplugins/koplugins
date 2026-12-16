@@ -1,0 +1,27 @@
+{
+ "id": "loeffner/weatherlockscreen",
+ "title": "Weather Lockscreen：睡眠畫面顯示天氣",
+ "description": "Weather Lockscreen 在 KOReader 的睡眠畫面以多種版面顯示目前天氣和預報，並能在裝置睡眠時更新。設定方式。",
+ "tagline": "在電子書閱讀器的睡眠畫面上，以多種版面顯示天氣和預報",
+ "summary_md": "## Weather Lockscreen 能做什麼\n\n電子書閱讀器一生大部分時間都在睡眠，螢幕上顯示一張圖。Weather Lockscreen 把那張圖變成有用的東西：你所在城市的目前天氣和預報，附圖示、溫度和簡短說明。因為電子紙不需要電力就能保留畫面，裝置睡眠時天氣也會一直顯示，有點像床頭的小型氣象站。\n\n## 版面\n\n有好幾種設計可以選。Today & Tomorrow 顯示簡短的預報，Today 著重在今天，Current 只顯示現在的狀況。Retro Analog 把天氣畫得像老式儀表。兩種 Cover 版面，一深一淺，會把天氣和你正在讀的書的封面放在一起；Night Owl 則適合晚上。鎖定畫面還可以顯示電量，以底部的長條或頂端的圖示呈現；這個功能預設是關閉的。\n\n## 設定方式\n\n打開「工具 → Weather Lockscreen」。用城市、機場代碼、美國郵遞區號或座標輸入你的位置，再從清單中挑出正確的結果。選擇攝氏或華氏，以及一種版面。接著到 KOReader 的睡眠畫面設定，也就是「螢幕 → 睡眠畫面 → 桌布」，選擇顯示天氣。在有廣告的 Kindle 上，必須先關掉廣告，這個睡眠畫面選項才會出現。\n\n天氣資料來自 WeatherAPI.com。外掛使用作者自己的金鑰，所以作者請使用者節制使用；你也可以申請免費帳號，改用自己的金鑰。資料會保存一段時間，所以沒有網路時仍會顯示最後一次的預報。\n\n## 保持最新\n\n昨晚的預報到了早上就沒什麼用了。在 Kindle 和 Kobo 上，Active Sleep 會依你設定的間隔喚醒裝置、更新天氣，再讓它回去睡。這會多用一點電，電量低於 20 % 時（或你自訂的數值）會自動停止。要讓它運作，必須允許 KOReader 自己打開 Wi-Fi。\n\n在 Android 等其他裝置上，全螢幕的儀表板會在背光關閉的狀態下顯示即時天氣，點一下螢幕就會關閉。它比 Active Sleep 更耗電。\n\n## 語言與更新\n\n天氣描述有 40 多種語言。選單已翻譯成德文、西班牙文、土耳其文、簡體中文、匈牙利文和日文。從 1.2.0 版開始，外掛可以自己檢查並安裝更新。",
+ "install_md": "把 `weatherlockscreen.koplugin` 資料夾複製到 KOReader 的 plugins 目錄，然後重新啟動 KOReader。在「工具 → Weather Lockscreen」設定位置，再到「螢幕 → 睡眠畫面 → 桌布」選擇天氣。",
+ "faq": [
+  {
+   "q": "為什麼我的 Kindle 找不到睡眠畫面設定？",
+   "a": "KOReader 只會在已關閉廣告的 Kindle 上提供自己的睡眠畫面。"
+  },
+  {
+   "q": "裝置睡眠時天氣會更新嗎？",
+   "a": "在 Kindle 和 Kobo 上會，只要使用 Active Sleep。設定間隔，並允許 KOReader 打開 Wi-Fi。"
+  },
+  {
+   "q": "需要自己的天氣 API 金鑰嗎？",
+   "a": "不需要。外掛使用作者的 WeatherAPI.com 金鑰，但你也可以用自己的免費金鑰。"
+  },
+  {
+   "q": "會很耗電嗎？",
+   "a": "Active Sleep 會多用一點電，預設在電量低於 20 % 時停止。儀表板用電更多。"
+  }
+ ],
+ "source_sha": "0273562efd78ce372ef8ef588dcb9e8891e958d3f1fc46f8b3999c88b6625b8b"
+}

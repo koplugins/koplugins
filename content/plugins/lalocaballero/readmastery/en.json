@@ -1,0 +1,90 @@
+{
+ "id": "lalocaballero/readmastery",
+ "title": "ReadMastery KOReader Plugin: Turn Reading Into a Game",
+ "description": "ReadMastery adds XP, levels, daily streaks and achievements to KOReader, with reading stats that unlock as you level up. How it scores and what it tracks.",
+ "tagline": "Earn XP, level up, keep a daily streak and unlock achievements as you read",
+ "summary_md": "## What ReadMastery does\n\nReadMastery turns your reading into a small role-playing game. Every page you turn and every minute you spend reading earns experience points. Points raise your level, reading on consecutive days builds a streak, and reaching certain milestones unlocks achievements, announced with a little piece of ASCII art. It all runs quietly in the background while you read, using nothing but KOReader itself.\n\n## How scoring works\n\nA page is worth 5 XP and a minute of reading 2 XP. Achievements add bonuses from 50 to 1,000 XP. Your streak multiplies what you earn: after five days in a row you get a quarter more, and after twenty days twice as much. Each level needs more XP than the last; level 10 takes 2,375 XP in total, level 20 takes 9,500.\n\nTo protect a streak from one bad day, you earn a freeze token for every seven days of reading. Jumping far ahead in a book, for example through the table of contents or a random page, does not count as pages read, so the numbers stay honest.\n\n## Achievements\n\nThere are eleven badges. Some reward habits, such as reading early in the morning, late at night or 100 pages over a weekend. Others reward effort: 100 pages in one session, three hours without a break, or 50 pages in under half an hour. Then there are milestones: finishing a book, reading three different file formats, and reaching 1,000, 5,000 and 10,000 pages in total.\n\n## Statistics that unlock\n\nThe stats grow with you. At first you see your level, XP and streak. Level 3 adds the current session, level 5 a seven-day heat map, level 7 a weekly summary, level 10 your reading speed, level 15 how many of the books you started you actually finished, and level 20 a hall of fame of your records. A sandbox mode unlocks everything at once if you are curious.\n\n## Fitting in\n\nThe menu is under Tools, ReadMastery. If you use the Project: Title plugin, ReadMastery can show your streak and level in its footer, but setting that up means replacing one of Project: Title's files with a modified version, which you may need to repeat after Project: Title updates. Keep a backup of the original.\n\n## Who it suits\n\nIt suits readers who are motivated by streaks and badges, and anyone trying to build a daily reading habit. The repository has no licence file.",
+ "install_md": "Copy the `ReadMastery.koplugin` folder into KOReader's plugins directory and restart KOReader. The menu is under Tools, ReadMastery.",
+ "faq": [
+  {
+   "q": "Does skipping pages count?",
+   "a": "No. Large jumps through the table of contents, bookmarks or a random page are not counted as pages read."
+  },
+  {
+   "q": "What happens if I miss a day?",
+   "a": "Your streak resets, unless you have a freeze token. You earn one for every seven days of reading."
+  },
+  {
+   "q": "Can I start over?",
+   "a": "Yes. Reset Progress in the settings deletes all ReadMastery data for good."
+  },
+  {
+   "q": "Does it work with comics?",
+   "a": "Yes. Since version 1.3.0 it handles CBZ and other formats without crashing."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "XP per page (5) and per minute (2); achievement bonus 50-1000 XP",
+   "source": "README XP System"
+  },
+  {
+   "claim": "Streak multiplier: 5 days 1.25x, 10 days 1.5x, 20 days 2.0x max",
+   "source": "README Streak Multiplier"
+  },
+  {
+   "claim": "Level XP: L2 100, L3 250, L5 625, L10 2,375, L20 9,500",
+   "source": "README Level Progression"
+  },
+  {
+   "claim": "Freeze token every 7 days",
+   "source": "README Core Mechanics"
+  },
+  {
+   "claim": "Large jumps (>5 pages) excluded from page tracking",
+   "source": "v1.3.0 changelog in README"
+  },
+  {
+   "claim": "11 achievements incl. Early Bird, Night Owl, Weekend Warrior, Centurion, Marathon, Sprint, Format Explorer, Book Slayer (95%), 1k/5k/10k lifetime pages",
+   "source": "README 11 Achievements"
+  },
+  {
+   "claim": "Unlocks: L3 session stats, L5 7-day heatmap, L7 weekly digest, L10 speed analytics, L15 completion rate, L20 hall of fame",
+   "source": "README Progressive Feature Unlocks"
+  },
+  {
+   "claim": "Sandbox mode unlocks all features; Reset Progress deletes all data",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Menu at Tools > ReadMastery",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Optional Project: Title footer by replacing PT's covermenu.lua; repeat after PT updates",
+   "source": "README ProjectTitle Footer Integration"
+  },
+  {
+   "claim": "CBZ/comic crash fixed in v1.3.0",
+   "source": "README v1.3.0 changelog"
+  },
+  {
+   "claim": "ASCII art achievement popups",
+   "source": "README v1.3.0 changelog"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from interface to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "75d8d9932eed3ff552b0d342a0066f48d3c8376526d6df3571b75342a0ec3b32",
+ "approved": true
+}
