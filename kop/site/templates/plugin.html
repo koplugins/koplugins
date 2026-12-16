@@ -82,6 +82,7 @@
           {% if p.cjk is not none %}<dt>{{ t.cjk_support }}</dt><dd>{{ t.cjk_yes if p.cjk else t.cjk_no }}</dd>{% endif %}
           <dt>{{ t.license }}</dt><dd>{{ p.license or t.no_license }}</dd>
           <dt>{{ t.category }}</dt><dd><a href="{{ p.category_url }}">{{ p.category_label }}</a></dd>
+          {% if featured %}<dt>{{ t.featured_in }}</dt><dd>{% for g in featured %}<a href="{{ g.url }}">{{ g.title }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</dd>{% endif %}
         </dl>
       </section>
       <section class="links">

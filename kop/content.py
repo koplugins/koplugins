@@ -295,6 +295,8 @@ def validate(doc: dict, kind: str, lang: str, readme_text: str | None, denylist:
             errs.append(f"unknown category: {doc['category']}")
         if kind == "page" and doc.get("guide") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(doc.get("date", ""))):
             errs.append("a guide needs a date like 2026-12-17 (shown on the page and in the guides list)")
+        if kind == "page" and doc.get("guide") and doc.get("kind") not in ("picks", "howto"):
+            errs.append('a guide needs a kind: "picks" or "howto" (its group on the guides page)')
     return errs
 
 

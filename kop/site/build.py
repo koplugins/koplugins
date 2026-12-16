@@ -61,6 +61,8 @@ class Data:
 NOT_PAGES = ("/api/", "/download/", "/static/", "/auth/")
 NEW_USERS_GUIDE = "best"  # content/pages/best: the guide the home page points new users to
 GUIDES_PREFIX = "/guides/"
+MARKER_RE = re.compile(r"\[\[plugins:([^\]]*)\]\]")
+GUIDE_KINDS = ("picks", "howto")  # hub groups, in this order
 PICKS_RE = re.compile(r"<p>\[\[plugins:([^\]]*)\]\]</p>")  # a paragraph that is only [[plugins: a/b, c/d]]
 
 
@@ -128,6 +130,15 @@ class Builder:
         self.guides.sort(key=lambda g: (g[1].get("date", ""), g[0]), reverse=True)
         hub = self.doc_for("page", "guides", "en")
         self.guides_path = hub.get("path") if hub else None
+        # plugin id -> guides whose cards show it, for the "Featured in" line on plugin pages
+        self.featured: dict[str, list[str]] = {}
+        for name, doc in self.guides:
+            if is_guide_article(doc):
+                text = (doc.get("intro_md") or "") + "\n" + (doc.get("body_md") or "")
+                for group in MARKER_RE.findall(text):
+                    for pid in (i.strip() for i in group.split(",")):
+                        if pid and name not in self.featured.setdefault(pid, []):
+                            self.featured[pid].append(name)
         new_users = dict(self.guides).get(NEW_USERS_GUIDE)
         self.new_users_path = new_users["path"] if new_users else None
 
@@ -257,7 +268,10 @@ class Builder:
                          (v["category_label"], SITE + v["category_url"]), (v["name"], SITE + v["url"])],
                         (doc or {}).get("faq")),
                 }
-                self.write("plugin.html", path, lang, page, p=v, doc=doc,
+                featured = [{"title": (g := self.page_text(name, lang)[0]).get("h1") or g["title"],
+                             "url": lang_path(lang, dict(self.guides)[name]["path"])}
+                            for name in self.featured.get(p.id, [])]
+                self.write("plugin.html", path, lang, page, p=v, doc=doc, featured=featured,
                            summary_html=md((doc or {}).get("summary_md"), lang), install_html=md((doc or {}).get("install_md"), lang),
                            similar=[self.view(q, lang) for q in similar],
                            feedback=[{**pt, "date_text": fmt_month(pt["date"], lang)}
@@ -425,15 +439,18 @@ class Builder:
             items = []
             for name, en in self.guides:
                 g, _ = self.page_text(name, lang)
-                items.append({"title": g.get("h1") or g["title"], "description": g["description"],
+                items.append({"title": g.get("h1") or g["title"], "description": g["description"], "kind": en.get("kind"),
                               "url": lang_path(lang, en["path"]), "date": fmt_date(en.get("date", ""), lang)})
+            items.sort(key=lambda it: GUIDE_KINDS.index(it["kind"]) if it["kind"] in GUIDE_KINDS else len(GUIDE_KINDS))
+            groups = [(k, [it for it in items if it["kind"] == k]) for k in GUIDE_KINDS]
+            groups = [(k, its) for k, its in groups if its]
             page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
                     "alternates": {} if noindex else self.alternates("page", "guides", path),
                     "jsonld": self.jsonld(self.guide_crumbs(lang), None, [{"@type": "ItemList", "itemListElement": [
                         {"@type": "ListItem", "position": n + 1, "name": it["title"], "url": SITE + it["url"]}
                         for n, it in enumerate(items)]}] if items else None)}
             self.write("guides.html", path, lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
-                       body_html=md(doc.get("body_md"), lang), items=items)
+                       body_html=md(doc.get("body_md"), lang), groups=groups)
 
     def not_found(self) -> None:
         t = strings("en")

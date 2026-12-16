@@ -15,7 +15,7 @@ BODY = long_text(200) + f"\n\n## A home screen\n\n{MARKER}\n\nMore text."
 def guide_doc(lang="en", **extra):
     doc = page_doc("best", lang, body_md=BODY if lang == "en" else f"本文\n\n{MARKER}", **extra)
     if lang == "en":
-        doc.update(path=PATH, guide=True, date="2026-12-17")
+        doc.update(path=PATH, guide=True, kind="picks", date="2026-12-17")
     return doc
 
 
@@ -59,11 +59,14 @@ def test_article_jsonld_has_breadcrumbs_through_guides_an_article_and_its_picks(
     assert [p["url"] for p in picks] == ["https://koplugins.com/plugin/alice/simpleui", "https://koplugins.com/plugin/bob/other"]
 
 
-def test_hub_lists_every_guide_newest_first_and_the_nav_links_to_it(site):
-    write_doc(site.settings.content_dir, "page", "install", "en", page_doc("install", guide=True, date="2026-12-09"))
+def test_hub_groups_guides_picks_first_then_how_to_and_the_nav_links_to_it(site):
+    write_doc(site.settings.content_dir, "page", "install", "en",
+              page_doc("install", guide=True, kind="howto", date="2026-12-20"))
     out = with_guide(site).build()
     hub = out.read("guides.html")
-    assert re.findall(r'<li><a href="([^"]+)">', hub) == [PATH, "/install"]
+    assert re.findall(r'<li><a href="([^"]+)">', hub) == [PATH, "/install"]  # by group, not by date
+    groups = hub.split("</article>", 1)[1]
+    assert groups.index("Best plugins for") < groups.index(PATH) < groups.index("How to") < groups.index('href="/install"')
     assert 'href="/guides"' in out.read("index.html") and 'href="/guides"' in out.read(FILE)
     sitemap = out.read("sitemap-en.xml")
     assert "https://koplugins.com/guides<" in sitemap and "https://koplugins.com" + PATH in sitemap
@@ -104,7 +107,24 @@ def test_untranslated_language_falls_back_to_english_and_stays_out_of_google(sit
     assert 'content="noindex"' in out.read("ja/" + FILE)
 
 
-def test_a_guide_needs_a_date():
+def test_a_guide_needs_a_date_and_a_kind():
     doc = guide_doc() | {"body_md": long_text(200)}
     assert validate(doc, "page", "en", None, {}) == []
     assert any("needs a date" in e for e in validate(doc | {"date": "Dec 17"}, "page", "en", None, {}))
+    assert any("needs a kind" in e for e in validate(doc | {"kind": "essay"}, "page", "en", None, {}))
+
+
+def test_plugin_pages_show_the_guides_that_feature_them(site):
+    out = with_guide(site).build()
+    assert f'<a href="{PATH}">Best</a>' in out.read("plugin/alice/simpleui.html")
+    assert "Featured in" in out.read("plugin/bob/other.html")
+    out = with_guide(site, approved=False).build()
+    assert "Featured in" not in out.read("plugin/alice/simpleui.html")
+
+
+def test_featured_in_links_stay_in_the_page_language(site):
+    with_guide(site).with_en_doc().with_ja_doc().enable("ja")
+    write_doc(site.settings.content_dir, "page", "best", "ja",
+              guide_doc("ja", checked=True, source_sha=source_sha(guide_doc())))
+    ja = site.build().read("ja/plugin/alice/simpleui.html")
+    assert f'href="/ja{PATH}"' in ja
