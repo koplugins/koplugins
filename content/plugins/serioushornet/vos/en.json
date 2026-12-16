@@ -1,0 +1,86 @@
+{
+ "id": "serioushornet/vos",
+ "title": "Visual Overhaul Suite KOReader Plugin: Restyle the Library",
+ "description": "Visual Overhaul Suite (VOS) restyles KOReader's file browser and cover grid with a bottom navigation bar, rounded covers, badges and popular tweaks in one menu.",
+ "tagline": "Restyle KOReader's file browser and cover grid: navigation bar, rounded covers, badges and tweaks",
+ "summary_md": "## What VOS does\n\nMany KOReader users improve the look of their library with user patches: small Lua files, each changing one detail, collected from different authors and kept up to date by hand. Visual Overhaul Suite gathers a large set of such improvements into one installable plugin with a single settings menu. It started as its author's own collection of patches; if you used those, you can remove them and install VOS instead, and your settings carry over.\n\nVOS works on KOReader's file browser and the cover grid of the Cover Browser, and is meant to work alongside Simple UI 3.0, Project: Title and Bookshelf.\n\n## A navigation bar\n\nA configurable bar at the bottom of the file browser gives one-tap access to common views and to optional plugins. You can change its size, labels, order and the look of the active tab, and add tabs for your own folders with your own icons. If Simple UI is installed, VOS leaves Simple UI's navigation bar alone to avoid clashes.\n\n## A nicer cover grid\n\n- Rounded corners on book and folder covers, with control over aspect ratio and how covers fill their space.\n- Folder artwork: a folder can show its own cover image, or borrow one from a book inside, along with its name and the number of items.\n- Finished books can fade into the background.\n- Badges: a rounded progress bar, a percentage, the page count, a series number, and icons for reading, on hold and finished books, each with adjustable size, position and colour.\n\nClean-up options turn off KOReader's own versions of some of these, so you do not see two progress bars.\n\n## Extras\n\nVOS also includes popular community tweaks, credited to their authors: a different font for the menus, hiding empty folders, cleaner file names, page numbers in the file list, a quick settings tab, a customisable title bar, menu sizing for your screen and opening a book without recording it in your history.\n\n## Things to know\n\nOne switch turns all of VOS off while keeping your settings. Some changes, such as the menu font, need a restart. It was developed for KOReader 2026.07 and hooks into KOReader's internals, so new KOReader versions or other patches changing the same parts may need updates. It can check for its own updates. The repository has no licence file.\n\n## Who it suits\n\nIt suits people who like a polished cover grid and would rather manage one plugin than a folder of patches.",
+ "install_md": "Copy the `vos.koplugin` folder into KOReader's `plugins` directory so that `_meta.lua` and `main.lua` sit directly inside, then restart KOReader. Open VOS from the Tools menu.",
+ "faq": [
+  {
+   "q": "I use the author's older patches. What happens to my settings?",
+   "a": "You can remove the patches and install VOS. Your settings carry over."
+  },
+  {
+   "q": "Does it work with Simple UI, Project: Title or Bookshelf?",
+   "a": "Yes, it is designed to. With Simple UI, VOS leaves Simple UI's navigation bar untouched."
+  },
+  {
+   "q": "Why don't I see the cover changes?",
+   "a": "They apply to the mosaic cover grid. Switch Cover Browser to mosaic view and use Refresh UI."
+  },
+  {
+   "q": "Can I turn it off without losing my setup?",
+   "a": "Yes. The first menu item switches VOS off and keeps all your settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.07",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Customizes file browser, cover grid, navigation and menus from one settings menu",
+   "source": "README intro"
+  },
+  {
+   "claim": "Combines the author's KOReader.patches collection; previous patch settings carried over",
+   "source": "README intro"
+  },
+  {
+   "claim": "Compatible with SimpleUI v3.0, Project: Title, Bookshelf; leaves SimpleUI navbar untouched",
+   "source": "README intro; Bottom Navigation Bar"
+  },
+  {
+   "claim": "Bottom navigation bar: size, labels, active styling, order, custom folder tabs with SVG/PNG icons",
+   "source": "README Bottom Navigation Bar"
+  },
+  {
+   "claim": "Cover grid: rounded corners, aspect ratio, folder artwork (.cover.jpg etc. or cached book cover), names, item counts, fading finished books",
+   "source": "README Cover Grid Enhancements"
+  },
+  {
+   "claim": "Badges: progress bar, percentage, page count, series number, status icons, collection star",
+   "source": "README Badges and Status"
+  },
+  {
+   "claim": "Clean-up tools to disable default widgets",
+   "source": "README Clean up tools"
+  },
+  {
+   "claim": "Extras: UI font, hide empty folders/up-folder, underscores and articles, page numbers in subtitles, Quick Settings tab, title bar, menu sizing, incognito",
+   "source": "README Extras"
+  },
+  {
+   "claim": "Suite-wide On/Off keeps settings; some changes need restart",
+   "source": "README Configuration"
+  },
+  {
+   "claim": "Developed against KOReader 2026.07; process-wide hooks may conflict",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Check for Updates in VOS > About",
+   "source": "README Updates"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from other to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "313a74bc10a7a250aefff2f6bc01df4a381e74206d3282cd73226078635c9361",
+ "approved": true
+}

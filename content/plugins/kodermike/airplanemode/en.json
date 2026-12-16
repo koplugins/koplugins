@@ -1,0 +1,82 @@
+{
+ "id": "kodermike/airplanemode",
+ "title": "AirPlaneMode KOReader Plugin: Go Offline in One Step",
+ "description": "AirPlaneMode turns off Wi-Fi and the network plugins you choose in one action, then restores everything when you turn it off. How it works and settings.",
+ "tagline": "Turns off Wi-Fi and network plugins in one step, and restores your settings afterwards",
+ "summary_md": "## What AirPlaneMode does\n\nKOReader and many plugins like to go online: news downloads, progress sync, OPDS catalogues, Calibre's wireless connection, time sync. Most of the time that is helpful. On a plane, in a hotel without Wi-Fi, or just when you want to read in peace, it can mean waiting for connection attempts and prompts. AirPlaneMode switches all of it off in one action, and switches it back on just as easily.\n\nThe author made it while travelling, after too many times opening KOReader and waiting for Wi-Fi.\n\n## Turning it on\n\nWhen you enable AirPlaneMode, the plugin:\n\n- backs up your current KOReader settings;\n- disables a list of plugins that use the network;\n- turns off Wi-Fi and stops KOReader from turning it on by itself;\n- if the Calibre plugin is active, switches off only its wireless part, so searching your Calibre metadata still works.\n\nTurning it off restores the settings from the backup, re-enables the plugins it disabled and returns Wi-Fi to how it was. On devices where KOReader cannot control the network hardware, the Wi-Fi steps are skipped.\n\nBecause plugins can only be enabled or disabled at start-up, switching mode restarts KOReader. You can let it restart without asking, and have it reopen the book where you left off.\n\n## Choosing what to switch off\n\nThe first time it runs, the plugin fills a default list: news downloader, Wallabag, progress sync, OPDS, SSH, time sync, the HTTP inspector and Calibre's wireless connection. You can change the list to include any built-in or user plugin. If your device's network should be left alone, you can make AirPlaneMode manage plugins only.\n\n## Other details\n\nThe menu lives under KOReader's Network menu. Three gesture actions turn the mode on, off or toggle it, and the status bar can show when the mode is active. An advanced menu shows details about your setup, which help when reporting a problem, and the plugin can update itself. On Kobo there is also an install package that the Kobo unpacks itself on restart.\n\n## Who it suits\n\nIt suits travellers and anyone who wants a quiet, offline e-reader at the flip of a switch. If your only problem is a Wi-Fi prompt, the author suggests also looking at a small plugin that shows Wi-Fi status instead.",
+ "install_md": "Copy the `airplanemode.koplugin` folder into KOReader's `plugins/` folder and restart KOReader. The settings are in the Network menu.",
+ "faq": [
+  {
+   "q": "Which plugins does it turn off?",
+   "a": "By default news downloader, Wallabag, progress sync, OPDS, SSH, time sync, the HTTP inspector and Calibre's wireless connection. You can change the list."
+  },
+  {
+   "q": "Does it change my settings for good?",
+   "a": "No. It backs up your settings first and restores them when you turn AirPlaneMode off."
+  },
+  {
+   "q": "Why does KOReader restart?",
+   "a": "Plugins can only be switched on or off when KOReader starts. You can turn on silent restarts and resume your book."
+  },
+  {
+   "q": "Can I use a gesture?",
+   "a": "Yes. There are gesture actions to enable, disable and toggle AirPlaneMode."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Enable: backs up settings, disables configured plugins, disables Wi-Fi and auto-activation, turns off Calibre wireless only",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Disable: restores settings from backup, re-enables plugins, returns Wi-Fi settings",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Wi-Fi actions skipped where network hardware cannot be managed",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Created while travelling to stop Wi-Fi waits",
+   "source": "README A Note"
+  },
+  {
+   "claim": "Default list: newsdownloader, wallabag, kosync, opds, SSH, timesync, httpinspector, calibre (wireless)",
+   "source": "README Default disabled plugins"
+  },
+  {
+   "claim": "Menu in the Network menu; manage built-in and user plugins; silent restarts; footer indicator; resume; manage plugins only",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Restart needed when toggling (plugins load at start-up)",
+   "source": "README Usage (silent restarts, resume on restart); please confirm wording"
+  },
+  {
+   "claim": "Gesture actions enable/disable/toggle",
+   "source": "README Gesture support"
+  },
+  {
+   "claim": "Advanced Settings with setup details; self-update from 2.0",
+   "source": "README Usage; For users of AirPlaneMode >=2.0"
+  },
+  {
+   "claim": "Kobo KoboRoot.tgz alternate install",
+   "source": "README Alternate installation for Kobo's"
+  },
+  {
+   "claim": "Author suggests wifiindicator.koplugin for Wi-Fi prompt issues",
+   "source": "README A Note"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "cf12f0b64e61aa0b2b6474623fe8ab5f1fc6d7387ca8db897ddaf8dc4f2a3b11",
+ "approved": true
+}

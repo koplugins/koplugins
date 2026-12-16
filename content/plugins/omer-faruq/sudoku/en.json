@@ -1,0 +1,70 @@
+{
+ "id": "omer-faruq/sudoku",
+ "title": "Sudoku KOReader Plugin: Play Sudoku on Your E-reader",
+ "description": "The Sudoku plugin adds a touch-friendly Sudoku game to KOReader, with three difficulty levels, notes, undo, saved progress and loadable puzzle collections.",
+ "tagline": "A touch-friendly Sudoku game for KOReader, with notes, undo, saved progress and puzzle collections",
+ "summary_md": "## What the Sudoku plugin does\n\nSometimes you want a short break from the book without picking up a phone. This plugin adds a Sudoku game to KOReader. The board is drawn for e-ink and touch: tap a cell, then pick a number. Because the screen only changes where you write, it plays well even on slower e-readers.\n\nYour game is saved as you go, so you can close it, go back to your book and pick up the puzzle later where you left off.\n\n## Starting a game\n\nNew game offers two choices:\n\n- **Create** makes a fresh puzzle at the level you choose: Easy, Medium or Hard.\n- **Load from bank** takes a puzzle from a collection of puzzle files on your device. Pick a collection and a file, or ask for a random puzzle from any file.\n\nA few sample puzzles come with the plugin, so loading works straight away. You can add more puzzle files without restarting KOReader. Three common formats are understood: the Sudoku Exchange puzzle bank, plain text files with one puzzle per line, and CSV files such as the large Kaggle collection. Even very big files load quickly, and if a puzzle comes without its solution, the plugin works it out.\n\n## While you play\n\n- **Notes:** switch on note mode to pencil in candidate numbers. Tap a note again to remove it.\n- **Undo:** take back your last move.\n- **Erase:** clear a cell you filled in.\n- **Check:** see whether everything so far is right; mistakes are marked on the board.\n- **Show result:** reveal the solution if you are stuck, and hide it again to keep playing.\n\nThe cells given at the start are fixed, so you cannot overwrite them by accident. When you finish, the plugin congratulates you.\n\n## Who it suits\n\nIt suits Sudoku players who carry an e-reader anyway and want a puzzle for the bus or a waiting room. The author notes that the plugin was written with the help of an AI coding tool. The same author makes several other puzzle games for KOReader, such as crosswords and nonograms.",
+ "install_md": "Copy the `sudoku.koplugin` folder into KOReader's `plugins` directory and restart KOReader. To add puzzles, put files into the matching folder under `puzzles/` inside the plugin.",
+ "faq": [
+  {
+   "q": "Does it save my game?",
+   "a": "Yes. Progress is saved automatically, so you can return to the same puzzle later."
+  },
+  {
+   "q": "Can I add my own puzzles?",
+   "a": "Yes. Put puzzle files in the plugin's puzzles folder. Several common formats work, and no restart is needed."
+  },
+  {
+   "q": "Can I pencil in candidates?",
+   "a": "Yes. Turn on note mode to add small notes to a cell, and tap a note again to remove it."
+  },
+  {
+   "q": "What if I get stuck?",
+   "a": "Use Check to see mistakes, or Show result to reveal the solution and hide it again."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Touch-optimized Sudoku; automatic progress saving",
+   "source": "README Features"
+  },
+  {
+   "claim": "New game: Create (Easy/Medium/Hard) or Load from bank (source, file or Random puzzle)",
+   "source": "README New game"
+  },
+  {
+   "claim": "Sample puzzles ship; add files without restart; formats Sudoku Exchange, line81, Kaggle CSV; large files sampled; missing solutions computed",
+   "source": "README Puzzle banks"
+  },
+  {
+   "claim": "Note mode; remove notes individually by pressing again",
+   "source": "Source strings; v1.2.0 notes"
+  },
+  {
+   "claim": "Undo, Erase, Check (mistakes highlighted), Show/Hide result",
+   "source": "Source strings ('Undo', 'Erase', 'Check', 'There are mistakes highlighted in red', 'Show result')"
+  },
+  {
+   "claim": "Fixed cells cannot be changed; congratulation on solve",
+   "source": "Source strings ('This cell is fixed', 'Congratulations! Puzzle solved.')"
+  },
+  {
+   "claim": "Created with assistance from Windsurf (AI)",
+   "source": "README Credits"
+  },
+  {
+   "claim": "Same author makes crossword and nonogram plugins",
+   "source": "Catalog: omer-faruq/crossword, omer-faruq/nonogram"
+  },
+  {
+   "claim": "Plays well on slow e-readers (partial screen updates)",
+   "source": "Inference; please confirm or remove"
+  }
+ ],
+ "readme_sha": "60fd000595651e3ca71bf24b2e14533b83a118261bf925c46e4776c282a76ea8",
+ "approved": true
+}

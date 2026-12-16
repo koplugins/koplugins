@@ -1,0 +1,90 @@
+{
+ "id": "lara-2-ko/aleph",
+ "title": "Aleph KOReader Plugin: Home Screen, Library and Reader Tools",
+ "description": "Aleph gives KOReader a customizable home screen, a library with authors and series, X-Ray and reading tools, all working on your own device. What it includes.",
+ "tagline": "A customizable home screen, a library by author and series, X-Ray and reading tools for KOReader",
+ "summary_md": "## What Aleph does\n\nAleph is a large plugin that changes much of how KOReader looks and works. It puts a home screen over KOReader's file browser, builds a proper library from your book folders, and adds tools inside the reader. It is a modified version of BookOrbit's KOReader interface, but it works entirely with the books and data on your device: no Aleph account or BookOrbit server is needed.\n\n## Home screen\n\nHome has four pages, Home, Insights, Library and Decor, which you swipe between. Each page holds widgets you can arrange, resize and colour. Among them: a Discover shelf that shuffles your unread books and offers the next book in each series, a highlight of the day, a weather widget, a literary clock that tells the time with a quote from a book mentioning that minute, pictures of your own, and small reading companions such as a cat, an owl or a dragon. An owner card shows your contact details for a lost device.\n\n## Library\n\nAfter you add your book folders, Aleph scans them and shows your books in a list or grid, by title, author or series, with search, sorting and filters. Book pages show the cover, description, genres, rating, status and an estimate of when you will finish. Statuses go beyond KOReader's own, with Rereading and Skimmed. For comics, Aleph reads the title, series and issue number from the file. A library can also be a Calibre-Web or BookOrbit server, from which you can download books.\n\n## Reader tools\n\n- A page browser with tabs for pages, bookmarks, highlights, contents and pinned pages.\n- **X-Ray**, off by default: after reading the book once in the background, it lists the people and places mentioned so far, without spoilers past your page. With your own AI key it can also write descriptions and a recap of the story so far.\n- Pinned passages and images, book margins with progress and time left, page backgrounds such as sepia, and Kindle-style search.\n- Edge swipes for brightness and warmth, and a night profile that dims and warms the light.\n\n## Things to check first\n\nAleph does not work alongside ZenOS or Simple UI, which also replace the file browser. It works with Bookshelf, Project: Title and Cover browser, and menu-restyling plugins need one setting changed. Its documentation reports use with KOReader 2026.07.1 on a Kindle Paperwhite and Kindle Colorsoft; other devices are not verified.\n\n## Who it suits\n\nIt suits readers who want one rich, all-in-one interface and are happy to spend time setting it up.",
+ "install_md": "Copy the `aleph.koplugin` folder into KOReader's `plugins` folder and restart KOReader. Open Tools, Aleph, then add your books folder under Menu, Settings, Library, Add folder and let the first scan finish.",
+ "faq": [
+  {
+   "q": "Do I need a BookOrbit server or account?",
+   "a": "No. Aleph works with the books and reading data on your device. A server is optional."
+  },
+  {
+   "q": "Can I use it with Simple UI or ZenOS?",
+   "a": "No. They also replace KOReader's file browser. Bookshelf and Project: Title work alongside it."
+  },
+  {
+   "q": "Does X-Ray send my book anywhere?",
+   "a": "No. Finding names runs on the device. Only the optional AI descriptions and story recaps send text to the AI service you set up."
+  },
+  {
+   "q": "Which devices has it been tested on?",
+   "a": "Its documentation reports KOReader 2026.07.1 on a Kindle Paperwhite and a Kindle Colorsoft. Other devices are not verified."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Home screen, local library and reader tools; no Aleph account or BookOrbit server required",
+   "source": "README intro"
+  },
+  {
+   "claim": "Modified version of BookOrbit, not an official release",
+   "source": "README intro"
+  },
+  {
+   "claim": "Four pages: Home, Insights, Library, Decor; customizable widgets",
+   "source": "README Home and dashboard"
+  },
+  {
+   "claim": "Widgets incl. Discover, Highlight of the day, Weather, Literary clock, Picture, wallpaper, 15 reading companions, owner information",
+   "source": "README Home and dashboard"
+  },
+  {
+   "claim": "Library scan of added folders; list/grid; sort/filter by title, author, series etc.; authors and series views",
+   "source": "README Installation 5-6; Library, authors and series"
+  },
+  {
+   "claim": "Book details with rating, statuses incl. Rereading and Skimmed, time left and finish day, next in series",
+   "source": "README Book details"
+  },
+  {
+   "claim": "ComicInfo.xml metadata for CBZ/CBR/CB7/CBT",
+   "source": "README Library"
+  },
+  {
+   "claim": "Calibre-Web or BookOrbit server as library; BookOrbit sync",
+   "source": "README Calibre-Web; BookOrbit"
+  },
+  {
+   "claim": "Page browser tabs; pinned pages and images; book margins; backgrounds White/Paper/Sepia/Gray/Custom; Kindle-like search",
+   "source": "README Reader tools; Pinned; Book margins"
+  },
+  {
+   "claim": "X-Ray off by default; names up to current page; optional AI descriptions and story with own key",
+   "source": "README X-Ray"
+  },
+  {
+   "claim": "Edge swipes for brightness/warmth; night profile",
+   "source": "README Gestures and device controls"
+  },
+  {
+   "claim": "Not compatible with ZenOS and Simple UI; works with Bookshelf, Project: Title; menu restylers need Aleph dialogs off",
+   "source": "README Other plugins"
+  },
+  {
+   "claim": "Reported on KOReader 2026.07.1, Kindle Paperwhite and Colorsoft; others not verified",
+   "source": "README Installation note"
+  },
+  {
+   "claim": "Category changed from library to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "86cd4d3bd8b699d2b0ae75c432d55fdc132ee07001375c52d4ccc6593f52e3a0",
+ "approved": true
+}

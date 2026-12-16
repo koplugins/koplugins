@@ -1,0 +1,27 @@
+{
+ "id": "pxlflux/solariconpack",
+ "title": "Solar Icon Pack：現代感的圓角圖示",
+ "description": "Solar Icon Pack 把 KOReader 的圖示換成現代感的圓角圖示，有彩色和單色兩種，並為 SimpleUI、ZenOS 和 Project: Title 提供成套圖示。",
+ "tagline": "給 KOReader、SimpleUI、ZenOS 等的圓角圖示，彩色或單色",
+ "summary_md": "## Solar Icon Pack 能做什麼\n\nKOReader 的內建圖示雖然實用，但和現代 App 放在一起就顯得有點過時。Solar Icon Pack 把它們換成一套風格一致的圓角圖示，全部畫在同一個網格上、線條粗細一致。它以 480 Design 的 Solar 圖示集為基礎，為 KOReader 重新繪製，原本沒有的圖示也以同樣的風格新畫。\n\n它有兩種風格：\n\n- **Solar Colour** 使用柔和的粉彩填色和細線，專為彩色電子紙設計。\n- **Solar Mono** 使用沒有顏色的較粗輪廓，專為黑白螢幕設計。\n\n## 不只是 KOReader 自己的圖示\n\n很多人會搭配主畫面外掛使用 KOReader，圖示風格混在一起看起來很雜亂。Solar 也為 SimpleUI、ZenOS 和 Project: Title 外掛提供成套的圖示，並取代 Bookshelf 外掛的選單圖示。此外還有大約 170 個給各種 App 和外掛用的額外圖示，例如 Calibre、OPDS、RSS、Syncthing 和 Wallabag，可以用在你自己的快速動作按鈕上。\n\n## 用外掛安裝\n\n打開「工具 → Solar Icon Pack」，選 Colour 或 Mono，再選 Install。外掛會取代 KOReader 的圖示，並為你正在使用的 SimpleUI、ZenOS 和 Project: Title 準備圖示包，還會幫你選好。它會先備份每一個被取代的圖示。如果 Project: Title 或 ZenOS 更新後換回了它們自己的圖片，Solar 會在 KOReader 下次啟動時再換一次。\n\n在同一處選 Off 就能還原，換回你原本的圖示和圖示設定。如果之後才裝上這些主畫面外掛，或更新了 Solar，請再選一次風格，就會裝上成套的圖示。外掛也能檢查自己的更新。\n\n## 不用外掛\n\n如果你只想換 KOReader 自己的圖示，也可以手動把它們複製到 `koreader` 裡的 `icons` 資料夾。放在那裡的圖示在 KOReader 更新後仍會保留。其他外掛的圖示包是由安裝程式產生的，所以需要用外掛。\n\n## 注意事項\n\nZenOS 有幾個地方會直接載入自己的圖示，所以即使選了 Solar，那些地方仍維持 ZenOS 的樣子；這已經回報給 ZenOS。要移除 Solar 時，請先選 Off 再刪除外掛資料夾，否則圖示會留在原處。這些圖示採用創用 CC 姓名標示授權，可以分享和修改。\n\n## 適合誰\n\n適合在意電子書閱讀器外觀的人，特別是使用 SimpleUI、ZenOS 或 Project: Title、希望到處都是同一種風格的讀者。",
+ "install_md": "把 `solariconpack.koplugin` 資料夾複製到 `koreader/plugins/`，然後重新啟動 KOReader。打開「工具 → Solar Icon Pack」，選 Colour 或 Mono，再選 Install。",
+ "faq": [
+  {
+   "q": "可以換回原本的圖示嗎？",
+   "a": "可以。在「工具 → Solar Icon Pack」選 Off，就會還原你原本的圖示和圖示設定。"
+  },
+  {
+   "q": "該選哪一種風格？",
+   "a": "Solar Colour 是為彩色電子紙設計的，Solar Mono 是為黑白螢幕設計的。"
+  },
+  {
+   "q": "能和 SimpleUI 或 ZenOS 一起用嗎？",
+   "a": "可以。它會為 SimpleUI、ZenOS 和 Project: Title 安裝成套的圖示包，並幫你選好。"
+  },
+  {
+   "q": "KOReader 更新會移除這些圖示嗎？",
+   "a": "不會。KOReader 的圖示放在它的 icons 資料夾裡，更新不會動到那裡。"
+  }
+ ],
+ "source_sha": "ff7df25960af38a09ad16594c6eef91f32ec420af9ef1e7a878181d9afc036ce"
+}

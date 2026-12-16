@@ -1,0 +1,78 @@
+{
+ "id": "korcomic/comicmeta",
+ "title": "ComicMeta KOReader Plugin: Read Comic Metadata From CBZ",
+ "description": "ComicMeta reads the ComicInfo.xml inside CBZ and CBR comics and gives KOReader their title, series, issue number, creators, summary and tags.",
+ "tagline": "Reads ComicInfo.xml from CBZ and CBR comics so KOReader shows the right title, series and creators",
+ "summary_md": "## What ComicMeta does\n\nDigital comics usually come as CBZ or CBR files: archives of page images. Many of them also carry a small file called ComicInfo.xml with the comic's details, such as the title, series, issue number, writers and artists, and a summary. Comic managers such as ComicRack, Komga or Kavita write and read this file. KOReader, however, ignores it. To KOReader a comic is just a file name, so your library shows names like `Saga_054.cbz` with no series or author.\n\nComicMeta fills that gap. It opens each comic, reads its ComicInfo.xml and saves the details as the book's custom metadata in KOReader. From then on, KOReader's book information, sorting and cover views can use the real title, the series and issue number, and the people who made it.\n\n## What it picks up\n\n- **Title**, **series** and **issue number**, with the number stored as a series index where possible, so issues sort in order.\n- **Creators** with their roles, such as writer, penciller or cover artist, listed together. A person with several roles appears once, with all of them.\n- **Summary** as the book's description, **tags** as keywords, and the **language**.\n\nWhen the comic's metadata describes its pages, the plugin can also give KOReader a table of contents.\n\n## Using it\n\nIn the file browser, open the Comic Book Metadata entry and choose whether to scan only the current folder or the current folder and everything under it. The plugin then works through your comics in the background and shows its progress. You can stop it at any time, and it asks before abandoning a run. A gesture action, Extract Comic Meta, starts the same process.\n\nIt works with CBZ files and, since version 2.0, CBR files too, and is not fussy about whether the file inside is called ComicInfo.xml in upper or lower case. Comics without that file are simply left as they are.\n\n## Who it suits\n\nIt suits comic readers whose collections were tagged by a comic manager and who want that information to show up in KOReader. The author states that the plugin is made entirely by hand, without AI. It comes from the same small group of developers as other KOReader comic plugins.",
+ "install_md": "Copy the `comicmeta.koplugin` folder into KOReader's plugins folder and restart KOReader. Open a folder of comics in the file browser and run Comic Book Metadata.",
+ "faq": [
+  {
+   "q": "Which files does it work with?",
+   "a": "CBZ and CBR comics that contain a ComicInfo.xml file. Other comics are left unchanged."
+  },
+  {
+   "q": "Does it change my comic files?",
+   "a": "No. It saves the details as custom metadata in KOReader, not inside the comic."
+  },
+  {
+   "q": "Can I process a whole library at once?",
+   "a": "Yes. Choose to scan the current folder and everything under it. You can stop the scan at any time."
+  },
+  {
+   "q": "What if my comics have no ComicInfo.xml?",
+   "a": "Then there is nothing to read. Tag them with a comic manager first."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Extracts metadata from .cbz and .cbr ComicInfo.xml as Custom Metadata (Anansi Project schema)",
+   "source": "README intro"
+  },
+  {
+   "claim": "Maps Title, Writer/creators, Series, Number (series_index), Summary (description), Tags (keywords), LanguageISO (language)",
+   "source": "main.lua lines 92-98"
+  },
+  {
+   "claim": "Creators listed with roles incl. Cover Artist; one entry per person with all roles",
+   "source": "main.lua author_titles loop"
+  },
+  {
+   "claim": "Writes book settings only if a ToC is available",
+   "source": "v2.1 release notes"
+  },
+  {
+   "claim": "File browser menu Comic Book Metadata: Here only / Here and under",
+   "source": "main.lua strings"
+  },
+  {
+   "claim": "Background extraction with progress, can be aborted with confirmation",
+   "source": "v2.0 notes; main.lua strings"
+  },
+  {
+   "claim": "Gesture action Extract Comic Meta",
+   "source": "main.lua registerAction"
+  },
+  {
+   "claim": "CBR support and case-insensitive file names from v2.0",
+   "source": "v2.0 release notes"
+  },
+  {
+   "claim": "100% human-made; AI PRs denied",
+   "source": "README Contributing"
+  },
+  {
+   "claim": "Writes custom metadata, not the comic file",
+   "source": "main.lua (DocSettings custom metadata); please confirm"
+  },
+  {
+   "claim": "Category changed from book-sources to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "e3ac2948617791147f45747024dc22c516ee12644173c6503685be5946de9079",
+ "approved": true
+}

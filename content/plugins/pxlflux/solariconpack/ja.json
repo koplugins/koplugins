@@ -1,0 +1,27 @@
+{
+ "id": "pxlflux/solariconpack",
+ "title": "Solar Icon Pack：モダンな丸いアイコン",
+ "description": "Solar Icon Pack は KOReader のアイコンを、カラーかモノクロのモダンな丸いセットに置き換え、SimpleUI、ZenOS、Project: Title 用の揃いのパックも用意します。",
+ "tagline": "KOReader と SimpleUI、ZenOS、Project: Title 向けの丸いアイコン",
+ "summary_md": "## Solar Icon Pack でできること\n\nKOReader 内蔵のアイコンは役目を果たしますが、最近のアプリと並べると少し古く見えます。Solar Icon Pack はそれを、同じ格子の上に同じ線の太さで描いた、統一感のある丸いアイコンに置き換えます。480 Design の Solar アイコンセットをもとに KOReader 向けに描き直し、元にないものは同じスタイルで新しく描いています。\n\nスタイルは二つあります。\n\n- **Solar Colour** は柔らかなパステルの塗りと細い線で、カラーの電子ペーパー向けです。\n- **Solar Mono** は色のない太めの輪郭で、白黒の画面向けです。\n\n## KOReader 自身のアイコン以外も\n\n多くの人がホーム画面のプラグインと一緒に KOReader を使っていて、アイコンのスタイルが混ざると雑然と見えます。Solar には SimpleUI、ZenOS、Project: Title の各プラグイン用の揃いのパックも入っており、Bookshelf プラグインのメニューアイコンも置き換えます。さらに、Calibre、OPDS、RSS、Syncthing、Wallabag などのアプリやプラグイン用に約 170 個の追加アイコンがあり、自分のクイックアクションのボタンに使えます。\n\n## プラグインでインストール\n\nツール → Solar Icon Pack を開き、Colour か Mono を選んで Install を選びます。プラグインは KOReader のアイコンを置き換え、SimpleUI、ZenOS、Project: Title のうち使っているものにパックを用意して、選択まで済ませます。置き換えるアイコンはすべて先にバックアップします。Project: Title や ZenOS のアップデートで元の画像が戻った場合は、次に KOReader を起動したときに Solar がもう一度置き換えます。\n\nそこで Off を選ぶと元に戻り、以前のアイコンとアイコンの設定が帰ってきます。あとでそうしたホーム画面プラグインを加えたときや、Solar をアップデートしたときは、もう一度スタイルを選ぶと揃いのアイコンが入ります。プラグインは自分のアップデートも確認できます。\n\n## プラグインなしで\n\nKOReader 自身のアイコンだけを変えたいなら、`koreader` の中の `icons` フォルダーに手でコピーすることもできます。そこに置いたアイコンは KOReader のアップデートでも残ります。ほかのプラグイン用のパックはインストーラーが作るので、そちらにはプラグインが必要です。\n\n## 知っておきたいこと\n\nZenOS の一部の場所は自分のアイコンを直接読み込むため、Solar を選んでも ZenOS の見た目のままです。これは ZenOS に報告済みです。Solar を外すときは、プラグインのフォルダーを消す前に Off を選んでください。そうしないとアイコンはそのまま残ります。アイコンはクリエイティブ・コモンズの表示ライセンスのもとで共有・改変できます。\n\n## 向いている人\n\n電子書籍リーダーの見た目にこだわる人、特に SimpleUI、ZenOS、Project: Title を使っていて、どこでも同じスタイルにそろえたい人に向いています。",
+ "install_md": "`solariconpack.koplugin` フォルダーを `koreader/plugins/` にコピーし、KOReader を再起動します。ツール → Solar Icon Pack を開き、Colour か Mono を選んで Install を選びます。",
+ "faq": [
+  {
+   "q": "元のアイコンに戻せますか？",
+   "a": "はい。ツール → Solar Icon Pack で Off を選ぶと、以前のアイコンとアイコンの設定が元に戻ります。"
+  },
+  {
+   "q": "どちらのスタイルを選べばいいですか？",
+   "a": "Solar Colour はカラーの電子ペーパー向け、Solar Mono は白黒の画面向けです。"
+  },
+  {
+   "q": "SimpleUI や ZenOS と一緒に使えますか？",
+   "a": "はい。SimpleUI、ZenOS、Project: Title 用の揃いのパックを入れ、選択まで済ませます。"
+  },
+  {
+   "q": "KOReader のアップデートでアイコンは消えますか？",
+   "a": "いいえ。KOReader のアイコンはアップデートで触れられない icons フォルダーに置かれます。"
+  }
+ ],
+ "source_sha": "ff7df25960af38a09ad16594c6eef91f32ec420af9ef1e7a878181d9afc036ce"
+}

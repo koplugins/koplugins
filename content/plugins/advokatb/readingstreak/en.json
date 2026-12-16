@@ -1,0 +1,78 @@
+{
+ "id": "advokatb/readingstreak",
+ "title": "Reading Streak KOReader Plugin: Daily and Weekly Streaks",
+ "description": "Reading Streak counts the days and weeks in a row you read in KOReader, with a calendar, goals and an import of your past reading. How it counts and settings.",
+ "tagline": "Counts your daily and weekly reading streaks, with a calendar, goals and import of past reading",
+ "summary_md": "## What Reading Streak does\n\nA streak is a simple, surprisingly effective motivator: read something every day, and the number keeps growing. Kindle's own software has a reading streak; KOReader does not. This plugin adds one. It counts how many days in a row you have read, and also how many weeks in a row, which is kinder if you read in bursts rather than every single day.\n\nBy default the plugin records a reading day whenever you open a book. Under Tools, Reading Streak, View Streak you see your current streak, how close you are to your goal, your longest streak, your weekly streak, the total number of days you have read, and the dates you first and last read.\n\n## Calendar\n\nThe calendar view shows a month at a time, with the days you read shaded. It also shows how many days you read that month and your current streak, in days, weeks or both. Swipe or use the buttons to move between months.\n\n## Goals and stricter counting\n\nSet a streak goal anywhere from 1 to 365 days, and the plugin congratulates you when you reach it; the message can be turned off. If opening a book for a few seconds feels like cheating, set a daily minimum in pages or minutes. A day then only counts once you have read that much.\n\n## Bringing in your past reading\n\nIf you have used KOReader for a while, its built-in statistics already know which days you read. One option imports those dates, so your streak and totals reflect your real history from the start. Set any daily minimums before importing, because the import applies them too. Only dates the plugin does not have yet are added, so running it again does no harm.\n\n## Fitting in with other plugins\n\nIf you use the Project: Title plugin, your streak can appear in its footer, so you see it every time you browse your books. Switch it on in the plugin's settings and restart KOReader.\n\nThe menus are available in English, Russian, Ukrainian, Polish, Turkish, Hungarian, Slovak and Czech. A reset option deletes all streak data after asking you to confirm; it cannot be undone.\n\n## Who it suits\n\nIt suits readers building a daily habit and people who miss the streak from their Kindle. If you want levels, badges and detailed charts as well, a larger statistics plugin may suit you better.",
+ "install_md": "Copy the `readingstreak.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open Tools, Reading Streak.",
+ "faq": [
+  {
+   "q": "Does just opening a book count as reading?",
+   "a": "By default, yes. Set a daily minimum in pages or minutes if you want a day to count only after real reading."
+  },
+  {
+   "q": "Can it use my reading history from before I installed it?",
+   "a": "Yes. Import from Statistics adds the reading dates from KOReader's built-in statistics."
+  },
+  {
+   "q": "What is a weekly streak?",
+   "a": "The number of weeks in a row in which you read at least once. It keeps going even if you skip some days."
+  },
+  {
+   "q": "Can I show my streak outside the plugin?",
+   "a": "Yes, in the footer of the Project: Title plugin. Turn on Export to Project Title and restart."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Tracks daily and weekly reading streaks, similar to Kindle Streak",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Automatic tracking when a book is opened (setting)",
+   "source": "README Automatic Tracking"
+  },
+  {
+   "claim": "View Streak: current streak, goal progress, longest, weekly, total days, first/last dates",
+   "source": "README Viewing Your Streak"
+  },
+  {
+   "claim": "Calendar: read days shaded, month stats, streak in days/weeks/both, swipe or buttons",
+   "source": "README Calendar View; Display"
+  },
+  {
+   "claim": "Streak goal 1-365 days with optional notification",
+   "source": "README Settings, Goals; Tracking"
+  },
+  {
+   "claim": "Daily page and time targets",
+   "source": "README Settings, Goals"
+  },
+  {
+   "claim": "Import from statistics.sqlite3; only new dates; set targets first",
+   "source": "README Import from Statistics"
+  },
+  {
+   "claim": "Project Title footer via Export to Project Title, restart needed",
+   "source": "README UI Integration"
+  },
+  {
+   "claim": "Languages: English, Russian, Ukrainian, Polish, Turkish, Hungarian, Slovak, Czech",
+   "source": "README Features 1"
+  },
+  {
+   "claim": "Reset All Data with confirmation, cannot be undone",
+   "source": "README Data Management"
+  },
+  {
+   "claim": "Folder readingstreak.koplugin; menu Tools > Reading Streak",
+   "source": "README Installation; Usage"
+  }
+ ],
+ "readme_sha": "cf692ebf8b3ccf43286abeff472a47b026d1d9892462cee42c4df048e62373bd",
+ "approved": true
+}

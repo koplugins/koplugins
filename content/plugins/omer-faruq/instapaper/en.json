@@ -1,0 +1,74 @@
+{
+ "id": "omer-faruq/instapaper",
+ "title": "Instapaper KOReader Plugin: Read Saved Articles on E-ink",
+ "description": "The Instapaper plugin downloads the articles you saved to Instapaper into KOReader as EPUB or HTML, and lets you archive, star and send new links.",
+ "tagline": "Download your Instapaper articles as EPUB or HTML, manage them and send new links from KOReader",
+ "summary_md": "## What the Instapaper plugin does\n\nInstapaper is a read-later service: you save articles from the web with one click and read them later without ads and clutter. This plugin brings your Instapaper account into KOReader, so those saved articles become comfortable reading on an e-reader.\n\nOpen Instapaper from the Tools menu and browse your Unread, Starred and Archived lists or your own folders. Lists load 50 articles at a time, with a button to load more. You can hide or show only articles with a certain tag. Tap an article to download and open it; long-press for its details (date saved, word count, estimated reading time, progress and source address), or to download it without leaving the list, archive it, delete it or star it.\n\n## Articles that feel like books\n\nArticles can be saved as EPUB files, with or without images. The plugin fills in proper book details: the author and source site, a short excerpt as the description, and a table of contents built from the article's headings. It also draws a cover with the title, the article's main image and the author, which helps when you browse your downloads as covers. Articles without a title get one added.\n\nFor catching up in one go, bulk download takes a folder and a time period, and can archive or delete the articles on Instapaper afterwards. A shortcut opens the downloads folder, and another clears all downloaded files.\n\n## Sending links to Instapaper\n\nThe plugin also works the other way. When you tap a web link in any book, you can send it to Instapaper. If you are offline, the link waits in a queue and is sent when the network is back. The plugin can turn on Wi-Fi by itself when it needs to.\n\nA gesture can open a small menu of your lists, and for an hour after you last used a list, a Continue entry reopens it where you left off.\n\n## Setting it up\n\nYou first create a personal application on Instapaper's developer site, which takes a minute. The simplest way to log in is then an access token generated there, with no password to type. Logging in with email and password also works for now, but Instapaper stops allowing new logins of that kind on 30 September 2027. Once logged in, you stay logged in.\n\n## Who it suits\n\nIt suits Instapaper users who would rather read their saved articles on e-ink than on a phone.",
+ "install_md": "Copy the `instapaper.koplugin` folder to `koreader/plugins/` and restart KOReader. Open Tools, Instapaper and log in with an access token from your Instapaper application.",
+ "faq": [
+  {
+   "q": "Do I need an Instapaper account?",
+   "a": "Yes. You also create a free personal application on Instapaper's developer site to get an access token."
+  },
+  {
+   "q": "Can I save articles as EPUB?",
+   "a": "Yes. Articles can be saved as EPUB with optional images, book details, a table of contents and a designed cover."
+  },
+  {
+   "q": "Can I add links to Instapaper from KOReader?",
+   "a": "Yes. Tap a link in any book and send it. Offline links are queued and sent later."
+  },
+  {
+   "q": "Will email and password login keep working?",
+   "a": "Existing logins keep working, but Instapaper stops new email and password logins on 30 September 2027. Use an access token instead."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Browse Unread, Starred, Archived and custom folders; tag filter (API v2)",
+   "source": "README Features"
+  },
+  {
+   "claim": "50 articles per page with Load more (API v2)",
+   "source": "README Features"
+  },
+  {
+   "claim": "Long-press: info (date saved, word count, reading time, progress, URL), download only, archive, delete, star",
+   "source": "README Features"
+  },
+  {
+   "claim": "Download as HTML or EPUB with optional images; metadata (byline, source, excerpt); designed cover; TOC from headings; title injection",
+   "source": "README Features"
+  },
+  {
+   "claim": "Bulk download by folder and time period with archive/delete/none afterwards",
+   "source": "README Features"
+  },
+  {
+   "claim": "Send to Instapaper from link popups; offline queue; auto Wi-Fi",
+   "source": "README Features"
+  },
+  {
+   "claim": "Gesture Instapaper: choose list; Continue for an hour after last use",
+   "source": "README Features"
+  },
+  {
+   "claim": "Open downloads folder; clear downloads cache; persistent credentials",
+   "source": "README Features"
+  },
+  {
+   "claim": "Setup: create an Instapaper application; access token recommended; xAuth email/password until 30 September 2027 for new logins",
+   "source": "README Setup"
+  },
+  {
+   "claim": "Menu under Tools (2nd or 3rd page) > Instapaper",
+   "source": "README Setup Option A"
+  }
+ ],
+ "readme_sha": "b859a76c9b6fc829ede45ead4cf87944a97ad4961c4dabb92de1d3bc2cb719c6",
+ "approved": true
+}

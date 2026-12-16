@@ -1,0 +1,82 @@
+{
+ "id": "evgeniy-94/telegramdownloader",
+ "title": "TelegramDownloader KOReader Plugin: Send Books via Telegram",
+ "description": "TelegramDownloader lets you send files to your e-reader through your own Telegram bot: send a book from your phone, then download it in KOReader. Setup.",
+ "tagline": "Send books to your e-reader through your own Telegram bot, then fetch them from KOReader",
+ "summary_md": "## What TelegramDownloader does\n\nGetting a file onto an e-reader usually means a USB cable, an email service or a cloud folder. If you use Telegram, this plugin offers a simpler route. You create your own Telegram bot, send it a book from your phone or computer, and then tap Download files in KOReader. The file arrives in the folder you chose, and KOReader offers to open it straight away.\n\nIt is handy when a friend sends you an EPUB in a chat, when you find a document on your phone, or when you are away from your computer and have no cable.\n\n## How it works\n\nA Telegram bot is a special account that programs can use. Telegram lets anyone create one for free through its official @BotFather account, which gives you a token, a long password for the bot. The plugin uses this token to ask Telegram for new messages to your bot and downloads any files in them.\n\nIt only accepts files sent by you. You enter your own Telegram user ID in the plugin, and files from anyone else who finds your bot are ignored. The plugin remembers which messages it has already handled, so each file is downloaded once.\n\n## Setting it up\n\n1. Create a bot with @BotFather by sending it `/newbot` and following its questions. Copy the token it gives you.\n2. Find your user ID, for example with the @userinfobot account.\n3. In KOReader, open Tools, TelegramDownloader, Telegram Bot configuration, and enter the token and your user ID. You can also put them in the plugin's settings file from a computer, which saves typing the long token.\n4. Choose the folder where downloads should go.\n\nAfter that, send files to your bot as documents and tap Download files whenever you want to collect them. A gesture action can do the same.\n\n## Things to know\n\nTelegram limits files sent to bots to 20 MB each, which covers nearly all books but not every large PDF or comic. Your files pass through Telegram's servers on the way, as with any Telegram message, and the bot token is stored on the device in plain text. Keep it private, since anyone with the token can control the bot. The repository has no licence file.\n\n## Who it suits\n\nIt suits Telegram users who want a quick, cable-free way to put their own files on an e-reader.",
+ "install_md": "Unzip the plugin into the `koreader/plugins` directory and restart KOReader. Then enter your bot token and user ID under Tools, TelegramDownloader, Telegram Bot configuration.",
+ "faq": [
+  {
+   "q": "Can other people send files to my e-reader?",
+   "a": "No. The plugin only accepts files sent by the Telegram user ID you entered."
+  },
+  {
+   "q": "Is there a size limit?",
+   "a": "Yes. Telegram allows bots to receive files of up to 20 MB each."
+  },
+  {
+   "q": "Do I need to run a server?",
+   "a": "No. You create a bot through Telegram's @BotFather. The plugin talks to Telegram directly."
+  },
+  {
+   "q": "Does it download the same file twice?",
+   "a": "No. It remembers which messages it has already handled."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Send files to the e-reader using your own Telegram bot",
+   "source": "README intro"
+  },
+  {
+   "claim": "Create a bot with @BotFather (/newbot) to get a token; get user ID via @userinfobot",
+   "source": "README Installation 2-3"
+  },
+  {
+   "claim": "Token and user ID in Telegram Bot configuration menu or telegramdownloader.lua in settings",
+   "source": "README Installation 4"
+  },
+  {
+   "claim": "Menu under Tools > TelegramDownloader; choose download folder; Download files",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Files up to 20 MB (Telegram limit)",
+   "source": "README Usage 3"
+  },
+  {
+   "claim": "Only documents from the configured user ID are downloaded",
+   "source": "main.lua line 139"
+  },
+  {
+   "claim": "Offset saved so messages are handled once",
+   "source": "main.lua lines 54, 196-197"
+  },
+  {
+   "claim": "Offers to open the downloaded book (Read now)",
+   "source": "main.lua line 152"
+  },
+  {
+   "claim": "Gesture action 'Telegram: download files'",
+   "source": "main.lua line 33"
+  },
+  {
+   "claim": "Token stored in plain text in the settings file",
+   "source": "Inference from settings file storage; please confirm"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  },
+  {
+   "claim": "Category changed from book-sources to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "33e333879ee91791db74284142525881e0b9f71a38b09e94074424fa03306e14",
+ "approved": true
+}

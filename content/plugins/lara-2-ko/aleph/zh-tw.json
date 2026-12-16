@@ -1,0 +1,27 @@
+{
+ "id": "lara-2-ko/aleph",
+ "title": "Aleph：主畫面、書庫與閱讀工具",
+ "description": "Aleph 為 KOReader 帶來可自訂的主畫面、依作者和系列整理的書庫、X-Ray 和各種閱讀工具，全部在你的裝置上運作。內容介紹。",
+ "tagline": "可自訂的主畫面、依作者和系列分類的書庫、X-Ray 和閱讀工具",
+ "summary_md": "## Aleph 能做什麼\n\nAleph 是一個大型外掛，會改變 KOReader 大部分的外觀和運作方式。它在 KOReader 的檔案瀏覽器上方放一個主畫面，從你的書籍資料夾建立一個真正的書庫，並在閱讀器裡加上各種工具。它是 BookOrbit 的 KOReader 介面的修改版，但完全使用你裝置上的書和資料運作：不需要 Aleph 帳號，也不需要 BookOrbit 伺服器。\n\n## 主畫面\n\n主畫面有四頁：Home、Insights、Library 和 Decor，左右滑動切換。每一頁都可以放小工具，自由排列、調整大小和上色。其中包括：會把未讀的書洗牌、並推薦每個系列下一本書的 Discover 書架；每日畫線；天氣小工具；用提到當下那一分鐘的書中句子報時的文學時鐘；你自己的圖片；以及小小的閱讀夥伴，例如貓、貓頭鷹或龍。物主卡片會顯示你的聯絡資料，以備裝置遺失。\n\n## 書庫\n\n加入你的書籍資料夾後，Aleph 會掃描它們，以清單或格狀顯示你的書，可依書名、作者或系列瀏覽，並支援搜尋、排序和篩選。書籍頁面會顯示封面、簡介、類型、評分、狀態，以及預計哪天讀完。狀態比 KOReader 自己的更多，還有重讀和略讀。對於漫畫，Aleph 會從檔案中讀取書名、系列和期數。書庫也可以是 Calibre-Web 或 BookOrbit 伺服器，你可以從中下載書。\n\n## 閱讀工具\n\n- 有頁面、書籤、畫線、目錄和釘選頁面分頁的頁面瀏覽器。\n- **X-Ray**（預設關閉）：在背景把書讀過一遍後，列出到目前這一頁為止出現過的人物和地點，不會爆雷到你還沒讀的地方。只要提供你自己的 AI 金鑰，它還能寫出人物說明和到目前為止的劇情回顧。\n- 釘選段落和圖片、顯示進度和剩餘時間的書頁邊欄、棕褐色等頁面背景，以及類似 Kindle 的搜尋。\n- 調整亮度和色溫的邊緣滑動，以及讓燈光變暗變暖的夜間設定檔。\n\n## 先確認的事\n\nAleph 不能和 ZenOS 或 Simple UI 一起使用，因為它們也會取代檔案瀏覽器。它可以和 Bookshelf、Project: Title 以及 Cover browser 搭配；改變選單樣式的外掛則需要調整一個設定。它的說明文件回報在 KOReader 2026.07.1、Kindle Paperwhite 和 Kindle Colorsoft 上使用；其他裝置尚未驗證。\n\n## 適合誰\n\n適合想要一個功能豐富、一應俱全的介面，並願意花時間設定的讀者。",
+ "install_md": "把 `aleph.koplugin` 資料夾複製到 KOReader 的 `plugins` 資料夾，然後重新啟動 KOReader。打開「工具 → Aleph」，在 Menu → Settings → Library → Add folder 加入你的書籍資料夾，等第一次掃描完成。",
+ "faq": [
+  {
+   "q": "需要 BookOrbit 伺服器或帳號嗎？",
+   "a": "不需要。Aleph 使用裝置上的書和閱讀資料運作。伺服器是選用的。"
+  },
+  {
+   "q": "可以和 Simple UI 或 ZenOS 一起用嗎？",
+   "a": "不行。它們也會取代 KOReader 的檔案瀏覽器。Bookshelf 和 Project: Title 可以一起使用。"
+  },
+  {
+   "q": "X-Ray 會把我的書傳到哪裡嗎？",
+   "a": "不會。找出人名是在裝置上進行的。只有選用的 AI 說明和劇情回顧，才會把文字傳給你設定的 AI 服務。"
+  },
+  {
+   "q": "在哪些裝置上測試過？",
+   "a": "它的說明文件回報了 KOReader 2026.07.1、Kindle Paperwhite 和 Kindle Colorsoft。其他裝置尚未驗證。"
+  }
+ ],
+ "source_sha": "4d01d63b20d863c994488a171fe91799d6ffcbcc1249b0df9e1ad2a3e9e01167"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "xblain/annotationsviewer",
+ "title": "Annotations Viewer KOReader Plugin: All Your Highlights",
+ "description": "Annotations Viewer collects the highlights and notes from all your KOReader books in one list, with filters, sorting, editing and a jump to the page.",
+ "tagline": "All your highlights and notes from every book in one list, with filters, sorting and editing",
+ "summary_md": "## What Annotations Viewer does\n\nKOReader keeps your highlights and notes inside each book's own settings. To look at them, you normally open the book and then its list of bookmarks, one book at a time. Annotations Viewer gathers the highlights and notes from every book you have read into one list, so you can browse, search and tidy them in one place.\n\nEach entry shows the book title, the date, the chapter, the highlighted text and your note if you wrote one. Long lists are split into pages that you turn with swipes, page keys or buttons, and chapter headings divide the list. Tap an entry to open the book at that passage, edit the note, change the highlight's style or colour, or delete it. Changes are saved back to the book, just as if you had made them in the book itself.\n\n## Finding the passage you want\n\nThe filters are the heart of the plugin. You can include or exclude highlights by colour, by style (underline, strikeout, inverted or lightened), by book, tag or chapter, and by words in the highlight or in the note. A filter you use often can be saved and brought back with one tap. Search matches are underlined in the results.\n\nSorting can use up to three steps, such as author, then book, then position in the book. Other keys include date, the book you opened last and the file name. A single book has its own sort, starting in reading order, and you can also sort it by date or chapter.\n\n## Making it look right\n\nAlmost everything about the display can be adjusted: fonts and sizes for the text, notes and author names, margins, line spacing, the indent and spacing of notes, and how many lines of a note show before it is cut short. A preview at the top shows the effect. It works in portrait and landscape, keeps real highlight colours in night mode, and wraps Chinese, Japanese and Korean text correctly. Annotations are cached, so the list opens quickly even with many books.\n\n## Who it suits\n\nIt suits readers who highlight a lot and want to revisit, review or clean up their notes across books, for study, research or just remembering what struck them. It is not an export tool; to get notes off the device, combine it with a sync or export plugin.",
+ "install_md": "Unzip the plugin into a folder named `annotationsviewer.koplugin` in KOReader's `plugins` folder and restart KOReader. Open Annotations from the file browser's menu or from inside a book.",
+ "faq": [
+  {
+   "q": "Can I edit or delete highlights from the list?",
+   "a": "Yes. Edit a note, change the highlight's style or colour, or delete it. Changes are saved to the book."
+  },
+  {
+   "q": "Can I filter by highlight colour?",
+   "a": "Yes, and by style, book, tag, chapter and words in the highlight or note. Filters can be saved."
+  },
+  {
+   "q": "Does it handle Chinese, Japanese and Korean text?",
+   "a": "Yes. CJK text wraps correctly in the list."
+  },
+  {
+   "q": "Can it export my notes?",
+   "a": "No. It is a viewer and editor. Use a sync or export plugin to get notes off the device."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Aggregates highlights and notes from all books; shows title, date, chapter, highlight, note",
+   "source": "README Key behaviors"
+  },
+  {
+   "claim": "Open the book at the annotation; edit note; change style/colour; delete; saved back to book settings",
+   "source": "README Key behaviors; Features"
+  },
+  {
+   "claim": "Pagination with swipes, page keys or Prev/Next; chapter headings",
+   "source": "README Features"
+  },
+  {
+   "claim": "Filters by colour, style (underline/strikeout/invert/lighten), books, tags, chapters, highlight text, note text; inclusion/exclusion; saved filters",
+   "source": "README Features"
+  },
+  {
+   "claim": "Search matches underlined",
+   "source": "README Features"
+  },
+  {
+   "claim": "Sort in up to three steps: date, last opened book, author, book, filename, place in book; single book by date, position or chapter",
+   "source": "README Features; v0.5.1 notes"
+  },
+  {
+   "claim": "Display options: fonts, sizes, margins, line spacing, note indent, truncation lines; preview",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Portrait and landscape; night mode keeps real highlight colours; CJK text wraps correctly",
+   "source": "README Features"
+  },
+  {
+   "claim": "Caching for faster loading",
+   "source": "README Key behaviors"
+  },
+  {
+   "claim": "Open from the file cabinet menu or within a book: Annotations",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Not an export tool",
+   "source": "README (no export feature listed); please confirm"
+  },
+  {
+   "claim": "Category changed from sync to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "e78281f3dab5c05c701126191808585ead6580ed5d51238627553cd28cc5122e",
+ "approved": true
+}

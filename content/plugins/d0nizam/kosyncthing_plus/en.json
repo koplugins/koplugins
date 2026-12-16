@@ -1,0 +1,78 @@
+{
+ "id": "d0nizam/kosyncthing_plus",
+ "title": "KOSyncthing+ KOReader Plugin: Syncthing on Your E-reader",
+ "description": "KOSyncthing+ runs Syncthing inside KOReader to sync books, notes and reading data between your devices, with one-tap sync and conflict fixing.",
+ "tagline": "Syncthing built into KOReader: sync books, notes and reading data between devices peer to peer",
+ "summary_md": "## What KOSyncthing+ does\n\nSyncthing is a free program that keeps folders identical across your devices, directly between them, with no cloud service in the middle. KOSyncthing+ brings it into KOReader. Your books, highlights, reading positions and other KOReader files can stay in step between your e-reader, your computer and other readers, over your own Wi-Fi.\n\nIt builds on two earlier Syncthing plugins for KOReader and takes them further, with a fuller menu, careful Wi-Fi handling and help with sync conflicts. If you used one of those plugins, your existing setup is picked up automatically; only the Syncthing program itself has to be downloaded again.\n\n## Quick Sync\n\nE-readers are not left on all day, so the plugin is built around one button. Quick Sync turns on Wi-Fi if needed, starts Syncthing, checks every shared folder, shows progress such as \"Syncing… 12 MB remaining\", and ends with a summary of what was sent and received. Then it stops Syncthing and returns Wi-Fi to how it was. It keeps the device awake during the sync, refuses to start if there is less than 100 MB of free space, and gives up cleanly if Wi-Fi does not come up. A periodic sync can run the same steps on a schedule.\n\n## Managing folders and devices\n\nFrom the KOReader menu you can see the state of each folder, pause and resume them, accept new devices and folders shared with you, and pair devices with a setup wizard. When a folder has an error, the plugin shows Syncthing's real message and, where a rescan will not help, explains the problem in plain words.\n\n## Conflicts\n\nWhen the same file changes on two devices at once, Syncthing keeps both copies. The plugin finds these conflict files and lets you choose which version to keep, one file at a time or in bulk, and can merge KOReader's own book data automatically.\n\n## Devices\n\nIt has been confirmed on Kindle Paperwhite 12 and Kindle 2019, Kobo Libra Colour, PocketBook Era Color and InkPad 3 Pro, and on Linux. The Syncthing program is not in the plugin download; it is fetched for your device on first use. On Android the plugin does not run Syncthing itself but connects to a Syncthing app you install separately.\n\n## Who it suits\n\nIt suits people who already use Syncthing, or want their reading files synced without a cloud account, and do not mind a little setup the first time.",
+ "install_md": "Copy the `kosyncthing_plus.koplugin` folder into KOReader's plugins directory and restart KOReader. Open Tools, KOSyncthing+ and follow the first-time setup to download Syncthing and pair your devices.",
+ "faq": [
+  {
+   "q": "Do I need a cloud account?",
+   "a": "No. Syncthing syncs directly between your own devices."
+  },
+  {
+   "q": "Is Syncthing included in the download?",
+   "a": "No. The plugin downloads the right Syncthing program for your device on first use."
+  },
+  {
+   "q": "Does it work on Android?",
+   "a": "Yes, in remote mode. Install a Syncthing app and connect the plugin to it with the app's API key."
+  },
+  {
+   "q": "I used another Syncthing plugin before. Do I start over?",
+   "a": "No. Your devices, folders and settings are picked up automatically. Only the Syncthing program needs downloading again."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Embeds a managed Syncthing daemon in KOReader; books, annotations, sidecar files in sync",
+   "source": "README intro"
+  },
+  {
+   "claim": "Builds on jasonchoimtt/koreader-syncthing and bps/syncthing.koplugin; config migrates automatically; binary must be downloaded again",
+   "source": "README Why; Migrating"
+  },
+  {
+   "claim": "Quick Sync: silent Wi-Fi on, starts daemon, rescans, progress notifications, summary, stops daemon, restores Wi-Fi; wakelock; aborts under 100 MB free; Wi-Fi retry up to 2 minutes",
+   "source": "README Quick Sync"
+  },
+  {
+   "claim": "Periodic sync",
+   "source": "README Quick Sync (Periodic Sync mentioned)"
+  },
+  {
+   "claim": "Per-folder status; Fix error; Explain the error; pause/resume all; accept pending devices and folders; pairing wizard",
+   "source": "README Folder and device management; Features summary"
+  },
+  {
+   "claim": "Conflict resolution per file and bulk; auto-merge / keep local / keep remote",
+   "source": "README Conflict resolution; Android section"
+  },
+  {
+   "claim": "Tested: Kindle Paperwhite 12th gen, Kindle Basic 10th gen, Kobo Libra Colour, PocketBook Era Color, InkPad 3 Pro, Android (remote), Linux (WSL)",
+   "source": "README Supported devices"
+  },
+  {
+   "claim": "Syncthing binary not in ZIP; downloaded on first use with architecture detection",
+   "source": "README Supported devices"
+  },
+  {
+   "claim": "Android remote mode via Syncthing-Fork or BasicSync API key",
+   "source": "README Android (remote mode)"
+  },
+  {
+   "claim": "Menu at Tools > KOSyncthing+",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Licence AGPL-3.0 (GitHub shows NOASSERTION because of the attribution preamble)",
+   "source": "LICENSE file"
+  }
+ ],
+ "readme_sha": "676b7a0d300ced6e8feaa35280acea624d91d981523a0145d3e478c3cdfa2e2d",
+ "approved": true
+}

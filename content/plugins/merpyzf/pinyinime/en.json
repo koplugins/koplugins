@@ -1,0 +1,86 @@
+{
+ "id": "merpyzf/pinyinime",
+ "title": "Pinyin IME KOReader Plugin: A Full Chinese Input Method",
+ "description": "Pinyin IME upgrades KOReader's Simplified Chinese keyboard with a large offline dictionary, whole-sentence input, double pinyin and next-word suggestions.",
+ "tagline": "A full offline pinyin input method for KOReader: big dictionary, whole sentences, double pinyin and predictions",
+ "summary_md": "## What Pinyin IME does\n\nKOReader can type Chinese with its built-in Simplified Chinese keyboard, but its word list is small and choosing characters is slow. Pinyin IME turns that keyboard into a proper input method, closer to what you use on a phone or computer. It keeps KOReader's own keyboard, text boxes and key feedback, and adds a candidate bar, a large dictionary and smarter matching on top. It only affects the Simplified Chinese keyboard; English and other layouts stay as they are.\n\nType `nihaoshijie` and the bar offers 你好世界 as one candidate: the plugin can turn a whole string of pinyin into a sentence. Press space for the first candidate or tap another one. A button opens a larger panel with more candidates over several pages.\n\n## Ways to type\n\n- **Full pinyin**, and **mixed input** where later syllables are only initials: `beijdax` can give 北京大学.\n- **Abbreviations** for common phrases, and correction of common typos.\n- **Five double-pinyin schemes:** Sogou, Pinyin Jiajia, Microsoft, Xiaohe and Ziranma. Long-press the space bar to switch scheme while typing.\n\nEnter still inserts the plain letters, as in KOReader's normal keyboard.\n\n## Dictionary and learning\n\nThe main dictionary is built from the Wanxiang word list and includes common words, phrases and names. A second dictionary adds about 560,000 more entries, many of them academic and specialist terms, and is only consulted when the main one has too little. Everything runs offline on the device.\n\nBy default the plugin learns which candidates you pick and ranks them higher next time, and suggests the next word after you commit text. Both can be switched off separately; switching off learning stops it from reading or adding personal data. Your learned data is kept outside the plugin folder, so updates do not erase it.\n\n## Things to know\n\nThe download is large. Unpacked, the plugin takes about 170 MB, and the author suggests keeping at least 220 MB free. To update, replace the whole plugin folder rather than copying files over the old one. If the plugin is removed, KOReader's keyboard goes back to how it was.\n\nThe plugin was designed for e-ink: the candidate bar takes a single line, and only the parts of the screen that change are refreshed. Its menus and instructions are in Simplified Chinese.\n\n## Who it suits\n\nIt suits anyone who types a fair amount of Chinese in KOReader, for searching, notes or highlights, and has the storage to spare.",
+ "install_md": "Copy the `pinyinime.koplugin` folder to `koreader/plugins/` so that its `main.lua` sits directly inside, then restart KOReader. Turn on the Simplified Chinese keyboard layout. The settings are under Settings, Device, Keyboard, 拼音输入法.",
+ "faq": [
+  {
+   "q": "Does it replace KOReader's keyboard?",
+   "a": "No. It adds to KOReader's Simplified Chinese keyboard. Other keyboard layouts are not affected."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "No. The dictionaries, matching and learning all run on the device."
+  },
+  {
+   "q": "How much space does it need?",
+   "a": "About 170 MB once unpacked. The author suggests keeping at least 220 MB free."
+  },
+  {
+   "q": "Does it support Traditional Chinese or Zhuyin?",
+   "a": "No. It works with the Simplified Chinese keyboard and pinyin input."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Enhancement layer on KOReader's Simplified Chinese keyboard; other layouts unchanged; removing restores original behaviour",
+   "source": "README 与 KOReader 内置输入法的关系; 卸载"
+  },
+  {
+   "claim": "Whole-sentence decoding: nihaoshijie gives 你好世界; space commits first candidate; expandable multi-row panel",
+   "source": "README intro; 日常使用"
+  },
+  {
+   "claim": "Full pinyin, mixed input (beijdax gives 北京大学), abbreviations, typo correction",
+   "source": "README 输入能力"
+  },
+  {
+   "claim": "Double pinyin: Sogou, Pinyin Jiajia, Microsoft, Xiaohe, Ziranma; long-press space to switch",
+   "source": "README 全拼、混拼与五种双拼"
+  },
+  {
+   "claim": "Enter commits raw letters",
+   "source": "README 简拼、纠错与整句输入"
+  },
+  {
+   "claim": "Main dictionary from Wanxiang (~108 MiB); supplementary dictionary ~52 MiB with 560,885 entries incl. specialist terms",
+   "source": "README 完整万象词库; 学术与通用补充词库"
+  },
+  {
+   "claim": "All offline; no network dependency",
+   "source": "README 为离线词库做的优化"
+  },
+  {
+   "claim": "Personal learning and next-word prediction on by default, independent switches",
+   "source": "README 个性化学习; 后续词联想"
+  },
+  {
+   "claim": "Personal data stored outside the plugin folder; kept on update",
+   "source": "README 升级"
+  },
+  {
+   "claim": "Unpacked ~170 MiB; keep at least 220 MiB free; replace whole folder on update",
+   "source": "README 安装; 升级"
+  },
+  {
+   "claim": "Settings at 设置 > 设备 > 键盘 > 拼音输入法; enable Simplified Chinese keyboard",
+   "source": "README 安装 steps 6-7"
+  },
+  {
+   "claim": "Single-line candidate bar; partial refresh for e-ink",
+   "source": "README 为电纸书界面调整"
+  },
+  {
+   "claim": "Category changed from other to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "6659bf87c425146b2c6e5619c3f761f8da3417aa784ed4f9b0dd79b02ffc7567",
+ "approved": true
+}

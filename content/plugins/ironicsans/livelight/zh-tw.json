@@ -1,0 +1,27 @@
+{
+ "id": "ironicsans/livelight",
+ "title": "LiveLight：像 Kobo 一樣滑動調光",
+ "description": "LiveLight 讓你的手指沿著螢幕邊緣滑動時，亮度和色溫就即時改變，就像 Kobo 原本的軟體一樣。設定、裝置與技巧。",
+ "tagline": "沿著螢幕邊緣滑動，亮度和色溫即時變化，就像在 Kobo 上",
+ "summary_md": "## LiveLight 能做什麼\n\n在 Kobo 原本的閱讀軟體上，手指沿著螢幕左緣上下滑，燈光就會隨著移動改變。KOReader 也有調整燈光的邊緣滑動，但要等你放開手指後才會改變，所以只能先猜、看看、再重來。LiveLight 讓 KOReader 像 Kobo 一樣：燈光跟著你的手指變化，並有一個小框即時顯示數值。\n\n預設左緣控制亮度，右緣控制色溫，也就是燈光的顏色。每一邊都可以設為亮度、色溫或關閉，所以你可以對調，或保留一邊做別的用途。設為關閉的那一邊，會回到 KOReader 自己的手勢設定。\n\n## 使用感受\n\n把手指放在任一邊緣的外側窄條上，馬上開始滑動。如果停住大約半秒，KOReader 會把它當成長按。螢幕高度的大約 70% 就涵蓋了整個範圍。亮度一路滑到底會關掉燈光，再往上滑又會打開。一旦開始滑動，即使手指偏離邊緣，在放開前都會持續調整。\n\nLiveLight 在閱讀時和 Bookshelf 外掛的主畫面上都能用。它刻意不介入全螢幕的檢視器，例如圖片檢視器。如果你已經在用 KOReader 自己的邊緣滑動，不需要更改：LiveLight 開啟時會優先處理，關閉時再把邊緣還回去。\n\n## 裝置\n\n作者是在 Kobo Clara BW 搭配 KOReader 2026.07.02 上開發的。使用者回報在其他 Kobo（Clara Colour、Libra、Libra Colour）、好幾款 Kindle（包括 Paperwhite、Colorsoft 和 Scribe），以及 PocketBook Verse 和 Era Color 上都運作良好。PocketBook Era Lite 和 Nook GlowLight 4 Plus 有延遲的回報。沒有暖光的裝置上，只有亮度那一邊會作用。\n\n## 設定\n\n在齒輪圖示、「點擊與手勢」、LiveLight 底下：總開關、要不要顯示數值框，以及每一邊的功能。\n\n## 適合誰\n\n適合常調整燈光的人，特別是懷念 Kobo 原本軟體手感的 Kobo 使用者。作者是和 Anthropic 的 AI 模型 Claude 一起寫出這個外掛的。",
+ "install_md": "把 `livelight.koplugin` 資料夾複製到 KOReader 的 `plugins` 資料夾（Kobo 上是 `.adds/koreader/plugins/`），然後重新啟動 KOReader。要移除時刪除該資料夾即可。",
+ "faq": [
+  {
+   "q": "需要關掉 KOReader 自己的邊緣滑動嗎？",
+   "a": "不需要。LiveLight 開啟時會優先處理，關閉時再把邊緣還回去。"
+  },
+  {
+   "q": "可以對調亮度和色溫嗎？",
+   "a": "可以。每一邊都能設為亮度、色溫或關閉。"
+  },
+  {
+   "q": "沒有暖光的裝置能用嗎？",
+   "a": "可以。一邊調整亮度，另一邊維持原樣。"
+  },
+  {
+   "q": "在主畫面能用嗎？",
+   "a": "在閱讀時和 Bookshelf 主畫面上都能用。Bookshelf 若早於 5.5.4，離開書後最多 40 秒內滑動可能沒有作用。"
+  }
+ ],
+ "source_sha": "95fa3a7e86c85f3633977701119570ec9188d920f7bdb83e27e0814dcbdd8c1c"
+}

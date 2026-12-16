@@ -1,0 +1,27 @@
+{
+ "id": "lyfts/shelfsync",
+ "title": "ShelfSync：把閱讀進度同步到 Goodreads 等",
+ "description": "ShelfSync 把你在 KOReader 的進度、筆記、評分和讀完的書，傳到 StoryGraph、Hardcover、Goodreads、Fable、Pagebound 和 LibraryThing。設定方式。",
+ "tagline": "把進度、筆記、書評和讀完的書傳到 StoryGraph、Goodreads 等",
+ "summary_md": "## ShelfSync 能做什麼\n\n很多讀者會在書籍紀錄網站上管理自己的閱讀：正在讀什麼、讀到哪裡、讀後感如何。每次讀完都手動更新這些網站，很容易忘記。ShelfSync 讓你直接從 KOReader 做到。它支援六個服務：The StoryGraph、Hardcover、Goodreads、Fable、Pagebound 和 LibraryThing。你可以只用一個，也可以同時用好幾個，各自有自己的帳號和設定。\n\n## 連結書籍\n\n在傳送任何東西之前，電子書閱讀器上的每本書都要先和服務上對應的書連結起來。打開新書時，外掛可以自動連結：先找書籍詮釋資料裡的識別碼，再找 ISBN，最後用書名。你也可以手動搜尋，在 StoryGraph 和 Hardcover 上還能選擇特定版本。漫畫等檔案類型可以排除在自動連結之外。還不在你書架上的書，會被設為「Currently Reading」。\n\n## 它會傳送什麼\n\n- **進度：**在一個同時顯示 KOReader 位置和服務端位置的對話框中設定，或讓外掛在你閱讀時自動傳送，預設最多每分鐘一次。進度可以依時間、百分比或頁數計算。用一個手勢，就能把目前這本書的進度一次傳到所有服務。\n- **讀完的書：**讀到書的結尾，就會標為已讀。\n- **筆記：**更新進度時可以附上筆記，也可以加上章節、頁碼和百分比。在 Pagebound 上，筆記會發表到該書的公開討論區。\n- **書評：**以四分之一顆星為單位，從 0 到 5 評分，寫下書評，再選要傳給哪些服務。有些服務會把評分捨入到半顆星。\n\n離線時，最新的進度最多會保留四週，等網路恢復再傳送。外掛也能為了同步而短暫打開 Wi-Fi。\n\n## 登入\n\n每個服務的方式不同。Hardcover、Fable 和 Pagebound 使用官方的登入方式。StoryGraph、Goodreads 和 LibraryThing 沒有官方 API，所以 ShelfSync 改用你的瀏覽器工作階段；網站改版時這些連線可能失效，Goodreads 的工作階段也會不時過期。有一個小工具腳本，可以把電腦瀏覽器裡需要的 Cookie 複製到設定檔中。此外，Goodreads 無法回傳你的頁面位置，LibraryThing 只記錄閱讀狀態，不記錄進度。\n\n為了避免錯誤的請求影響你的帳號，外掛會到 GitHub 檢查必要的更新，並在你更新前暫停同步。\n\n## 適合誰\n\n適合在網路上記錄閱讀、希望電子書閱讀器幫忙保持紀錄最新的讀者。",
+ "install_md": "把發行版解壓縮到 KOReader 的 `plugins/` 資料夾，然後重新啟動 KOReader。在「工具 → 更多工具 → ShelfSync → Providers」登入各個服務。若要使用 Goodreads 的 Cookie 或 Hardcover 的權杖，請把 `shelfsync_config.example.lua` 改名為 `shelfsync_config.lua`，再填入對應的部分。",
+ "faq": [
+  {
+   "q": "ShelfSync 支援哪些服務？",
+   "a": "The StoryGraph、Hardcover、Goodreads、Fable、Pagebound 和 LibraryThing。每一個都是選用的，各自獨立運作。"
+  },
+  {
+   "q": "和 Goodreads 的同步可靠嗎？",
+   "a": "它是透過你的瀏覽器工作階段，而不是官方 API，所以 Goodreads 改版時可能失效，工作階段也需要不時更新。"
+  },
+  {
+   "q": "離線閱讀時怎麼辦？",
+   "a": "最新的進度最多保留四週，網路恢復時再傳送。"
+  },
+  {
+   "q": "為什麼外掛的選單變成灰色？",
+   "a": "有一個必要的更新正在等待。外掛會在你更新前暫停同步，避免舊版本傳送錯誤的資料。"
+  }
+ ],
+ "source_sha": "aee6caa5b6e85bd816e833ae29a2f857703c13306e2e7f0127fe9e88c04e8e46"
+}

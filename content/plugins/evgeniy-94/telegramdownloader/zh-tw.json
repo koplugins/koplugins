@@ -1,0 +1,27 @@
+{
+ "id": "evgeniy-94/telegramdownloader",
+ "title": "TelegramDownloader：用 Telegram 傳書",
+ "description": "TelegramDownloader 讓你透過自己的 Telegram 機器人把檔案傳到電子書閱讀器：從手機傳一本書，再到 KOReader 下載。設定方式。",
+ "tagline": "透過自己的 Telegram 機器人把書傳到閱讀器，再從 KOReader 取回",
+ "summary_md": "## TelegramDownloader 能做什麼\n\n要把檔案放進電子書閱讀器，通常需要 USB 線、電子郵件服務或雲端資料夾。如果你用 Telegram，這個外掛提供了更簡單的方式。你建立自己的 Telegram 機器人，從手機或電腦把書傳給它，再到 KOReader 點「Download files」。檔案會出現在你選的資料夾裡，KOReader 還會問你要不要馬上打開。\n\n朋友在聊天中傳 EPUB 給你、你在手機上找到一份文件，或是你不在電腦旁又沒有傳輸線時，都很方便。\n\n## 運作方式\n\nTelegram 機器人是一種程式可以使用的特殊帳號。任何人都能透過 Telegram 官方的 @BotFather 帳號免費建立一個，它會給你一組權杖，也就是這個機器人的長密碼。外掛會用這組權杖向 Telegram 查詢傳給機器人的新訊息，並下載其中的檔案。\n\n它只接受你自己傳的檔案。你在外掛中輸入自己的 Telegram 使用者 ID，其他人如果找到你的機器人傳了檔案，都會被忽略。外掛會記住已經處理過的訊息，所以每個檔案只會下載一次。\n\n## 設定方式\n\n1. 傳 `/newbot` 給 @BotFather 並回答它的問題，建立機器人。複製它給你的權杖。\n2. 查出你的使用者 ID，例如透過 @userinfobot 帳號。\n3. 在 KOReader 打開「工具 → TelegramDownloader → Telegram Bot configuration」，輸入權杖和你的使用者 ID。你也可以從電腦把它們寫進外掛的設定檔，省得打那串長長的權杖。\n4. 選擇下載的目的資料夾。\n\n之後，把檔案以文件形式傳給你的機器人，想取回時點「Download files」即可。手勢動作也能做同樣的事。\n\n## 注意事項\n\nTelegram 限制機器人收到的每個檔案最多 20 MB，幾乎所有書都在範圍內，但不一定包括每個大型 PDF 或漫畫。你的檔案會像任何 Telegram 訊息一樣經過 Telegram 的伺服器，而機器人權杖是以明文存在裝置上的。請妥善保管，因為任何拿到權杖的人都能控制這個機器人。這個儲存庫沒有授權檔案。\n\n## 適合誰\n\n適合使用 Telegram、想要快速且不用傳輸線就把自己的檔案放進電子書閱讀器的人。",
+ "install_md": "把外掛解壓縮到 `koreader/plugins` 目錄，然後重新啟動 KOReader。接著在「工具 → TelegramDownloader → Telegram Bot configuration」輸入你的機器人權杖和使用者 ID。",
+ "faq": [
+  {
+   "q": "其他人能把檔案傳到我的閱讀器嗎？",
+   "a": "不能。外掛只接受你輸入的那個 Telegram 使用者 ID 所傳的檔案。"
+  },
+  {
+   "q": "有大小限制嗎？",
+   "a": "有。Telegram 允許機器人接收的每個檔案最多 20 MB。"
+  },
+  {
+   "q": "需要架設伺服器嗎？",
+   "a": "不需要。你透過 Telegram 的 @BotFather 建立機器人，外掛直接和 Telegram 溝通。"
+  },
+  {
+   "q": "同一個檔案會下載兩次嗎？",
+   "a": "不會。它會記住已經處理過的訊息。"
+  }
+ ],
+ "source_sha": "08b6c575643744749503e6408c15159b98638e92037bb032c16bf27a00a8bd14"
+}

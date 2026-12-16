@@ -1,0 +1,27 @@
+{
+ "id": "d0nizam/kosyncthing_plus",
+ "title": "KOSyncthing+：在閱讀器上用 Syncthing",
+ "description": "KOSyncthing+ 在 KOReader 裡執行 Syncthing，在你的裝置之間同步書籍、筆記和閱讀資料，附一鍵同步和衝突處理。",
+ "tagline": "內建在 KOReader 的 Syncthing：點對點同步書籍、筆記和閱讀資料",
+ "summary_md": "## KOSyncthing+ 能做什麼\n\nSyncthing 是一個免費程式，能讓你各台裝置上的資料夾保持一致，而且是裝置之間直接同步，中間沒有雲端服務。KOSyncthing+ 把它帶進 KOReader。你的書、畫線、閱讀位置和其他 KOReader 檔案，都能透過你自己的 Wi-Fi，在電子書閱讀器、電腦和其他閱讀器之間保持同步。\n\n它以 KOReader 先前的兩個 Syncthing 外掛為基礎，並更進一步：選單更完整、Wi-Fi 處理更細心，還能協助解決同步衝突。如果你用過那兩個外掛之一，現有的設定會自動沿用；只需要重新下載 Syncthing 程式本身。\n\n## Quick Sync\n\n電子書閱讀器不會整天開著，所以這個外掛以一個按鈕為核心。Quick Sync 會在需要時打開 Wi-Fi、啟動 Syncthing、檢查每個共用資料夾、顯示像「Syncing… 12 MB remaining」這樣的進度，最後給出一份傳送和接收內容的摘要。接著它會停止 Syncthing，並讓 Wi-Fi 回到原本的狀態。同步期間它會讓裝置保持清醒；可用空間少於 100 MB 時不會開始；Wi-Fi 連不上時也會乾淨地放棄。定期同步可以依排程執行同樣的步驟。\n\n## 管理資料夾和裝置\n\n在 KOReader 選單中，你可以查看每個資料夾的狀態、暫停和恢復它們、接受新的裝置和別人分享給你的資料夾，並用設定精靈配對裝置。資料夾出錯時，外掛會顯示 Syncthing 實際的錯誤訊息；如果重新掃描也沒用，還會用淺白的話說明問題。\n\n## 衝突\n\n同一個檔案在兩台裝置上同時被修改時，Syncthing 會兩個版本都保留。外掛會找出這些衝突檔，讓你一個一個或批次選擇要保留哪個版本，也能自動合併 KOReader 自己的書籍資料。\n\n## 裝置\n\n已確認可在 Kindle Paperwhite 12 和 Kindle 2019、Kobo Libra Colour、PocketBook Era Color 和 InkPad 3 Pro，以及 Linux 上運作。Syncthing 程式不包含在外掛下載中，會在第一次使用時為你的裝置取得。在 Android 上，外掛不會自己執行 Syncthing，而是連到你另外安裝的 Syncthing App。\n\n## 適合誰\n\n適合已經在用 Syncthing，或想在沒有雲端帳號的情況下同步閱讀檔案，並且不介意第一次要稍微設定的人。",
+ "install_md": "把 `kosyncthing_plus.koplugin` 資料夾複製到 KOReader 的 plugins 目錄，然後重新啟動 KOReader。打開「工具 → KOSyncthing+」，依照首次設定下載 Syncthing 並配對你的裝置。",
+ "faq": [
+  {
+   "q": "需要雲端帳號嗎？",
+   "a": "不需要。Syncthing 是在你自己的裝置之間直接同步。"
+  },
+  {
+   "q": "下載內容包含 Syncthing 嗎？",
+   "a": "不包含。外掛會在第一次使用時，為你的裝置下載合適的 Syncthing 程式。"
+  },
+  {
+   "q": "在 Android 上能用嗎？",
+   "a": "可以，以遠端模式使用。安裝一個 Syncthing App，再用該 App 的 API 金鑰連接外掛。"
+  },
+  {
+   "q": "我以前用過另一個 Syncthing 外掛，需要從頭開始嗎？",
+   "a": "不需要。你的裝置、資料夾和設定會自動沿用，只需要重新下載 Syncthing 程式。"
+  }
+ ],
+ "source_sha": "3f59e86a7f90943cd384ef122a2ac4759684d23ec60d8b49cce046580c83ef87"
+}

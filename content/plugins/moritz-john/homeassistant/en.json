@@ -1,0 +1,78 @@
+{
+ "id": "moritz-john/homeassistant",
+ "title": "Home Assistant KOReader Plugin: Smart Home From Your Book",
+ "description": "The Home Assistant plugin lets KOReader switch lights, start scenes and show sensor readings from your smart home without leaving the book. Setup and examples.",
+ "tagline": "Control lights, scenes and other Home Assistant devices, and read sensor values, from inside KOReader",
+ "summary_md": "## What the Home Assistant plugin does\n\nHome Assistant is a popular open-source system for running a smart home: lights, switches, heaters, speakers and sensors from many brands, all in one place. This plugin connects KOReader to your Home Assistant server, so you can dim the reading lamp, start a scene or check the temperature outside without putting the book down and reaching for a phone.\n\nEverything you want to control becomes an entry in a list. Each entry is one of three kinds:\n\n- **An action** does something: turn on a light, run a scene or an automation, press a button, start music on a speaker. Any action Home Assistant offers will work, and you can add details such as brightness or colour for a lamp.\n- **A state query** shows the current value of a device, such as a temperature sensor, together with the details you pick, like when it last changed.\n- **A template** uses Home Assistant's own template language to build a short message, for example the time, whether the sun is up and how many lights are still on.\n\nAn action can target one device, several devices, a whole room or everything with a certain label.\n\n## Using it while reading\n\nYour entries appear in KOReader's Tools menu. More conveniently, each entry can be assigned to a gesture, so a long press in a corner can switch off the lights. A ready-made gesture action opens a small menu that lists all your entries; tap one to run it. That list updates itself when you change your configuration.\n\n## Setting it up\n\nOn first start, the plugin creates a configuration file in KOReader's settings folder. You edit it on a computer: enter your Home Assistant address and port, and a long-lived access token, which you create in your Home Assistant profile under Security. Then replace the example entries with your own. The file uses Lua syntax, so watch your brackets and commas. Restart KOReader after each change to load it.\n\nHome Assistant's developer tools help here: they show which actions and attributes each device supports, and you can test templates there before copying them in.\n\n## Who it suits\n\nIt suits people who already run Home Assistant and read on an e-reader in the same rooms. The author tested it with KOReader 2026.07.1 on a Kindle 2024. A newer, experimental version by the same author reloads its settings without a restart, but it can only run actions.",
+ "install_md": "Copy the `homeassistant.koplugin` folder into `koreader/plugins/` and restart KOReader. Then edit `koreader/settings/homeassistant_config.lua` with your server, token and entries, and restart again.",
+ "faq": [
+  {
+   "q": "Do I need a Home Assistant server?",
+   "a": "Yes. The plugin talks to your own Home Assistant instance using a long-lived access token."
+  },
+  {
+   "q": "Can I control devices with a gesture?",
+   "a": "Yes. Each entry can be assigned to a gesture, and one gesture action lists all entries in a small menu."
+  },
+  {
+   "q": "Why do my changes not show up?",
+   "a": "The configuration is read at start-up, so restart KOReader after editing it. Check brackets and commas too."
+  },
+  {
+   "q": "Can it show sensor readings?",
+   "a": "Yes. A state query shows a device's current state and any attributes you choose."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Control any number of Home Assistant entities; any action works (scene.turn_on, automation.trigger, etc.) with optional data such as brightness and colour",
+   "source": "README Features; Controlling Entities"
+  },
+  {
+   "claim": "Targets: single/multiple entities, areas, labels, or all; do not mix types",
+   "source": "README Targeting"
+  },
+  {
+   "claim": "Entity state queries with chosen attributes; single entity only",
+   "source": "README Get Entity States"
+  },
+  {
+   "claim": "Evaluate Home Assistant templates",
+   "source": "README Evaluating Templates"
+  },
+  {
+   "claim": "Plugin under Tools > Page X > Home Assistant; entries assignable to gestures",
+   "source": "README Step 5; KOReader Gestures"
+  },
+  {
+   "claim": "Gesture action '☰ Home Assistant: all entities' opens a ButtonDialog listing all entries, updated after restart",
+   "source": "README ButtonDialog"
+  },
+  {
+   "claim": "Config created on first start at koreader/settings/homeassistant_config.lua; host, port, https, token; restart to load",
+   "source": "README Installation steps 3-5; Connection Settings"
+  },
+  {
+   "claim": "Long-lived access token from Profile > Security",
+   "source": "README tip"
+  },
+  {
+   "claim": "Tested with KOReader 2026.07.1 on a Kindle Basic 2024",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Experimental homeassistant2.koplugin: no restart needed, actions only",
+   "source": "README final tip"
+  },
+  {
+   "claim": "Category changed from ai to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "abe49f8e58adac53e5c8b1334ecae783f820f5084d861c860a7a3814b2506240",
+ "approved": true
+}

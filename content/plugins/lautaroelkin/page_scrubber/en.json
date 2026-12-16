@@ -1,0 +1,78 @@
+{
+ "id": "lautaroelkin/page_scrubber",
+ "title": "Page Scrubber KOReader Plugin: Skim and Flip Through Books",
+ "description": "Page Scrubber lets you flip through a book with page thumbnails, a progress slider and a visual table of contents, then jump back to where you were. Features.",
+ "tagline": "Skim a book with page thumbnails, a slider and a visual contents view, then jump back to your page",
+ "summary_md": "## What Page Scrubber does\n\nFlipping through a paper book is easy: you thumb ahead to see how long the chapter is, look back for a map, then return to your page. On an e-reader that is clumsy. KOReader has a skim tool and a page browser, but they are separate and can feel slow. Page Scrubber merges them into one quick tool. You browse freely, and when you are done, an X button takes you back to the page you started on, or you simply stay where you landed.\n\n## Ways to browse\n\n- **Thumbnail grids:** a three-page view, a larger multi-page grid and a minimal \"simple grid\" inspired by older Kindles. Pinch or spread to switch between grids. Pages are drawn one at a time, which keeps the grid smooth.\n- **Hold to flip:** hold a button to run through pages quickly.\n- **Slider and chapter buttons:** an interactive progress bar, buttons to skip chapters and support for a physical D-pad.\n- **Visual contents:** a table of contents with its own progress bar.\n\n## Notes, highlights and images\n\nA split-screen view lists your bookmarks, highlights and notes next to a live preview of the page. Tap an entry to see its page, tap again for the full text with chapter and page. An images tab lists the pages you have read so far that contain pictures, which you can zoom with two fingers. Highlights and notes can be exported to a Markdown file.\n\nAn optional study mode turns your highlights and notes into flashcards with spaced repetition, as Anki does: rate each card Again, Good or Easy, and easier cards come back later. It is off by default and can be limited to certain folders, such as one for course books.\n\n## More than browsing\n\nThe plugin also restyles the dictionary popup and the menu that appears when you select several words, as rounded floating boxes placed away from your finger. A quick menu offers light, night mode and your own shortcuts on one tab, and font, size and line spacing on another. Text size and scaling adapt to your screen, and you can pick a wallpaper or a font for KOReader's menus.\n\nOpen Page Scrubber from the document menu, or better, give it a gesture.\n\n## Good to know\n\nIt does not work with a popular user patch that adds a header to the reading screen; thumbnails come out blank. The author suggests using the Bookends plugin for a header instead.",
+ "install_md": "Download the release asset (not the source code), put the `page_scrubber.koplugin` folder in `koreader/plugins/`, then restart KOReader. Then assign it a gesture in the gesture manager.",
+ "faq": [
+  {
+   "q": "How is it different from KOReader's own skim tool?",
+   "a": "It combines skimming, the page browser, the table of contents and your annotations in one tool, with smoother thumbnails and a hold-to-flip button."
+  },
+  {
+   "q": "Can I get back to my page after browsing?",
+   "a": "Yes. Tap the X button to return to where you started, or stay on the new page."
+  },
+  {
+   "q": "Why are my thumbnails blank?",
+   "a": "Page Scrubber does not work with the 2-reader-header.lua user patch. Remove it and use the Bookends plugin for a header."
+  },
+  {
+   "q": "Can I export my highlights?",
+   "a": "Yes. Highlights and notes can be exported to a Markdown file on the device."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Flip through the book and return with 'x' or stay",
+   "source": "README intro"
+  },
+  {
+   "claim": "3-page, multi-page and Simple Grid thumbnails; pinch/spread to switch; images rendered one by one",
+   "source": "README Features; How different; Useful Gestures"
+  },
+  {
+   "claim": "Hold to flip; progress slider; chapter-skip buttons; D-pad support; visual TOC with progress bar",
+   "source": "README Features; How different"
+  },
+  {
+   "claim": "Split-view annotations with live page preview; detail panel; Images tab for read pages with pinch-zoom",
+   "source": "README Features"
+  },
+  {
+   "claim": "Markdown export of highlights and notes",
+   "source": "README Features"
+  },
+  {
+   "claim": "Study Mode: spaced-repetition flashcards (Again/Good/Easy), off by default, per folder",
+   "source": "README Study Mode"
+  },
+  {
+   "claim": "Redesigned floating dictionary and selection pop-ups",
+   "source": "README Features"
+  },
+  {
+   "claim": "Quick Menu with Quick Actions and Typography tabs",
+   "source": "README Features"
+  },
+  {
+   "claim": "UI scaling, text size, custom wallpaper, system font",
+   "source": "README Features"
+  },
+  {
+   "claim": "Open from the document menu or a gesture",
+   "source": "README How to Open"
+  },
+  {
+   "claim": "Not compatible with 2-reader-header.lua patch (blank thumbnails); use Bookend instead",
+   "source": "README Compatibility Note"
+  }
+ ],
+ "readme_sha": "403eb9a8b5aef3bee864c07a0570a1179da4d0a24e0adaae9249ef38834610a2",
+ "approved": true
+}

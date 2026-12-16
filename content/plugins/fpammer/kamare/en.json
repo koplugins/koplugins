@@ -1,0 +1,78 @@
+{
+ "id": "fpammer/kamare",
+ "title": "Kamare KOReader Plugin: Read Manga From Your Kavita Server",
+ "description": "Kamare connects KOReader to your Kavita server and reads manga and webtoons with page, scroll and two-page modes, prefetching and synced progress.",
+ "tagline": "A manga reader for your Kavita server, with page, long-strip and two-page modes and synced progress",
+ "summary_md": "## What Kamare does\n\nKavita is a free, self-hosted server for comics, manga and books: you run it at home and read your collection from any device. KOReader can already reach Kavita through its OPDS catalogue, but OPDS is a basic way to browse and only downloads files. Kamare talks to Kavita directly and comes with its own manga reader built for e-ink, so you can browse your library and read without downloading whole volumes first.\n\n## Browsing\n\nThe library home shows your On Deck, Recently Updated and Want to Read lists, the same shelves as Kavita's web reader, along with your reading lists. Open a series to see its chapters and how far you are in each one.\n\n## Reading\n\nKamare has its own renderer instead of KOReader's normal one. It offers three ways to read:\n\n- **Page mode** shows one page at a time, the classic way.\n- **Scroll mode** shows a continuous strip for webtoons and other long-strip formats, common in Korean manhwa, which do not fit the page model at all.\n- **Dual-page mode** shows two pages side by side, which suits landscape orientation and larger screens.\n\nReading direction can be left to right or right to left. Pages are fetched ahead of time while you read, so page turns stay quick even over Wi-Fi. A render quality setting trades detail for speed, which helps on older devices or with unusually large image files, and contrast and colour boost options help with pale scans. At the end of a chapter, the plugin can stop, ask, or move on to the next chapter by itself.\n\nYour progress is sent back to Kavita, so the web reader and other apps know where you are, and it also counts in KOReader's reading statistics.\n\n## Setting it up\n\nOpen Kamare from KOReader's search menu, then add your server from the menu at the top left. You need a name, the server's full address including `https://`, and an API key, which you find in Kavita's web interface under Settings, Account. The author tested the plugin on a Kindle Paperwhite and a Kobo Libra Colour.\n\n## Who it suits\n\nIt suits people who already keep their manga on a Kavita server and want a proper reader on their e-reader, including for webtoons. Without a Kavita server it has nothing to show.",
+ "install_md": "Copy the `kamare.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open Kamare from the search menu and add your Kavita server address and API key.",
+ "faq": [
+  {
+   "q": "Do I need a Kavita server?",
+   "a": "Yes. Kamare connects to your own Kavita server with an API key from Kavita's account settings."
+  },
+  {
+   "q": "Can it show webtoons?",
+   "a": "Yes. Scroll mode shows long-strip formats as a continuous strip."
+  },
+  {
+   "q": "Does my progress sync back to Kavita?",
+   "a": "Yes. Progress is sent to Kavita and also counts in KOReader's reading statistics."
+  },
+  {
+   "q": "How is it different from KOReader's OPDS browser?",
+   "a": "It talks to Kavita directly, shows its reading shelves and reads pages with its own manga renderer instead of downloading files."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Manga reader plugin connecting to Kavita directly, not via OPDS",
+   "source": "README intro"
+  },
+  {
+   "claim": "Library home: On Deck, Recently Updated, Want to Read; chapter list with progress",
+   "source": "README Screenshots"
+  },
+  {
+   "claim": "Reading lists",
+   "source": "v0.9.20 release notes"
+  },
+  {
+   "claim": "Page, scroll (long-strip) and dual-page modes; custom renderer",
+   "source": "README Features; Reading Modes"
+  },
+  {
+   "claim": "LTR or RTL; prefetching; render quality setting",
+   "source": "README Configuration"
+  },
+  {
+   "claim": "Contrast/colour boost options",
+   "source": "v0.9.20 release notes"
+  },
+  {
+   "claim": "End of chapter: Stop, Ask or Auto",
+   "source": "v0.9.19 release notes"
+  },
+  {
+   "claim": "Progress syncs with Kavita and KOReader reading stats",
+   "source": "README Features"
+  },
+  {
+   "claim": "Open from the search menu; add server from burger menu; name, URL with protocol, API key from Settings > Account > API Key",
+   "source": "README Installation & Setup"
+  },
+  {
+   "claim": "Tested with Kindle Paperwhite and Kobo Libra Colour",
+   "source": "README Features"
+  },
+  {
+   "claim": "Kavita is free and self-hosted",
+   "source": "General knowledge; please confirm"
+  }
+ ],
+ "readme_sha": "5209a99469ea449c45c0856c3e932a8537c3754785066c321a1b59bee20ccaf0",
+ "approved": true
+}

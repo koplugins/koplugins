@@ -1,0 +1,82 @@
+{
+ "id": "pxlflux/solariconpack",
+ "title": "Solar Icon Pack KOReader Plugin: Modern Rounded Icons",
+ "description": "Solar Icon Pack replaces KOReader's icons with a modern rounded set, in Colour or Mono, and matching packs for SimpleUI, ZenOS and Project: Title. Setup.",
+ "tagline": "Modern rounded icons for KOReader, SimpleUI, ZenOS and Project: Title, in Colour or Mono",
+ "summary_md": "## What Solar Icon Pack does\n\nKOReader's built-in icons do their job but look a little dated next to modern apps. Solar Icon Pack replaces them with a consistent set of rounded icons, all drawn on the same grid with matching line weights. It is based on the Solar icon set by 480 Design, redrawn for KOReader, and new icons were drawn in the same style where none existed.\n\nIt comes in two styles:\n\n- **Solar Colour** uses soft pastel fills and thin lines, made for colour e-ink screens.\n- **Solar Mono** uses bolder outlines without colour, made for black-and-white screens.\n\n## More than KOReader's own icons\n\nMany people use KOReader with a home screen plugin, and mixed icon styles look messy. Solar also includes matching packs for the SimpleUI, ZenOS and Project: Title plugins, and replaces the Bookshelf plugin's menu icon. On top of that come about 170 extra icons for apps and plugins, such as Calibre, OPDS, RSS, Syncthing and Wallabag, which you can use for your own quick-action buttons.\n\n## Installing with the plugin\n\nOpen Tools, Solar Icon Pack, pick Colour or Mono and choose Install. The plugin replaces KOReader's icons and sets up packs for whichever of SimpleUI, ZenOS and Project: Title you use, selecting them for you. It backs up every icon it replaces first. Should a Project: Title or ZenOS update restore its original images, Solar swaps them out again when KOReader next starts.\n\nChoosing Off there undoes it and brings back your earlier icons and icon settings. If you add one of those home screen plugins later, or update Solar, choose your style again to install the matching icons. The plugin can also check for its own updates.\n\n## Without the plugin\n\nIf you only want KOReader's own icons changed, you can copy them by hand into the `icons` folder inside `koreader`. Icons placed there survive KOReader updates. The packs for the other plugins are built by the installer, so for those you need the plugin.\n\n## Things to know\n\nA few places in ZenOS load their own icons directly, so they keep ZenOS's look even with Solar selected; this has been reported to ZenOS. To remove Solar, choose Off before deleting the plugin folder, otherwise the icons stay in place. The icons may be shared and changed under the Creative Commons Attribution licence.\n\n## Who it suits\n\nIt suits readers who care how their e-reader looks, especially SimpleUI, ZenOS or Project: Title users who want one consistent style everywhere.",
+ "install_md": "Copy the `solariconpack.koplugin` folder into `koreader/plugins/` and restart KOReader. Open Tools, Solar Icon Pack, choose Colour or Mono, then Install.",
+ "faq": [
+  {
+   "q": "Can I go back to the original icons?",
+   "a": "Yes. Choose Off under Tools, Solar Icon Pack. Your previous icons and icon settings are restored."
+  },
+  {
+   "q": "Which style should I pick?",
+   "a": "Solar Colour is made for colour e-ink screens, Solar Mono for black-and-white screens."
+  },
+  {
+   "q": "Does it work with SimpleUI or ZenOS?",
+   "a": "Yes. It installs matching packs for SimpleUI, ZenOS and Project: Title and selects them for you."
+  },
+  {
+   "q": "Will a KOReader update remove the icons?",
+   "a": "No. KOReader's icons are placed in its icons folder, which updates leave alone."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.07",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Based on the Solar Icon Set by 480 Design; icons CC BY 4.0, code AGPL-3.0",
+   "source": "LICENSE"
+  },
+  {
+   "claim": "Two styles: Colour (pastel fills, 0.75 stroke, colour e-ink) and Mono (1.0 stroke, B&W)",
+   "source": "README Two versions"
+  },
+  {
+   "claim": "102 KOReader icons; supplementary icons for Quick Actions (173 in table); SimpleUI 35; ZenOS 195; Project Title 11",
+   "source": "README What's included"
+  },
+  {
+   "claim": "Replaces Bookshelf's menu icon",
+   "source": "v1.2.1 notes"
+  },
+  {
+   "claim": "Tools > Solar Icon Pack > Colour/Mono > Install; sets up SimpleUI (3.0.2), ZenOS (4.2.0), Project: Title",
+   "source": "README Install with the plugin"
+  },
+  {
+   "claim": "Backs up replaced icons; Off restores previous icons and settings",
+   "source": "README Install with the plugin"
+  },
+  {
+   "claim": "Re-replaces Project: Title/ZenOS images after their updates at next start",
+   "source": "README Install with the plugin"
+  },
+  {
+   "claim": "Choose style again after enabling other plugins or updating; Check for updates",
+   "source": "README Install with the plugin"
+  },
+  {
+   "claim": "Manual install only for KOReader icons into koreader/icons/; survive KOReader updates",
+   "source": "README Manual install"
+  },
+  {
+   "claim": "ZenOS known issue: some places load ZenOS icons directly",
+   "source": "README Known issues"
+  },
+  {
+   "claim": "Removing the folder without Off leaves icons in place",
+   "source": "README Uninstalling"
+  },
+  {
+   "claim": "koreader_min 2026.07 from 'KOReader (always; supports 2026.07.1)'",
+   "source": "README Install; please confirm"
+  }
+ ],
+ "readme_sha": "39f750d1fce9c318b948b66db69bbd403fc58fdb3709aed1a91d4f2fb4fc71b4",
+ "approved": true
+}

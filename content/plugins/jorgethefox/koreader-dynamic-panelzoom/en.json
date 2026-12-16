@@ -1,0 +1,78 @@
+{
+ "id": "jorgethefox/koreader-dynamic-panelzoom",
+ "title": "Dynamic Panel Zoom KOReader Plugin: Comics Panel by Panel",
+ "description": "Dynamic Panel Zoom finds comic and manga panels as you read and shows them one at a time, with reading direction, padding and a hold-to-zoom mode.",
+ "tagline": "Detects comic and manga panels on the fly and shows them one by one, with a hold-to-zoom mode",
+ "summary_md": "## What Dynamic Panel Zoom does\n\nComics and manga are drawn for pages much bigger than an e-reader screen. Shown whole, the panels and their speech bubbles are often too small to read. This plugin shows one panel at a time, centred and as large as the screen allows, and moves to the next panel with a tap.\n\nPanels are found as you read, using image analysis that is already part of KOReader. There is nothing to prepare: no conversion of your files, no scripts on a computer and no extra data files. The plugin also renders the next panel in the background, so moving on feels instant.\n\n## Reading a comic with it\n\nOpen a comic or manga in full-page mode, turn on Allow panel zoom in the document menu and choose the reading direction: left to right for Western comics, right to left for manga. Then:\n\n- long-press a panel to start panel view;\n- tap the edges of the screen to go to the next or previous panel, and on to the next page;\n- tap the centre to leave panel view.\n\nPhysical page-turn buttons work in panel view too.\n\n## Hold to zoom\n\nPanels do not always contain everything that belongs to them; speech bubbles often stick out over the border. Long-press while viewing a panel and the plugin switches to a free zoom mode, with extra margin around the panel so cut-off bubbles fit. You choose how far it zooms in at first, from fitting the panel to twice that size, and how much margin to add.\n\nFor the normal panel view, you can choose whether the rest of the page is hidden or stays visible around the panel, and add a margin of up to 10%.\n\n## Limits\n\nThe plugin is meant for full-page mode. Used in other view modes, some panels may appear twice. The author tested it mainly on Linux and on a Kindle Colorsoft. It works with CBZ, PDF and the other page-based formats KOReader opens.\n\n## Who it suits\n\nIt suits comic and manga readers who want a simple panel reader without preparing their files. The idea comes from an earlier plugin that needed panel data generated in advance; this one was rewritten to find the panels itself. If you want more transition effects and word lookup in speech bubbles, compare it with other panel plugins.",
+ "install_md": "Copy the `dynamic_panelzoom.koplugin` folder into KOReader's `plugins/` directory and restart KOReader. Open a comic in full-page mode and turn on Allow panel zoom in the document menu.",
+ "faq": [
+  {
+   "q": "Do I need to prepare my comic files?",
+   "a": "No. Panels are detected on the fly while you read."
+  },
+  {
+   "q": "Does it support right-to-left manga?",
+   "a": "Yes. Choose right to left as the reading direction."
+  },
+  {
+   "q": "Why do I see some panels twice?",
+   "a": "The plugin is meant for full-page mode. Set the comic to fit the full page in page view mode."
+  },
+  {
+   "q": "Can I read speech bubbles that cross the panel border?",
+   "a": "Yes. Long-press a panel for the zoom mode, which adds extra margin around it."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Detects panels on the fly using KOReader's engine (Leptonica); no pre-processing or JSON",
+   "source": "README intro; Features; Credits"
+  },
+  {
+   "claim": "Centers each panel and masks adjacent content (optional)",
+   "source": "README Features; Usage 4"
+  },
+  {
+   "claim": "Pre-renders the next panel in the background",
+   "source": "README Features"
+  },
+  {
+   "claim": "LTR and RTL reading direction",
+   "source": "README Features; Usage 3"
+  },
+  {
+   "claim": "Long-press to start panel view; tap edges to move; tap centre to exit; hold for Free Zoom Mode",
+   "source": "README Usage 6"
+  },
+  {
+   "claim": "Hold-to-Zoom padding 2-20%; initial zoom 1.0x to 2.0x; standard padding 0-10%",
+   "source": "README Usage 4-5"
+  },
+  {
+   "claim": "Hardware page-turn buttons in panel viewer",
+   "source": "v1.7.0 release notes"
+  },
+  {
+   "claim": "Full page mode only, otherwise repeated panels",
+   "source": "README Known Issues"
+  },
+  {
+   "claim": "Tested mainly on Linux and Kindle Colorsoft (2025)",
+   "source": "README Known Issues"
+  },
+  {
+   "claim": "Inspired by panelreader.koplugin, rebuilt for on-the-fly detection",
+   "source": "README Credits"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "e51838134f58e5532ce5235f3424a8f27debb9304a3cacce231b4b2ca12450d4",
+ "approved": true
+}

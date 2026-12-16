@@ -1,0 +1,74 @@
+{
+ "id": "shac0x/maximum",
+ "title": "Maximum KOReader Plugin: Grid Zoom and Rotation for Manga",
+ "description": "Maximum improves manga reading in KOReader with a four-part grid zoom, right-to-left order, automatic rotation and splitting of wide pages. Options and limits.",
+ "tagline": "Grid zoom, right-to-left order, auto-rotation and page splitting for manga in KOReader",
+ "summary_md": "## What Maximum does\n\nManga pages on a small e-reader are often a squeeze, and double-page spreads are worse: they arrive as wide pages shrunk to fit a tall screen. Maximum is a small plugin with a few practical answers to both problems. It works with CBZ, CBR and PDF files.\n\n## Grid zoom\n\nGrid mode divides the screen into four equal quarters, two across and two down. Tap any quarter with two fingers and it fills the whole screen, large enough to read the speech bubbles. A single tap, or another two-finger tap, takes you back to the full page. This is simpler than panel detection: it does not try to find the panels, so it never guesses wrong, but a panel may be split across two quarters.\n\nWith Grid RTL mode switched on, the reading direction changes to right to left while you are zoomed in, which suits Japanese manga. The original direction returns when you leave the zoom.\n\n## Wide pages\n\nSpreads and other landscape pages can be handled in one of two ways:\n\n- **Auto-rotate** turns the screen sideways whenever a landscape page comes up, so the spread uses the full width of the device. You choose whether it turns clockwise or counter-clockwise, to suit the hand you hold the reader in.\n- **Page split** shows a landscape page in two halves instead, first the left half and then the right, and you move between them with normal page turns.\n\nThe two options exclude each other, so pick the one you prefer. Grid mode, auto-rotate and page split can each be switched on or off on their own.\n\n## Settings\n\nEverything is under the Maximum menu while a comic is open. Holding an option saves it as your default, so new books open the way you like. The automatic rotation is based on an earlier KOReader auto-rotate add-on by another author.\n\n## Limits\n\nThe plugin only handles CBZ, CBR and PDF files, and the two-finger zoom needs a touch screen. There are no tagged releases, so the download comes from the repository's plugin folder.\n\n## Who it suits\n\nIt suits manga readers who want a quick, predictable zoom and better handling of double pages, without the setup of a full panel reader. If you want panel-by-panel reading, compare it with the panel plugins.",
+ "install_md": "Copy the `maximum.koplugin` folder to KOReader's plugins directory and restart KOReader. Open a comic and use the Maximum menu.",
+ "faq": [
+  {
+   "q": "How do I zoom into part of a page?",
+   "a": "Turn on grid mode, then tap one of the four quarters with two fingers. Tap again to go back."
+  },
+  {
+   "q": "Does it support right-to-left manga?",
+   "a": "Yes. Turn on Grid RTL Mode for right-to-left order while zoomed in."
+  },
+  {
+   "q": "Can I use auto-rotate and page split together?",
+   "a": "No. They exclude each other, so choose one for wide pages."
+  },
+  {
+   "q": "Which file formats does it work with?",
+   "a": "CBZ, CBR and PDF."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Grid view 2x2; two-finger tap zooms a quadrant to full screen; single or two-finger tap returns",
+   "source": "README Features; Grid Mode"
+  },
+  {
+   "claim": "RTL mode while zoomed; original direction restored on exit",
+   "source": "README RTL Mode"
+  },
+  {
+   "claim": "Auto-rotate landscape pages; clockwise (90°) or counter-clockwise (270°)",
+   "source": "README Features; Auto-rotate"
+  },
+  {
+   "claim": "Page split: left half then right half",
+   "source": "README Page Split"
+  },
+  {
+   "claim": "Auto-rotate and Page Split mutually exclusive; modes toggled independently",
+   "source": "README Page Split note; Features"
+  },
+  {
+   "claim": "Hold any option to save as default",
+   "source": "README Save Defaults"
+  },
+  {
+   "claim": "CBZ, CBR, PDF only; touch device required",
+   "source": "README Limitations"
+  },
+  {
+   "claim": "Auto-rotate based on koreader-autorotate by Extraltodeus",
+   "source": "README Credits"
+  },
+  {
+   "claim": "No GitHub releases (catalog latest_release: none)",
+   "source": "Catalog"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "a66c902bbe0578a0e09dc27b1ce6410dc3ce4d600f4ba29e03982fc136db409f",
+ "approved": true
+}

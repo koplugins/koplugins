@@ -1,0 +1,27 @@
+{
+ "id": "korcomic/comicmeta",
+ "title": "ComicMeta：從 CBZ 讀取漫畫資訊",
+ "description": "ComicMeta 讀取 CBZ、CBR 漫畫裡的 ComicInfo.xml，把書名、系列、期數、作者、簡介和標籤交給 KOReader。",
+ "tagline": "讀取 CBZ、CBR 的 ComicInfo.xml，顯示正確的書名、系列和作者",
+ "summary_md": "## ComicMeta 能做什麼\n\n數位漫畫通常是 CBZ 或 CBR 檔：把頁面圖片打包成的壓縮檔。其中很多還附有一個叫 ComicInfo.xml 的小檔案，記錄漫畫的資訊，例如書名、系列、期數、編劇和繪者，以及簡介。ComicRack、Komga、Kavita 等漫畫管理軟體會寫入並讀取這個檔案。然而 KOReader 會忽略它。對 KOReader 來說，漫畫只是一個檔名，所以你的書庫會出現像 `Saga_054.cbz` 這樣的名稱，沒有系列也沒有作者。\n\nComicMeta 補上了這個缺口。它會打開每本漫畫，讀取其中的 ComicInfo.xml，並把這些資訊存成 KOReader 的書籍自訂詮釋資料。從此以後，KOReader 的書籍資訊、排序和封面檢視，都能使用真正的書名、系列與期數，以及創作者。\n\n## 它會讀取什麼\n\n- **書名**、**系列**和**期數**；期數會盡可能存成系列編號，讓各期依序排列。\n- 附上角色的**創作者**，例如編劇、繪者或封面繪者，集中列出。身兼多職的人只會出現一次，並列出所有角色。\n- **簡介**作為書的說明，**標籤**作為關鍵字，以及**語言**。\n\n如果漫畫的詮釋資料描述了頁面，外掛還能提供 KOReader 一份目錄。\n\n## 使用方式\n\n在檔案瀏覽器中打開 Comic Book Metadata 項目，選擇只掃描目前的資料夾，或連同底下所有資料夾一起掃描。外掛會在背景逐一處理你的漫畫，並顯示進度。你隨時可以停止，中途放棄前它會先詢問。手勢動作 Extract Comic Meta 也能啟動同樣的流程。\n\n它支援 CBZ 檔，從 2.0 版開始也支援 CBR 檔，而且不在意裡面的檔名是大寫還是小寫的 ComicInfo.xml。沒有這個檔案的漫畫會維持原狀。\n\n## 適合誰\n\n適合收藏已用漫畫管理軟體加上標籤、並希望這些資訊也出現在 KOReader 裡的漫畫讀者。作者表示，這個外掛完全是手工打造，沒有使用 AI。它來自製作其他 KOReader 漫畫外掛的同一個小型開發團隊。",
+ "install_md": "把 `comicmeta.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。在檔案瀏覽器中打開一個漫畫資料夾，執行 Comic Book Metadata。",
+ "faq": [
+  {
+   "q": "支援哪些檔案？",
+   "a": "含有 ComicInfo.xml 的 CBZ 和 CBR 漫畫。其他漫畫不會被改動。"
+  },
+  {
+   "q": "會改動我的漫畫檔嗎？",
+   "a": "不會。資訊是存成 KOReader 的自訂詮釋資料，而不是寫進漫畫裡。"
+  },
+  {
+   "q": "可以一次處理整個書庫嗎？",
+   "a": "可以。選擇掃描目前資料夾及其底下所有資料夾。你隨時可以停止掃描。"
+  },
+  {
+   "q": "如果我的漫畫沒有 ComicInfo.xml 呢？",
+   "a": "那就沒有東西可讀。請先用漫畫管理軟體加上標籤。"
+  }
+ ],
+ "source_sha": "35c08579b0583ccc28989483faa89f7a3408450b5a3abbe973de246821c8aad6"
+}

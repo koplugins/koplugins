@@ -1,0 +1,27 @@
+{
+ "id": "kodermike/airplanemode",
+ "title": "AirPlaneMode：一鍵切換到離線",
+ "description": "AirPlaneMode 一次關閉 Wi-Fi 和你選定的網路外掛，關掉模式時再把一切還原。運作方式與設定。",
+ "tagline": "一次關閉 Wi-Fi 和網路外掛，之後再還原你的設定",
+ "summary_md": "## AirPlaneMode 能做什麼\n\nKOReader 和許多外掛都喜歡上網：下載新聞、同步進度、OPDS 書目、Calibre 的無線連線、校時。大多數時候這很方便。但在飛機上、沒有 Wi-Fi 的飯店，或只是想安靜讀書時，這就代表要等待連線嘗試和各種提示。AirPlaneMode 一個動作就把它們全部關掉，要再打開也一樣簡單。\n\n作者是在旅行時做出它的，因為他太多次打開 KOReader 後都在等 Wi-Fi。\n\n## 開啟時\n\n開啟 AirPlaneMode 時，外掛會：\n\n- 備份你目前的 KOReader 設定；\n- 停用一份會使用網路的外掛清單；\n- 關閉 Wi-Fi，並讓 KOReader 不會自己打開 Wi-Fi；\n- 如果 Calibre 外掛是啟用的，只關掉它的無線部分，讓搜尋 Calibre 詮釋資料的功能仍可使用。\n\n關閉它時，會從備份還原設定、重新啟用它停用的外掛，並讓 Wi-Fi 回到原本的狀態。在 KOReader 無法控制網路硬體的裝置上，Wi-Fi 的步驟會被略過。\n\n因為外掛只能在 KOReader 啟動時啟用或停用，切換模式會重新啟動 KOReader。你可以讓它不經詢問直接重啟，並重新打開你剛才在讀的書。\n\n## 選擇要關閉什麼\n\n第一次執行時，外掛會建立一份預設清單：新聞下載器、Wallabag、進度同步、OPDS、SSH、校時、HTTP 檢查器，以及 Calibre 的無線連線。你可以修改清單，加入任何內建或使用者外掛。如果不想讓它動到裝置的網路，也可以讓 AirPlaneMode 只管理外掛。\n\n## 其他細節\n\n選單位於 KOReader 的網路選單中。有三個手勢動作可以開啟、關閉或切換模式，狀態列也可以顯示模式是否啟用。進階選單會顯示你的設定細節，回報問題時很有用，外掛也能自行更新。在 Kobo 上，另有一種安裝套件，會在重新啟動時由 Kobo 自己解壓縮。\n\n## 適合誰\n\n適合常旅行的人，以及想一鍵把電子書閱讀器變成安靜離線狀態的人。如果你的困擾只是 Wi-Fi 提示，作者建議也看看一個顯示 Wi-Fi 狀態的小外掛。",
+ "install_md": "把 `airplanemode.koplugin` 資料夾複製到 KOReader 的 `plugins/` 資料夾，然後重新啟動 KOReader。設定在網路選單中。",
+ "faq": [
+  {
+   "q": "它會關閉哪些外掛？",
+   "a": "預設是新聞下載器、Wallabag、進度同步、OPDS、SSH、校時、HTTP 檢查器和 Calibre 的無線連線。清單可以修改。"
+  },
+  {
+   "q": "它會永久改變我的設定嗎？",
+   "a": "不會。它會先備份你的設定，關閉 AirPlaneMode 時再還原。"
+  },
+  {
+   "q": "為什麼 KOReader 會重新啟動？",
+   "a": "外掛只能在 KOReader 啟動時開關。你可以開啟不詢問直接重啟，以及重新打開你的書。"
+  },
+  {
+   "q": "可以用手勢嗎？",
+   "a": "可以。有開啟、關閉和切換 AirPlaneMode 的手勢動作。"
+  }
+ ],
+ "source_sha": "d3575d18a8c434468b39b2c7f67007a77c862b02b6efb33c6c109dfcfad2d337"
+}

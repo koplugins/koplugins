@@ -1,0 +1,82 @@
+{
+ "id": "ironicsans/livelight",
+ "title": "LiveLight KOReader Plugin: Kobo-Style Light Swipes",
+ "description": "LiveLight changes brightness and warmth while your finger slides along the screen edge, the way Kobo's own software does. Settings, devices and tips.",
+ "tagline": "Brightness and warmth that change live as you slide along the screen edge, like on a Kobo",
+ "summary_md": "## What LiveLight does\n\nOn a Kobo's own reading software, you slide a finger up or down the left edge of the screen and the light changes as you move. KOReader has edge swipes for the light too, but the change only happens after you lift your finger, so you guess, look, and try again. LiveLight makes KOReader behave like the Kobo: the light follows your finger, and a small box shows the level as you go.\n\nBy default, the left edge controls brightness and the right edge controls warmth, the colour of the light. Each edge can be set to brightness, warmth or off, so you can swap them or keep one edge free for something else. An edge set to off goes back to whatever KOReader's own gesture settings say.\n\n## How it feels\n\nPlace a finger on the outer strip of either edge and begin sliding at once. Holding still for around half a second makes KOReader treat it as a long press instead. About 70% of the screen height covers the whole range. Sliding brightness all the way down turns the light off, and sliding back up turns it on again. Once you have started, your finger can drift off the edge and the slide keeps working until you lift it.\n\nLiveLight works while you read a book and on the home screens of the Bookshelf plugin. On purpose, it leaves full-screen viewers like the image viewer alone. If you already use KOReader's own edge swipes, you do not need to change them: LiveLight takes priority while it is on and hands the edges back when you switch it off.\n\n## Devices\n\nThe author developed it on a Kobo Clara BW with KOReader 2026.07.02. Users report it working well on other Kobos (Clara Colour, Libra, Libra Colour), on several Kindles including Paperwhites, the Colorsoft and the Scribe, and on PocketBook Verse and Era Color. Some delay has been reported on the PocketBook Era Lite and the Nook GlowLight 4 Plus. On devices without a warm light, only the brightness edge is active.\n\n## Settings\n\nFind them under the gear icon, Taps and gestures, LiveLight: the main switch, whether to show the level box, and what each edge does.\n\n## Who it suits\n\nIt suits anyone who changes the light often, especially Kobo owners who miss the feel of Kobo's own software. The author wrote it together with Claude, Anthropic's AI model.",
+ "install_md": "Copy the `livelight.koplugin` folder into KOReader's `plugins` folder (on a Kobo, `.adds/koreader/plugins/`) and restart KOReader. To uninstall, delete the folder.",
+ "faq": [
+  {
+   "q": "Do I need to turn off KOReader's own edge swipes?",
+   "a": "No. LiveLight takes priority while it is on and hands the edges back when you switch it off."
+  },
+  {
+   "q": "Can I swap brightness and warmth?",
+   "a": "Yes. Each edge can be set to brightness, warmth or off."
+  },
+  {
+   "q": "Does it work on devices without a warm light?",
+   "a": "Yes. You get brightness on one edge, and the other edge is left alone."
+  },
+  {
+   "q": "Does it work on the home screen?",
+   "a": "It works while reading and on Bookshelf home screens. With Bookshelf older than 5.5.4, swipes may not work for up to 40 seconds after leaving a book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Light changes while the finger moves, like Kobo's software",
+   "source": "README intro"
+  },
+  {
+   "claim": "Left edge brightness, right edge warmth by default; each edge brightness/warmth/off; Off returns edge to KOReader gestures",
+   "source": "README intro; Settings"
+  },
+  {
+   "claim": "Level box while sliding (can be hidden)",
+   "source": "README intro; Settings"
+  },
+  {
+   "claim": "Outer eighth of the edge; ~half-second rest becomes a long-press; ~70% of height covers full range; slide to bottom turns light off",
+   "source": "README Using it"
+  },
+  {
+   "claim": "Works while reading and on Bookshelf home screens; stays out of full-screen viewers",
+   "source": "README Where it works"
+  },
+  {
+   "claim": "Takes priority over KOReader's edge swipes while on",
+   "source": "README Install or update"
+  },
+  {
+   "claim": "Developed on Kobo Clara BW with KOReader 2026.07.02; reports on Kobo, Kindle, PocketBook models; delay on Era Lite and Nook GlowLight 4 Plus",
+   "source": "README Tested on"
+  },
+  {
+   "claim": "No warmth light: brightness on left only",
+   "source": "README Tested on"
+  },
+  {
+   "claim": "Bookshelf older than 5.5.4: swipes may fail for 30-40 s after leaving a book",
+   "source": "README note"
+  },
+  {
+   "claim": "Settings: gear icon > Taps and gestures > LiveLight",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Written with Claude, Anthropic's AI model",
+   "source": "README Credits"
+  },
+  {
+   "claim": "Category changed from other to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1dc5f84d310db64ce64d34731de332bcab5e493a9aebd96450141f51cbde276a",
+ "approved": true
+}

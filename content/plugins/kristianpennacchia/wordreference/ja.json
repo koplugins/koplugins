@@ -1,0 +1,27 @@
+{
+ "id": "kristianpennacchia/wordreference",
+ "title": "WordReference：読みながら単語を翻訳",
+ "description": "WordReference プラグインは、選んだ単語や語句を KOReader の中から WordReference で調べ、訳語をポップアップで表示します。言語と設定。",
+ "tagline": "KOReader の中から単語や語句を WordReference で調べ、訳語をポップアップで",
+ "summary_md": "## WordReference プラグインでできること\n\nWordReference は、分かりやすい訳語、例文、慣用句の豊富さで多くの語学学習者に使われている、よく知られたオンラインの二か国語辞書です。学習中の言語で本を読むなら、このプラグインが WordReference を KOReader に持ち込みます。単語か短い語句を選んで WordReference を選ぶと、その項目がポップアップに表示されます。\n\nイタリア語から英語、英語からイタリア語など、多くの言語の組み合わせに対応しており、一覧はリポジトリにあります。使いたい組み合わせを選ぶことも、プラグインに推測させることもできます。本の言語と KOReader の表示言語を見分けて、その向きで調べます。\n\n## 調べ方は三つ\n\n- **選択から：**単語や語句をハイライトし、出てくるメニューで WordReference を選びます。\n- **辞書のポップアップから：**いつもの辞書や Wikipedia のボタンの隣に WordReference のボタンがあるので、オフライン辞書で役に立たないときに切り替えられます。\n- **辞書の代わりに：**Override Dictionary Quick Lookup をオンにすると、単語を一回タップするだけで直接 WordReference が開きます。これは、単語を選んだときに辞書を開く KOReader 自身の設定がオンのときだけ効きます。\n\n結果に語形変化を含めることもでき、動詞など形が変わる語に便利です。ポップアップ上部の歯車ボタンで文字の大きさを変えたり、すべての設定を開いたりできます。X-Ray プラグインを使っていれば、そこへのボタンもポップアップに出ます。\n\n## 知っておきたいこと\n\nWordReference はウェブサイトなので、調べるたびにインターネット接続が必要です。プラグインはサイトを直接読みます。WordReference がページの仕組みを変えると、プラグインが更新されるまで調べられなくなることがあり、実際に以前そうなって作者が直しました。プラグインは、検索メニューの WordReference settings から自分でアップデートできます。\n\n作者は Reader Menu Redesign プラグインも作っており、こちらは WordReference のボタンに専用のアイコンを付けます。\n\n## 向いている人\n\nすでに WordReference を信頼していて、読みながらワンタップで使いたい語学学習者や多言語の読者に向いています。Wi-Fi なしで調べたいときのために、オフライン辞書も入れておいてください。",
+ "install_md": "`wordreference.koplugin` フォルダーを KOReader の `plugins` ディレクトリにコピーし、KOReader を再起動します。言語の組み合わせは 検索メニュー → 設定 → WordReference settings で選びます。",
+ "faq": [
+  {
+   "q": "オフラインで使えますか？",
+   "a": "いいえ。WordReference はウェブサイトなので、調べるたびにインターネット接続が必要です。"
+  },
+  {
+   "q": "どの言語に対応していますか？",
+   "a": "WordReference の多くの言語の組み合わせに、両方向で対応しています。選ぶことも、本の言語を自動で見分けさせることもできます。"
+  },
+  {
+   "q": "単語をタップして直接 WordReference を開けますか？",
+   "a": "はい。Override Dictionary Quick Lookup をオンにしてください。単語を調べる KOReader 自身の設定もオンである必要があります。"
+  },
+  {
+   "q": "調べられなくなったのはなぜですか？",
+   "a": "WordReference がサイトを変えたのかもしれません。プラグインの設定でアップデートを確認してください。"
+  }
+ ],
+ "source_sha": "ca2c41f07946c4941cdd394ba70446b9e7fc6cbd955739ce75c0b0c7cf370189"
+}

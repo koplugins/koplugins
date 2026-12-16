@@ -1,0 +1,86 @@
+{
+ "id": "lyfts/shelfsync",
+ "title": "ShelfSync KOReader Plugin: Progress to Goodreads and More",
+ "description": "ShelfSync sends your KOReader progress, notes, ratings and finished books to StoryGraph, Hardcover, Goodreads, Fable, Pagebound and LibraryThing. Setup.",
+ "tagline": "Sends reading progress, notes, reviews and finished books to StoryGraph, Hardcover, Goodreads and more",
+ "summary_md": "## What ShelfSync does\n\nMany readers keep their reading life on a book-tracking site: what they are reading now, how far they are, what they thought of it. Updating those sites by hand after every reading session is easy to forget. ShelfSync does it from KOReader. It supports six services: The StoryGraph, Hardcover, Goodreads, Fable, Pagebound and LibraryThing. You can use one of them or several at once, each with its own account and settings.\n\n## Linking books\n\nBefore anything is sent, each book on your e-reader has to be linked to the matching book on the service. The plugin can do this by itself when you open a new book, trying an identifier in the book's metadata first, then the ISBN, then the title. You can also search by hand, and on StoryGraph and Hardcover choose a specific edition. Comics and other file types can be kept out of automatic linking. A book that is not on your shelf yet is set to Currently Reading.\n\n## What it sends\n\n- **Progress:** set it from a dialog that shows both your KOReader position and the one the service has, or let the plugin send it while you read, at most once a minute by default. Progress can follow time, percentage or pages. A gesture can push the open book's progress to every service at once.\n- **Finished books:** reaching the end of a book marks it as read.\n- **Notes:** write a note with your progress update, optionally with the chapter, page and percentage. On Pagebound, notes go to the book's public forum.\n- **Reviews:** give a rating from 0 to 5 in quarter stars, write a review and pick which services get it. Some services round ratings to half stars.\n\nIf you are offline, the latest progress is kept for up to four weeks and sent once the network is back. The plugin can also switch Wi-Fi on briefly for a sync.\n\n## Signing in\n\nEach service works differently. Hardcover, Fable and Pagebound use official sign-in methods. StoryGraph, Goodreads and LibraryThing have no official API, so ShelfSync uses your browser session instead; these connections can stop working when the sites change, and the Goodreads session goes stale from time to time. A small helper script can copy the needed cookies from your computer's browser into the settings file. Goodreads also cannot report your page position back, and LibraryThing only tracks reading status, not progress.\n\nTo protect your accounts from broken requests, the plugin checks GitHub for required updates and pauses syncing until you update.\n\n## Who it suits\n\nIt suits readers who track their books online and want their e-reader to keep those records up to date.",
+ "install_md": "Extract the release into KOReader's `plugins/` folder and restart KOReader. Sign in to each service under Tools, More tools, ShelfSync, Providers. For Goodreads cookies or a Hardcover token, rename `shelfsync_config.example.lua` to `shelfsync_config.lua` and fill in the matching section.",
+ "faq": [
+  {
+   "q": "Which services does ShelfSync support?",
+   "a": "The StoryGraph, Hardcover, Goodreads, Fable, Pagebound and LibraryThing. Each is optional and works on its own."
+  },
+  {
+   "q": "Is syncing with Goodreads reliable?",
+   "a": "It works through your browser session, not an official API, so it can break when Goodreads changes and the session needs renewing now and then."
+  },
+  {
+   "q": "What if I read offline?",
+   "a": "Your latest progress is kept for up to four weeks and sent when the network is back."
+  },
+  {
+   "q": "Why are the plugin's menus greyed out?",
+   "a": "A required update is waiting. The plugin pauses syncing until you update, so old versions cannot send broken data."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Syncs progress, notes and status to StoryGraph, Hardcover, Goodreads, Fable, Pagebound and LibraryThing; each optional and independent",
+   "source": "README intro; Installation step 2"
+  },
+  {
+   "claim": "StoryGraph, Goodreads, LibraryThing use unofficial cookie-based APIs; Hardcover, Fable, Pagebound use official APIs",
+   "source": "README Disclaimer"
+  },
+  {
+   "claim": "Goodreads cannot read back page position; LibraryThing tracks status only",
+   "source": "README Goodreads / LibraryThing limitations"
+  },
+  {
+   "claim": "Auth: StoryGraph email/password or cookies; Hardcover OAuth device sign-in or API token; Goodreads cookie (goes stale; optional Docker refresher); Fable, Pagebound email/password",
+   "source": "README Authentication overview"
+  },
+  {
+   "claim": "Cookie helper script writes cookies into shelfsync_config.lua",
+   "source": "README tip"
+  },
+  {
+   "claim": "Auto-link by provider identifier, ISBN, title; file types can be excluded; Change edition on StoryGraph/Hardcover; untracked book set to Currently Reading",
+   "source": "README Linking a Book; Settings"
+  },
+  {
+   "claim": "Update progress dialog with KOReader and remote percentages; notes with chapter/page/%; Pagebound notes posted to the book forum",
+   "source": "README Updating Progress & Notes"
+  },
+  {
+   "claim": "Reviews 0-5 in quarter stars; some providers round to half stars",
+   "source": "README Reviews"
+  },
+  {
+   "claim": "Auto progress at most once per minute; end of book marks Read; offline progress kept up to 4 weeks",
+   "source": "README Automatically Track Progress"
+  },
+  {
+   "claim": "Gesture: ShelfSync: Update progress for all linked books",
+   "source": "README Update Progress with a Gesture"
+  },
+  {
+   "claim": "Enable wifi on demand option",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Mandatory update checks via GitHub grey out menus until updated",
+   "source": "README Versioning & Mandatory Updates"
+  },
+  {
+   "claim": "Menu under Tools > More tools > ShelfSync > Providers",
+   "source": "README Usage"
+  }
+ ],
+ "readme_sha": "6afc60af12f06a940de9e6772f3699fd417089871c0f6bef9b19038b63507abe",
+ "approved": true
+}

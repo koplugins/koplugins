@@ -1,0 +1,86 @@
+{
+ "id": "prasy-loyola/notes",
+ "title": "Notes KOReader Plugin: Handwritten Notes With a Stylus",
+ "description": "The Notes plugin adds a simple handwriting notebook to KOReader for stylus e-readers: draw on pages, erase, add templates and save the pages as images.",
+ "tagline": "A simple handwriting notebook for stylus e-readers, with pages, an eraser and PNG export",
+ "summary_md": "## What the Notes plugin does\n\nE-readers with a stylus, such as the Kobo Libra Colour, invite you to write by hand. KOReader lets you highlight and type notes, but it has no blank page to scribble on. This plugin adds one: a small handwriting notebook that opens on top of your book. The author made it to work through problems and sketch diagrams while reading technical books, without switching to paper.\n\n## Using it\n\nOpen Notes from the Tools menu. A canvas opens where you draw with the stylus, or with a finger if your device has no pen. Your notebook can have as many pages as you need: use the arrow buttons to move between pages, and a new page is created when you go past the last one. You can erase parts of a page with the eraser, clear a whole page, and set a background or template for a page, for example lines or a grid.\n\nClose the notebook with the X at the top right. Your notes stay in memory, so they are still there when you open it again during the same session. To keep them, use the menu at the top left to save the pages to a folder as ordinary PNG image files, and load them again later. Because they are plain images, you can copy them to a computer, view them in KOReader's image viewer or put them in your notes app.\n\n## Limits\n\nThis is deliberately a simple tool, and its releases are still marked alpha. The author lists several features as not planned for now: undo and redo, saving as vector drawings, zooming and panning, palm rejection, and resizing the canvas when the device is rotated. Pens in more than one colour are planned but not done yet, and the eraser button does not yet show whether it is switched on.\n\nThe plugin was developed and tested on a Kobo Libra Colour with a Kobo stylus. On Android, KOReader currently crashes after the plugin has been used for a while, so it is not recommended there. To read the pen strokes, the plugin temporarily takes over KOReader's touch handling while the notebook is open.\n\n## Who it suits\n\nIt suits owners of Kobo stylus e-readers who want quick handwritten notes next to their reading and are happy with a basic notebook. For annotating directly on the pages of a book, look for a plugin made for that.",
+ "install_md": "Extract the release into KOReader's `plugins` directory so that the folder is named `notes.koplugin`, then restart KOReader. Notes appears in the Tools menu.",
+ "faq": [
+  {
+   "q": "Can I write directly on the book's pages?",
+   "a": "No. Notes opens a separate notebook over the book. Pages are saved as PNG images."
+  },
+  {
+   "q": "Does it have undo?",
+   "a": "No. Undo and redo are not planned for now. Use the eraser or clear the page."
+  },
+  {
+   "q": "Does it work on Android?",
+   "a": "Not reliably. KOReader currently crashes on Android after the plugin has been used for a while."
+  },
+  {
+   "q": "Where are my notes saved?",
+   "a": "Use the menu at the top left to save the pages as PNG files in a folder you choose, and to load them again."
+  }
+ ],
+ "works_on": "Kobo",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Plugin for handwritten notes; draw with stylus or hand on a canvas",
+   "source": "README intro; How to use"
+  },
+  {
+   "claim": "Goal: notes while reading technical books",
+   "source": "README Project Goals 1"
+  },
+  {
+   "claim": "Menu entry 'NEW: Notes' under Tools",
+   "source": "README How to use"
+  },
+  {
+   "claim": "Multi-page with < > icons; new page created when needed",
+   "source": "README How to use; Goals 2"
+  },
+  {
+   "claim": "X closes; notes stay in memory",
+   "source": "README How to use"
+  },
+  {
+   "claim": "Save pages as PNG to a directory; load notes from storage",
+   "source": "README How to use; Goals 3-4"
+  },
+  {
+   "claim": "Eraser, clear page, page background/template done; multi-colour pens not done",
+   "source": "README Project Goals"
+  },
+  {
+   "claim": "Not planned: undo/redo, vector formats, zoom/pan, palm rejection, canvas resize on rotation",
+   "source": "README Features not planned"
+  },
+  {
+   "claim": "Tested on Kobo Libra 2 Colour with Kobo stylus; Android crashes after some use",
+   "source": "README Devices tested; Known Issues"
+  },
+  {
+   "claim": "Swaps the gesture detector with an interceptor while visible",
+   "source": "README How does it work"
+  },
+  {
+   "claim": "Releases are pre-releases, latest 0.8.0-alpha (the catalog shows no stable release)",
+   "source": "GitHub releases API"
+  },
+  {
+   "claim": "works_on set to Kobo (only tested platform)",
+   "source": "Editorial; please confirm"
+  },
+  {
+   "claim": "Category changed from sync to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "cbd6e6b748ed62be5be8ebfbe11ceb24b71be587853c8ca8ba0b151f04ba4f43",
+ "approved": true
+}

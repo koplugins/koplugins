@@ -1,0 +1,74 @@
+{
+ "id": "kristianpennacchia/wordreference",
+ "title": "WordReference KOReader Plugin: Translate Words While Reading",
+ "description": "The WordReference plugin looks up a selected word or phrase on WordReference from inside KOReader and shows the translations in a popup. Languages and settings.",
+ "tagline": "Look up words and phrases on WordReference from inside KOReader, with translations in a popup",
+ "summary_md": "## What the WordReference plugin does\n\nWordReference is a well-known online bilingual dictionary, used by many language learners for its clear translations, example phrases and coverage of idioms. If you read books in a language you are still learning, this plugin brings WordReference into KOReader: select a word or a short phrase, choose WordReference, and a popup shows the entries for it.\n\nMany language pairs are supported, for example Italian to English or English to Italian, and the full list is in the repository. You choose the pair you want, or let the plugin guess: it can detect the language of the book and the language KOReader is set to, and look up in that direction.\n\n## Three ways to look up\n\n- **From a selection:** highlight a word or phrase and choose WordReference in the menu that appears.\n- **From the dictionary popup:** a WordReference button sits next to the usual dictionary and Wikipedia buttons, so you can switch to it when your offline dictionary has nothing useful.\n- **Instead of the dictionary:** turn on Override Dictionary Quick Lookup, and a single tap on a word goes straight to WordReference. This only takes effect if KOReader's own setting for looking up single words on selection is on.\n\nInflections can be included in the results, which helps with verbs and other words whose form changes. A gear button at the top of the popup changes the font size or opens all settings. If you use the X-Ray plugin, a button to it appears in the popup too.\n\n## Things to know\n\nWordReference is a website, so every lookup needs an internet connection. The plugin reads the site directly. When WordReference changes how its pages work, lookups can stop until the plugin is updated, which has happened before and was fixed by the author. The plugin can update itself from its settings, under the search menu, WordReference settings.\n\nThe author also makes the Reader Menu Redesign plugin, which gives the WordReference button its own icon.\n\n## Who it suits\n\nIt suits language learners and multilingual readers who already trust WordReference and want it a tap away while reading. If you need lookups without Wi-Fi, keep an offline dictionary installed as well.",
+ "install_md": "Copy the `wordreference.koplugin` folder to KOReader's `plugins` directory and restart KOReader. Choose your language pair under the search menu, Settings, WordReference settings.",
+ "faq": [
+  {
+   "q": "Does it work offline?",
+   "a": "No. WordReference is a website, so each lookup needs an internet connection."
+  },
+  {
+   "q": "Which languages does it support?",
+   "a": "Many WordReference language pairs, in both directions. You can pick one or let the plugin detect the book's language."
+  },
+  {
+   "q": "Can a tap on a word open WordReference directly?",
+   "a": "Yes. Turn on Override Dictionary Quick Lookup. KOReader's own setting for looking up single words must be on as well."
+  },
+  {
+   "q": "Why did lookups stop working?",
+   "a": "WordReference may have changed its website. Check for an update in the plugin's settings."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Look up highlighted words or phrases on WordReference from KOReader",
+   "source": "README intro"
+  },
+  {
+   "claim": "Language pairs listed in language_pairs.json",
+   "source": "README link"
+  },
+  {
+   "claim": "Highlight > WordReference; button in dictionary/Wikipedia popup; Override Dictionary Quick Lookup for short-press",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Override depends on KOReader's Dictionary on single word selection",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Include inflections; auto-detect languages; configure languages; OTA updates",
+   "source": "README Plugin settings"
+  },
+  {
+   "claim": "Quick settings gear: font size, show all settings",
+   "source": "README Quick settings"
+  },
+  {
+   "claim": "Settings via Menu > search > Settings > WordReference settings",
+   "source": "README Plugin settings"
+  },
+  {
+   "claim": "X-Ray button in the definition dialog when X-Ray is installed",
+   "source": "v1.4.3 notes"
+  },
+  {
+   "claim": "Workaround for new WordReference anti-bot checks in v1.4.2 (site changes can break lookups)",
+   "source": "v1.4.2 notes"
+  },
+  {
+   "claim": "Reader Menu Redesign gives WordReference its own icon",
+   "source": "zzz-readermenuredesign main.lua (button.wordreference)"
+  }
+ ],
+ "readme_sha": "035e01ced3fb8b33aea7d3a00e7ba8572a93b852b70da27012a8c71742150655",
+ "approved": true
+}

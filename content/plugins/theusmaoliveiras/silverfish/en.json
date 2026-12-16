@@ -1,0 +1,90 @@
+{
+ "id": "theusmaoliveiras/silverfish",
+ "title": "Silverfish KOReader Plugin: A Reading Pet That Eats Pages",
+ "description": "Silverfish is a virtual pet for KOReader that hatches, grows and takes on a personality from the books you read, with a diary, sleep screen and family line.",
+ "tagline": "A virtual pet that eats the pages you read, grows up and takes on the character of your books",
+ "summary_md": "## What Silverfish does\n\nA silverfish is the small insect that lives in old books and nibbles at their pages. This plugin turns one into a virtual pet that lives in your e-reader. It hatches from an egg after your first pages, feeds only on pages you actually read, and slowly becomes a reflection of your reading. A science fiction reader raises a nervous little futurist; other genres produce other characters.\n\nNo AI service and no network connection are involved: whatever it says is assembled on the device from what you read, and your reading data stays there.\n\n## How it lives\n\n- **Feeding:** every page you spend a few seconds on is food; skimming does not count. Stop reading and it gets hungry, then grumpy, and finally hides in the book's spine until you come back.\n- **Growing:** it passes through egg, nymph, young, adult and elder. Once it has eaten around 2,000 pages, it leaves an egg behind, dies and joins a family line with its favourite quote and last words. The next one inherits something from its mother.\n- **Personality:** it picks up influences from 16 kinds of literature, from science fiction and horror to romance and philosophy, and your habits count too, such as reading at night. One theme, like death, love or politics, becomes its obsession for a while.\n- **Noticing the book:** it knows the characters, places and events of each chapter, comments on them, quotes the characters and reviews every book you finish.\n\nThere is also a diary of your reading days, a notebook of your highlights, achievements and a shelf of finished books. A second species, the Ash Cat, which keeps pages rather than eating them, can share your save; one creature is awake at a time, and sleeping ones do not age.\n\n## Seeing it\n\nOpen Silverfish from the Tools menu, at start-up, or with a long press in the top right corner. Tap it to pet it. Turn on its sleep screen and, when your e-reader sleeps, you see it asleep and dreaming about what you read. With the Simple UI plugin it can appear as a home-screen card, and with Bookshelf it can live in the top panel or stand on a shelf among your books.\n\n## Good to know\n\nIt counts pages through KOReader's reading statistics, so keep those switched on. Its data, including book titles, reading times and its diary, is stored in one settings file on the device. It speaks Portuguese, English and Spanish.\n\n## Who it suits\n\nIt suits readers who enjoy a little companion and a gentle reason to keep reading. If you want plain numbers and charts instead, a statistics plugin will suit you better.",
+ "install_md": "Copy the `silverfish.koplugin` folder into KOReader's `plugins` folder and restart KOReader. If you tried the beta, delete the old `traca.koplugin` folder first; your pet's progress is kept.",
+ "faq": [
+  {
+   "q": "Does Silverfish send my reading anywhere?",
+   "a": "No. It uses no AI and no internet. Everything is generated and stored on the device."
+  },
+  {
+   "q": "Why is my silverfish not growing?",
+   "a": "It only counts pages you read for a few seconds, through KOReader's reading statistics. Make sure those are switched on."
+  },
+  {
+   "q": "What happens when it gets old?",
+   "a": "Around 2,000 pages in, it leaves an egg behind, dies and joins your family line. The new one inherits a little from its mother."
+  },
+  {
+   "q": "Can it appear on my sleep screen?",
+   "a": "Yes. Turn on Sleep screen in its settings to see it sleeping and dreaming about your book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Hatches after first pages; feeds on pages read for a few seconds; skimming doesn't count; gets hungry, grumpy, hides",
+   "source": "README intro; What it does"
+  },
+  {
+   "claim": "No AI and no internet; reading never leaves the device",
+   "source": "README intro"
+  },
+  {
+   "claim": "Stages egg, nymph, young, adult, elder; ~2,000 pages then lays an egg and dies; lineage with quote and last words",
+   "source": "README What it does"
+  },
+  {
+   "claim": "16 literary influences; habits like night reading; one obsession theme",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Knows characters, words, places, chapter events; comments, quotes, reviews finished books",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Diary, notebook of highlights, achievements, bookshelf",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Brood: one awake at a time; sleeping creatures don't age; Ash Cat species",
+   "source": "README The brood and the Ash Cat"
+  },
+  {
+   "claim": "Open from Tools > Silverfish, at startup, or long-press top right; tap to pet",
+   "source": "README Using it"
+  },
+  {
+   "claim": "Sleep screen with dreaming silverfish",
+   "source": "README Sleep screen"
+  },
+  {
+   "claim": "Simple UI card; Bookshelf top panel or shelf module",
+   "source": "README Using it"
+  },
+  {
+   "claim": "Stops counting if reading statistics are off",
+   "source": "README Using it"
+  },
+  {
+   "claim": "Data in koreader/settings/traca.lua",
+   "source": "README Your data"
+  },
+  {
+   "claim": "Portuguese, English and Spanish",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Delete beta traca.koplugin before installing; progress survives",
+   "source": "README Install"
+  }
+ ],
+ "readme_sha": "3c15ab73fc851f091cf4e6d6472eadec9a20391868065a27655e771b30403c71",
+ "approved": true
+}

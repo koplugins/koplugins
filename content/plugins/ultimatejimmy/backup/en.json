@@ -1,0 +1,82 @@
+{
+ "id": "ultimatejimmy/backup",
+ "title": "Device Backup & Restore KOReader Plugin: Save Your Setup",
+ "description": "Device Backup & Restore saves your KOReader settings, plugins, fonts, progress and books, restores them, or moves them to a new e-reader by Wi-Fi or the cloud.",
+ "tagline": "Back up, restore and move your whole KOReader setup, by file, Wi-Fi code or cloud storage",
+ "summary_md": "## What Device Backup & Restore does\n\nA KOReader setup grows over months: gestures, menus, fonts, style tweaks, a dozen plugins, sleep screens, highlights in hundreds of books. Losing it to a failed update or a broken device hurts, and rebuilding it on a new e-reader takes an evening. This plugin saves all of it into a single backup file, restores it when needed and helps you move it to another device.\n\nEverything is under Tools, Device Backup & Restore.\n\n## Choosing what to save\n\nWhen you create a backup, you tick what goes in: your core settings, profiles, quick menus and gestures; plugins and user patches, each of which you can pick or leave out; fonts and icons; sleep-screen images; reading history and statistics; dictionaries and OCR data; your highlights and reading positions; and, if you want, the books themselves. For books you can include only the ones you are reading now, your whole library, or chosen folders. The plugin remembers your choices for next time, and before saving a large set of books it checks there is enough free space.\n\n## Restoring safely\n\nBefore any restore, the plugin takes a snapshot of how things are now, so a single Undo puts everything back if you change your mind. When you move between different kinds of devices, such as from a Kindle to a Kobo or from Android to e-ink, it adjusts the screen and hardware settings so the new device starts cleanly.\n\n## Moving to another device\n\n- **Beam:** send a backup over Wi-Fi to another e-reader. The sending device shows a six-digit code; type it on the other device and the backup downloads and opens for restoring. Beam is meant for setups without many books and has a 100 MB limit. The backup passes through a relay service run by the author, and the README describes it as encrypted.\n- **Web download:** with the same code, or a QR code, you can download the backup on a computer or phone in a web browser.\n- **Cloud storage:** save backups to Google Drive, OneDrive, Dropbox, WebDAV, FTP or SFTP, with old local copies cleaned up automatically.\n\nScheduled backups are possible too, and the plugin is translated into 19 languages.\n\n## Who it suits\n\nIt suits anyone who has spent time making KOReader their own: people who tinker, people who change devices, and people who simply want a safety net before trying a new plugin or update.",
+ "install_md": "Copy the `backup.koplugin` folder into KOReader's plugins folder and restart KOReader. Open Tools, Device Backup & Restore and choose Create Backup.",
+ "faq": [
+  {
+   "q": "Can it back up my books as well as my settings?",
+   "a": "Yes. Book files are optional: the books you are reading, your whole library, or selected folders. Highlights and positions come along with them."
+  },
+  {
+   "q": "Can I move my setup to a different brand of e-reader?",
+   "a": "Yes. The plugin adjusts screen and hardware settings when you restore on a different kind of device."
+  },
+  {
+   "q": "What if a restore goes wrong?",
+   "a": "A snapshot is taken before every restore. Undo Last Restore puts your device back as it was."
+  },
+  {
+   "q": "Does Beam need an account?",
+   "a": "No. It uses a six-digit code over Wi-Fi, up to 100 MB. For larger backups use a file or cloud storage."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Menu Tools > Device Backup & Restore: Create, Restore, Beam to Device, Receive via Beam Code, Manage, Undo Last Restore, Settings",
+   "source": "Wiki 2. Usage"
+  },
+  {
+   "claim": "Components: core settings/profiles/QuickMenus/gestures, user plugins, patches and style tweaks, fonts and icons, screensavers, history and stats, progress and notes, dictionaries and OCR data, book files",
+   "source": "Wiki 2. Usage; README Key Highlights"
+  },
+  {
+   "claim": "Book scope: in-progress, all library books, selected subfolders; selections remembered; free-space check",
+   "source": "Wiki 2. Usage"
+  },
+  {
+   "claim": "Undo safety snapshot before any restore",
+   "source": "README Key Highlights"
+  },
+  {
+   "claim": "Adapts screen and hardware settings when switching device types",
+   "source": "README Safe Device Switching"
+  },
+  {
+   "claim": "Beam: 6-digit code over Wi-Fi via a relay; 100 MB limit; no accounts",
+   "source": "Wiki 7. Beam Transfer"
+  },
+  {
+   "claim": "Web download with the code or QR code; backup is decrypted in the browser",
+   "source": "README Wireless Device Beaming; Wiki 7"
+  },
+  {
+   "claim": "Relay run by the author (backup.ultimatejimmy.workers.dev)",
+   "source": "Wiki 7 (web download address); please confirm wording"
+  },
+  {
+   "claim": "Cloud: Google Drive, OneDrive, Dropbox, WebDAV, FTP, SFTP; automatic local cleanup",
+   "source": "README Cloud Storage & Sync"
+  },
+  {
+   "claim": "Scheduled backups",
+   "source": "26.12.14 release notes (mentions scheduled backups)"
+  },
+  {
+   "claim": "Translated into 19 languages",
+   "source": "README Key Highlights"
+  },
+  {
+   "claim": "Category changed from book-sources to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "208267aa1e80bbf6cbd4c72760629231a6d24a31fac0a2aceed96033db556454",
+ "approved": true
+}

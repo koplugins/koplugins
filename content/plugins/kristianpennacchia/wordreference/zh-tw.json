@@ -1,0 +1,27 @@
+{
+ "id": "kristianpennacchia/wordreference",
+ "title": "WordReference：邊讀邊翻譯單字",
+ "description": "WordReference 外掛讓你在 KOReader 裡用 WordReference 查詢選取的單字或片語，並在彈窗中顯示翻譯。語言與設定。",
+ "tagline": "在 KOReader 裡用 WordReference 查單字和片語，翻譯顯示在彈窗中",
+ "summary_md": "## WordReference 外掛能做什麼\n\nWordReference 是知名的線上雙語辭典，翻譯清楚、例句豐富、收錄大量慣用語，許多語言學習者都在用。如果你在讀用自己還在學習的語言寫的書，這個外掛會把 WordReference 帶進 KOReader：選取一個字或短片語，選 WordReference，彈窗就會顯示對應的條目。\n\n它支援許多語言組合，例如義大利文翻英文或英文翻義大利文，完整清單放在儲存庫裡。你可以自己選要用的組合，也可以讓外掛猜：它能偵測書的語言和 KOReader 設定的語言，然後依這個方向查詢。\n\n## 三種查詢方式\n\n- **從選取開始：**畫線選取一個字或片語，在出現的選單中選 WordReference。\n- **從辭典彈窗：**一般辭典和 Wikipedia 按鈕旁邊有一個 WordReference 按鈕，當離線辭典查不到有用的結果時就能切換過去。\n- **取代辭典：**開啟 Override Dictionary Quick Lookup，點一下單字就會直接開 WordReference。這只在 KOReader 本身「選取單字時查辭典」的設定開啟時才有效。\n\n結果可以包含字形變化，對動詞等會變形的字很有幫助。彈窗頂端的齒輪按鈕可以調整字級，或打開所有設定。如果你有用 X-Ray 外掛，彈窗中也會出現前往它的按鈕。\n\n## 注意事項\n\nWordReference 是網站，所以每次查詢都需要網路連線。外掛會直接讀取網站。當 WordReference 改變網頁的運作方式時，查詢可能會失效，直到外掛更新為止；這種情況以前發生過，作者也修好了。外掛可以從搜尋選單的 WordReference settings 自行更新。\n\n作者也做了 Reader Menu Redesign 外掛，它會為 WordReference 按鈕配上專屬圖示。\n\n## 適合誰\n\n適合本來就信任 WordReference、想在閱讀時一點就能用的語言學習者和多語讀者。如果需要在沒有 Wi-Fi 時查字，也請同時安裝一本離線辭典。",
+ "install_md": "把 `wordreference.koplugin` 資料夾複製到 KOReader 的 `plugins` 目錄，然後重新啟動 KOReader。在「搜尋選單 → 設定 → WordReference settings」選擇語言組合。",
+ "faq": [
+  {
+   "q": "離線能用嗎？",
+   "a": "不能。WordReference 是網站，所以每次查詢都需要網路連線。"
+  },
+  {
+   "q": "支援哪些語言？",
+   "a": "支援 WordReference 的許多語言組合，雙向都可以。你可以自己選，或讓外掛偵測書的語言。"
+  },
+  {
+   "q": "點一下單字就能直接打開 WordReference 嗎？",
+   "a": "可以。開啟 Override Dictionary Quick Lookup。KOReader 本身查詢單字的設定也必須開啟。"
+  },
+  {
+   "q": "為什麼查詢失效了？",
+   "a": "可能是 WordReference 改了網站。請到外掛的設定檢查更新。"
+  }
+ ],
+ "source_sha": "ca2c41f07946c4941cdd394ba70446b9e7fc6cbd955739ce75c0b0c7cf370189"
+}

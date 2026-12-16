@@ -1,0 +1,78 @@
+{
+ "id": "asxelot/wordwise",
+ "title": "Word Wise KOReader Plugin: Hints Above Difficult Words",
+ "description": "Word Wise shows short definitions above difficult words on the page, like the feature on Kindle, with an adjustable hint level and a built-in dictionary.",
+ "tagline": "Short definitions above difficult words on the page, like Kindle's Word Wise, with a built-in dictionary",
+ "summary_md": "## What Word Wise does\n\nKindle owners know Word Wise: tiny definitions printed above hard words, so you can keep reading without stopping to look anything up. KOReader has no such feature. This plugin adds one for English books. It draws a short gloss above each difficult word, right on the page you are reading.\n\nThe hints are painted over the page as you read. The book itself is not copied or changed, so turning the feature off leaves your file exactly as it was.\n\n## Choosing how much help you get\n\nA hint level from 1 to 5 controls how many words get a definition. At level 1, only the rarest words are explained; at level 5, many fairly common words get one too. Learners of English will want a higher level, and fluent readers a low one for the occasional obscure term. Plurals and common endings such as -ed, -ing and -ly are recognised, so inflected words still find their entry.\n\nTo start, open a book and go to the menu, More tools, Word Wise, Show inline hints, then pick a level. Turn it off from the same place.\n\n## The dictionary\n\nThe plugin comes with its own dictionary of about 30,000 hard English words, so it works straight away. It was built from open sources: the word list from Open English WordNet, the difficulty from word-frequency data, and short definitions written for the project. It contains no proprietary content.\n\nYou can supply a better or more personal dictionary by placing a database file in a `wordwise` folder in KOReader's data directory; it takes priority over the built-in one. The author also describes how to build one from Wiktionary data.\n\n## On a Kindle\n\nIf you run KOReader on a jailbroken Kindle that has used Amazon's own Word Wise at least once, the plugin finds Amazon's word list on the device and converts it on first run. That content stays on your device; the author stresses that it is for personal use and must not be shared.\n\n## Who it suits\n\nIt suits readers of English books who would like a nudge with hard vocabulary without opening a dictionary, and people who miss Word Wise after moving from Kindle's own software to KOReader. The repository has no licence file.",
+ "install_md": "Copy the `wordwise.koplugin` folder from the release zip into KOReader's `plugins/` directory and restart KOReader. The dictionary is included.",
+ "faq": [
+  {
+   "q": "Does it change my book files?",
+   "a": "No. The hints are drawn over the page while you read. The book is not copied or rewritten."
+  },
+  {
+   "q": "Do I need to install a dictionary?",
+   "a": "No. A dictionary of about 30,000 hard words is included. You can add your own to replace it."
+  },
+  {
+   "q": "Does it work for books in other languages?",
+   "a": "It is built for English. The included dictionary and word-ending rules are English only."
+  },
+  {
+   "q": "How do I see fewer hints?",
+   "a": "Lower the hint level. Level 1 explains only the rarest words."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Short inline definitions above difficult words, like Kindle's Word Wise; per-page overlay, no copy or file rewrite",
+   "source": "README intro"
+  },
+  {
+   "claim": "Hint level 1 (rarest only) to 5 (most hints)",
+   "source": "README Activate"
+  },
+  {
+   "claim": "Menu: more tools > Word Wise > Show inline hints",
+   "source": "README Activate"
+  },
+  {
+   "claim": "Bundled open dictionary wordwise.db, ~30k hard words, no proprietary content",
+   "source": "README A dictionary is included"
+  },
+  {
+   "claim": "Built from Open English WordNet, wordfreq difficulty, project-written glosses",
+   "source": "README How the bundled dictionary is built"
+  },
+  {
+   "claim": "Own database in KOReader data dir wordwise/ overrides bundled",
+   "source": "README Bring your own"
+  },
+  {
+   "claim": "De-inflection for plurals, -ed, -ing, -ly",
+   "source": "README Canonical schema"
+  },
+  {
+   "claim": "Kindle: auto-converts device's Word Wise corpus on first run; personal use, never distributed",
+   "source": "README Running on a Kindle?"
+  },
+  {
+   "claim": "Wiktionary alternative via Proficiency data",
+   "source": "README Alternative sources"
+  },
+  {
+   "claim": "English only",
+   "source": "Inference from bundled dictionary and English de-inflection; please confirm"
+  },
+  {
+   "claim": "No license in repo",
+   "source": "GitHub repo metadata (license: none)"
+  }
+ ],
+ "readme_sha": "3db79e001c2c4ef9e7180e2032d6d76fd5412fc4edf16e921ca8e72961e14f70",
+ "approved": true
+}

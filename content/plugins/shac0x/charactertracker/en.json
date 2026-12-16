@@ -1,0 +1,66 @@
+{
+ "id": "shac0x/charactertracker",
+ "title": "Character Tracker KOReader Plugin: Remember Who's Who",
+ "description": "Character Tracker keeps a list of a book's characters with notes, aliases and relationships, underlines their names and shares lists across a series.",
+ "tagline": "Keep track of characters, nicknames, relationships and notes in long novels and series",
+ "summary_md": "## What Character Tracker does\n\nLong novels and fantasy series can have dozens of characters, several of them known by two or three names. Put a book down for a week and you may no longer remember who the third cousin of the duke was. Character Tracker gives you a small notebook for exactly that, built into KOReader. You add characters as you meet them, with your own notes, and look them up whenever a name feels familiar but vague.\n\n## Adding characters\n\nThe quickest way is from the text: select a character's name and tap the Character button in the popup. The plugin offers to add the selection as a new character, or tells you if it already knows the name. You can also add characters from the Tools menu.\n\nEach character can have:\n\n- **aliases** such as nicknames, titles, house names or other spellings;\n- **notes** that grow as the story goes on, which you can edit or delete;\n- a **role**, such as main, secondary, antagonist or narrator;\n- a **rating** from one to five stars.\n\n## Relationships\n\nLink characters to each other: family ties such as father, sister or spouse, and others such as ally, enemy, mentor or lover. Anything else, like rival or squire, can be added as a custom relationship. A character's page shows links in both directions, and tapping one opens the other character. Renaming or deleting a character keeps the links tidy automatically.\n\n## Names on the page\n\nSwitch on underlining, and every known name and alias is underlined in the text. Tap one to open that character's page straight away. The plugin indexes the book in the background when you turn this on or change your list, with a progress message you can dismiss.\n\n## Series\n\nFor a series, link each book to the same series name, and they share one character list. Characters you already entered for a book are merged in, without duplicating aliases or notes. You can unlink a book at any time; the series list stays.\n\n## Where your notes live\n\nFor a single book, characters are saved in a small file next to the book. For a series, they go in a shared file in KOReader's data folder. Both are plain JSON, easy to back up or edit by hand.\n\n## Who it suits\n\nIt suits readers of big casts and long series, and anyone who likes keeping notes while reading. Note that there are no tagged releases; the download comes from the repository.",
+ "install_md": "Copy the `charactertracker.koplugin` folder to KOReader's plugins directory and restart KOReader. Open Tools, Character Tracker.",
+ "faq": [
+  {
+   "q": "Can characters be shared across books in a series?",
+   "a": "Yes. Link the books to the same series and they share one character list."
+  },
+  {
+   "q": "Does it find characters automatically?",
+   "a": "No. You add them yourself. Once added, their names and aliases can be underlined in the text."
+  },
+  {
+   "q": "Where are my notes saved?",
+   "a": "Next to the book file for a single book, or in a shared file in KOReader's data folder for a series. Both are plain JSON."
+  },
+  {
+   "q": "Can I record how characters are related?",
+   "a": "Yes. Choose from family and other common relationships, or add your own."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Add characters from the highlight popup (Character button) or Tools > Character Tracker",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Aliases, notes, rating 1-5 stars, roles Main/Secondary/Tertiary/Mentioned/Antagonist/Narrator, rename",
+   "source": "README Characters"
+  },
+  {
+   "claim": "Predefined relationships (father ... lover) plus custom; outgoing and incoming; tap to jump; cleanup on delete",
+   "source": "README Relationships"
+  },
+  {
+   "claim": "Underline names and aliases via background indexing; tap to open; re-indexes on change; dismissible progress",
+   "source": "README In-text recognition; Usage"
+  },
+  {
+   "claim": "Series linking shares one database; merges existing characters with dedup; unlink keeps series file",
+   "source": "README Series support"
+  },
+  {
+   "claim": "Per-book storage next to the book; series in <koreader-data>/character_tracker/<series>.json; plain JSON",
+   "source": "README Data storage"
+  },
+  {
+   "claim": "No GitHub releases (catalog latest_release: none)",
+   "source": "Catalog"
+  },
+  {
+   "claim": "Category changed from sync to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1bd8e27b617ed20e0ab72b2de1a6b731abdbab1d7aae15b5c597bb2b5ba13d4d",
+ "approved": true
+}
