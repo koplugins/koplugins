@@ -1,0 +1,70 @@
+{
+ "id": "declanchidlow/koreader-jellyfin-plugin",
+ "title": "Jellyfin KOReader Plugin: Read Books From Your Jellyfin",
+ "description": "The Jellyfin plugin connects KOReader to your Jellyfin media server so you can browse your book libraries, download books and sync reading progress. Setup.",
+ "tagline": "Browse and download books from your Jellyfin server and keep your reading progress in sync",
+ "summary_md": "## What the Jellyfin plugin does\n\nJellyfin is a popular free media server that many people run at home for films, TV and music. It can also hold book libraries, but getting those books onto an e-reader has meant downloading them on a computer first. This plugin connects KOReader straight to your Jellyfin server. Sign in, browse your book libraries, download what you want to read, and your progress is synced back to the server.\n\nIt is an independent project, not endorsed by Jellyfin or KOReader.\n\n## Signing in\n\nOpen Tools and choose Jellyfin; it may be on the second page of the menu. Under Login, choose Configure Server and enter your server's address, including http:// or https:// at the start. Then sign in with your username and password, or with Quick Connect: Jellyfin shows a short code on the e-reader that you approve from another device where you are already signed in, which saves typing a password on an e-ink keyboard.\n\n## Browsing and downloading\n\nChoose Browse Books, pick a library and then a book. You can filter and sort the list and look at a book's details before downloading it. Download saves the book on the device, in a folder you can choose in the plugin's settings. From there it opens like any other book in KOReader.\n\n## Progress and read status\n\nYour reading progress is synced between KOReader and your Jellyfin server, and books can be marked as read. If you also read on another device through Jellyfin, you can see how far you got.\n\n## Quick access\n\nThe plugin can add its own tab to KOReader's top menu, so your Jellyfin library is one tap away. Tick Show plugin on top menu in the plugin's menu and restart when asked. If you use a custom menu order file, the author explains how to add the tab to it.\n\n## Who it suits\n\nIt suits people who already run a Jellyfin server for their media and keep e-books there too, and want to read them in KOReader without moving files by hand. If your books live on a dedicated book server instead, other plugins cover those, but for Jellyfin households this keeps everything in one place.",
+ "install_md": "Copy the `jellyfin.koplugin` folder into `koreader/plugins/` and restart KOReader. Open Tools, Jellyfin, and set your server under Login.",
+ "faq": [
+  {
+   "q": "Can I sign in without typing my password?",
+   "a": "Yes. Use Quick Connect and approve the code from another device signed in to Jellyfin."
+  },
+  {
+   "q": "Does it sync my reading progress?",
+   "a": "Yes. Progress syncs between KOReader and your Jellyfin server."
+  },
+  {
+   "q": "Where are downloaded books saved?",
+   "a": "In a download folder you can set in the plugin's menu."
+  },
+  {
+   "q": "Is it an official Jellyfin plugin?",
+   "a": "No. It is an independent project, not endorsed by Jellyfin or KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Authenticate with Jellyfin, browse books, download, mark as read",
+   "source": "README intro"
+  },
+  {
+   "claim": "Not endorsed by Jellyfin or KOReader",
+   "source": "README intro"
+  },
+  {
+   "claim": "Server configuration; username/password or Quick Connect",
+   "source": "README Features; Login"
+  },
+  {
+   "claim": "Browse libraries, filter, sort, details; download; configurable location",
+   "source": "README Features; Browse and Download"
+  },
+  {
+   "claim": "Progress sync between KOReader and Jellyfin",
+   "source": "README Features"
+  },
+  {
+   "claim": "Tools > Jellyfin, maybe on second page; server address with protocol",
+   "source": "README Login"
+  },
+  {
+   "claim": "Top menu tab option; custom filemanager_menu_order.lua note",
+   "source": "README Top Menu Tab"
+  },
+  {
+   "claim": "Folder jellyfin.koplugin",
+   "source": "README Installation; hosted zip"
+  },
+  {
+   "claim": "Category changed from sync to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "6c861a1d5891419229d5792e0c73c15527a4f1328c21c1f2c9330e672677aa70",
+ "approved": true
+}

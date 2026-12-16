@@ -1,0 +1,62 @@
+{
+ "id": "reuerendo/pocketbooktools",
+ "title": "PocketBook Tools KOReader Plugin: Sync With PocketBook",
+ "description": "PocketBook Tools syncs KOReader's reading progress to the PocketBook library, shows your last page as the boot logo and tidies finished books from collections.",
+ "tagline": "Syncs KOReader's progress to the PocketBook library, shows your last page at startup and more",
+ "summary_md": "## What PocketBook Tools does\n\nOn a PocketBook e-reader, KOReader runs alongside the device's own software. The two don't talk to each other: books you read in KOReader still look unread in PocketBook's library, with no progress bar and no finished mark. PocketBook Tools bridges that gap and adds a few touches that make KOReader feel at home on a PocketBook. It is a revamped version of the PocketBook Sync plugin, with extra features.\n\n## Progress in the PocketBook library\n\nAs you read in KOReader, the plugin writes your progress into the PocketBook device's own database. The PocketBook library then shows how far you are in each book and which ones you have finished, so the home screen and the library stay accurate even though you read in KOReader.\n\n## Tidy collections\n\nIf you keep a \"To read\" collection on the PocketBook, for example one filled from Calibre, the plugin can remove books from it automatically when you finish them. Choose the collection in the plugin's settings, or none to turn this off.\n\n## Last page at startup\n\nPocketBook devices can show the page you were reading as the boot logo when they start. The plugin supports this native feature. Turn it on in the PocketBook device settings, not in KOReader. A book must be open when you switch the device off. On newer KOReader versions, one line that KOReader removed needs to be added back to one of its files, and the author explains how.\n\n## PocketBook look and book summary\n\nAn optional PocketBook Style makes some KOReader dialogs, messages and menus look closer to PocketBook's own design; it is still being developed and changes only a few parts so far, and needs a restart to take effect. A Book Summary screen shows the cover, author, page count and reading status, and can appear automatically when you reach the end of a book.\n\n## Good to know\n\nThe plugin is for PocketBook devices only. It has no formal release; the download on this site is built from the project's current code.\n\n## Who it suits\n\nIt suits PocketBook owners who read in KOReader but still use the device's own library and home screen, and want both to agree on what they have read.",
+ "install_md": "Copy the `pocketbooktools.koplugin` folder into KOReader's plugins folder and restart KOReader. Settings are under PocketBook Tools in the menu.",
+ "faq": [
+  {
+   "q": "Does it work on Kindle or Kobo?",
+   "a": "No. It is made for PocketBook devices only."
+  },
+  {
+   "q": "Will the PocketBook library show my KOReader progress?",
+   "a": "Yes. Progress is written to the PocketBook device database."
+  },
+  {
+   "q": "How do I get my last page at startup?",
+   "a": "Enable it in the PocketBook device settings and keep a book open when switching off."
+  },
+  {
+   "q": "Is it related to PocketBook Sync?",
+   "a": "Yes. It is a revamped version of that plugin with more features."
+  }
+ ],
+ "works_on": "PocketBook",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Revamped pocketbooksync.koplugin; syncs progress to PocketBook database; native last page on startup",
+   "source": "README intro"
+  },
+  {
+   "claim": "Auto-remove finished books from a chosen collection",
+   "source": "README Removing finished books"
+  },
+  {
+   "claim": "Boot logo: enable in PocketBook settings; book must be open at shutdown; PageSnapshot line in inkview_h.lua on newer KOReader",
+   "source": "README Boot logo"
+  },
+  {
+   "claim": "PocketBook Style: some components; under development; restart needed",
+   "source": "README PocketBook Style; main.lua strings"
+  },
+  {
+   "claim": "Book Summary widget, optionally at end of book; cover, author, pages, status",
+   "source": "README; summary.lua strings"
+  },
+  {
+   "claim": "No release; our zip built from main (2026-01-07)",
+   "source": "Catalog; server zip name"
+  },
+  {
+   "claim": "Category changed from tools to sync (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "427d95cf42eddb6ea68987b7642cdd71d6f7363872daedfd39501708aba443b5",
+ "approved": true
+}

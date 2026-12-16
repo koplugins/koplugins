@@ -1,0 +1,74 @@
+{
+ "id": "cristenger/gota.koplugin-for-raindrop",
+ "title": "Gota KOReader Plugin: Read Raindrop.io Bookmarks on E-ink",
+ "description": "Gota brings your Raindrop.io bookmarks to KOReader: browse collections, search, read saved articles, review highlights and notes, and read offline.",
+ "tagline": "Browse, search and read your Raindrop.io bookmarks and highlights on your e-reader, also offline",
+ "summary_md": "## What Gota does\n\nRaindrop.io is a popular bookmark manager: you save articles and web pages into collections, tag them, and highlight passages as you read. Many of those articles are the kind you would rather read on a calm e-ink screen than a phone. Gota connects KOReader to your Raindrop.io account so you can browse your collections, search your bookmarks and read the articles on your e-reader.\n\n## Browsing and searching\n\nYour collections appear in the same order and nesting as on Raindrop.io, including groups and sub-collections. Search everything, one collection, or a collection with all its sub-collections. An advanced search keeps its filters during a session and shows the scope and sort order, so you always know what you are looking at.\n\n## Reading\n\nOpen an article as clean plain text or in a full reader view built from the page. The full web copy of a page requires a Raindrop.io PRO subscription; your personal notes and highlights work with free accounts too. You can review highlights across all bookmarks or by collection.\n\n## Editing and offline\n\nMark bookmarks as favourites, edit notes and tags, move them between collections, or send them to the trash and back. Download an article to read later without a connection, or export it as a text file together with your notes. A Saved on this device section opens your downloaded articles even without a token or network.\n\n## Setting it up\n\nCreate an app in Raindrop.io's integration settings, copy its test token, and paste it under Gota, Configuration in KOReader. The token does not expire, so treat it like a password; it is stored in plain text in KOReader's settings, and Gota has a menu option to remove it, while revoking it is done on Raindrop.io. Connections use verified HTTPS, and network requests run in the background so KOReader stays responsive.\n\n## Good to know\n\nGota targets KOReader 2026.07.1 and later. It has no formal release; the download is built from the project's current code. Menus are available in English and Spanish.\n\n## Who it suits\n\nIt suits Raindrop.io users who save long reads and would rather read them on an e-reader, and anyone who wants their web highlights alongside their books.",
+ "install_md": "Copy the `gota.koplugin` folder into KOReader's plugins folder and restart KOReader. Paste your Raindrop.io test token under Gota, Configuration.",
+ "faq": [
+  {
+   "q": "Do I need Raindrop.io PRO?",
+   "a": "Only for the full web copy of pages. Notes and highlights work with free accounts."
+  },
+  {
+   "q": "How do I connect my account?",
+   "a": "Create an app in Raindrop.io's integration settings and paste its test token into Gota."
+  },
+  {
+   "q": "Can I read offline?",
+   "a": "Yes. Download an article to read later, or open Saved on this device without a connection."
+  },
+  {
+   "q": "Which KOReader version is needed?",
+   "a": "KOReader 2026.07.1 or later."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.07.1",
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Access and read Raindrop.io bookmarks",
+   "source": "README intro"
+  },
+  {
+   "claim": "Notes and highlights on free and PRO; web copy needs PRO",
+   "source": "README Important"
+  },
+  {
+   "claim": "Collections with groups and nesting; scoped and advanced search",
+   "source": "README Features"
+  },
+  {
+   "claim": "Plain text or full HTML reader; notes; highlights globally or by collection",
+   "source": "README Features"
+  },
+  {
+   "claim": "Edit favourite, note, tags, collection; trash",
+   "source": "README Features"
+  },
+  {
+   "claim": "Offline download, annotated text export, Saved on this device without token",
+   "source": "README Features"
+  },
+  {
+   "claim": "Subprocess networking; verified HTTPS; Spanish catalog",
+   "source": "README Features"
+  },
+  {
+   "claim": "KOReader 2026.07.1 and later",
+   "source": "README Features"
+  },
+  {
+   "claim": "Test token from app.raindrop.io integrations; Menu > Gota > Configuration; plaintext in settings/gota.lua; remove option",
+   "source": "README Quick Start"
+  },
+  {
+   "claim": "No release and no prepared zip on our server",
+   "source": "Catalog; server check"
+  }
+ ],
+ "readme_sha": "4c4794dd0b0830d97760f1f680cf42db531be46efc15bfccf9fdf0efa7b209f2",
+ "approved": true
+}

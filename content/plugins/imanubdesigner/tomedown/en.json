@@ -1,0 +1,70 @@
+{
+ "id": "imanubdesigner/tomedown",
+ "title": "Tomedown KOReader Plugin: Export Highlights to Markdown",
+ "description": "Tomedown exports your KOReader highlights and notes to clean Markdown for Obsidian, CommonMark or HTML-ready apps, with smart merging and optional cloud upload.",
+ "tagline": "Exports highlights and notes to clean Markdown for Obsidian and other apps, with smart merging",
+ "summary_md": "## What Tomedown does\n\nHighlights are where a book's ideas become yours, but on an e-reader they tend to stay locked inside the device, far from where you actually write and think. Tomedown exports your KOReader highlights and notes as Markdown, the plain-text format used by note apps such as Obsidian, Logseq and Zettlr, so they become part of your notes. No account or network is needed for local exports.\n\n## Three output styles\n\nChoose a style in the export settings, or a different one for a particular book:\n\n- **Obsidian:** notes and highlights as Obsidian callouts, foldable chapters, wiki links, and optional block IDs for linking to single highlights.\n- **Standard:** for GitHub, Zettlr, Logseq and platforms that accept HTML, with blockquotes and collapsible chapters.\n- **CommonMark:** pure Markdown without HTML, for Pandoc, static site generators and plain-text archives.\n\n## Your own notes stay safe\n\nRead more of a book, export again, and Tomedown can update the file with the new highlights without touching what you wrote yourself, including your own fields at the top of the file. This Keep my notes option is off by default and keeps rotating backup copies when used.\n\n## Faithful exports\n\nExports can include book covers and highlight colours, including colours you have renamed in KOReader. For PDF, DjVu and comic files, Tomedown can save a picture of the highlighted area, much like the reference manager Zotero does. Handwritten notes are covered too.\n\n## Library and sync\n\nFiles are written on the device first. Optionally, Tomedown uploads them to WebDAV, Dropbox or FTP, keeps an automatic library index, and adds a reading digest. Obsidian's own sync service cannot receive files from an e-reader directly, so the author documents a two-way bridge on a computer that keeps the cloud folder and your vault in step. Pairing with a cloud account by QR code uses plain HTTP over your home Wi-Fi, so only do it on a network you trust.\n\n## Good to know\n\nBoth current KOReader highlights and older book records are supported. The menus are available in several languages, and full documentation is on the project's website.\n\n## Who it suits\n\nIt suits readers who keep a second brain in Obsidian or a similar app, students and researchers who quote what they read, and anyone who wants their highlights in an open, lasting format.",
+ "install_md": "Copy the `tomedown.koplugin` folder into KOReader's plugins folder and restart KOReader, or enable Tomedown under Plugin management.",
+ "faq": [
+  {
+   "q": "Does it work with Obsidian?",
+   "a": "Yes. The Obsidian style uses callouts and wiki links, and the author documents how to sync with Obsidian Sync through a bridge."
+  },
+  {
+   "q": "Will re-exporting overwrite my own notes?",
+   "a": "Not with Keep my notes turned on: new highlights are merged in and backups are kept."
+  },
+  {
+   "q": "Do I need a cloud account?",
+   "a": "No. Local exports need no network or account. Cloud upload is optional."
+  },
+  {
+   "q": "Can it export highlights from PDFs?",
+   "a": "Yes, including pictures of the highlighted area for PDF, DjVu and comic files."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Extracts highlights and notes into Markdown for Obsidian, CommonMark, HTML-ready platforms",
+   "source": "README intro"
+  },
+  {
+   "claim": "Profiles Obsidian, Standard, CommonMark; per-book override",
+   "source": "README Output Profiles"
+  },
+  {
+   "claim": "Keep my notes smart merge, off by default, .bak rotation",
+   "source": "README Features"
+  },
+  {
+   "claim": "Covers, highlight colours incl. renamed, capture area snapshots for PDF/DjVu/CBZ, handwritten",
+   "source": "README Features"
+  },
+  {
+   "claim": "Local first in koreader/clipboard/tomedown/; optional WebDAV, Dropbox, FTP; library index; reading digest",
+   "source": "README Features"
+  },
+  {
+   "claim": "Obsidian Sync via two-way bridge",
+   "source": "README Obsidian Sync"
+  },
+  {
+   "claim": "Cloud QR pairing uses plain HTTP on local Wi-Fi",
+   "source": "README Features"
+  },
+  {
+   "claim": "Modern highlights and legacy .sdr supported; no network needed for local exports",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Languages: de, es, fr, it and more",
+   "source": "Hosted zip languages/"
+  }
+ ],
+ "readme_sha": "b40c3e7ae3de8a918375be3152dd88583756a418738781eea8d57612248eadb5",
+ "approved": true
+}

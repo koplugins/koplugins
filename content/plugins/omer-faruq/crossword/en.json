@@ -1,0 +1,78 @@
+{
+ "id": "omer-faruq/crossword",
+ "title": "Crossword KOReader Plugin: Crossword Puzzles on E-ink",
+ "description": "Crossword lets you solve crossword puzzles in KOReader: open your own files, download free daily puzzles or generate new ones from a dictionary or book.",
+ "tagline": "Solve crosswords on your e-reader: your own files, free daily puzzles, or puzzles made from your books",
+ "summary_md": "## What Crossword does\n\nA crossword suits an e-reader well: a quiet grid, clues to read and plenty of time to think, with no glare and no notifications. Crossword brings the classic puzzle to KOReader, with several ways to get new puzzles so you never run out. Open it from Tools, Crossword, and choose Continue to pick up where you left off.\n\n## Five ways to get puzzles\n\n- **Your own files.** Put puzzles in the common Across Lite (`.puz`) or `.ipuz` formats into a crossword folder in KOReader's data folder, where they survive plugin updates, and open them from the library.\n- **Free daily puzzles.** One tap downloads today's free puzzle from several American newspapers and puzzle makers. A date option fetches past puzzles, and everything you download is kept for offline play.\n- **The Guardian.** Its free daily puzzles, from the Quick to the Cryptic, by today's date, by number or from a link.\n- **Crosshare.** Free community puzzles from the Crosshare website, by ID or link.\n- **Your own generator.** Make a new puzzle on the device from any installed StarDict dictionary, from the book you are reading, or from KOReader's Vocabulary Builder. This works fully offline and in any language you have a dictionary for, so it doubles as vocabulary practice for language learners.\n\nNo downloaded source needs an account. A few sources have been switched off for now after their websites changed, and may come back in later versions.\n\n## Playing\n\nTap a square to select it and type with KOReader's keyboard; you can choose the keyboard layout and how hints behave in the settings. The generator lets you pick the word source, grid size and difficulty. Puzzles you have started appear under Recently played, with your progress saved between sessions, so a hard cryptic can wait for tomorrow.\n\n## Good to know\n\nDownloading needs Wi-Fi; playing does not. The free sources depend on outside websites, so one may stop working when a site changes, and the plugin notes which sources are most reliable. Generated puzzles depend on the words in your chosen dictionary or book.\n\n## Who it suits\n\nIt suits crossword fans who want their daily puzzle on a screen that is easy on the eyes, cryptic solvers who follow The Guardian, and language learners who want a puzzle built from their own vocabulary.",
+ "install_md": "Copy the `crossword.koplugin` folder into KOReader's plugins folder and restart KOReader. Start from Tools, Crossword.",
+ "faq": [
+  {
+   "q": "Do I need an account for the online puzzles?",
+   "a": "No. All the download sources are free and need no login."
+  },
+  {
+   "q": "Can I play offline?",
+   "a": "Yes. Downloaded puzzles are kept on the device, and the generator works without Wi-Fi."
+  },
+  {
+   "q": "Can it make puzzles in other languages?",
+   "a": "Yes. The generator uses any installed StarDict dictionary, the current book or Vocabulary Builder."
+  },
+  {
+   "q": "Which file formats can I open?",
+   "a": "Across Lite .puz and .ipuz files, among others."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Five ways to get puzzles: local files, download from sources, Guardian, Crosshare, generator",
+   "source": "README intro"
+  },
+  {
+   "claim": "Local .puz, .ipuz, NYT archive .json in koreader/data/crossword/ (survives updates) or plugin puzzles/",
+   "source": "README intro 1"
+  },
+  {
+   "claim": "Download sources: USA Today, Universal, WSJ, Washington Post Sunday, Jonesin', Newsday, BEQ, NYT archive 1976-2018; free, no authentication",
+   "source": "README Menu; Free Puzzle Sources"
+  },
+  {
+   "claim": "Guardian: Quick, Cryptic, Everyman, Speedy, Prize, Weekend, Quiptic; by number or URL",
+   "source": "README intro 3; Menu"
+  },
+  {
+   "claim": "Crosshare by ID or URL",
+   "source": "README intro 4; Menu"
+  },
+  {
+   "claim": "Generator from StarDict dictionary, current book or Vocabulary Builder; offline; any language",
+   "source": "README intro 5"
+  },
+  {
+   "claim": "Tools > Crossword: Continue, Library, Recently played, Settings (keyboard layout, hints, generator defaults)",
+   "source": "README Menu"
+  },
+  {
+   "claim": "By date for past puzzles; cached for offline replay",
+   "source": "README Download Past Puzzles"
+  },
+  {
+   "claim": "Atlantic, LA Times, New Yorker sources temporarily disabled",
+   "source": "README Note"
+  },
+  {
+   "claim": "NOTE: the text does not name the NYT archive (a third-party GitHub copy of NYT puzzles)",
+   "source": "Editorial choice"
+  },
+  {
+   "claim": "Category changed from dictionary to other (games) (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "ff2c369b644c770e3fb6476d20f389d7ea6204a7d537d3d905a0bf98a450a330",
+ "approved": true
+}

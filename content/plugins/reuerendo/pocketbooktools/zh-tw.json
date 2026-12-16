@@ -1,0 +1,27 @@
+{
+ "id": "reuerendo/pocketbooktools",
+ "title": "PocketBook Tools：與 PocketBook 同步",
+ "description": "PocketBook Tools 把 KOReader 的閱讀進度同步到 PocketBook 書庫，開機時顯示你最後讀的那一頁，並從書單中清掉讀完的書。",
+ "tagline": "把 KOReader 進度同步到 PocketBook 書庫，開機時顯示最後一頁",
+ "summary_md": "## PocketBook Tools 能做什麼\n\n在 PocketBook 電子書閱讀器上，KOReader 和裝置原本的軟體並存，但兩者互不溝通：你在 KOReader 讀過的書，在 PocketBook 書庫裡看起來仍是未讀，沒有進度條，也沒有讀完的標記。PocketBook Tools 填補了這個落差，並加上幾項讓 KOReader 在 PocketBook 上更自在的設計。它是 PocketBook Sync 外掛的改版，功能更多。\n\n## PocketBook 書庫中的進度\n\n你在 KOReader 中閱讀時，外掛會把進度寫進 PocketBook 裝置自己的資料庫。這樣 PocketBook 書庫就會顯示每本書讀到哪裡、哪些已經讀完，即使你是在 KOReader 中閱讀，主畫面和書庫也保持正確。\n\n## 整理書單\n\n如果你在 PocketBook 上有一個「待讀」書單，例如從 Calibre 加入的，外掛可以在你讀完一本書時，自動把它從書單中移除。在外掛設定中選擇書單，選「無」則關閉此功能。\n\n## 開機顯示最後一頁\n\nPocketBook 裝置可以在開機時，把你正在讀的那一頁當作開機畫面。外掛支援這項原生功能。請在 PocketBook 裝置設定中開啟，而不是在 KOReader 中。關機時必須開著一本書。在較新的 KOReader 版本中，需要把 KOReader 刪掉的一行加回它的某個檔案，作者有說明做法。\n\n## PocketBook 風格與書籍摘要\n\n選用的 PocketBook Style 會讓 KOReader 的部分對話框、訊息和選單更接近 PocketBook 原本的設計；它仍在開發中，目前只改了幾個部分，需要重新啟動才會生效。Book Summary 畫面顯示封面、作者、頁數和閱讀狀態，也可以在讀到書末時自動出現。\n\n## 注意事項\n\n這個外掛只適用於 PocketBook 裝置。它沒有正式發布版本；本站的下載是用專案目前的程式碼打包的。\n\n## 適合誰\n\n適合在 KOReader 中閱讀、但仍使用裝置原本書庫和主畫面，並希望兩邊對讀過哪些書看法一致的 PocketBook 使用者。",
+ "install_md": "把 `pocketbooktools.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。設定在選單中的 PocketBook Tools。",
+ "faq": [
+  {
+   "q": "能在 Kindle 或 Kobo 上用嗎？",
+   "a": "不能。它只適用於 PocketBook 裝置。"
+  },
+  {
+   "q": "PocketBook 書庫會顯示我在 KOReader 的進度嗎？",
+   "a": "會。進度會寫進 PocketBook 裝置的資料庫。"
+  },
+  {
+   "q": "要怎麼在開機時顯示最後一頁？",
+   "a": "在 PocketBook 裝置設定中開啟，並在關機時開著一本書。"
+  },
+  {
+   "q": "它和 PocketBook Sync 有關嗎？",
+   "a": "有。它是那個外掛的改版，功能更多。"
+  }
+ ],
+ "source_sha": "6794e4195bdac2767614a873aca23cb8aef6a14d51216ee42ca50ddb3f7ffab2"
+}

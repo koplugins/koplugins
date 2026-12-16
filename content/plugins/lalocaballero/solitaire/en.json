@@ -1,0 +1,62 @@
+{
+ "id": "lalocaballero/solitaire",
+ "title": "Solitaire KOReader Plugin: Klondike Card Game on E-ink",
+ "description": "Solitaire brings the classic Klondike card game to KOReader, made for e-ink, with hints, undo, auto-complete, statistics and a leaderboard.",
+ "tagline": "Classic Klondike solitaire for e-ink, with hints, undo, auto-complete, statistics and a leaderboard",
+ "summary_md": "## What Solitaire does\n\nKlondike is the solitaire most people know: seven columns of cards, four foundations to build from ace to king, and a stock to draw from. Solitaire brings it to KOReader as a relaxing break between chapters, designed for e-ink touch screens rather than ported from a phone game.\n\nYou can draw one card at a time for an easier game or three at a time for the classic challenge, and switch between the two whenever you like. Every game keeps a score, a move count and a timer, so you can see how efficiently you played.\n\n## Made for e-ink\n\nColour does not help on most e-readers, so the cards are designed in greyscale. Black suits are solid black, red suits are grey, face-down cards have a dotted pattern, and the selected cards get a bold border. In draw-three mode the waste pile fans out so you can see the top cards. Everything is sized for tapping with a finger.\n\n## Helpers\n\n- **Hints** suggest a move when you are stuck.\n- **Auto-complete** moves the remaining cards to the foundations once the game is won.\n- **Quick move:** long-press a card to send it straight to its foundation.\n- **Undo** takes back up to 100 moves.\n- **Auto-save** keeps your game, so you can close it and carry on later.\n\n## Statistics and leaderboard\n\nSolitaire keeps detailed records: games played, won and lost, win rate, best and average score, fewest and average moves, best and average time, and your current and longest winning streaks. Draw-one and draw-three games are counted separately, since they are very different in difficulty. A leaderboard lists your top 10 games with score, moves, time and date.\n\n## Who it suits\n\nIt suits anyone who likes a quick card game during a reading break, or who wants a calm puzzle on a screen that is easy on the eyes. It needs no internet connection and no account.",
+ "install_md": "Copy the `solitaire.koplugin` folder into KOReader's plugins folder and restart KOReader. Start a game from the Tools menu.",
+ "faq": [
+  {
+   "q": "Can I draw three cards instead of one?",
+   "a": "Yes. Switch between drawing one and drawing three cards at any time."
+  },
+  {
+   "q": "Can I undo a move?",
+   "a": "Yes. Undo takes back up to 100 moves."
+  },
+  {
+   "q": "Does it save my game?",
+   "a": "Yes. The game saves automatically and resumes where you left off."
+  },
+  {
+   "q": "How are red suits shown on e-ink?",
+   "a": "In grey, so they are clearly different from the solid black suits."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Classic Klondike for KOReader, optimised for e-ink",
+   "source": "README intro"
+  },
+  {
+   "claim": "Draw-1 and Draw-3 toggle; score, move counter, timer",
+   "source": "README Core Mechanics"
+  },
+  {
+   "claim": "Greyscale design: black suits solid black, red suits grey, face-down dotted, selected bold border, draw-3 fan",
+   "source": "README Card Design"
+  },
+  {
+   "claim": "Hint, auto-complete, long-press quick move, undo up to 100 moves, new game, auto-save",
+   "source": "README Game Helpers"
+  },
+  {
+   "claim": "Stats: games, wins, win rate, score, moves, time, streaks, separate per draw mode; top 10 leaderboard",
+   "source": "README Statistics & Leaderboard"
+  },
+  {
+   "claim": "Folder solitaire.koplugin",
+   "source": "README Installation; hosted zip"
+  },
+  {
+   "claim": "Menu > Tools > Solitaire",
+   "source": "README Usage"
+  }
+ ],
+ "readme_sha": "3057f9fcf85a28fb378a0ff8f70bbf40696bc21277a3c4d6ee7d6272e5f04e3b",
+ "approved": true
+}

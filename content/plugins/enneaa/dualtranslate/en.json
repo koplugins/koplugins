@@ -1,0 +1,70 @@
+{
+ "id": "enneaa/dualtranslate",
+ "title": "DualTranslate KOReader Plugin: Bilingual EPUB Translation",
+ "description": "DualTranslate translates whole EPUB books or chapter by chapter in KOReader and shows each translation under the original, without changing the book file.",
+ "tagline": "Translate a whole EPUB or chapter by chapter and read the translation under the original text",
+ "summary_md": "## What DualTranslate does\n\nReading a book with the original and a translation side by side, paragraph by paragraph, is a classic way to learn a language or tackle a difficult text. DualTranslate turns any EPUB in KOReader into such a bilingual edition. It translates the book and places each translated paragraph right after the original, as part of the page layout.\n\nYour book file is never rewritten. The translation lives in a separate layer that KOReader draws over the book, and it can be shown or hidden at any time.\n\n## Two ways to translate\n\n- **Whole book:** a background queue translates chapter after chapter. If KOReader closes unexpectedly, translating again picks up where it stopped and merges what was already done.\n- **Chapter by chapter:** translation starts at the current chapter and continues automatically as you reach new ones, so you can start reading straight away. Stop it whenever you like.\n\nA queue shows progress bars for running jobs, and cancelling a job keeps the part already translated.\n\n## Translation services\n\nTwo online services are built in, neither needing an API key: Microsoft Edge's free translation service, the default, which sends text in batches and retries one by one if a batch fails, and KOReader's own built-in translator. Chinese targets are mapped the same way as in KOReader's translator.\n\n## Styling the translation\n\nThe translated text has its own font, size and colour, set separately from the book's layout, so you can make it smaller or a different shade to tell it apart from the original.\n\n## Storage\n\nTranslations are stored per book in a local database, kept separately for each target language. Clearing a book's translations removes its layer, cache and pending jobs without touching the book. Upgrading the plugin keeps your translations, queue and settings.\n\n## Background\n\nDualTranslate was adapted from an earlier KOReader plugin also called KoTranslate, made for Kindle. It drops Kindle-only parts and the dictionary features, and is written purely in Lua, so it runs on every platform KOReader supports. The documentation is in Chinese.\n\n## Who it suits\n\nIt suits language learners who like parallel texts, and readers who want a translation close at hand without giving up the original.",
+ "install_md": "Remove any older `dualtranslate.koplugin` folder, copy the new `dualtranslate.koplugin` folder into KOReader's `plugins/` folder, then fully quit and restart KOReader.",
+ "faq": [
+  {
+   "q": "Does it change my EPUB file?",
+   "a": "No. The translation is a separate layer; the original book is never rewritten."
+  },
+  {
+   "q": "Do I need an API key?",
+   "a": "No. Both built-in services, Microsoft Edge translation and KOReader's translator, work without a key."
+  },
+  {
+   "q": "Can I start reading before the whole book is translated?",
+   "a": "Yes. Chapter-by-chapter mode translates from the current chapter onward as you read."
+  },
+  {
+   "q": "Can I remove a translation?",
+   "a": "Yes. Clearing a book's translations deletes its layer and cache without touching the book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Whole-book / per-chapter bilingual translation; independent overlay; does not modify the book",
+   "source": "README intro"
+  },
+  {
+   "claim": "Adapted from upstream KoTranslate v1.2.11 (GPL-3.0); removed Kindle-only deps, dictionary features; pure Lua; all platforms",
+   "source": "README intro"
+  },
+  {
+   "claim": "Engines: microsoft_free (Edge, default, batches with fallback) and system (KOReader translator); no API key",
+   "source": "README 翻译引擎"
+  },
+  {
+   "claim": "Whole-book queue with resume; per-chapter continuous; CSS ::after overlay; queue with cancel keeping progress; progress bars",
+   "source": "README 功能"
+  },
+  {
+   "claim": "Translation style: size, font, colour independent",
+   "source": "README 功能"
+  },
+  {
+   "claim": "SQLite per book; overlay per book + target language; clear book translations",
+   "source": "README 功能"
+  },
+  {
+   "claim": "Delete old folder; fully quit and restart; upgrades keep data",
+   "source": "README 安装; 升级注意事项"
+  },
+  {
+   "claim": "Docs in Chinese; menu strings appear in English in main.lua",
+   "source": "README; source check"
+  },
+  {
+   "claim": "Licence: GPL-3.0 per README (GitHub shows NOASSERTION)",
+   "source": "README intro"
+  }
+ ],
+ "readme_sha": "047bceb2221db0fde214c11f828f14d303ec8252fa409ebfab24854c348a1852",
+ "approved": true
+}

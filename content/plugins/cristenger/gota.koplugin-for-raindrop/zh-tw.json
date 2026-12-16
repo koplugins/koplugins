@@ -1,0 +1,27 @@
+{
+ "id": "cristenger/gota.koplugin-for-raindrop",
+ "title": "Gota：閱讀 Raindrop.io 書籤",
+ "description": "Gota 把你的 Raindrop.io 書籤帶進 KOReader：瀏覽收藏集、搜尋、閱讀保存的文章、回顧畫線和筆記，還能離線閱讀。",
+ "tagline": "在電子書閱讀器上瀏覽、搜尋和閱讀 Raindrop.io 書籤與畫線，離線也行",
+ "summary_md": "## Gota 能做什麼\n\nRaindrop.io 是很受歡迎的書籤管理服務：你把文章和網頁存進收藏集、加上標籤，閱讀時畫下段落。其中很多文章，比起手機，更適合在平靜的電子紙螢幕上閱讀。Gota 把 KOReader 連上你的 Raindrop.io 帳號，讓你在電子書閱讀器上瀏覽收藏集、搜尋書籤並閱讀文章。\n\n## 瀏覽與搜尋\n\n你的收藏集會以和 Raindrop.io 相同的順序和層級顯示，包括群組和子收藏集。你可以搜尋全部、某個收藏集，或某個收藏集連同它所有的子收藏集。進階搜尋在使用期間會保留篩選條件，並顯示範圍和排序，讓你隨時知道自己在看什麼。\n\n## 閱讀\n\n文章可以用乾淨的純文字打開，或用從網頁建立的完整閱讀檢視打開。查看網頁完整的線上副本需要 Raindrop.io PRO 訂閱；你自己的筆記和畫線免費帳號也能用。畫線可以跨所有書籤回顧，也能依收藏集查看。\n\n## 編輯與離線\n\n把書籤設為最愛、編輯筆記和標籤、在收藏集之間移動，或丟進垃圾桶再救回來。下載一篇文章稍後離線閱讀，或連同你的筆記匯出成文字檔。Saved on this device 區塊即使沒有權杖或網路，也能打開你下載過的文章。\n\n## 設定方式\n\n在 Raindrop.io 的整合設定中建立一個 App，複製它的測試權杖，貼到 KOReader 的「Gota → Configuration」。這個權杖不會過期，請把它當成密碼看待；它以純文字存在 KOReader 的設定中，Gota 有移除它的選單選項，而撤銷則要在 Raindrop.io 上進行。連線使用經過驗證的 HTTPS，網路請求在背景執行，KOReader 依然順暢。\n\n## 注意事項\n\nGota 以 KOReader 2026.07.1 及更新版本為目標。它沒有正式發布版本；下載是用專案目前的程式碼打包的。選單提供英文和西班牙文。\n\n## 適合誰\n\n適合會收藏長文、又想在電子書閱讀器上讀它們的 Raindrop.io 使用者，以及想把網頁畫線和書放在一起的人。",
+ "install_md": "把 `gota.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。在「Gota → Configuration」貼上你的 Raindrop.io 測試權杖。",
+ "faq": [
+  {
+   "q": "需要 Raindrop.io PRO 嗎？",
+   "a": "只有查看網頁完整的線上副本時需要。筆記和畫線免費帳號就能用。"
+  },
+  {
+   "q": "要怎麼連結我的帳號？",
+   "a": "在 Raindrop.io 的整合設定中建立一個 App，把它的測試權杖貼到 Gota。"
+  },
+  {
+   "q": "可以離線閱讀嗎？",
+   "a": "可以。下載文章稍後閱讀，或在沒有連線時打開 Saved on this device。"
+  },
+  {
+   "q": "需要哪個版本的 KOReader？",
+   "a": "KOReader 2026.07.1 或更新版本。"
+  }
+ ],
+ "source_sha": "66262ad33fc21d46c227b7c96429cd49b4ab19aa802f0361f07fdd4a3a28db20"
+}

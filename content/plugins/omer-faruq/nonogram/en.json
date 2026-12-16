@@ -1,0 +1,66 @@
+{
+ "id": "omer-faruq/nonogram",
+ "title": "Nonogram KOReader Plugin: Picture Logic Puzzles on E-ink",
+ "description": "Nonogram brings picture logic puzzles to KOReader: over 150 hand-drawn pictures and endless random grids, with tap controls, saved progress, checks and hints.",
+ "tagline": "Picture logic puzzles with over 150 hand-drawn pictures and random grids, saved progress and hints",
+ "summary_md": "## What Nonogram does\n\nA nonogram, also called a picture cross, paint by numbers or griddler, is a logic puzzle. Each row and column of a grid has a set of numbers telling you how many filled squares it contains, in which groups. Work out which squares to fill, and a hidden picture appears. Nonogram brings these puzzles to KOReader, where the still screen and the time to think suit them well.\n\n## Two kinds of puzzles\n\n- **Picture puzzles:** over 150 hand-drawn pictures, played in order. Each one's name is revealed when you solve it, and solved pictures are remembered, so a new game continues with the next one you have not done.\n- **Random puzzles:** choose Random puzzle for a fresh grid of a sensible size. Each random grid has a single answer that you can reach through reasoning, with no guesswork needed.\n\nAny grid that meets every clue counts as solved.\n\n## Playing with taps\n\nPrecise dragging is hard on e-ink, so the controls are built around taps. Tap a square to select it, then use the buttons below the board: Fill cell for a square that is part of the picture, Mark empty to put a cross in a square you know is blank, and Clear cell to remove a mark. The board always fits on the screen and the square size adapts to your device.\n\n## When you are stuck\n\n- **Check** highlights mistakes and marks the row and column clues you have already satisfied.\n- **Hint** corrects or fills one square that does not match the solution.\n- **Show solution** displays the full answer, and **Hide solution** takes you back to your own board.\n- **Restart** clears the current puzzle so you can start again.\n\n## Progress is saved\n\nYour current puzzle and every mark on the board are saved automatically. Close the puzzle or KOReader, and next time you open Nonogram from the Tools menu, you carry on where you left off.\n\n## Who it suits\n\nIt suits puzzle fans who enjoy logic rather than luck, people who like Sudoku and want a change, and anyone looking for a calm, absorbing break between chapters. No internet connection or account is needed.",
+ "install_md": "Copy the `nonogram.koplugin` folder into KOReader's plugins folder and restart KOReader. Open it from Tools, Nonogram.",
+ "faq": [
+  {
+   "q": "How many puzzles are there?",
+   "a": "Over 150 hand-drawn picture puzzles, plus random puzzles without limit."
+  },
+  {
+   "q": "Do random puzzles need guessing?",
+   "a": "No. Each has exactly one solution that can be found by logic alone."
+  },
+  {
+   "q": "Can I get help when stuck?",
+   "a": "Yes. Check shows mistakes, Hint fixes one square, and you can show the full solution."
+  },
+  {
+   "q": "Is my progress saved?",
+   "a": "Yes. The current puzzle and board are saved automatically."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Over 150 hand-drawn pictures in order; name revealed; solved remembered",
+   "source": "README Picture puzzles"
+  },
+  {
+   "claim": "Random puzzles with exactly one solution, solvable by logic",
+   "source": "README Random puzzles"
+  },
+  {
+   "claim": "Tap to select; Fill cell, Mark empty, Clear cell; Hint; Check",
+   "source": "README Basic controls"
+  },
+  {
+   "claim": "New game, Restart, Show/Hide solution, Close",
+   "source": "README Top buttons"
+  },
+  {
+   "claim": "Auto-saved progress",
+   "source": "README Persistent progress"
+  },
+  {
+   "claim": "Tools > Nonogram",
+   "source": "README How to open"
+  },
+  {
+   "claim": "Board fits screen, cell size adapts",
+   "source": "README Notes"
+  },
+  {
+   "claim": "Category changed from sync to other (games) (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "9a8f43505c6d3bf47e62bc843c3cbe802728b99335759bd14b2ac641bff26ea5",
+ "approved": true
+}

@@ -1,0 +1,66 @@
+{
+ "id": "pedromachado1/kopet",
+ "title": "KoPet KOReader Plugin: A Virtual Pet Fed by Reading",
+ "description": "KoPet is a virtual pet for KOReader that grows as you read: pages feed it and earn XP, and it evolves according to how and when you read. How it works.",
+ "tagline": "A virtual pet that grows as you read: pages feed it, and your reading habits shape how it evolves",
+ "summary_md": "## What KoPet does\n\nKoPet turns reading into a small game. You look after a pet that lives inside KOReader, and the way to care for it is to read. Pages earn experience, food turns up as you read, and your companion grows from level to level. It is a gentle nudge to read a little more each day, with a creature that reacts to your habits. The pet is drawn in simple text art, which suits e-ink screens.\n\n## Looking after your pet\n\nYour pet has hunger, happiness and energy. Hunger falls over time and is restored with food and treats; happiness depends on how often you care for it; energy drops during reading sessions and recovers while you are away. Neglect has consequences. A pet left hungry for too long gets sick, stops gaining experience and can only be cured with medicine, which you find by reading more pages. A pet left alone gets bored, and a tired one gets sleepy; both slow its progress.\n\n## Evolving with your reading\n\nAt level six, KoPet looks at how you read and picks an evolution path for good:\n\n- **Night Owl** if you read much more in the evening and at night than in the daytime.\n- **Speedster Fox** if you turn pages quickly.\n- **Scholar** if you read slowly and carefully.\n- **Standard** if none of these fit.\n\nEach path has its own look from adulthood onward.\n\n## Items and difficulty\n\nFood comes from reading pages; treats from reaching a quarter, half and three quarters of a book; evolution crystals from finishing books. Rare accessories, such as glasses, a hat, a ribbon or a bow tie, look nice and also give small bonuses. Three difficulty modes, Easy, Normal and Hard, change how often food turns up, how much it helps and how fast your pet's needs grow.\n\n## Version 2.0\n\nThe latest version added sickness and medicine, the evolution paths, a tidier menu with a quick action, a full-screen pet view with status badges, an optional low-impact animation made for e-ink, a daily summary and a journal of your pet's life.\n\n## Who it suits\n\nIt suits readers who enjoy a little game alongside their books, people building a daily reading habit, and anyone who likes the idea of a pet that grows with every chapter. It needs no account or internet connection.",
+ "install_md": "Copy the `kopet.koplugin` folder into KOReader's plugins folder and restart KOReader. Open KoPet from the Tools menu.",
+ "faq": [
+  {
+   "q": "How do I feed my pet?",
+   "a": "Read. Food turns up as you turn pages, and treats come at book milestones."
+  },
+  {
+   "q": "What happens if I stop reading?",
+   "a": "Your pet gets hungry, bored or sick. Reading more pages finds medicine to cure it."
+  },
+  {
+   "q": "How is the evolution path chosen?",
+   "a": "At level six, from your reading habits: night reading, fast reading, slow reading or none of these."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "No. Everything runs on the device."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Virtual pet RPG loop driven by reading pages",
+   "source": "README intro"
+  },
+  {
+   "claim": "Hunger, happiness, energy (0-100%); XP per page",
+   "source": "README Vital Stats"
+  },
+  {
+   "claim": "Sick, Bored, Sleepy states; sick stops XP; medicine by reading 30/50/65 pages",
+   "source": "README Dynamic States; Sickness and Medicine"
+  },
+  {
+   "claim": "Evolution at Level 6: Night Owl, Speedster Fox, Scholar, Standard; ASCII art",
+   "source": "README Intelligent Evolution Branches"
+  },
+  {
+   "claim": "Food per difficulty; treats at 25/50/75%; crystals for finishing books; accessories with bonuses",
+   "source": "README Inventory and Customization"
+  },
+  {
+   "claim": "Easy, Normal, Hard difficulty modes",
+   "source": "README Difficulty Modes"
+  },
+  {
+   "claim": "v2.0: sickness/medicine, evolution branches, grouped menu + Quick Action, View Pet UI, optional e-ink animation, accessory bonuses, daily summary, journal",
+   "source": "README What's New in v2.0"
+  },
+  {
+   "claim": "Folder kopet.koplugin; Tools > KoPet",
+   "source": "Hosted zip; README Installation"
+  }
+ ],
+ "readme_sha": "3e35e8a13b5b9dfcb551efff3526275ad96032d091db46bd22a11d7f043aa203",
+ "approved": true
+}

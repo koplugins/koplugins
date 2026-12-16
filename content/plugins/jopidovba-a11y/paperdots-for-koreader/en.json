@@ -1,0 +1,70 @@
+{
+ "id": "jopidovba-a11y/paperdots-for-koreader",
+ "title": "PaperDots KOReader Plugin: Paper Texture and Page Effects",
+ "description": "PaperDots gives KOReader pages a paper-like look, with textures, subtle ink variation, custom backgrounds, page-turn animations and margin styles. Settings.",
+ "tagline": "Paper textures, natural-looking ink, custom backgrounds and page-turn animations for KOReader",
+ "summary_md": "## What PaperDots does\n\nAn e-reader page is perfectly flat: pure white, pure black, every letter identical. Some readers find that a little sterile. PaperDots adds touches that make the page feel more like paper. It works on the page you read, not on the book file, so your books stay unchanged.\n\n## The effects\n\n- **Paper Dots:** textures generated on the fly that give the background the grain of paper, in several styles.\n- **Ink Variation:** small, subtle differences in how the text ink looks, for a more natural, printed appearance.\n- **Background images:** use your own picture as the reading background, with adjustable opacity and blur so text stays readable. Backgrounds also work with the warm light on devices that have it.\n- **Page-turn animations:** three animation styles, plus a no-animation mode designed to avoid the flash of a normal e-ink page turn.\n- **Margin styles** to frame the text.\n\nAll page-turn modes are designed to reduce the flashing normally seen when pages turn, which matters especially with a background image. The author recommends trying the no-animation mode, and expects it may even use less battery than KOReader's standard refresh, though that has not been measured.\n\n## Using it\n\nWhile reading, PaperDots lives in the Document tab; in the file browser it is in the main menu. Each effect can be switched on and adjusted on its own, and you can assign gestures to toggle settings through KOReader's gesture manager, for example to turn textures off for a quick comparison.\n\nIf a background image does not appear, some EPUB books set their own background colour; the plugin has an option to remove those so your image shows.\n\n## Good to know\n\nEffects are drawn on screen, so heavier settings can make page turns a little slower on older devices. Recent versions have trimmed memory use: processed background images are pruned from the cache, and animation buffers are freed when a book closes. Results depend on your screen; textures and backgrounds look different on black-and-white and colour e-ink.\n\n## Who it suits\n\nIt suits readers who miss the feel of paper, readers who like a personal background behind their books, and anyone curious to make KOReader look less clinical.",
+ "install_md": "Copy the `paperdots.koplugin` folder into KOReader's `plugins` directory and restart KOReader. Open PaperDots from the Document tab while reading.",
+ "faq": [
+  {
+   "q": "Does it change my book files?",
+   "a": "No. The effects are drawn on screen only."
+  },
+  {
+   "q": "Why doesn't my background image show?",
+   "a": "Some EPUBs set their own background. Turn on the option to remove EPUB CSS backgrounds."
+  },
+  {
+   "q": "Can I reduce page-turn flashing?",
+   "a": "Yes. All PaperDots page-turn modes aim to reduce flashing, and there is a no-animation mode for it."
+  },
+  {
+   "q": "Can I toggle effects quickly?",
+   "a": "Yes. Assign gestures to PaperDots settings in the gesture manager."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Paper Dots procedural textures, multiple styles",
+   "source": "README Features"
+  },
+  {
+   "claim": "Ink Variation subtle text variations",
+   "source": "README Features; v6.0 notes"
+  },
+  {
+   "claim": "Background images with opacity, blur, Warm Light support",
+   "source": "README Features; v6.0 notes"
+  },
+  {
+   "claim": "Three page-turn animation styles; No animation (No Flash) mode; all modes reduce flashing; author's battery note",
+   "source": "README Features; v6.0 notes"
+  },
+  {
+   "claim": "Margin styles",
+   "source": "README Features"
+  },
+  {
+   "claim": "Document tab while reading or main menu in file browser; gestures (General category)",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Remove EPUB CSS backgrounds option",
+   "source": "v6.0 notes"
+  },
+  {
+   "claim": "v6.2: prunes cache/paperbg, frees animation buffers",
+   "source": "v6.2 notes"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "c4a23c83f2d23e2c227dcafc0736f3fcf9c413787b97fedc0f16d75ad3fae78e",
+ "approved": true
+}

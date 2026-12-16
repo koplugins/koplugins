@@ -1,0 +1,62 @@
+{
+ "id": "helitra/koreader-remote",
+ "title": "KOReader Remote Plugin: Turn Pages From Your Phone",
+ "description": "KOReader Remote turns your phone's browser into a remote control for KOReader: turn pages, adjust the light and browse your notes over Wi-Fi, with no app.",
+ "tagline": "Use your phone's browser as a remote for KOReader: turn pages, adjust the light, browse notes",
+ "summary_md": "## What KOReader Remote does\n\nThe author made this plugin for a familiar situation: reading in bed with the e-reader propped on the blanket, and having to reach out for every page turn. Their phone was already in hand, so why not use it as a remote? KOReader Remote turns any phone's web browser into a remote control for KOReader, with no app to install, no account and no cloud service.\n\n## Getting connected\n\nStart the remote server from Tools, KOReader Remote, while a book is open, then choose Show QR code and scan it with your phone. The code opens a local web address served by the e-reader itself. Both devices must be on the same Wi-Fi network, and the network must let devices talk to each other; guest networks often block that. The server can start automatically with KOReader, and the connection recovers after standby or a Wi-Fi reconnect.\n\n## What you can do from the phone\n\n- **Turn pages** with large touch controls, or with keyboard arrow keys on a computer.\n- **Browse your bookmarks, highlights and notes**, search and sort them, and jump to any of them.\n- **Open footnotes** detected in EPUB books.\n- **Edit the current note** in KOReader from the phone, which is much easier than typing on e-ink.\n- **Adjust the front light**, brightness, warmth and night mode on devices that support them.\n- **Refresh the screen** fully on e-ink devices to clear ghosting.\n\nAn OLED mode gives the phone page a pure black background, kind to your eyes and your partner's in a dark room.\n\n## Good to know\n\nIt needs a device where KOReader plugins can run, which on some platforms means a jailbreak. If the phone page reports that the remote interface is missing, the plugin folder was probably copied incompletely or nested twice; download it again. The author says frankly that most of the code was written with AI help; it started as a small page-turn experiment and grew into a full plugin.\n\n## Who it suits\n\nIt suits bedtime readers, readers with a mounted or propped-up e-reader, people with limited hand mobility, and anyone who wants to browse highlights or write notes from a phone while the e-reader stays put.",
+ "install_md": "Copy the complete `koreaderremote.koplugin` folder into KOReader's plugins folder and restart KOReader. Open a book, choose Tools, KOReader Remote, Start remote server, then Show QR code.",
+ "faq": [
+  {
+   "q": "Do I need an app on my phone?",
+   "a": "No. It works in the phone's web browser. Scan the QR code shown on the e-reader."
+  },
+  {
+   "q": "Why can't my phone connect?",
+   "a": "Both devices must be on the same Wi-Fi, and guest networks often block device-to-device traffic."
+  },
+  {
+   "q": "Can I edit notes from the phone?",
+   "a": "Yes. You can edit the current KOReader note draft and browse bookmarks, highlights and notes."
+  },
+  {
+   "q": "Does it send anything to the internet?",
+   "a": "No. Everything stays on your local network, with no account or cloud service."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Phone browser as local remote; no app, account or cloud",
+   "source": "README intro"
+  },
+  {
+   "claim": "Motivation: reading in bed with the Kindle on the blanket",
+   "source": "README Why I made this"
+  },
+  {
+   "claim": "Mostly vibe-coded; started as a page-turn experiment",
+   "source": "README Why I made this"
+  },
+  {
+   "claim": "Requirements: same local network, device-to-device traffic; jailbreak where required; guest Wi-Fi often blocks",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Tools > KOReader Remote > Start remote server; Show QR code",
+   "source": "README Start here"
+  },
+  {
+   "claim": "Features: page turns, arrow keys, bookmarks/highlights/notes browse/search/sort/open, EPUB footnotes, edit note draft, frontlight/brightness/warmth/night mode, full refresh, OLED mode, reconnect recovery, auto start",
+   "source": "README Features"
+  },
+  {
+   "claim": "Folder koreaderremote.koplugin; 'Remote UI missing' troubleshooting",
+   "source": "README Start here; Troubleshooting"
+  }
+ ],
+ "readme_sha": "ec2fd68dc98e80348c856cbf9646cf1521787f79baf437e6f544faebf1c98616",
+ "approved": true
+}

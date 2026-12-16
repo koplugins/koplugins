@@ -1,0 +1,27 @@
+{
+ "id": "imanubdesigner/tomedown",
+ "title": "Tomedown：把畫線匯出成 Markdown",
+ "description": "Tomedown 把你的 KOReader 畫線和筆記匯出成乾淨的 Markdown，適用於 Obsidian、CommonMark 或支援 HTML 的 App，附智慧合併和選用的雲端上傳。",
+ "tagline": "把畫線和筆記匯出成乾淨的 Markdown，供 Obsidian 等 App 使用，附智慧合併",
+ "summary_md": "## Tomedown 能做什麼\n\n畫線是書中的想法變成你自己的那一刻，但在電子書閱讀器上，它們往往被鎖在裝置裡，離你真正寫作和思考的地方很遠。Tomedown 把你的 KOReader 畫線和筆記匯出成 Markdown，也就是 Obsidian、Logseq 和 Zettlr 等筆記 App 使用的純文字格式，讓它們成為你筆記的一部分。本機匯出不需要帳號或網路。\n\n## 三種輸出樣式\n\n在匯出設定中選擇樣式，或為某本書另選一種：\n\n- **Obsidian：**把筆記和畫線做成 Obsidian 的 callout，章節可摺疊，有 wiki 連結，還有選用的區塊 ID，可以連結到單一畫線。\n- **Standard：**適用於 GitHub、Zettlr、Logseq 和支援 HTML 的平台，使用引文區塊和可摺疊章節。\n- **CommonMark：**不含 HTML 的純 Markdown，適用於 Pandoc、靜態網站產生器和純文字封存。\n\n## 你自己的筆記很安全\n\n讀了更多再匯出一次時，Tomedown 可以用新的畫線更新檔案，而不碰你自己寫的內容，包括你在檔案開頭加的欄位。這個 Keep my notes 選項預設關閉，使用時會保留輪替的備份副本。\n\n## 忠實的匯出\n\n匯出可以包含書籍封面和畫線顏色，連你在 KOReader 中改過名稱的顏色也包括在內。對 PDF、DjVu 和漫畫檔，Tomedown 可以像文獻管理工具 Zotero 那樣，存下畫線區域的圖片。手寫筆記也涵蓋在內。\n\n## 書庫與同步\n\n檔案會先寫在裝置上。你也可以選擇讓 Tomedown 把它們上傳到 WebDAV、Dropbox 或 FTP，自動維護書庫索引，並加上閱讀摘要。Obsidian 自己的同步服務無法直接從電子書閱讀器接收檔案，所以作者說明了如何在電腦上設定雙向橋接，讓雲端資料夾和你的 vault 保持一致。用 QR 碼配對雲端帳號時，會在家用 Wi-Fi 上使用一般的 HTTP，所以只在你信任的網路上進行。\n\n## 注意事項\n\n目前的 KOReader 畫線和較舊的書籍紀錄都支援。選單提供多種語言，完整說明在專案網站上。\n\n## 適合誰\n\n適合在 Obsidian 或類似 App 中建立第二大腦的人、會引用所讀內容的學生和研究者，以及想用開放而長久的格式保存畫線的人。",
+ "install_md": "把 `tomedown.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader，或在 Plugin management 中啟用 Tomedown。",
+ "faq": [
+  {
+   "q": "能搭配 Obsidian 使用嗎？",
+   "a": "能。Obsidian 樣式使用 callout 和 wiki 連結，作者也說明了如何透過橋接和 Obsidian Sync 同步。"
+  },
+  {
+   "q": "重新匯出會覆寫我自己的筆記嗎？",
+   "a": "開啟 Keep my notes 就不會：新畫線會合併進去，並保留備份。"
+  },
+  {
+   "q": "需要雲端帳號嗎？",
+   "a": "不需要。本機匯出不需要網路或帳號，雲端上傳是選用的。"
+  },
+  {
+   "q": "能匯出 PDF 的畫線嗎？",
+   "a": "能，對 PDF、DjVu 和漫畫檔還能附上畫線區域的圖片。"
+  }
+ ],
+ "source_sha": "0c833d904a85fbaa815b02e6701deebc25871c941ccc12f2ce437d8269b97206"
+}

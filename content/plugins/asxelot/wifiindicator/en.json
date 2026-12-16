@@ -1,0 +1,62 @@
+{
+ "id": "asxelot/wifiindicator",
+ "title": "WifiIndicator KOReader Plugin: Quiet Wi-Fi Status Icons",
+ "description": "WifiIndicator stops KOReader's Wi-Fi popups from interrupting your reading and shows small status icons. On Kobo and Kindle it also connects without freezing.",
+ "tagline": "Replaces KOReader's Wi-Fi popups with quiet status icons, and connects without freezing the screen",
+ "summary_md": "## What WifiIndicator does\n\nKOReader announces every step of connecting to Wi-Fi with a popup over the page you are reading: scanning for networks, connecting, connected, connection failed. On devices that reconnect to Wi-Fi every time they wake from sleep, such as Kindles with automatic reconnection turned on, that means a series of interruptions each time you pick up your e-reader. WifiIndicator quiets all of that and shows unobtrusive icons instead.\n\n## What changes\n\n- **No Wi-Fi popups.** The connection messages no longer appear. The plugin recognises them by their original text, so it works whatever language your KOReader is set to.\n- **A small corner icon.** When Wi-Fi connects or disconnects, a little Wi-Fi icon shows briefly in the top-left corner, for as long as the old popup would have, without blocking your taps.\n- **A status icon in the menu.** A Wi-Fi icon sits at the bottom of the drop-down menu next to the clock and battery: full waves when connected, half when Wi-Fi is on but not connected, empty when off. Tap it to switch Wi-Fi on or off.\n- **Connecting without freezing.** Normally KOReader freezes while it connects, which can take a while on a Kobo as the hardware starts, scans and gets an address. On Kobo and other devices that use the same Wi-Fi system, and on Kindle, the plugin moves the slow steps into the background, so you can keep reading while Wi-Fi connects. On other platforms this part does nothing.\n\nEach of these can be switched off separately under the Network menu, in the Wi-Fi status icon settings.\n\n## How it works\n\nKOReader has no official way to filter another part's popups, so the plugin carefully wraps the relevant pieces when it loads, applying each change only once. It is small, with only a few files needed at run time.\n\n## Who it suits\n\nIt suits readers who keep Wi-Fi on for syncing or downloads and are tired of popups covering their page, especially Kindle and Kobo users whose devices reconnect after every wake. The non-freezing connection is a welcome bonus on slower devices.",
+ "install_md": "Copy the `wifiindicator.koplugin` folder into `koreader/plugins/` and restart KOReader. Adjust it under Network, Wi-Fi status icon.",
+ "faq": [
+  {
+   "q": "Will I still know when Wi-Fi connects?",
+   "a": "Yes. A small Wi-Fi icon appears briefly in the top-left corner, and the menu shows a status icon."
+  },
+  {
+   "q": "Does it work in other languages?",
+   "a": "Yes. It matches KOReader's messages by their original text, so any interface language works."
+  },
+  {
+   "q": "Can I turn Wi-Fi on and off from the icon?",
+   "a": "Yes. Tap the Wi-Fi icon at the bottom of the drop-down menu."
+  },
+  {
+   "q": "Which devices get the non-freezing connection?",
+   "a": "Kobo and other devices using the same Wi-Fi system, and Kindle."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Suppresses NetworkMgr Wi-Fi popups; matched via gettext source strings (any language)",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Corner toast top-left for 3 seconds, transparent to input",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Menu footer icon: full/half/empty; tap toggles Wi-Fi",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Non-blocking connect on Kobo/wpa_supplicant devices and Kindle; no-op elsewhere",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Each behaviour switchable under Menu > Network > Wi-Fi status icon",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Wraps functions at load, guarded; only main.lua, nbwifi.lua, _meta.lua needed",
+   "source": "README Install; How it works"
+  },
+  {
+   "claim": "No prepared zip on our server yet",
+   "source": "Server check"
+  }
+ ],
+ "readme_sha": "2d63fd40678926b4901f3e7caf7eae356fd481f43312dc8af2c61998beb31ba4",
+ "approved": true
+}

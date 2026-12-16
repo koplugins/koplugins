@@ -1,0 +1,70 @@
+{
+ "id": "komadorirobin/orbitui",
+ "title": "OrbitUI KOReader Plugin: Home Screen and Visual Bookshelves",
+ "description": "OrbitUI combines SimpleUI's home screen and Bookshelf's visual library into one KOReader plugin, adding a reading dashboard, an editable dock and smart shelves.",
+ "tagline": "A customisable home screen, visual bookshelves and a reading dashboard, joined in one plugin",
+ "summary_md": "## What OrbitUI does\n\nTwo of the most popular KOReader plugins change how the library looks: SimpleUI, with a modular home screen, statistics and navigation, and Bookshelf, with a visual library of shelves, covers and themes. OrbitUI brings them together in a single plugin and builds a shared workflow on top. The author is clear that the code and features of SimpleUI and Bookshelf are its foundation, and asks users to credit and support their creators.\n\nOrbitUI takes the place of both standalone plugins, so switch off any copy of SimpleUI or Bookshelf and restart first; the three should never run together.\n\n## Home and dashboard\n\nThe home screen is built from cards you arrange and size yourself: continue reading, progress, statistics, reading goals, rows of books and cards from compatible plugins. The reading dashboard opens with a fan of the books you are reading, the one in front ready to resume; long-press to switch to a single book in focus or a plain row of covers. A reading streak opens a reading log with a calendar and monthly chart.\n\n## Shelves and library\n\nPin library shelves to the home screen as rows or carousels. Give novels, manga, comics or any other collection its own section, folder and buttons. Tags in your EPUB files become links: find books with the same tag, switch between series and volumes, and turn tag combinations into smart shelves. A Next in series card and an optional finish-time forecast suggest what to read next, all on the device without AI or an account.\n\n## Dock and reader\n\nA dock of shortcuts sits at the bottom, edited in place by long-pressing: add folders, collections, library profiles or quick actions. In the reader, a new bottom panel gathers book tools and your other current reads, and lets you keep pages, excerpts and images as references. Precise text selection from the FingerTips plugin is included on touch screens.\n\n## Optional extras\n\nConnections to a BookOrbit server add want-to-read lists, shelves and reading status, but local books work without any account. Shelf presets, captions, ornament packs and Android app shortcuts round it out. Updates can be installed from the plugin.\n\n## Who it suits\n\nIt suits readers who want a rich, personal home screen and visual library in one package, especially those who already like SimpleUI or Bookshelf and want them working together.",
+ "install_md": "Disable SimpleUI and Bookshelf if installed and restart KOReader. Then copy the `orbitui.koplugin` folder into KOReader's plugins folder and restart again.",
+ "faq": [
+  {
+   "q": "Do I need SimpleUI and Bookshelf as well?",
+   "a": "No. OrbitUI replaces both. Disable them before installing OrbitUI and never run them alongside it."
+  },
+  {
+   "q": "Do I need a BookOrbit account?",
+   "a": "No. BookOrbit connections are optional; local books work without an account."
+  },
+  {
+   "q": "Where are OrbitUI's settings?",
+   "a": "In the grid icon next to Quick Actions in KOReader's top menu."
+  },
+  {
+   "q": "Does the reading forecast use AI?",
+   "a": "No. Recommendations and forecasts work locally, with no AI or server account."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Combines SimpleUI (doctorhetfield-cmd) and Bookshelf (AndyHazz); their code is the foundation",
+   "source": "README intro"
+  },
+  {
+   "claim": "Replaces standalone SimpleUI and Bookshelf; disable them first; never run alongside",
+   "source": "README note"
+  },
+  {
+   "claim": "1.5: reading dashboard cover fan, Book in focus; FingerTips included; reading log monthly chart; Vocab Word card",
+   "source": "README New in 1.5"
+  },
+  {
+   "claim": "One OrbitUI menu via grid icon beside Quick Actions",
+   "source": "README What OrbitUI adds"
+  },
+  {
+   "claim": "Editable dock; shelves on Home; dashboard cards; tags and smart shelf chips; bottom reader panel; library sections",
+   "source": "README What OrbitUI adds"
+  },
+  {
+   "claim": "Next in series and forecast locally, no AI or server account",
+   "source": "README What OrbitUI adds"
+  },
+  {
+   "claim": "Optional BookOrbit connections; local books work without account",
+   "source": "README What OrbitUI adds"
+  },
+  {
+   "claim": "Shelf presets, ornament packs, Android app shortcuts, updates",
+   "source": "README What OrbitUI adds"
+  },
+  {
+   "claim": "Version 1.5.0",
+   "source": "README download link"
+  }
+ ],
+ "readme_sha": "976ba8f7fc48eabbd3a45093385922735147d05fa99ed873437b567e3948b7c7",
+ "approved": true
+}

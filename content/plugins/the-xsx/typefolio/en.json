@@ -1,0 +1,78 @@
+{
+ "id": "the-xsx/typefolio",
+ "title": "Type Folio KOReader Plugin: Typesetting Presets and Styles",
+ "description": "Type Folio gives EPUB books in KOReader one-tap typesetting presets, dialogue fonts, drop caps, ruled lines, vertical Chinese layout and custom status bars.",
+ "tagline": "One-tap typesetting presets, dialogue fonts, drop caps, vertical layout and custom status bars for EPUB",
+ "summary_md": "## What Type Folio does\n\nType Folio, 文笺 in Chinese, is a typesetting toolkit for EPUB and other reflowable books in KOReader. It packs many layout touches that would otherwise need hand-written CSS into a menu of switches and presets, and adds a few things KOReader cannot do on its own. It is a sister plugin of Reading Folio, by the same author.\n\n## Presets in one tap\n\nThree built-in presets restyle a whole book at once, adjusting font size, line spacing, margins, paragraph spacing, chapter titles and the matching status bars. They are modelled on the look of three popular reading apps and devices: WeRead, the Kindle and the Kobo. You can save your own presets, choose one to apply automatically to new books, export and import them as files, and restore the default look at any time.\n\n## Body text and chapters\n\n- **Dialogue styling:** give quoted speech its own font, italics or colour while the surrounding narration keeps the body font.\n- **Drop caps** that enlarge the first letter of a chapter over two or three lines, as in printed books.\n- **Paragraph spacing** that scales with the font size.\n- **Chapter title decorations**, such as a vertical bar beside the title or a rule beneath it, and chapters starting on a new page.\n- **Ruled lines and underlines**, like writing paper, in several line styles, and decorated block quotes.\n- **Body text colours**, including gentle tints for colour screens.\n- **Vertical typesetting** for Chinese text, drawn upright without rotating fonts, with highlighting and underlines adapted to it.\n\n## Status bars\n\nType Folio can replace KOReader's header and footer with its own, drawn quickly so page turns stay instant. Six layout presets and many content slots cover chapter names, clock, page numbers, progress bars and more. An option hides KOReader's own status bar and locks the bottom edge against accidental taps.\n\n## Easy to try\n\nBy default, every change briefly steps the menu aside to show the page, and a tap returns you to the same submenu. Styles are applied through KOReader's own style tweak system and set per book. A help section is built in, and the menus are in English and Simplified Chinese; the full documentation is in Chinese.\n\n## Who it suits\n\nIt suits readers who care about how their books look, especially readers of Chinese books who want vertical layout or a familiar app's style, and anyone who wants drop caps and dialogue styling without writing CSS.",
+ "install_md": "Copy the `typefolio.koplugin` folder into KOReader's plugins folder and restart KOReader. After the first setup, close the book and open it again.",
+ "faq": [
+  {
+   "q": "Do I need to know CSS?",
+   "a": "No. Everything is set from menus and presets."
+  },
+  {
+   "q": "Can it lay out Chinese text vertically?",
+   "a": "Yes. Its vertical typesetting draws text upright, with highlights and underlines adapted."
+  },
+  {
+   "q": "Are the settings per book?",
+   "a": "Yes. Each book keeps its own settings, and a preset can be applied automatically to new books."
+  },
+  {
+   "q": "Which languages is the menu in?",
+   "a": "English and Simplified Chinese."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Typesetting for CRE books (EPUB etc.): presets, dialogue styling, paragraph/chapter styling, ruled underlines, status bars",
+   "source": "README English intro"
+  },
+  {
+   "claim": "Sister plugin of Reading Folio",
+   "source": "README 中文说明"
+  },
+  {
+   "claim": "Presets: WeRead, Kindle Native, Kobo Native; custom presets; default for new books; .typefolio.json import/export; restore default",
+   "source": "README Streamlined Menu Map 1"
+  },
+  {
+   "claim": "Body & chapters: vertical typesetting, body colours, paragraph spacing, dialogue font/colour, chapter decorations and page breaks, ruled lines/underlines, block quotes, drop caps",
+   "source": "README Menu Map 2; showcase"
+  },
+  {
+   "claim": "Status bars: 6 presets, header/footer slots, disable system status bar with lock",
+   "source": "README Menu Map 3; showcase"
+  },
+  {
+   "claim": "Preview page after each change, default on",
+   "source": "README Menu Map 5"
+  },
+  {
+   "claim": "Styles via style tweak 99_typefolio.css; settings per book",
+   "source": "README Dual-Path Rendering; Settings Keys"
+  },
+  {
+   "claim": "Languages en / zh_CN; full docs in Chinese",
+   "source": "README Settings Keys; English section"
+  },
+  {
+   "claim": "Reopen the book after first setup (GitHub description)",
+   "source": "Catalog description"
+  },
+  {
+   "claim": "Licence AGPL-3.0-or-later",
+   "source": "README License"
+  },
+  {
+   "claim": "Category changed from interface to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "af72b1dd98353a6e11393f068a8370121f55b3cc46cda970efd7024f29262133",
+ "approved": true
+}

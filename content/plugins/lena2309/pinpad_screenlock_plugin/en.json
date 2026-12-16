@@ -1,0 +1,74 @@
+{
+ "id": "lena2309/pinpad_screenlock_plugin",
+ "title": "PIN Pad Lock KOReader Plugin: Lock Your E-reader With a PIN",
+ "description": "PIN Pad Lock protects KOReader with a PIN code that appears on the sleep screen when the device wakes, with a custom message, try limits and hashed storage.",
+ "tagline": "Lock KOReader with a PIN code on wake, with a custom message, try limits and a securely stored code",
+ "summary_md": "## What PIN Pad Lock does\n\nAn e-reader holds more than books: highlights, notes, perhaps an email or cloud account set up in a plugin. If you share a home, travel or simply worry about losing the device, it is reassuring to lock it. PIN Pad Lock adds a PIN code lock to KOReader. When the device wakes from sleep, a number pad appears over your sleep screen, and the reader stays locked until the right code is entered.\n\nIt is based on an earlier screen lock plugin by another author, rebuilt with many improvements.\n\n## Setting it up\n\nTurn it on and change the code under Settings, Screen, PIN Pad Lock. The default code is 1234, so change it straight away. Codes can be as long as you like, but a forgotten long code is hard to recover, so there is also a reset option that sets the code back to the default. The code is stored as a hash rather than as plain text.\n\n## A message for finders\n\nYou can add a custom message to the pad, such as your contact details, so whoever finds a lost e-reader knows how to return it. The position and alignment of the message can be changed, and it can span several lines.\n\n## Using the pad\n\n- Tap the digits; a short tap on Cancel deletes one digit, and holding it clears them all.\n- Digits can be shown while typing, if you prefer.\n- After three wrong tries, the pad waits thirty seconds before you can try again; the number of tries and the timeout can be changed in the advanced settings.\n- If the device goes back to sleep before you unlock it, the pad disappears and returns on the next wake.\n\nOn a jailbroken Kindle, the pad appears as soon as KOReader starts, so the lock cannot be switched off by simply restarting. Everything can be changed from the menu without restarting KOReader. The lock icon can be replaced with your own SVG file, and the plugin can check for updates from the device.\n\n## Limits\n\nThis is a screen lock inside KOReader, not encryption. Anyone who connects the device to a computer can still reach the files, and on some devices it may be possible to leave KOReader. It keeps casual eyes out; it does not protect against a determined person.\n\n## Who it suits\n\nIt suits readers who share their home or travel with their e-reader, parents keeping certain books away from children, and anyone who wants a lost device to show contact details.",
+ "install_md": "Copy the `pinpadlockscreen.koplugin` folder into `koreader/plugins` and restart KOReader. Turn the lock on and change the code under Settings, Screen, PIN Pad Lock.",
+ "faq": [
+  {
+   "q": "What is the default PIN?",
+   "a": "It is 1234. Change it as soon as you turn the lock on."
+  },
+  {
+   "q": "What if I forget my PIN?",
+   "a": "There is a reset option, but it is reached from the menu, so choose a code you will remember."
+  },
+  {
+   "q": "Can I show contact details on the lock screen?",
+   "a": "Yes. Add a custom message to the PIN pad."
+  },
+  {
+   "q": "Does it encrypt my books?",
+   "a": "No. It locks the KOReader screen only; files remain readable over USB."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Lock KOReader screen with a PIN; based on yogi81's screenlock_koreader_plugin",
+   "source": "README intro"
+  },
+  {
+   "claim": "Settings > Screen > PIN Pad Lock; default code 1234; any length",
+   "source": "README Setup; Note"
+  },
+  {
+   "claim": "Custom message with position and alignment; \\n line breaks",
+   "source": "README Setup"
+  },
+  {
+   "claim": "Change PIN, Reset PIN to 1234; Cancel tap deletes digit, hold clears",
+   "source": "README Features and Gestures"
+  },
+  {
+   "claim": "Advanced: timeout time, max tries; 3 tries then 30 seconds by default",
+   "source": "README Features; Recent Features"
+  },
+  {
+   "claim": "Pad appears on current screensaver; disappears on suspend; appears at launch on jailbroken Kindle",
+   "source": "README Recent Features"
+  },
+  {
+   "claim": "Hashed PIN storage; show digits option; update check; replace lock.svg",
+   "source": "README Recent Features; Note"
+  },
+  {
+   "claim": "Folder pinpadlockscreen.koplugin",
+   "source": "README Setup"
+  },
+  {
+   "claim": "Limits paragraph (not encryption) is editorial",
+   "source": "Editorial"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1dafb3e63d2730a8aaea396001ccba09163069bdb505bcbf277eda5443dd49b7",
+ "approved": true
+}

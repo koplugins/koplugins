@@ -1,0 +1,54 @@
+{
+ "id": "stefan-misik/game2048",
+ "title": "2048 KOReader Plugin: The Sliding Number Puzzle on E-ink",
+ "description": "Game2048 brings the sliding number puzzle inspired by 2048 to KOReader, with saved games, a scoreboard, player profiles, colour themes and button controls.",
+ "tagline": "The sliding number puzzle inspired by 2048, with a scoreboard, player profiles and button controls",
+ "summary_md": "## What Game2048 does\n\n2048 is the sliding tile puzzle that became a worldwide hit: a small grid of numbered tiles, a swipe moves them all in one direction, and two tiles with the same number merge into one with double the value. The goal is to keep merging until you reach a tile showing 2048, without filling the board. Game2048 is a version of that game built as a KOReader plugin, so you can play a few rounds between chapters.\n\n## Why it works on e-ink\n\nUnlike action games, 2048 waits for you. Nothing moves until you make a move, so the slower refresh of an e-ink screen hardly matters, and each turn invites a moment of thought. That makes it one of the better puzzle games for an e-reader.\n\n## Features\n\n- **Saved games:** close the game or KOReader and continue later from the same board.\n- **Undo and redo:** the game keeps a history of your moves, so a slip can be taken back.\n- **Scoreboard:** your best results are recorded.\n- **Player profiles:** several people sharing one e-reader can each keep their own scores.\n- **Settings** to adjust the game to your liking.\n- **Colour themes**, which also suit colour e-ink screens.\n- **Button controls:** on e-readers with page-turn buttons or a keyboard, you can play without touching the screen.\n\n## How to play\n\nSwipe, or press a direction, to slide every tile on the board as far as it will go. When two tiles with the same number touch, they merge, and the merged value is added to your score. After each move a new small tile appears in an empty square. Plan your moves so the board does not fill up: a common strategy is to keep your largest tile in one corner and build towards it. When no move is possible, the game is over.\n\n## Good to know\n\nThe plugin is an independent game inspired by 2048, not the original. It runs entirely on the device and needs no internet connection.\n\n## Who it suits\n\nIt suits puzzle fans, anyone who enjoyed 2048 on a phone, and readers looking for a short, calm game for reading breaks. Families sharing one e-reader can use player profiles to compete for the best score.",
+ "install_md": "Copy the `game2048.koplugin` folder into KOReader's plugins folder and restart KOReader. Start the game from Tools, 2048.",
+ "faq": [
+  {
+   "q": "Can I play with buttons instead of swiping?",
+   "a": "Yes. Non-touch controls let you play with page-turn buttons or a keyboard."
+  },
+  {
+   "q": "Is my game saved?",
+   "a": "Yes. The game state is saved so you can continue later."
+  },
+  {
+   "q": "Can several people keep separate scores?",
+   "a": "Yes. Player profiles keep each person's scores apart."
+  },
+  {
+   "q": "Does it need the internet?",
+   "a": "No. It runs entirely on the device."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Game inspired by 2048 implemented as KOReader plugin",
+   "source": "README intro"
+  },
+  {
+   "claim": "Features: history, non-touch control, saving state, scoreboard, settings, player profiles, colour themes",
+   "source": "README Features"
+  },
+  {
+   "claim": "Game rules described from general knowledge of 2048 (owner to note)",
+   "source": "Editorial"
+  },
+  {
+   "claim": "Tools menu entry 2048; history gives undo/redo (page-back key undoes)",
+   "source": "main.lua addToMainMenu; historyUndo"
+  },
+  {
+   "claim": "Folder game2048.koplugin; licence MIT",
+   "source": "Hosted zip; catalog"
+  }
+ ],
+ "readme_sha": "423ac73fe18c336ad2b6743b54771dfae778961e9df92c7d1b60d52fcbbc2226",
+ "approved": true
+}

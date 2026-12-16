@@ -1,0 +1,27 @@
+{
+ "id": "reuerendo/pocketbooktools",
+ "title": "PocketBook Tools：PocketBook と同期",
+ "description": "PocketBook Tools は KOReader の読書の進み具合を PocketBook のライブラリーに同期し、最後のページを起動画面に表示し、読み終えた本をコレクションから片付けます。",
+ "tagline": "KOReader の進み具合を PocketBook のライブラリーに同期し、起動時に最後のページを表示",
+ "summary_md": "## PocketBook Tools でできること\n\nPocketBook の電子書籍リーダーでは、KOReader は端末自身のソフトと並んで動きます。二つは話し合いません。KOReader で読んだ本も、PocketBook のライブラリーでは未読のままに見え、進み具合のバーも読了の印もありません。PocketBook Tools はその溝を埋め、KOReader を PocketBook になじませる工夫をいくつか加えます。PocketBook Sync プラグインを作り直し、機能を加えたものです。\n\n## PocketBook のライブラリーに進み具合を\n\nKOReader で読むにつれて、プラグインが進み具合を PocketBook の端末自身のデータベースに書き込みます。すると PocketBook のライブラリーに、それぞれの本をどこまで読んだか、どれを読み終えたかが表示され、KOReader で読んでいてもホーム画面とライブラリーが正確に保たれます。\n\n## コレクションを整える\n\nたとえば Calibre から入れた「これから読む」コレクションを PocketBook に置いているなら、本を読み終えたときに、プラグインが自動でそこから外せます。コレクションはプラグインの設定で選び、なしにするとこの機能はオフになります。\n\n## 起動時に最後のページ\n\nPocketBook の端末は、起動するときに読んでいたページを起動画面として表示できます。プラグインはこの端末本来の機能に対応しています。KOReader ではなく PocketBook の端末の設定でオンにします。端末の電源を切るときは本を開いておく必要があります。新しい KOReader では、KOReader が削った一行をそのファイルの一つに戻す必要があり、作者がその方法を説明しています。\n\n## PocketBook 風の見た目と本のまとめ\n\n任意の PocketBook Style は、KOReader のダイアログ、メッセージ、メニューの一部を PocketBook 本来のデザインに近づけます。まだ開発中で、今のところ変わるのは一部だけで、反映には再起動が必要です。Book Summary の画面は表紙、著者、ページ数、読書の状態を表示し、本の終わりに着いたときに自動で出すこともできます。\n\n## 知っておきたいこと\n\nこのプラグインは PocketBook の端末専用です。正式なリリースはなく、このサイトのダウンロードはプロジェクトの今のコードから作られています。\n\n## 向いている人\n\nKOReader で読みつつ端末自身のライブラリーとホーム画面も使い、何を読んだかについて両方の意見をそろえたい PocketBook の持ち主に向いています。",
+ "install_md": "`pocketbooktools.koplugin` フォルダーを KOReader の plugins フォルダーにコピーし、KOReader を再起動します。設定はメニューの PocketBook Tools にあります。",
+ "faq": [
+  {
+   "q": "Kindle や Kobo で使えますか？",
+   "a": "いいえ。PocketBook の端末専用です。"
+  },
+  {
+   "q": "PocketBook のライブラリーに KOReader の進み具合が出ますか？",
+   "a": "はい。進み具合は PocketBook の端末のデータベースに書き込まれます。"
+  },
+  {
+   "q": "起動時に最後のページを出すには？",
+   "a": "PocketBook の端末の設定でオンにし、電源を切るときに本を開いておきます。"
+  },
+  {
+   "q": "PocketBook Sync と関係がありますか？",
+   "a": "はい。そのプラグインを作り直し、機能を加えたものです。"
+  }
+ ],
+ "source_sha": "6794e4195bdac2767614a873aca23cb8aef6a14d51216ee42ca50ddb3f7ffab2"
+}

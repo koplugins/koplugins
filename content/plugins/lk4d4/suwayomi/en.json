@@ -1,0 +1,78 @@
+{
+ "id": "lk4d4/suwayomi",
+ "title": "Suwayomi KOReader Plugin: Manga From Your Suwayomi Server",
+ "description": "The Suwayomi plugin connects KOReader to your own Suwayomi manga server: browse your library, download chapters as CBZ files and read them offline. Setup.",
+ "tagline": "Browse your Suwayomi manga library, download chapters and read them offline in KOReader",
+ "summary_md": "## What the Suwayomi plugin does\n\nSuwayomi is a self-hosted manga server: it runs on your own computer or server and keeps your manga library, reading status and chapter lists in one place. This plugin is a Suwayomi client for KOReader. It lets you browse that library from the e-reader, download chapters to the device and read them offline, with your read status kept in step with the server.\n\nYou need a Suwayomi server that the e-reader can reach. The plugin does not include any manga or sources of its own; it shows what your server provides, so use it only with content you have the right to read.\n\n## Connecting\n\nOpen Search, Suwayomi in KOReader's top menu. A setup wizard asks for your server's address and login, supports the server's different login methods, tests the connection and lets you pick a folder for downloads. Passwords can be saved for automatic reconnection, while session tokens are never stored. The author recommends HTTPS when connecting over a network, since plain HTTP exposes passwords to anyone watching the network.\n\n## Reading\n\nThe library opens with the manga that have new chapters first, and can be sorted by title or limited to the categories you choose on the server. Pick a manga, open its chapter list and tap a chapter to download or read it. At the end of a chapter, KOReader's finish popup offers Next chapter, and a Go to Suwayomi button takes you back to the list.\n\n## Offline and automatic downloads\n\nLibrary and chapter lists are saved as you browse, so they appear at once and still work without Wi-Fi. Downloaded chapters are ordinary CBZ files, sorted by source and manga in your download folder, and open without waiting for the server. Download next fetches a batch of chapters once, and Auto-download keeps the next unread chapters ready. Downloads continue while you read, retry after network hiccups and resume after a restart. Finished chapters can be removed automatically to save space. If your server has already downloaded chapters, the plugin copies them in one piece, which is faster.\n\n## Good to know\n\nThe plugin manages only the copies on your e-reader; the server's own download queue stays under your control in its web interface. It also offers access to the server's browsing and sync screens from its home menu.\n\n## Who it suits\n\nIt suits people who run Suwayomi at home and want to read their manga library on an e-reader, especially offline on the go.",
+ "install_md": "Copy the `suwayomi.koplugin` folder into `koreader/plugins/` and restart KOReader. Then open Search, Suwayomi and follow the setup wizard.",
+ "faq": [
+  {
+   "q": "Do I need my own server?",
+   "a": "Yes. The plugin is a client for a Suwayomi server that your e-reader can reach."
+  },
+  {
+   "q": "Can I read offline?",
+   "a": "Yes. Downloaded chapters are CBZ files on the device, and saved lists work without Wi-Fi."
+  },
+  {
+   "q": "Does it download new chapters automatically?",
+   "a": "Yes. Auto-download keeps your next unread chapters ready on the device."
+  },
+  {
+   "q": "Is my password safe?",
+   "a": "Use HTTPS. Saved passwords allow automatic reconnection, but session tokens are never stored."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Browse manga on a Suwayomi server, download chapters, read offline; search sources and extensions",
+   "source": "README intro"
+  },
+  {
+   "claim": "Needs a reachable Suwayomi server; downloads are local CBZ; does not manage server download queue",
+   "source": "README intro"
+  },
+  {
+   "claim": "Search > Suwayomi; setup wizard; Basic Auth, Simple Login, UI Login; test connection; download folder",
+   "source": "README Connect"
+  },
+  {
+   "claim": "Session cookies and JWT tokens never saved; HTTPS recommended",
+   "source": "README Connect"
+  },
+  {
+   "claim": "Library latest arrivals, sort by title, categories to load; Next chapter at end; Go to Suwayomi",
+   "source": "README Read"
+  },
+  {
+   "claim": "Saved lists offline; downloaded chapters open without server",
+   "source": "README Read offline"
+  },
+  {
+   "claim": "Download next and Auto-download (max 50 new chapters per action); background retries; resume after restart",
+   "source": "README Keep chapters ready"
+  },
+  {
+   "claim": "Delete after reading / when marked read",
+   "source": "README Remove finished chapters"
+  },
+  {
+   "claim": "Copies server predownloaded archives when available",
+   "source": "README Faster downloads"
+  },
+  {
+   "claim": "NOTE: like Legado/Leko, content comes from sources the user configures on the server; the text says to use only content you may read",
+   "source": "Editorial note"
+  },
+  {
+   "claim": "Category changed from sync to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "67c6af90b53189c4496ee2899044cb8fe6e5ec1d0058ed71f5082a2fc136f49a",
+ "approved": true
+}

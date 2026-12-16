@@ -1,0 +1,27 @@
+{
+ "id": "declanchidlow/koreader-jellyfin-plugin",
+ "title": "Jellyfin：閱讀自架伺服器上的書",
+ "description": "Jellyfin 外掛把 KOReader 連上你的 Jellyfin 媒體伺服器，讓你瀏覽書庫、下載書籍並同步閱讀進度。說明設定方式。",
+ "tagline": "從 Jellyfin 伺服器瀏覽和下載書籍，並同步閱讀進度",
+ "summary_md": "## Jellyfin 外掛能做什麼\n\nJellyfin 是很受歡迎的免費媒體伺服器，很多人在家裡架來放電影、影集和音樂。它也能放書庫，但要把那些書放進電子書閱讀器，以前得先在電腦上下載。這個外掛讓 KOReader 直接連上你的 Jellyfin 伺服器。登入、瀏覽書庫、下載想讀的書，你的進度還會同步回伺服器。\n\n這是獨立專案，並未獲得 Jellyfin 或 KOReader 的背書。\n\n## 登入\n\n打開「工具」並選 Jellyfin，它可能在選單的第二頁。在 Login 下選 Configure Server，輸入伺服器網址，記得包含開頭的 http:// 或 https://。接著用帳號密碼登入，或用 Quick Connect：Jellyfin 會在電子書閱讀器上顯示一組短碼，你在另一台已登入的裝置上核准，就不必在電子紙鍵盤上打密碼。\n\n## 瀏覽與下載\n\n選 Browse Books，挑一個書庫，再挑一本書。清單可以篩選和排序，下載前也能看書的詳細資料。按 Download 就會把書存到裝置上，存放的資料夾可以在外掛設定中選擇。之後它就像其他書一樣在 KOReader 中打開。\n\n## 進度與已讀\n\n你的閱讀進度會在 KOReader 和 Jellyfin 伺服器之間同步，書也可以標為已讀。如果你也在其他裝置上透過 Jellyfin 閱讀，就能看到讀到哪裡。\n\n## 快速存取\n\n外掛可以在 KOReader 的頂部選單加上自己的分頁，讓你的 Jellyfin 書庫一點就到。在外掛選單中勾選 Show plugin on top menu，並在提示時重新啟動。如果你使用自訂的選單順序檔，作者也說明了如何把分頁加進去。\n\n## 適合誰\n\n適合已經架設 Jellyfin 伺服器放媒體、也把電子書放在那裡，又想在 KOReader 中閱讀而不必手動搬檔案的人。如果你的書放在專門的書籍伺服器上，有其他外掛可用；但對有 Jellyfin 的家庭來說，這讓一切集中在一處。",
+ "install_md": "把 `jellyfin.koplugin` 資料夾複製到 `koreader/plugins/`，然後重新啟動 KOReader。打開「工具 → Jellyfin」，在 Login 下設定你的伺服器。",
+ "faq": [
+  {
+   "q": "可以不打密碼就登入嗎？",
+   "a": "可以。使用 Quick Connect，從另一台已登入 Jellyfin 的裝置核准代碼。"
+  },
+  {
+   "q": "會同步我的閱讀進度嗎？",
+   "a": "會。進度在 KOReader 和你的 Jellyfin 伺服器之間同步。"
+  },
+  {
+   "q": "下載的書存在哪裡？",
+   "a": "存在你可以在外掛選單中設定的下載資料夾。"
+  },
+  {
+   "q": "它是 Jellyfin 官方外掛嗎？",
+   "a": "不是。它是獨立專案，並未獲得 Jellyfin 或 KOReader 的背書。"
+  }
+ ],
+ "source_sha": "b192e4e58252cc6cb23d7bd482b8ccf3fe53e66530d111da0612342b3293fee0"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "toastiez/pagenotes",
+ "title": "Page Notes KOReader Plugin: Stickers and Notes on the Page",
+ "description": "Page Notes lets you put text notes and stickers anywhere on a page in KOReader. They stick to the words, so they move with the text when you change the font.",
+ "tagline": "Put text notes and stickers anywhere on the page; they stay with the words when the text reflows",
+ "summary_md": "## What Page Notes does\n\nPaper books invite scribbles: a doodle in the margin, a smiley next to a funny line, a stern \"no\" under a character's bad decision. E-readers usually don't. Page Notes brings that back to KOReader. It lets you place text notes and stickers anywhere on a page, as playful or as serious as you like.\n\nThe clever part is that notes stick to the words, not to a spot on the screen. In an EPUB, each note is tied to a word in the same way KOReader ties highlights, and its distance from that word is measured in lines. Change the font size and your notes move with the text instead of ending up over the wrong paragraph. PDFs and other fixed-layout files have their own handling.\n\n## Adding notes\n\nThe quickest way is to select a few words as if to highlight them and choose Note / sticker in the popup; the note lands just under the words. You can also assign actions to gestures, to add a note, edit notes, or hide all notes for clean reading and bring them back, or use the Page notes entry under More tools.\n\nThe popup offers a text note or a grid of stickers, grouped in packs. Once a note is placed you are in edit mode: drag it, turn it in small steps, make it bigger or smaller, nudge it with arrow buttons for the last few pixels, change the text, font, alignment and box width, or delete it. Tap Done, and notes become part of the page; normal taps go back to the book, so you won't move a sticker by accident.\n\n## Your own stickers\n\nMake a folder for each pack and drop PNG, JPG or SVG images in it; the folder name becomes the pack name. The author's tips: use transparent PNGs, keep them a few hundred pixels wide, and prefer black lines and flat greys, since soft shading turns speckly on e-ink. The plugin also cleans every sticker before drawing it. Packs can be switched on and off, and your own packs live outside the plugin folder so updates don't touch them.\n\n## Where things are saved\n\nNotes are stored with the book's highlights in KOReader's own book records, so anything that backs up your highlights backs up your notes too. A menu option clears all notes from one book.\n\n## Good to know\n\nThe author built and tested it on a Kindle Paperwhite and expects it to work wherever KOReader runs. They note that it was made with the help of an AI tool, and that most of the bundled stickers are not their own drawings.\n\n## Who it suits\n\nIt suits readers who like to react to books visually, journal-style readers, and anyone who misses writing in the margins.",
+ "install_md": "Copy the `pagenotes.koplugin` folder into `koreader/plugins/` and restart KOReader. Select a few words and choose Note / sticker.",
+ "faq": [
+  {
+   "q": "Do notes stay in place if I change the font size?",
+   "a": "Yes. In EPUB books each note is tied to a word, so it moves with the text."
+  },
+  {
+   "q": "Can I add my own stickers?",
+   "a": "Yes. Put PNG, JPG or SVG images in a pack folder; each folder becomes a pack."
+  },
+  {
+   "q": "Can I hide the notes while reading?",
+   "a": "Yes. The show / hide action hides them all and brings them back."
+  },
+  {
+   "q": "Where are my notes saved?",
+   "a": "With the book's highlights in KOReader's book records, so they are backed up the same way."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Text notes and stickers anywhere on the page; tied to words, move with font changes",
+   "source": "README intro; How the sticking works"
+  },
+  {
+   "claim": "Built on Kindle Paperwhite 6 (12th gen); should work anywhere",
+   "source": "README intro"
+  },
+  {
+   "claim": "Made with Claude + testing; stickers mostly not the author's (from popular WhatsApp stickers, Quby, two memes)",
+   "source": "README intro; Included stickers"
+  },
+  {
+   "claim": "Packs: basic (12 shapes), Emoji (80+)",
+   "source": "README Included stickers"
+  },
+  {
+   "claim": "Open via highlight popup Note / sticker; gestures (add, edit, show/hide); More tools > Page notes",
+   "source": "README Opening it"
+  },
+  {
+   "claim": "Edit mode: drag, rotate 15°, size, width, arrow nudges, text, font, align, box, delete",
+   "source": "README Edit mode"
+  },
+  {
+   "claim": "Own packs: PNG, JPG, SVG; koreader/pagenotes/packs/ survives updates; sticker cleaning; pack toggles",
+   "source": "README Adding your own stickers"
+  },
+  {
+   "claim": "Notes saved in the book's .sdr metadata.lua with highlights; delete all notes in this book",
+   "source": "README Where everything lives"
+  },
+  {
+   "claim": "No zip in the GitHub release; our server has a zip built from the source",
+   "source": "Catalog; server check"
+  },
+  {
+   "claim": "Category changed from sync to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "9822604d971fc67984e78bcfb989152dcfa061722b33767695b39797509d9394",
+ "approved": true
+}

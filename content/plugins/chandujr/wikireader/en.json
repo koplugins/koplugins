@@ -1,0 +1,58 @@
+{
+ "id": "chandujr/wikireader",
+ "title": "WikiReader KOReader Plugin: Wikipedia Articles as Books",
+ "description": "WikiReader opens Wikipedia articles in KOReader as cleanly formatted books, with search, the main page, featured articles, bookmarks and saving to your library.",
+ "tagline": "Read Wikipedia articles as cleanly formatted books, with search, featured articles and bookmarks",
+ "summary_md": "## What WikiReader does\n\nKOReader has a built-in Wikipedia lookup, useful for checking a word or a name while reading, but it shows articles in a small popup with plain formatting. WikiReader is made for reading Wikipedia properly. It opens an article as a formatted e-book, so you get KOReader's full reading experience: your fonts, margins, page turns, highlights and table of contents.\n\nArticles open straight away, without saving files first. Behind the scenes each one becomes a temporary EPUB in KOReader's cache folder. The cache keeps the ten most recent articles, newer ones replacing older ones, so it never grows out of hand.\n\n## Finding something to read\n\n- **Search** Wikipedia for any article.\n- **Read the main page**, Wikipedia's daily front page with news, anniversaries and the article of the day, in English, Spanish, German, Japanese, French, Russian, Italian, Polish, Chinese and Portuguese.\n- **Browse featured articles**, the encyclopedia's best-written pieces; the full featured article list is available in English.\n\nIt is a good way to turn spare minutes on an e-reader into reading about something new, or to dig deeper into a subject that came up in a book.\n\n## Keeping articles\n\nBookmark articles to come back to them later. If an article deserves a permanent place, save it as a book in your library, where it stays like any other EPUB, readable offline and with your highlights. Gestures give quick access to the plugin.\n\n## Opening it\n\nWikiReader appears under the Search button in KOReader's top menu. Reading articles needs a Wi-Fi connection; articles you have saved to your library can be read anywhere.\n\n## Good to know\n\nBecause opened articles are temporary files, an article you have not saved may disappear from the cache once ten newer ones have been opened. Save anything you want to keep. Formatting is cleaner than the built-in lookup, but very complex pages with large tables may still look simpler than on the website.\n\n## Who it suits\n\nIt suits curious readers, students and anyone who likes to wander through Wikipedia, now on a screen that is comfortable for long articles.",
+ "install_md": "Copy the `wikireader.koplugin` folder to `koreader/plugins` and restart KOReader. Open WikiReader from the Search button in the top menu.",
+ "faq": [
+  {
+   "q": "How is it different from KOReader's Wikipedia lookup?",
+   "a": "It opens articles as formatted books with KOReader's full reading features, instead of a small popup."
+  },
+  {
+   "q": "Can I keep an article?",
+   "a": "Yes. Bookmark it, or save it as a book in your library."
+  },
+  {
+   "q": "Which languages are supported?",
+   "a": "The main page is available in ten languages, including English, German, Japanese and Chinese. Featured articles are fully supported in English."
+  },
+  {
+   "q": "Does it need Wi-Fi?",
+   "a": "Yes, to open articles. Articles saved to your library can be read offline."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Wikipedia articles as formatted books; cleaner than built-in lookup",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Opened as EPUB without saving; temporary EPUB in cache; at most 10 kept",
+   "source": "README Features; Note"
+  },
+  {
+   "claim": "Search; main page in English, Spanish, German, Japanese, French, Russian, Italian, Polish, Chinese, Portuguese; featured articles fully in English only",
+   "source": "README Features"
+  },
+  {
+   "claim": "Bookmarks; save as book in library; gestures",
+   "source": "README Features"
+  },
+  {
+   "claim": "Search button in the top menu",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Category changed from dictionary to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "51bb02d82888dfeb3e82abb64aff141d2429d4f330f85dadd7c79accad45d245",
+ "approved": true
+}

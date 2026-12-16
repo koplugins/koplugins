@@ -1,0 +1,27 @@
+{
+ "id": "omer-faruq/kotranslate",
+ "title": "KoTranslate：自選翻譯服務",
+ "description": "KoTranslate 把 KOReader 的翻譯按鈕換成可選的翻譯服務，包括 DeepL、LibreTranslate，以及透過 Android App 的離線模式。",
+ "tagline": "可選 DeepL、LibreTranslate 等服務，或用 Android App 離線翻譯",
+ "summary_md": "## KoTranslate 能做什麼\n\nKOReader 能翻譯畫線的段落，但只能用 Google 翻譯，而且只能在線上。KoTranslate 讓你選擇翻譯服務，並把畫線選單中的翻譯按鈕換成它自己的，所以你的習慣不變：選取文字，點「翻譯」。\n\n## 翻譯服務\n\n- 透過 KOReader 內建連線的 **Google 翻譯**，這是預設。\n- 透過 Android 版 KOTranslate 搭配 App 的**離線翻譯**，使用 Google 的裝置端翻譯模型。下載語言模型後就不需要網路。\n- **不需金鑰的免費線上服務：**Lingva、MyMemory，以及也能自己架設的 LibreTranslate。\n- **使用你自己 API 金鑰的服務：**DeepL、Google Cloud、Microsoft Azure 和 Yandex，其中有些提供相當寬裕的免費額度。\n\n支援超過五十種語言。每一次翻譯都存在本機快取中，所以再次查同一段落時會立刻出現，也不需要連線。\n\n## 在任何電子書閱讀器上離線翻譯\n\n搭配的 App 讓離線翻譯成為可能。在執行 KOReader 的 Android 裝置上，把 App 裝在同一台裝置、啟動它的伺服器、下載需要的語言，外掛就會自動找到它。在 Kobo 或 Kindle 上，則在同一個 Wi-Fi 下的 Android 手機上執行 App，並把手機的位址輸入外掛。電子書閱讀器會把文字送到手機，由手機在不使用網路的情況下翻譯。你也能從 KOReader 查看和管理 App 中安裝的語言。\n\n## 設定方式\n\n外掛把設定存在自己資料夾中的一個設定檔裡，在電腦上很容易編輯。複製範例檔來建立它；如果略過這一步，外掛會自動建立一個預設檔。你可以在這個檔案中加入 API 金鑰、設定 App 的位址、選擇語言，以及開關快取。許多設定也能從外掛選單中更改。外掛完全以 Lua 寫成，不需要在電子書閱讀器上安裝其他程式。\n\n## 適合誰\n\n適合閱讀外文書、想要比預設更好的翻譯（例如 DeepL）的讀者，以及希望沒有 Wi-Fi 也能翻譯的人。離線模式需要一台 Android 裝置來執行搭配的 App。",
+ "install_md": "把 `kotranslate.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾。在資料夾中把 `kotranslate_configuration_sample.lua` 複製成 `kotranslate_configuration.lua`，需要的話加入 API 金鑰，然後重新啟動 KOReader。",
+ "faq": [
+  {
+   "q": "可以不用網路翻譯嗎？",
+   "a": "可以，透過 Android 版 KOTranslate 搭配 App，裝在同一台裝置或同一個 Wi-Fi 下的手機上。"
+  },
+  {
+   "q": "需要 API 金鑰嗎？",
+   "a": "Google 翻譯、Lingva、MyMemory 和 LibreTranslate 不需要。DeepL、Google Cloud、Azure 和 Yandex 需要你自己的金鑰。"
+  },
+  {
+   "q": "它會改變翻譯按鈕嗎？",
+   "a": "會。它取代畫線選單中 KOReader 內建的翻譯按鈕。"
+  },
+  {
+   "q": "翻譯會儲存嗎？",
+   "a": "會。翻譯存在本機快取中，再次查詢會立刻出現。"
+  }
+ ],
+ "source_sha": "ba069cf48c8c2eb9a83e85115959f5d2c1b5a446de15715e5235e886f3732584"
+}

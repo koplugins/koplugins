@@ -1,0 +1,70 @@
+{
+ "id": "gytwo/cloudlibrary",
+ "title": "Cloud Library KOReader Plugin: Sync Books and Notes",
+ "description": "Cloud Library syncs your books, highlights, notes and reading progress between KOReader devices through your own cloud storage, with a smart merge mode.",
+ "tagline": "Sync books, highlights, notes and progress between KOReader devices through your own cloud storage",
+ "summary_md": "## What Cloud Library does\n\nKOReader keeps everything it knows about a book, its highlights, notes, bookmarks, reading progress and status, in a small metadata file stored next to the book or in a central folder. Cloud Library syncs those files, and the books themselves, between your KOReader devices through cloud storage you already use. Read on your Kobo at home and your phone on the train, and your notes and progress follow.\n\n## How it works\n\nThe plugin uses KOReader's own cloud storage feature, so first add an account under Tools, Cloud Storage, such as Dropbox, WebDAV or FTP. Then, in Cloud Library's settings, choose a cloud folder for the metadata files, and optionally a separate one for the books. Every device must use the same cloud folder, the same naming rule and the same local metadata folder setting, so that files match up.\n\n## Uploading and downloading\n\nUploading sends a book's metadata file to the cloud, replacing any copy already there. Downloading offers two modes:\n\n- **Overwrite** replaces the local file with the cloud copy; you can choose to keep your local document settings such as font and margins.\n- **Merge** combines both sides. All annotations from both devices are kept, merged, de-duplicated and sorted. For reading status the more advanced one wins, finished over reading over unread; for progress, the furthest position wins; your local document settings stay as they are.\n\nBooks themselves can be uploaded and downloaded too, for a complete library on every device. A book that already exists locally is skipped rather than overwritten, and a sync log records what happened.\n\n## Many books at once\n\nSelect books in the file browser and run metadata or book sync for all of them, or set up gestures that enter selection mode and run the sync. Metadata can also be synced automatically.\n\n## Naming\n\nCloud files can be named after the original file name, the book title (the default) or title and author. Keep the same rule on every device.\n\n## Who it suits\n\nIt suits readers with more than one KOReader device who want their highlights, notes and progress everywhere, using storage they control, without a dedicated sync server. The menus are in English and Chinese.",
+ "install_md": "Copy the `cloudlibrary.koplugin` folder into KOReader's plugins folder and restart KOReader. Add a cloud storage account, then choose the cloud folders under Tools, Cloud Library, Settings.",
+ "faq": [
+  {
+   "q": "Which cloud services does it support?",
+   "a": "The ones KOReader's cloud storage supports, such as Dropbox, WebDAV and FTP."
+  },
+  {
+   "q": "Will merging lose any highlights?",
+   "a": "No. Merge keeps annotations from both devices, removes duplicates and sorts them."
+  },
+  {
+   "q": "Which progress wins when two devices differ?",
+   "a": "In merge mode, the furthest reading position and the most advanced reading status."
+  },
+  {
+   "q": "Can it sync the books too?",
+   "a": "Yes. Books can be uploaded and downloaded in batches, not just their metadata."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sync",
+ "facts": [
+  {
+   "claim": "Sync books and metadata (annotations, progress) between devices via metadata files",
+   "source": "README Introduction; Principle"
+  },
+  {
+   "claim": "Batch upload/download of books",
+   "source": "README Principle"
+  },
+  {
+   "claim": "Prerequisite: Tools > Cloud Storage account; Tools > Cloud Library > Settings cloud folders; same folder on all devices; same metadata folder setting",
+   "source": "README Prerequisites"
+  },
+  {
+   "claim": "Naming: filename / title (default) / title_author",
+   "source": "README Cloud Naming Rules"
+  },
+  {
+   "claim": "Upload overwrites cloud copy",
+   "source": "README Metadata Upload Backup"
+  },
+  {
+   "claim": "Download Overwrite (option to keep local document settings) or Merge (annotations merged, status priority, furthest progress, local settings kept)",
+   "source": "README Metadata Download Update"
+  },
+  {
+   "claim": "Book download skips existing local files; sync log",
+   "source": "README Book Synchronization"
+  },
+  {
+   "claim": "Batch via selection mode or gestures; automatic metadata sync",
+   "source": "README Batch Synchronization; Automatic Sync"
+  },
+  {
+   "claim": "Locales: zh_CN plus English",
+   "source": "Hosted zip"
+  }
+ ],
+ "readme_sha": "6e0fc6ac39cf4a41becd7e58c665ccca8a1cbb88d5880d9ada2b59e9533e1fa4",
+ "approved": true
+}

@@ -1,0 +1,74 @@
+{
+ "id": "zhouwt/pinyin",
+ "title": "Pinyin KOReader Plugin: Pinyin Above Chinese Characters",
+ "description": "Pinyin puts pinyin with tone marks above Chinese characters in KOReader, like Kindle's Word Wise for Chinese, and can annotate only the rarer characters.",
+ "tagline": "Shows pinyin with tone marks above Chinese characters, only for the rarer ones if you like",
+ "summary_md": "## What Pinyin does\n\nReading Chinese means meeting characters you cannot pronounce, whether you are a learner, a child, or a native reader facing a rare character. Kindle's own software has a feature that shows pinyin above unfamiliar characters. This plugin brings the same idea to KOReader: it places pinyin, with tone marks, above the Chinese characters on the page.\n\nThe pinyin is drawn on screen, over the page, so your book files are not changed. Turn a page and the new page is annotated automatically; turn the plugin off and the annotations disappear.\n\n## Only the characters you need\n\nAnnotating every character makes a page crowded, so the plugin works in levels, like Kindle's version. Characters are ranked by how common they are, following the official order of China's standard table of general-use characters. Level one annotates only the rarest characters, level three, the default, marks the less common ones, and level five annotates everything. You can move between levels from the plugin's menu with the arrow buttons.\n\nThe built-in data covers all 8105 characters of that standard table, each with its pinyin and rank, and you can add characters of your own.\n\n## Style and speed\n\nYou can change the size of the pinyin and choose black or dark grey, the latter closer to Kindle's look. The author advises raising the size when you first use it, because the default can be too small to show fully on many screens. Pinyin always sits above the characters. Drawing has been optimised so that pages without rare characters cost almost nothing, and ordinary pages turn noticeably faster than in early versions.\n\n## Formats\n\nThe author has tested EPUB, DOCX and HTML files and recommends EPUB; other formats may not show pinyin.\n\n## Good to know\n\nThe plugin is free and open source, and the author warns that it is being resold by others online: the official download is always free. Optional debug logs and diagnostics can be switched on in a configuration file to find out why a character was not annotated. The menus are in Chinese.\n\n## Who it suits\n\nIt suits learners of Chinese, parents reading Chinese books with children, and anyone who sometimes meets a character they cannot read aloud.",
+ "install_md": "Copy the `pinyin.koplugin` folder into `koreader/plugins/` and restart KOReader. Open a Chinese book and turn on pinyin from the Tools menu.",
+ "faq": [
+  {
+   "q": "Does it change my book?",
+   "a": "No. The pinyin is drawn on screen only."
+  },
+  {
+   "q": "Can it annotate only difficult characters?",
+   "a": "Yes. Choose a level from one to five; the default marks the less common characters."
+  },
+  {
+   "q": "Why does the pinyin look cut off?",
+   "a": "The default size can be too small. Increase the pinyin size in the menu."
+  },
+  {
+   "q": "Which formats work?",
+   "a": "EPUB is recommended. DOCX and HTML have also been tested."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Imitates Kindle 生字注音; pinyin with tones above each character",
+   "source": "README intro; 功能"
+  },
+  {
+   "claim": "Levels 1-5 by rank from 通用规范汉字表 order; default 3; arrows in menu",
+   "source": "README 功能; 标注等级说明"
+  },
+  {
+   "claim": "8105 characters with pinyin and rank; custom characters can be added",
+   "source": "README 功能"
+  },
+  {
+   "claim": "Size and colour (black/dark grey); position fixed above; author advises size ≥ 26 at first",
+   "source": "README 功能; 使用 table"
+  },
+  {
+   "claim": "Auto redraw on page turn; cleared when off; performance optimisation",
+   "source": "README 功能"
+  },
+  {
+   "claim": "Tested EPUB / DOCX / HTML; EPUB recommended",
+   "source": "README intro"
+  },
+  {
+   "claim": "Free GPL-3.0; warning about resellers on Xiaohongshu",
+   "source": "README notice"
+  },
+  {
+   "claim": "Debug log and diagnostics hidden by default via config.lua",
+   "source": "README 使用; 高级配置"
+  },
+  {
+   "claim": "Tools > 汉字拼音 (Pinyin) > 开启拼音标注; folder must be named pinyin.koplugin",
+   "source": "README 安装"
+  },
+  {
+   "claim": "Category changed from other to dictionary (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1bb85168082ef7b34cc26f66108e8c58014608bc046ff8d675b4bea16e81d6c5",
+ "approved": true
+}

@@ -1,0 +1,82 @@
+{
+ "id": "beater-studios/ink_knight",
+ "title": "Ink Knight KOReader Plugin: Chess Offline and on Lichess",
+ "description": "Ink Knight brings chess to KOReader: play the built-in engine, solve puzzles and study offline, or play live and correspondence games with your Lichess account.",
+ "tagline": "Chess on e-ink: an offline engine, puzzles and lessons, plus live and correspondence games on Lichess",
+ "summary_md": "## What Ink Knight does\n\nChess and e-ink go well together. A board is a still picture, moves come one at a time, and an e-reader is easy on the eyes for a long think. Ink Knight is a full chess app inside KOReader. It works offline, with an engine and puzzles that need no account, and online with your Lichess account, the popular free chess site. The first screen asks how you want to play; Ink Knight talks to Lichess only when you pick the online side. Ink Knight is not an official Lichess product.\n\n## Without internet\n\nPlay Stockfish, the well-known chess engine, which comes with the plugin and runs on the e-reader at eight levels from beginner to full strength, in standard chess or Chess960. Choose your colour, take back moves, ask for hints and continue later. Two people can also play on one device, with a clock if you like. Thousands of puzzles come with the plugin, at the difficulty you choose; larger puzzle packs are available from the author's release page. After a game, the engine can go over it with you.\n\n## With Lichess\n\n- **Play** rapid, classical and correspondence games, challenge a friend, or play the Lichess computer. Several games can run at once, and the list shows whose turn it is.\n- **Puzzles** by theme and opening, with a supply kept on the device to solve offline; results go to Lichess when Wi-Fi returns.\n- **Review** your games move by move with Lichess's evaluation and the most played moves.\n- **Broadcasts** of over-the-board tournaments, live or finished, and **studies** saved for offline reading.\n- **Players:** search, see who you follow, profiles and rating charts.\n\nBullet games and tournaments are left out, as e-ink is too slow for them, and the engine never helps in a Lichess game, which would be cheating.\n\n## Connecting your account\n\nInk Knight uses a personal Lichess token that only you create and can revoke. A QR code opens the token page on your phone with the right permissions ticked; then you paste the token into the e-reader from your phone over Wi-Fi. Optional permissions can be left out, and the plugin explains what each one is for.\n\n## Look and feel\n\nChoose from five board styles, including the hatched squares of printed diagrams and colour styles for colour e-ink, and seven piece sets. If the device sleeps with Ink Knight open, the sleep screen shows your game. The menus are in English, Portuguese or Spanish.\n\n## Who it suits\n\nIt suits chess players who want to play, train or follow tournaments on a calm screen, with or without a Lichess account.",
+ "install_md": "Extract the `ink_knight.koplugin` folder into `koreader/plugins/` and restart KOReader. Open Ink Knight from the Tools menu.",
+ "faq": [
+  {
+   "q": "Can I play without internet?",
+   "a": "Yes. The Stockfish engine, two-player games and the bundled puzzles all work offline."
+  },
+  {
+   "q": "Do I need a Lichess account?",
+   "a": "Only for online play, Lichess puzzles with your history, broadcasts and studies. Offline play needs no account."
+  },
+  {
+   "q": "Is it an official Lichess app?",
+   "a": "No. It has no ties to Lichess."
+  },
+  {
+   "q": "Can I play bullet or blitz?",
+   "a": "Bullet is left out because e-ink is too slow. Blitz is only available through a direct challenge."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Chess offline and on Lichess; not an official Lichess product",
+   "source": "README intro; note"
+  },
+  {
+   "claim": "First page asks online or offline; Lichess contacted only if online",
+   "source": "README What it does"
+  },
+  {
+   "claim": "Online: rapid, classical, correspondence, challenges (blitz or unlimited), Lichess computer, Chess960; several games at once",
+   "source": "README Play; Several games"
+  },
+  {
+   "claim": "Puzzles offline with sync later; themes, openings, history",
+   "source": "README Puzzles"
+  },
+  {
+   "claim": "Review with evaluation and most played moves; broadcasts; studies offline; players",
+   "source": "README Review; Broadcasts; Studies; Players"
+  },
+  {
+   "claim": "Offline Stockfish, 8 levels, Chess960, undo, hints; two players on one device; 5000 bundled puzzles; larger packs 20000/50000",
+   "source": "README Without internet; Installation"
+  },
+  {
+   "claim": "Five board styles (hatched, three colour), seven piece sets; sleep screen shows the game",
+   "source": "README Your board; Sleep screen"
+  },
+  {
+   "claim": "Excluded: bullet, tournaments, engine help in Lichess games, bots",
+   "source": "README What stays out"
+  },
+  {
+   "claim": "Personal token via QR code; optional scopes",
+   "source": "README Connect your account"
+  },
+  {
+   "claim": "English, Portuguese, Spanish",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Tools > Ink Knight",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Category changed from tools to other (games) (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "85a22e086f38eb4456e97a78db98b9f6f2203dce1dbf2856e8371aee2f1484cc",
+ "approved": true
+}

@@ -1,0 +1,62 @@
+{
+ "id": "omer-faruq/kotranslate",
+ "title": "KoTranslate KOReader Plugin: Choose Your Translation Service",
+ "description": "KoTranslate replaces KOReader's Translate button with a choice of services, including DeepL, LibreTranslate and offline mode through an Android app.",
+ "tagline": "Translate with DeepL, LibreTranslate, Azure and more, or offline through an Android companion app",
+ "summary_md": "## What KoTranslate does\n\nKOReader can translate a highlighted passage, but only through Google Translate and only online. KoTranslate gives you a choice of translation services and replaces the Translate button in the highlight menu with its own, so you keep the same habit: select text, tap Translate.\n\n## The services\n\n- **Google Translate** through KOReader's built-in connection, the default.\n- **Offline translation** through the KOTranslate companion app for Android, which uses Google's on-device translation models. No internet needed once the language models are downloaded.\n- **Free online services without a key:** Lingva, MyMemory and LibreTranslate, which you can also host yourself.\n- **Services with your own API key:** DeepL, Google Cloud, Microsoft Azure and Yandex. Some of them have generous free tiers.\n\nOver fifty languages are supported. Every translation is stored in a local cache, so looking up the same passage again is instant and needs no connection.\n\n## Offline on any e-reader\n\nThe companion app makes offline translation possible. On an Android device running KOReader, install the app on the same device, start its server, download the languages you need, and the plugin finds it automatically. On a Kobo or Kindle, run the app on an Android phone on the same Wi-Fi and enter the phone's address in the plugin. The e-reader then sends text to the phone, which translates it without using the internet. From KOReader you can also see and manage the languages installed in the app.\n\n## Setting it up\n\nThe plugin keeps its settings in one configuration file inside its folder, easy to edit on a computer. Copy the sample file to create it; if you skip that, the plugin creates a default file. The file is where you add API keys, set the companion app's address, choose languages and turn the cache on or off. Many of these settings can also be changed from the plugin's menu. The plugin is written purely in Lua, with no extra programs to install on the e-reader.\n\n## Who it suits\n\nIt suits readers of foreign-language books who want better translations than the default, such as DeepL, and readers who want translation to work without Wi-Fi. For offline mode you need an Android device for the companion app.",
+ "install_md": "Copy the `kotranslate.koplugin` folder into KOReader's plugins folder. In it, copy `kotranslate_configuration_sample.lua` to `kotranslate_configuration.lua`, add any API keys, and restart KOReader.",
+ "faq": [
+  {
+   "q": "Can it translate without internet?",
+   "a": "Yes, through the KOTranslate Android companion app, on the same device or on a phone on the same Wi-Fi."
+  },
+  {
+   "q": "Do I need an API key?",
+   "a": "Not for Google Translate, Lingva, MyMemory or LibreTranslate. DeepL, Google Cloud, Azure and Yandex need your own key."
+  },
+  {
+   "q": "Does it change the Translate button?",
+   "a": "Yes. It replaces KOReader's built-in Translate button in the highlight menu."
+  },
+  {
+   "q": "Are translations saved?",
+   "a": "Yes. They are cached locally, so repeated lookups are instant."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "9 providers: default Google, offline companion (Google ML Kit), DeepL, Google Cloud, Azure, Yandex, Lingva, MyMemory, LibreTranslate",
+   "source": "README Features"
+  },
+  {
+   "claim": "56 languages; SQLite cache; overrides built-in Translate button",
+   "source": "README Features"
+  },
+  {
+   "claim": "Auto-detects localhost:8787 on Android; external phone on same Wi-Fi for Kobo/Kindle",
+   "source": "README Features; Quick Start"
+  },
+  {
+   "claim": "Remote language management of companion app",
+   "source": "README Features"
+  },
+  {
+   "claim": "Single config file; sample kotranslate_configuration_sample.lua; default created if skipped",
+   "source": "README Installation Step 2"
+  },
+  {
+   "claim": "Pure Lua, no binaries",
+   "source": "README Features"
+  },
+  {
+   "claim": "Menu → Plugins → KoTranslate",
+   "source": "README Step 3"
+  }
+ ],
+ "readme_sha": "9f8240ad3304cc4fab21db0804fddbd1b1e993a471141c7585ab2ce2213c700a",
+ "approved": true
+}
