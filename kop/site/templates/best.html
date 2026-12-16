@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+{% block main %}
+<article class="prose text-page">
+  <h1>{{ h1 }}</h1>
+  {{ intro_html|safe }}
+  {{ body_html|safe }}
+</article>
+<section class="section">
+  <h2>{{ t.best_categories_heading }}</h2>
+  <ul class="toc">{% for c in tiles %}<li><a href="{{ c.url }}" data-count="{{ c.count }}"><span>{{ c.label }}</span><span class="lead" aria-hidden="true"></span><span class="toc-n">{{ c.count }}</span></a></li>{% endfor %}</ul>
+  <p class="more"><a href="{{ prefix }}/plugins">{{ t.all_plugins_link.format(n=total) }}</a></p>
+</section>
+{% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
+{% endblock %}

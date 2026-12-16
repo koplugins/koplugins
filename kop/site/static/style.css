@@ -131,6 +131,8 @@ h3 { font-size: 19px; margin: 28px 0 8px; }
 .prose h2 { margin-top: 44px; }
 .intro { margin-bottom: 28px; }
 .text-page { padding-top: 56px; }
+.prose .picks { margin: 20px 0 12px; }
+.prose .picks .plugin-row, .prose .picks p { line-height: inherit; }
 .text-page h1 { font-size: clamp(34px, 5vw, 44px); margin: 0 0 24px; }
 .faq details { border-top: 1px solid var(--rule); padding: 10px 0; }
 .faq summary { cursor: pointer; font-weight: 600; }

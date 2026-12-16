@@ -59,6 +59,7 @@ class Data:
 
 
 NOT_PAGES = ("/api/", "/download/", "/static/", "/auth/")
+PICKS_RE = re.compile(r"<p>\[\[plugins:([^\]]*)\]\]</p>")  # a paragraph that is only [[plugins: a/b, c/d]]
 
 
 def md(text: str | None, lang: str = "en") -> str:
@@ -114,6 +115,8 @@ class Builder:
         static = HERE / "static"
         files = sorted(static.iterdir()) if static.exists() else []
         self.static_v = hashlib.sha256(b"".join(f.read_bytes() for f in files if f.is_file())).hexdigest()[:10]
+        best = self.doc_for("page", "best", "en")
+        self.best_path = best.get("path") if best else None  # the nav links to it only once it is published
 
     # -- helpers ------------------------------------------------------------
 
@@ -121,7 +124,7 @@ class Builder:
         t = strings(lang)
         return {"lang": lang, "html_lang": HTML_LANG[lang], "t": t, "prefix": prefix(lang), "langs": self.d.langs,
                 "lang_names": {lg: strings(lg)["lang_name"] for lg in self.d.langs}, "static_v": self.static_v,
-                "ga_id": self.d.settings.ga_id, "year": self.d.now.year,
+                "ga_id": self.d.settings.ga_id, "year": self.d.now.year, "best_path": self.best_path,
                 "downloads_text": lambda n, t=t: t["downloads_one" if n == 1 else "downloads_other"].format(n=n),
                 "date_text": lambda iso, lang=lang: fmt_date(iso, lang),
                 "total": len(self.d.plugins),
@@ -335,7 +338,7 @@ class Builder:
         d = self.d
         for name in d.content.keys("page"):
             en = d.content.page(name, "en")
-            if name in ("home", "plugins") or not en or not en.get("path"):
+            if name in ("home", "plugins", "best") or not en or not en.get("path"):
                 continue
             for lang in d.langs:
                 doc, noindex = self.page_text(name, lang)
@@ -346,6 +349,47 @@ class Builder:
                         "jsonld": self.jsonld([], doc.get("faq"))}
                 self.write("page.html", en["path"], lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
                            body_html=md(doc.get("body_md"), lang))
+
+    def picks(self, html: str, lang: str) -> tuple[str, list[dict]]:
+        """Swap each [[plugins: owner/name, ...]] paragraph for plugin cards; return the html and every card shown.
+        Ids that aren't listed (held back, hidden, renamed away) are skipped, so the text never links to nothing."""
+        live = {p.id: p for p in self.d.plugins}
+        shown: list[dict] = []
+
+        def cards(m: re.Match) -> str:
+            ids = [i.strip() for i in m.group(1).split(",") if i.strip()]
+            views = [self.view(live[i], lang) for i in ids if i in live]
+            shown.extend(views)
+            if not views:
+                return ""
+            return self.env.get_template("partials/pick_list.html").render(views=views, **self.common(lang))
+
+        return PICKS_RE.sub(cards, html), shown
+
+    def best_pages(self) -> None:
+        """The editors' guide to the best plugins for new users, under its approved text.
+        Not built until that text exists; the nav links to it from then on."""
+        d, path = self.d, self.best_path
+        if not path:
+            return
+        for lang in d.langs:
+            t = strings(lang)
+            doc, noindex = self.page_text("best", lang)
+            intro_html, intro_cards = self.picks(md(doc.get("intro_md"), lang), lang)
+            body_html, body_cards = self.picks(md(doc.get("body_md"), lang), lang)
+            seen: dict[str, dict] = {}
+            for v in intro_cards + body_cards:
+                seen.setdefault(v["id"], v)
+            items = [{"@type": "ListItem", "position": n + 1, "name": v["name"], "url": SITE + v["url"]}
+                     for n, v in enumerate(seen.values())]
+            h1 = doc.get("h1") or doc["title"]
+            page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
+                    "alternates": {} if noindex else self.alternates("page", "best", path),
+                    "jsonld": self.jsonld([(t["breadcrumb_home"], SITE + lang_path(lang, "/")),
+                                           (h1, SITE + lang_path(lang, path))], doc.get("faq"),
+                                          [{"@type": "ItemList", "itemListElement": items}] if items else None)}
+            self.write("best.html", path, lang, page, doc=doc, h1=h1, intro_html=intro_html, body_html=body_html,
+                       tiles=self.tiles(lang))
 
     def not_found(self) -> None:
         t = strings("en")
@@ -423,6 +467,7 @@ def build_site(settings: Settings, out: Path, now: datetime, *, include_drafts: 
     b.browse_pages()
     b.category_pages()
     b.launch_pages()
+    b.best_pages()
     b.not_found()
     b.sitemaps()
     b.llms()
