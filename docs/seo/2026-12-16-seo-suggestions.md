@@ -35,6 +35,7 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
 - **Keep the fork rule** (owner: no redundant plugins). This holds even though some big plugins are forks: Assistant 694★, Storefront 460★, LocalSend 398★, X-Ray 270★ and FileBrowser 174★ (GitHub search, 2026-12-16).
 - **Not doing:** suggestions 2 (list forks) and 3 (remove stale plugins). Suggestion 5 (Bookshelf description) waits for more search data.
 - **Doing:** suggestion 1, through the weekly text session in §6.9 of the spec (`kop queue`, `kop factsheet`, `kop publish`).
+- **Cutoff (owner, 2026-12-16, after batch 3):** write texts only for featured plugins with **20 or more GitHub stars**. That leaves 112 plugins, 5 batches (four of 25, one of 12). The 76 featured plugins with 10–19 stars stay README-only and out of Google for now. Write one of them only if its downloads pick up or someone asks. In the first week (10–16 Dec) the 114 remaining plugins under 30 stars had 52 unique downloads between them.
 
 ## Progress
 
