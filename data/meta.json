@@ -17,8 +17,17 @@
  "auri3l/leadingmangazoom": {
   "category": "reading"
  },
+ "beater-studios/ink_knight": {
+  "category": "other"
+ },
+ "chandujr/wikireader": {
+  "category": "reading"
+ },
  "craftwork2720/meguru": {
   "category": "reading"
+ },
+ "declanchidlow/koreader-jellyfin-plugin": {
+  "category": "library"
  },
  "drdtr001/sidetoc": {
   "category": "reading"
@@ -62,6 +71,9 @@
  "jimdbh/kokomga": {
   "category": "library"
  },
+ "jopidovba-a11y/paperdots-for-koreader": {
+  "category": "reading"
+ },
  "jorgethefox/koreader-dynamic-panelzoom": {
   "category": "reading"
  },
@@ -89,6 +101,12 @@
  "lara-2-ko/aleph": {
   "category": "interface"
  },
+ "lena2309/pinpad_screenlock_plugin": {
+  "category": "tools"
+ },
+ "lk4d4/suwayomi": {
+  "category": "library"
+ },
  "loshady/doctorbattery": {
   "category": "tools"
  },
@@ -110,6 +128,12 @@
  "ogkevin/kobo": {
   "category": "library"
  },
+ "omer-faruq/crossword": {
+  "category": "other"
+ },
+ "omer-faruq/nonogram": {
+  "category": "other"
+ },
  "omer-faruq/readingstyle": {
   "category": "reading"
  },
@@ -121,6 +145,9 @@
  },
  "rameezk/rebind": {
   "category": "library"
+ },
+ "reuerendo/pocketbooktools": {
+  "category": "sync"
  },
  "sadke8465/koreader-custom-bookmark-manager": {
   "category": "interface"
@@ -138,6 +165,12 @@
   "category": "reading"
  },
  "stevenzamora1/reading-log": {
+  "category": "reading"
+ },
+ "the-xsx/typefolio": {
+  "category": "reading"
+ },
+ "toastiez/pagenotes": {
   "category": "reading"
  },
  "ultimatejimmy/backup": {
@@ -160,5 +193,8 @@
  },
  "yuchen971/kodashboard": {
   "category": "reading"
+ },
+ "zhouwt/pinyin": {
+  "category": "dictionary"
  }
 }
