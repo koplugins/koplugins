@@ -20,8 +20,14 @@
  "beater-studios/ink_knight": {
   "category": "other"
  },
+ "bozo22/imagebookmarks": {
+  "category": "reading"
+ },
  "chandujr/wikireader": {
   "category": "reading"
+ },
+ "craftwork2720/foldermemory": {
+  "category": "library"
  },
  "craftwork2720/meguru": {
   "category": "reading"
@@ -49,6 +55,9 @@
  },
  "evgeniy-94/telegramdownloader": {
   "category": "tools"
+ },
+ "finlater/one": {
+  "category": "reading"
  },
  "greywolf1499/opds_plus": {
   "category": "book-sources"
@@ -166,6 +175,9 @@
  },
  "stevenzamora1/reading-log": {
   "category": "reading"
+ },
+ "the-xsx/readingfolio": {
+  "category": "sleep-screen"
  },
  "the-xsx/typefolio": {
   "category": "reading"
