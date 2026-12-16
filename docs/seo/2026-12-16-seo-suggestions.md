@@ -50,6 +50,8 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `kaikozlov/acsm` (held in batch 3): its main feature is turning Adobe-DRM library loans into plain EPUB.
   - `brendanlefebvre/supersync` (skipped in batch 5): the author's README says not to use it yet; an AI-written prototype with no release. README-only until the author says it is ready.
   - `norude/tts` (skipped in batch 5): too little to say (tiny README, no release, needs a separate speech server). README-only for now.
+  - `itsparassharma/pokepal-for-kindle` (held in batch 6, owner ruling): a fan-made Pokémon pet game whose zip ships Pokémon sprites (Nintendo IP). README-only. Its draft is in the batch 6 scratch folder, not committed.
+  - `hesan1232/koobone` and `jackchensky/koocomic`: on the denylist and not live (404); `kop queue` still lists them only because `catalog.json` is from the Dec 9 crawl.
 - Seven category corrections are in `data/meta.json`. They take effect at the next `kop crawl`.
 - **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`. Translated into Japanese and Traditional Chinese, local build passed `check_site`, deployed on 2026-12-16 (`8171b79`): live sitemaps list 69 URLs per language, and 75 new URLs were sent to IndexNow.
 - **2026-12-16, batch 4:** 25 more plugins approved (owner approved all fact sheets as written) and translated; fact sheets in `drafts/factsheets-2026-12-16-batch4.txt`; 14 more category corrections in `data/meta.json`. Local build passed `check_site` with 94 URLs per language.
@@ -58,6 +60,7 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `kbarni/kinamp`: our hosted zip held only the Lua plugin folder, without the native player. Switched to GitHub downloads on 2026-12-16 (`cb4f501`: `opted_out` in `data/hosting.json`, our zip removed on the server, Cloudflare purge); its text explains the full install.
   - `artemartemenko/koreader_multiuser`: needs a user patch (`1-multiuser.lua`) besides the plugin folder. Switched to GitHub downloads with KinAMP.
 - **2026-12-16, batch 5:** 25 plugins approved (owner approved all fact sheets as written); fact sheets in `drafts/factsheets-2026-12-16-batch5.txt`; 11 more category corrections in `data/meta.json`. Translated; local build passed `check_site` with 119 URLs per language. Deployed on 2026-12-16 (`997902d`): live sitemaps list 119 URLs per language; 75 new URLs sent to IndexNow. About 60 plugins at 20+ stars remain: 3 batches (25, 25, 10).
+- **2026-12-16, batch 6:** 24 plugins approved (owner approved all fact sheets as written) and translated; local build passed `check_site` with 143 URLs per language; fact sheets in `drafts/factsheets-2026-12-16-batch6.txt`; 13 more category corrections in `data/meta.json`. PokePal held; KOOBONE and KooComic skipped (denylisted), so 33 remain at 20+ stars: batches 7 (25) and 8 (8).
 - **Not yet done:** 48 featured plugins have no prepared zip on the server (probably GitHub's unauthenticated rate limit during the single launch `kop releases` run); their first download builds one on demand. Building them ahead of time is optional.
 
 ## Suggestions, most important first
