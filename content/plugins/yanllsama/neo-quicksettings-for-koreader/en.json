@@ -1,0 +1,78 @@
+{
+ "id": "yanllsama/neo-quicksettings-for-koreader",
+ "title": "Neo QuickSettings KOReader Plugin: Your Own Quick Panel",
+ "description": "Neo QuickSettings is a customisable quick settings panel for KOReader, with an icon picker, your own buttons, favourite groups and up to four light sliders.",
+ "tagline": "A customisable quick settings panel with a visual icon picker, your own buttons and light sliders",
+ "summary_md": "## What Neo QuickSettings does\n\nPhones and tablets have a quick settings panel: swipe down and the switches you use most are right there. Neo QuickSettings gives KOReader a panel like that, and lets you decide exactly what goes in it. It builds on the QuickSettings plugin by renandeivison and on earlier work from the ZenUI and quick settings patch authors, and adds deeper customisation.\n\nOpen it from the top menu or assign it to a gesture. To change anything, long-press a button or tap the settings gear.\n\n## Buttons your way\n\n- **Visual icon picker.** Instead of typing icon names, browse a searchable screen of hundreds of icons in dark, solid and mixed styles, and tap one to assign it.\n- **Your own buttons.** Create buttons for the actions you use most. Edits are kept as a draft until you save, so you can try a change and discard it if it does not work out.\n- **Favourite groups.** Put related actions into tabbed groups, keeping the main panel tidy.\n- **Full control of the look.** Show or hide buttons, rename them, change icon size and turn borders on or off.\n\n## Light sliders\n\nUp to four sliders control the front light and warmth. Choose smooth sliding or step-by-step notches, whichever is easier to hit on your screen.\n\n## Works with SimpleUI\n\nIf you use the SimpleUI home screen, you can send your favourite shortcuts from Neo QuickSettings straight to SimpleUI's launcher.\n\n## One extra step when installing\n\nBesides copying the plugin folder, you need to copy one icon file, `neo.svg`, into KOReader's own icons folder at `koreader/icons/`. The file is inside the plugin's icons folder. Without it, the plugin's own icon will be missing from KOReader's menu.\n\n## How it compares\n\nThe original QuickSettings plugin offers a ready-made panel with sensible defaults. Neo QuickSettings is for readers who want to rebuild that panel to their own taste, with their own buttons and icons. If you just want a quick panel with little setup, the original may be simpler; if you enjoy fine-tuning, this one gives you more to work with.\n\n## Who it suits\n\nIt suits readers who change the same few settings often and want them one swipe away, arranged their own way.",
+ "install_md": "Copy the `neo_quicksetting.koplugin` folder into `koreader/plugins/`, copy `neo.svg` from the plugin's icons folder into `koreader/icons/`, and restart KOReader.",
+ "faq": [
+  {
+   "q": "How do I change a button?",
+   "a": "Long-press it, or tap the settings gear to open the appearance and button options."
+  },
+  {
+   "q": "Why is the plugin's icon missing?",
+   "a": "Copy neo.svg into KOReader's icons folder, as described in the installation steps."
+  },
+  {
+   "q": "Can I control the front light from it?",
+   "a": "Yes. Up to four sliders control brightness and warmth."
+  },
+  {
+   "q": "Is it the same as QuickSettings?",
+   "a": "It builds on QuickSettings and adds more customisation, such as an icon picker and your own buttons."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Customisable quick settings panel",
+   "source": "README intro"
+  },
+  {
+   "claim": "Visual searchable icon picker, hundreds of icons (Dark, Solid, Mixed)",
+   "source": "README Features"
+  },
+  {
+   "claim": "Custom buttons with Draft/Discard",
+   "source": "README Features"
+  },
+  {
+   "claim": "Favorite Groups as tabbed sub-menus",
+   "source": "README Features"
+  },
+  {
+   "claim": "SimpleUI integration: send shortcuts to the launcher",
+   "source": "README Features"
+  },
+  {
+   "claim": "Up to 4 sliders for frontlight and warmth; smooth or notched",
+   "source": "README Features"
+  },
+  {
+   "claim": "Hide/show buttons, labels, icon scale, borders",
+   "source": "README Features"
+  },
+  {
+   "claim": "Copy neo.svg to koreader/icons/; our zip has it at icons/neo/sample/neo.svg",
+   "source": "README Installation; server zip check"
+  },
+  {
+   "claim": "Top menu or gesture; long-press or gear to customise",
+   "source": "README Installation; Usage"
+  },
+  {
+   "claim": "Built on renandeivison/quicksettings, ZenUI (AnthonyGress), qewer33 patch",
+   "source": "README Credits"
+  },
+  {
+   "claim": "No Z-Library code found in the hosted zip",
+   "source": "Server zip check 2026-12-16"
+  }
+ ],
+ "readme_sha": "2b312340587ec785f6db5df6ab4c1181b17df1189335d462cf70b7948a63f2d2",
+ "approved": true
+}

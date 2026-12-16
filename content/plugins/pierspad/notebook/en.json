@@ -1,0 +1,78 @@
+{
+ "id": "pierspad/notebook",
+ "title": "Notebook KOReader Plugin: Handwriting and Drawing",
+ "description": "Notebook adds handwritten notebooks to KOReader for pen devices such as the Kindle Scribe, with pressure-sensitive pens, PDF annotation and export to PDF.",
+ "tagline": "Handwritten notebooks and PDF annotation for pen e-readers such as the Kindle Scribe",
+ "summary_md": "## What Notebook does\n\nPen e-readers like the Kindle Scribe are made for handwriting, but when you run KOReader, the device's own notebooks are out of reach. Notebook adds a full handwriting and drawing app inside KOReader. It was developed on the Kindle Scribe, and works on other devices with a stylus as far as KOReader supports their pens.\n\nOpen it from Tools, More tools, Notebook. A gallery holds your notebooks, organised in folders with page thumbnails. Each notebook can have many pages, on six paper templates.\n\n## Pens and tools\n\n- **Pens:** a fineliner, a pressure-sensitive fountain pen, a pencil and a highlighter.\n- **Erasers:** two modes, for whole strokes or parts of them.\n- **Shapes and text** you can edit later, and PNG or JPEG pictures placed on the page.\n- **Lasso selection** to move or change parts of a page, plus undo and redo.\n- **Zoom** to double size for small, neat writing.\n\nLong-press or double-tap a tool to change its options, and set what the stylus button does.\n\n## Annotating PDFs\n\nImport a PDF into the gallery and write on it. Your annotations are saved in a separate Notebook document, so the original PDF is never changed. That makes it useful for marking up papers, forms, sheet music or worksheets.\n\n## Getting your notes out\n\nExport a notebook to PDF, with backgrounds and annotations, or to SVG drawings. It can also export to Xournal++, a free note-taking app for computers, so you can carry on editing your handwriting on a laptop; some brush styles are approximated there. If you also use a sharing plugin for LocalSend, a free app for sending files across a home network, Notebook can send files to your phone or computer that way.\n\n## Good to know\n\nPen pressure, stylus buttons and palm rejection depend on KOReader's support for your device and its firmware. Notebooks are kept in their own folder, separate from the plugin, so updates do not touch them; the plugin can check for updates itself. The menus are in English with 13 translations. The author notes that language models helped with the code and documentation.\n\n## Who it suits\n\nIt suits Kindle Scribe owners and other pen e-reader users who want handwritten notes and PDF markup without leaving KOReader.",
+ "install_md": "Extract the `notebook.koplugin` folder into `koreader/plugins/` and restart KOReader. Open it from Tools, More tools, Notebook.",
+ "faq": [
+  {
+   "q": "Which devices does it work on?",
+   "a": "It was developed on the Kindle Scribe. Other pen devices work as far as KOReader supports their stylus."
+  },
+  {
+   "q": "Will it change my PDF files?",
+   "a": "No. Annotations are saved in a separate Notebook document and the original PDF is kept."
+  },
+  {
+   "q": "Can I export my notes?",
+   "a": "Yes. Export to PDF, SVG or Xournal++."
+  },
+  {
+   "q": "Will updating the plugin delete my notebooks?",
+   "a": "No. Notebooks are stored in their own folder, separate from the plugin."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Handwriting and drawing plugin developed on Kindle Scribe",
+   "source": "README intro"
+  },
+  {
+   "claim": "Multipage notebooks, folders, thumbnails, six paper templates",
+   "source": "README Features"
+  },
+  {
+   "claim": "Fineliner, pressure-sensitive fountain pen, pencil, highlighter, two eraser modes",
+   "source": "README Features"
+  },
+  {
+   "claim": "Shapes, editable text, PNG/JPEG images, lasso, undo/redo; 2x zoom; stylus button actions",
+   "source": "README Features"
+  },
+  {
+   "claim": "PDF annotation (separate document, original preserved); export PDF, SVG, Xournal++",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Optional sharing through LocalSend plugin",
+   "source": "README Features"
+  },
+  {
+   "claim": "English with 13 translations",
+   "source": "README Features"
+  },
+  {
+   "claim": "Tools > More tools > Notebook; notebooks in koreader/notebook/; update check",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Pen pressure, buttons, palm rejection depend on KOReader device support",
+   "source": "README Usage and compatibility"
+  },
+  {
+   "claim": "Developed with assistance from language models",
+   "source": "README AI Disclosure"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "43283bfaeb711f92bd3ccb77ba3a2e6e4c063ee417d9cb4b1a5aadc9b6be520e",
+ "approved": true
+}

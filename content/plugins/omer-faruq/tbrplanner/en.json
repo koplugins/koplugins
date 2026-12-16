@@ -1,0 +1,66 @@
+{
+ "id": "omer-faruq/tbrplanner",
+ "title": "TBR Planner KOReader Plugin: Plan Your To-Be-Read List",
+ "description": "TBR Planner keeps your to-be-read list in KOReader, with a wishlist, dated reading plans, a monthly calendar and end dates worked out from a daily page goal.",
+ "tagline": "A wishlist, dated reading plans and a monthly calendar for your to-be-read list, inside KOReader",
+ "summary_md": "## What TBR Planner does\n\nMost readers have a \"to be read\" pile that keeps growing, often tracked in a notes app, a spreadsheet or a website far from the e-reader itself. TBR Planner keeps that list inside KOReader. It separates books you would like to read someday from books you have actually scheduled, and shows your plans on a calendar.\n\nOpen it from the Tools menu. It has three tabs:\n\n- **Wishlist** for books without dates: ideas and candidates.\n- **Planned** for books with a start or end date.\n- **Calendar**, a monthly grid that shows planned books as coloured spans.\n\n## Adding books\n\nTap New in any tab to add a book by hand, with title, author, a priority number and tags such as classic or sci-fi. Faster still, long-press a book in KOReader's file browser and choose TBR Planner to add it to the wishlist, schedule it, or update an entry it already has. Books added from the file browser can be opened straight from the planner.\n\nDates can be typed with dashes, dots, slashes or spaces; the plugin tidies them up.\n\n## Planning\n\nMove a wishlist book into Planned by giving it dates. If you set a target of pages per day, the plugin works out the end date for you. The Planned tab highlights books you should be reading today with a shaded background, and greys out plans whose end date has passed, so you can see at a glance what needs attention.\n\nPlans change. The Keep duration button moves a plan earlier or later while keeping its length, so a two-week plan stays two weeks. A planned book can also go back to the wishlist if you change your mind.\n\n## Sorting and filtering\n\nThe wishlist can be sorted by priority, title or date added, and both lists can be filtered by text or tags. Tags appear with a hash sign in the lists, so a group like a book club pick or a series is easy to spot.\n\n## Who it suits\n\nIt suits readers with long to-be-read lists, readers in book clubs or reading challenges with deadlines, and anyone who likes to plan what to read next. Everything stays on the device, with no account or online service.",
+ "install_md": "Copy the `tbrplanner.koplugin` folder into KOReader's plugins folder and restart KOReader. Open it from the Tools menu; it may be on the second page.",
+ "faq": [
+  {
+   "q": "What is the difference between Wishlist and Planned?",
+   "a": "Wishlist books have no dates. Planned books have a start or end date and appear on the calendar."
+  },
+  {
+   "q": "Can it work out an end date for me?",
+   "a": "Yes. Give a daily pages target and it calculates the end date."
+  },
+  {
+   "q": "How do I add a book from my library?",
+   "a": "Long-press the book in the file browser and choose TBR Planner."
+  },
+  {
+   "q": "Can I move a plan without changing its length?",
+   "a": "Yes. Use Keep duration when editing a planned book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Wishlist (no dates), Planned (dates), Calendar monthly view",
+   "source": "README intro; Core concepts"
+  },
+  {
+   "claim": "End date from daily pages target",
+   "source": "README intro"
+  },
+  {
+   "claim": "Keep duration shifts a plan keeping its length",
+   "source": "README intro; 5.3"
+  },
+  {
+   "claim": "Tools menu, probably second page; + New button",
+   "source": "README 1"
+  },
+  {
+   "claim": "Fields: title, author, priority number, tags; dates any non-digit separator",
+   "source": "README 3.1"
+  },
+  {
+   "claim": "File Manager long-press > TBR Planner to add/plan/update",
+   "source": "README 3.2"
+  },
+  {
+   "claim": "Wishlist sort by priority, title, added; filter by text or tags; Open/Edit/Delete/Plan",
+   "source": "README 4"
+  },
+  {
+   "claim": "Planned: overdue greyed, active today shaded; Move to wishlist",
+   "source": "README 5.1-5.2"
+  }
+ ],
+ "readme_sha": "f7870b34de57930a2db75dfa58404475aa57a701c62e4bdb627a5178dbe759ed",
+ "approved": true
+}

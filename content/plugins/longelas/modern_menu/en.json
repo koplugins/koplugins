@@ -1,0 +1,70 @@
+{
+ "id": "longelas/modern_menu",
+ "title": "Modern Menu KOReader Plugin: A Kobo-Style Top Menu",
+ "description": "Modern Menu replaces KOReader's top menu with a cleaner, Kobo-inspired design with larger rows and a status bar, keeping every setting and plugin entry.",
+ "tagline": "A cleaner, Kobo-inspired top menu with larger rows and a status bar, keeping every KOReader setting",
+ "summary_md": "## What Modern Menu does\n\nKOReader's top menu holds every setting, but it is dense: small rows, tabs of tiny icons and a look more like a utility panel than an e-reader. Modern Menu redraws the same menu with a cleaner design inspired by Kobo's own software. Nothing is removed or hard-coded. It shows KOReader's real, live menu, so every built-in setting and every entry added by your plugins still works exactly as before, including long-presses for help text.\n\n## What changes\n\n- **Larger, touch-friendly rows** with clear separators and a simple high-contrast look suited to e-ink.\n- **Breadcrumbs** show where you are in nested menus, with a back button next to the title.\n- **A tab bar** with labels under the icons and the current tab in bold.\n- **Toggle switches** instead of check marks, and a scroll bar for long lists.\n\nIt also redraws less. A tap updates only the row that changed, and long lists build only the rows on screen, which keeps the menu responsive on slower e-readers.\n\n## Status bar\n\nA status bar at the top of the menu shows the time, a front light button on devices with a light, Wi-Fi, and the battery as an icon or percentage; tap the battery for battery statistics. The same bar can also be shown above the file browser if you turn that on, and it can be hidden. It never appears while you read; KOReader's own header and footer handle that.\n\n## Easy to undo\n\nA Toggle stock KOReader menu action, which can be put on a gesture, switches back to the original menu at any time and remembers your choice. Another action opens Modern Menu directly. Swiping down from the top opens it just like the original menu.\n\n## Kobold\n\nModern Menu was built to go with Kobold, a Kobo-style home screen plugin. With Kobold installed, it opens from Kobold's pages and includes a tab that takes you back to the home screen. It also works fine on its own.\n\n## Who it suits\n\nIt suits readers who find KOReader's menu cramped and want something closer to a modern e-reader, without losing any of KOReader's settings. It runs on e-ink devices and desktop versions of KOReader.",
+ "install_md": "Copy the `modern_menu.koplugin` folder into KOReader's plugins directory, restart KOReader and enable Modern Menu under Tools, More tools, Plugin management.",
+ "faq": [
+  {
+   "q": "Will my plugins still appear in the menu?",
+   "a": "Yes. Modern Menu shows KOReader's real menu, so every built-in and plugin entry works."
+  },
+  {
+   "q": "How do I go back to the original menu?",
+   "a": "Use the Toggle stock KOReader menu action, or disable the plugin."
+  },
+  {
+   "q": "Does the status bar show while reading?",
+   "a": "No. It only appears in the menu and, if you turn it on, above the file browser."
+  },
+  {
+   "q": "Do I need Kobold?",
+   "a": "No. It was designed to go with Kobold but works on its own."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Kobo-inspired replacement for stock top menu, built to complement Kobold",
+   "source": "README intro"
+  },
+  {
+   "claim": "Keeps live menu tree; every stock and plugin entry works; long-press where supported",
+   "source": "README Why; Features; Usage tips"
+  },
+  {
+   "claim": "Breadcrumbs, back button, tab bar with labels, bold selected tab, separators, toggles, scrollbar",
+   "source": "README Full menu replacement"
+  },
+  {
+   "claim": "Tap updates only the changed row; long lists build visible rows",
+   "source": "README Faster on e-ink"
+  },
+  {
+   "claim": "Status bar: time (12-hour), frontlight, Wi-Fi, battery (icon or %; opens Battery statistics); optional in file browser; can hide; never in reader",
+   "source": "README Status bar"
+  },
+  {
+   "claim": "Dispatcher actions: Modern menu; Toggle stock KOReader menu (persisted)",
+   "source": "README Escape hatch"
+  },
+  {
+   "claim": "Enable under Tools > More tools > Plugin management",
+   "source": "README Installation"
+  },
+  {
+   "claim": "E-ink devices and desktop (SDL); recent stable or nightly",
+   "source": "README table"
+  },
+  {
+   "claim": "With Kobold: opens from its pages, Kobold tab goes home",
+   "source": "README Why"
+  }
+ ],
+ "readme_sha": "228d073b15f0e349698b64064dd3f43c6618e772054d28c002844e0add3dbef3",
+ "approved": true
+}

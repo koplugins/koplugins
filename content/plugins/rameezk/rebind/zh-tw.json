@@ -1,0 +1,27 @@
+{
+ "id": "rameezk/rebind",
+ "title": "Rebind：在裝置上修正 EPUB 詮釋資料",
+ "description": "Rebind 從 Open Library、Inventaire 或 Hardcover 修正 EPUB 檔裡的書名、作者、系列等資訊，還能重新命名並整理檔案。",
+ "tagline": "用線上書目修正 EPUB 內的詮釋資料，並重新命名檔案",
+ "summary_md": "## Rebind 能做什麼\n\n來源各異的書，資訊常常亂七八糟：缺了系列、作者名字前後顛倒、書名全是大寫、沒有簡介。KOReader 雖然能編輯書籍資訊，但這些變更只存在 KOReader 自己對這本書的紀錄裡。把檔案複製到 Calibre 或其他裝置，舊資訊就回來了。Rebind 把修正後的資訊寫進 EPUB 檔本身，讓資訊跟著書走。\n\n## 查詢書籍\n\n在檔案瀏覽器、書單、歷史紀錄或搜尋結果中長按一本書並選 Rebind，或在閱讀時使用「工具 → Rebind」。Rebind 會在不需要帳號的 Open Library 和 Inventaire 查詢這本書，也可以選擇透過 Hardcover 外掛和你的權杖在 Hardcover 查詢。它採用第一個找到這本書的來源，從不混用不同來源的值。\n\n接著你逐一檢視各個欄位，保留目前的值或採用新的值，任何欄位都能手動編輯。你可以切換到這本書的其他版本或語言。如果查到的是錯的書，可以修改書名、作者或 ISBN，只在單一來源重新搜尋。當來源沒有你所選語言的簡介或類型時，Rebind 可以用 KOReader 的翻譯功能翻譯，這會把文字傳送給 Google。\n\n## 重新命名與整理\n\nRebind 還能用命名範本，例如作者、系列和書名，替檔案重新命名並移進你的書庫。範本可以從清單中挑選，也能自己寫。\n\n要整理整個資料夾，選 Rebind books in this folder，或「工具」選單中的 Rebind several books。Rebind 會全部查一遍，一次套用有把握的結果，把不確定的留給你檢查。\n\n## 小心對待你的檔案\n\n因為會改寫書本，Rebind 做事很謹慎。它先把新書寫到暫存檔，檢查無誤後才取代原檔。除非你關閉，否則會保留一份檔名結尾為 `.rebind.bak` 的備份。即使書換了名字或資料夾，你的閱讀進度、書籤和畫線都會跟著它，批次處理也不會動到目前打開的書。\n\n## 適合誰\n\n適合重視書庫整齊的讀者，特別是會在 KOReader、Calibre 和其他 App 之間搬移書籍的人。它只支援 EPUB 檔。Rebind 也能從 Bookshelf 和 ZenOS 檔案瀏覽器使用。",
+ "install_md": "把 `rebind.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，重新啟動 KOReader，並在 Plugin management 中啟用 Rebind。長按一本書並選 Rebind。",
+ "faq": [
+  {
+   "q": "它和 KOReader 內建的詮釋資料編輯有什麼不同？",
+   "a": "KOReader 只把變更存在自己的紀錄裡。Rebind 把它們寫進 EPUB 檔，書到哪裡，資訊就到哪裡。"
+  },
+  {
+   "q": "需要帳號嗎？",
+   "a": "不需要。Open Library 和 Inventaire 不需要帳號。Hardcover 是選用的，需要 Hardcover 外掛和權杖。"
+  },
+  {
+   "q": "對我的書安全嗎？",
+   "a": "它會在取代原檔前檢查新檔，並保留 .rebind.bak 備份，除非你關閉這項功能。"
+  },
+  {
+   "q": "支援哪些格式？",
+   "a": "只支援 EPUB。"
+  }
+ ],
+ "source_sha": "761a783643bde930f659e88abde7a2f456eff9ee1065028007dcb1591dda9d76"
+}

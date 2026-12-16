@@ -1,0 +1,66 @@
+{
+ "id": "omer-faruq/wordsearch",
+ "title": "Word Search KOReader Plugin: Word Puzzles on E-ink",
+ "description": "Word Search generates word search puzzles in KOReader, with grids up to 16 by 16, English and French word lists, your own lists and a show-solution button.",
+ "tagline": "Word search puzzles on your e-reader, with adjustable grids, English and French lists, or your own words",
+ "summary_md": "## What Word Search does\n\nWord search is one of the simplest and most relaxing puzzles: a grid of letters with words hidden across, down and diagonally. Word Search makes new puzzles on your e-reader whenever you want one, so you never run out. It suits a quiet screen and slow refreshes well, because the whole game is tapping letters.\n\nOpen it from Tools, Word Search. To mark a word, tap its first letter and then its last. A line is drawn through the letters and highlighted when you are right. The Words button shows the list of words to find, with the ones you have found crossed out. When you have found them all, a congratulations message appears. Stuck? Show solution draws lines through every hidden word, and Hide solution takes them away again.\n\n## Make it as easy or hard as you like\n\n- **Word count:** from 6 to 24 words per puzzle.\n- **Grid size:** from 8 by 8 up to 16 by 16 letters.\n- **Grid zoom:** larger or smaller letters, to suit your screen and eyes.\n- **New puzzle:** a fresh grid at any time with the same settings.\n\nThe plugin spreads words across different directions and starting points, so puzzles do not all look alike. On colour e-readers, each found word gets its own colour; on black-and-white screens, highlights are grey.\n\n## Word lists\n\nFour lists come with the plugin: basic and larger English lists of about two thousand and five thousand words, and French lists of the same sizes, built from common nouns in a well-known French word-frequency database. French accents are removed because the grid uses only the letters A to Z. That makes the plugin a small vocabulary exercise for French learners, too.\n\nYou can add your own lists: a plain text file with one word per line, plus an optional first line naming the list, its language and the letters to fill the grid with. Themed lists for a holiday, a subject you are studying, or names from a favourite book are easy to make.\n\n## Picks up where you left off\n\nThe current puzzle and your settings are saved, so closing KOReader and opening it again brings you back to the same grid.\n\n## Who it suits\n\nIt suits puzzle fans, language learners and anyone who wants a gentle break between chapters. The author notes that the plugin was made with the help of an AI coding tool.",
+ "install_md": "Copy the `wordsearch.koplugin` folder into KOReader's plugins folder and restart KOReader. Start a game from Tools, Word Search.",
+ "faq": [
+  {
+   "q": "How do I select a word?",
+   "a": "Tap its first letter, then its last letter."
+  },
+  {
+   "q": "Which languages are included?",
+   "a": "English and French word lists, in two sizes each. You can add your own lists."
+  },
+  {
+   "q": "Can I see the answers?",
+   "a": "Yes. Show solution draws lines through every hidden word."
+  },
+  {
+   "q": "Does it save my game?",
+   "a": "Yes. The current puzzle and settings are kept when you close KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "other",
+ "facts": [
+  {
+   "claim": "Generates word search puzzles; horizontal, vertical, diagonal; heuristics spread directions",
+   "source": "README intro"
+  },
+  {
+   "claim": "Tools > Word Search; tap first and last letters; Words list; Show/Hide solution; congratulations overlay",
+   "source": "README Gameplay overview"
+  },
+  {
+   "claim": "Colour highlights on colour devices (eight-colour palette), grey otherwise",
+   "source": "README Gameplay; settings"
+  },
+  {
+   "claim": "Word count 6-24; grid 8x8 to 16x16; grid zoom; new puzzle",
+   "source": "README Adjustable settings"
+  },
+  {
+   "claim": "Bundled lists: English ~1.9k and ~5.4k, French 2,000 and 5,000 from Lexique 3.83; accents removed",
+   "source": "README Bundled lists"
+  },
+  {
+   "claim": "Own .txt lists: one word per line, optional metadata line (lang, letters, title)",
+   "source": "README Word lists"
+  },
+  {
+   "claim": "Saves board, list, size, count, zoom; resumes",
+   "source": "README Saving & continuity"
+  },
+  {
+   "claim": "Created with the help of Windsurf (AI)",
+   "source": "README Credits"
+  }
+ ],
+ "readme_sha": "1a88cdeaeb6b4f1cbc6cd43a36483a212ae31d76ee020bc866b271eb1f957713",
+ "approved": true
+}

@@ -1,0 +1,70 @@
+{
+ "id": "loshady/doctorbattery",
+ "title": "Doctor Battery KOReader Plugin: Battery Health and Specs",
+ "description": "Doctor Battery shows your e-reader's battery health, temperature, charge cycles and full system information in KOReader, with a hardware scan. What it reports.",
+ "tagline": "Battery health, temperature, charge cycles and full system information for your e-reader",
+ "summary_md": "## What Doctor Battery does\n\nKOReader shows your battery as a percentage, and that is about all most e-readers tell you. But batteries age. If your Kindle or Kobo seems to run down faster than it used to, the percentage alone will not say why. Doctor Battery reads the battery and hardware details that the device's operating system makes available and presents them in clear, readable screens.\n\n## Battery diagnostics\n\nWhere your device exposes them, Doctor Battery shows:\n\n- the charge level and whether the battery is charging or discharging;\n- an estimate of battery health;\n- the number of charge cycles;\n- temperature, voltage and current;\n- capacity;\n- the charging source, such as USB, a wall charger or wireless.\n\nIt also runs an automatic check, points out possible problems and suggests what to do about them.\n\n## System information\n\nA separate System Information section gives a full picture of the device: the model, hardware, storage, memory, processor, network, operating system and the environment KOReader runs in. It is handy when you need to know exactly what is inside your e-reader, for a support question or simply out of curiosity.\n\n## Hardware scan\n\nNot every device reports the same information in the same place. The Hardware Scan searches the usual system locations for battery and hardware details and writes a report. If your device is not fully supported, you can run the scan and attach the report to an issue on the project's GitHub page, which helps the author add support for more Kindle, Kobo, Android and other Linux-based devices.\n\n## Good to know\n\nHow much you see depends on the device. Some e-readers do not report charge cycles, capacity or charging source, and those lines are left out. Doctor Battery only reads information; it does not change any battery or system settings. The menus follow KOReader's language and are available in English, Italian, French, German, Spanish and Portuguese.\n\n## Who it suits\n\nIt suits anyone wondering whether their e-reader's battery is wearing out, owners of second-hand devices who want to check their condition, and tinkerers who like to know their hardware.",
+ "install_md": "Copy the `DoctorBattery.koplugin` folder into KOReader's plugins folder and restart KOReader.",
+ "faq": [
+  {
+   "q": "Can it tell me if my battery is worn out?",
+   "a": "It estimates battery health and shows charge cycles where the device reports them, and points out possible problems."
+  },
+  {
+   "q": "Why are some values missing?",
+   "a": "Not every device exposes all battery details. Lines the device does not report are left out."
+  },
+  {
+   "q": "Does it change any settings?",
+   "a": "No. It only reads and displays information."
+  },
+  {
+   "q": "My device is not fully supported. What can I do?",
+   "a": "Run Hardware Scan and attach the report to an issue on the project's GitHub page."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Battery, hardware and OS information from what the OS exposes",
+   "source": "README intro"
+  },
+  {
+   "claim": "Battery: percentage, health estimate, charging status, cycles, temperature, voltage, current, capacity, charging source (when supported), diagnostics, issue detection, recommendations",
+   "source": "README Battery Diagnostics"
+  },
+  {
+   "claim": "System Information: device, hardware, storage, memory, battery, CPU, network, OS, environment",
+   "source": "README System Information"
+  },
+  {
+   "claim": "Hardware Scan searches Linux system paths; attach report to a GitHub issue",
+   "source": "README Hardware Scan"
+  },
+  {
+   "claim": "Targets Kindle, Kobo, Android and other Linux devices",
+   "source": "README intro; Hardware Scan"
+  },
+  {
+   "claim": "Languages: English, Italian, French, German, Spanish, Portuguese; follows KOReader language",
+   "source": "README Multi-language Support"
+  },
+  {
+   "claim": "Folder DoctorBattery.koplugin",
+   "source": "README Installation"
+  },
+  {
+   "claim": "Read-only (no setting changes)",
+   "source": "README describes only display/diagnostics features (editorial inference)"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "bb6ad1e5dba521dc6a700b793a511e7d65bc340c142c50973d327ca536a9c1d4",
+ "approved": true
+}

@@ -1,0 +1,74 @@
+{
+ "id": "omer-faruq/readingstyle",
+ "title": "Reading Style KOReader Plugin: Book Layout Without CSS",
+ "description": "Reading Style puts paragraph, chapter, text, margin and image settings for EPUB books behind plain menus in KOReader, with presets and a preview.",
+ "tagline": "Control paragraphs, chapter titles, spacing and margins for EPUB books with plain menus instead of CSS",
+ "summary_md": "## What Reading Style does\n\nHow a book looks in KOReader depends on more than font and size. Paragraph indents, the space between paragraphs, how chapter titles look, whether a chapter starts on a new page: these are normally set by the publisher's stylesheet. KOReader lets you change them through style tweaks, which are small pieces of CSS, the web's styling language. That is powerful, but not friendly. Reading Style puts the same decisions behind plain menus. You pick values; the plugin writes the CSS and hands it to KOReader.\n\nIt lives under the Style menu, next to KOReader's own style tweaks, and works with EPUB and other reflowable books.\n\n## What you can change\n\n- **Paragraphs:** indents, spacing, the first paragraph after a heading, widows and orphans, block quotes.\n- **Chapters:** which headings count as chapters, title size, alignment and style, a line under the title, starting on a new page.\n- **Text:** line, letter and word spacing, alignment, weight, emphasis style.\n- **Page layout and images:** margins, image width and alignment, or hiding images.\n- **Ink and links:** force black text, remove background colours, plain black links.\n\nEvery setting starts at \"book default\", where the plugin adds nothing and the publisher's style applies. Anything you change is marked with an asterisk, also on the section that contains it, so you can find it again. A reset clears a section or everything.\n\n## Three scopes\n\nA style can apply to all books, to all books in one language, such as Japanese or Turkish, taken from the book's own details, or to this book only. Switching between scopes never loses the other styles.\n\n## Presets and quick style\n\nFive built-in presets, from Publisher default to Spacious, can be loaded in one tap, and you can save your own. A quick style screen puts the four most-used settings on minus and plus buttons. Gestures can load or cycle presets.\n\n## Try before applying\n\nChanging a style makes KOReader lay out the whole book again, which takes time on an e-reader. The Playground opens the current page drawn with your new settings before anything happens to the book. Flip between before and after, compare side by side, turn pages within the preview, then apply or cancel.\n\n## Who it suits\n\nIt suits readers who want control over how their books look but would rather not write CSS, and readers of books with awkward publisher styles.",
+ "install_md": "Copy the `readingstyle.koplugin` folder into KOReader's plugins folder and restart KOReader. Open a book and choose Style, Reading style.",
+ "faq": [
+  {
+   "q": "Do I need to know CSS?",
+   "a": "No. You choose values in menus and the plugin writes the CSS for you."
+  },
+  {
+   "q": "Does it replace KOReader's style tweaks?",
+   "a": "No. It works alongside them and only affects the settings you change. Where both set the same thing, Reading Style wins."
+  },
+  {
+   "q": "Can I have different styles for different languages?",
+   "a": "Yes. A style can apply to all books, to books in one language or to a single book."
+  },
+  {
+   "q": "Can I preview a change first?",
+   "a": "Yes. The Playground shows the page with your new settings before the book is changed."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Builds a stylesheet from choices via KOReader's style tweak pipeline; drives line/word spacing and margins through KOReader settings",
+   "source": "README intro"
+  },
+  {
+   "claim": "Style > Reading style, next to Style tweaks",
+   "source": "README intro"
+  },
+  {
+   "claim": "Sections: Paragraphs, Chapters, Text, Typography, Page layout, Header and footer, Ink and links, Images, Advanced",
+   "source": "README What it controls"
+  },
+  {
+   "claim": "Book default emits nothing; changed settings marked with *; section resets and reset all",
+   "source": "README The three-state contract"
+  },
+  {
+   "claim": "Its stylesheet is appended after tweak CSS, so it wins on overlap",
+   "source": "README The three-state contract"
+  },
+  {
+   "claim": "Scopes: All books, Books in <language> (from metadata), This book only; switching keeps styles",
+   "source": "README Scopes"
+  },
+  {
+   "claim": "Presets: Publisher default, Compact, Traditional, Spacious, E-reader + own; gestures",
+   "source": "README Presets"
+  },
+  {
+   "claim": "Quick style: four settings on -/+ rows",
+   "source": "README Quick style"
+  },
+  {
+   "claim": "Playground: preview page, flip before/after, side by side, turn pages, Apply/Cancel",
+   "source": "README Playground"
+  },
+  {
+   "claim": "Category changed from interface to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "f8ee49271cd89a103824e80187beae4a8e812f1389c2eeab1991e3313f835e7a",
+ "approved": true
+}

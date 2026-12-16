@@ -1,0 +1,86 @@
+{
+ "id": "rameezk/rebind",
+ "title": "Rebind KOReader Plugin: Fix an EPUB's Metadata on Device",
+ "description": "Rebind fixes the title, author, series and other details inside your EPUB files from Open Library, Inventaire or Hardcover, and renames and sorts them.",
+ "tagline": "Fixes metadata inside your EPUB files from Open Library, Inventaire or Hardcover, and renames them",
+ "summary_md": "## What Rebind does\n\nBooks from many sources arrive with messy details: a missing series, the author's name written backwards, a title in capitals, no description. KOReader lets you edit a book's details, but those changes only live in KOReader's own notes about the book. Copy the file to Calibre or another device and the old details are back. Rebind writes the corrected details into the EPUB file itself, so they travel with the book.\n\n## Looking books up\n\nLong-press a book in the file browser, collections, history or search results and choose Rebind, or use Tools, Rebind while reading. Rebind looks the book up in Open Library and Inventaire, which need no account, and optionally in Hardcover through the Hardcover plugin and your token. It uses the first source that finds the book, and never mixes values from different sources.\n\nYou then go through the fields one by one, keeping the current value or taking the new one, and can edit any field by hand. You can switch to another edition or language of the book. If a lookup finds the wrong book, search again in a single source with an adjusted title, author or ISBN. When a source has no description or genres in your chosen language, Rebind can translate them with KOReader's translator, which sends the text to Google.\n\n## Renaming and sorting\n\nRebind can also rename the file and move it into your library using a naming template, such as author, series and title. Templates can be chosen from a list or written yourself.\n\nFor a whole folder, choose Rebind books in this folder, or Rebind several books from the Tools menu. Rebind looks them all up, applies the confident matches at once and sets the uncertain ones aside for you to check.\n\n## Careful with your files\n\nBecause it rewrites books, Rebind works carefully. It writes the new book to a temporary file, checks it, and only then replaces the original. A backup is kept with a `.rebind.bak` ending unless you turn that off. Your reading progress, bookmarks and highlights follow the book if it gets a new name or folder, and batch runs leave the currently open book alone.\n\n## Who it suits\n\nIt suits readers who care about tidy libraries, especially those who move books between KOReader, Calibre and other apps. It works with EPUB files only. Rebind also works from the Bookshelf and ZenOS file browsers.",
+ "install_md": "Copy the `rebind.koplugin` folder into KOReader's plugins folder, restart KOReader and enable Rebind under Plugin management. Long-press a book and choose Rebind.",
+ "faq": [
+  {
+   "q": "How is this different from KOReader's own metadata editing?",
+   "a": "KOReader saves changes only in its own records. Rebind writes them into the EPUB file, so they go wherever the book goes."
+  },
+  {
+   "q": "Do I need an account?",
+   "a": "No. Open Library and Inventaire need no account. Hardcover is optional and needs the Hardcover plugin and a token."
+  },
+  {
+   "q": "Is it safe for my books?",
+   "a": "It checks the new file before replacing the original and keeps a .rebind.bak backup unless you turn that off."
+  },
+  {
+   "q": "Which formats does it support?",
+   "a": "EPUB only."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Fixes metadata using Open Library, Inventaire, Hardcover or typed values; writes into the book file",
+   "source": "README intro"
+  },
+  {
+   "claim": "KOReader's own editing saves only to its sidecar",
+   "source": "README intro"
+  },
+  {
+   "claim": "Rename and sort files with templates, built-in or own",
+   "source": "README intro; screenshots"
+  },
+  {
+   "claim": "Open Library and Inventaire need no account; Hardcover via the Hardcover plugin with token scopes read:catalog and read:me",
+   "source": "README Install"
+  },
+  {
+   "claim": "Long-press a book (file browser, Collections, History, search) > Rebind; Tools > Rebind > Rebind current book; gesture",
+   "source": "README Getting started"
+  },
+  {
+   "claim": "Providers tried in order; first match; values never mixed; edit by hand",
+   "source": "README Getting started; Lookup providers"
+  },
+  {
+   "claim": "Change edition or language; provider-only search with edited title/author/ISBN",
+   "source": "README screenshots; Lookup providers"
+  },
+  {
+   "claim": "Translation of description/genres via KOReader's translator (sends text to Google)",
+   "source": "README Getting started; Safety"
+  },
+  {
+   "claim": "Batch: Rebind several books / Rebind books in this folder; sure matches in one tap",
+   "source": "README Rebinding several books"
+  },
+  {
+   "claim": "Temp file, validity check, then replace; .rebind.bak backup; progress, bookmarks, highlights kept; batch skips the open book",
+   "source": "README Safety"
+  },
+  {
+   "claim": "EPUB only",
+   "source": "README Formats"
+  },
+  {
+   "claim": "Works from Bookshelf and ZenOS",
+   "source": "README Getting started"
+  },
+  {
+   "claim": "Category changed from sync to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "d5f068d8b40c819002a982ff70a18221036501ea7a1644948f40ccddc4a42b45",
+ "approved": true
+}

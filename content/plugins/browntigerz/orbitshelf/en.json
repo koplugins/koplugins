@@ -1,0 +1,74 @@
+{
+ "id": "browntigerz/orbitshelf",
+ "title": "OrbitShelf KOReader Plugin: BookOrbit on Your Bookshelf",
+ "description": "OrbitShelf shows your whole BookOrbit library on the Bookshelf home screen in KOReader, including books not yet downloaded, with stats and a download queue.",
+ "tagline": "Your whole BookOrbit library on the Bookshelf home screen, including books not yet on the device",
+ "summary_md": "## What OrbitShelf does\n\nBookOrbit is a self-hosted library server, and Bookshelf is a popular KOReader plugin that replaces the file browser with a home screen of shelves and covers. OrbitShelf joins the two. Your whole BookOrbit library appears on Bookshelf, sorted by series, author, genre, collection and more, and that includes the books you have not downloaded yet. Tap one of those to download it, open it in BookOrbit or read its description. Nothing is downloaded until you ask.\n\nIt needs Bookshelf, ideally version 6, and BookOrbit's own KOReader plugin, signed in to your server. It requires KOReader 2026.07 or newer and was tested on a Kobo Clara Colour.\n\n## Shelves and books\n\nOrbitShelf adds BookOrbit shelves to Bookshelf: the full library, recently added and read, series, authors, genres, collections and more. An Up Next shelf shows the next book in every series you have started. You can limit a shelf to downloaded books or to missing ones, and covers carry BookOrbit's reading status and progress. Each book has a Book Page with everything about it, including its series and similar books, and you can set its BookOrbit reading status or add it to your collections from there.\n\n## Downloads and the queue\n\nManage Downloads lets you download or remove many books at once, picked from a shelf, the unread books, a series or author, or the biggest files. With Wi-Fi off, downloads and status changes go into a queue and run by themselves later. A Remove Finished Books option clears out books you finished and have not opened for a while, and always asks first. Optionally, finishing a book can offer to download the next one in the series.\n\n## Works offline\n\nAn offline library saves every book's cover and details, about 25 KB each, so the whole library still shows with Wi-Fi off; book files themselves are only downloaded when you ask. Bookshelf's search can look through your BookOrbit library, even offline.\n\n## Reading statistics\n\nVersion 2.2 added a Reading Stats view on the Book Page: tiles for time, pace, likely finish date and more, for one book or all time, on this device or across BookOrbit. Cards can be arranged with presets or your own layout.\n\n## Look and help\n\nColour themes, popup styles and e-ink refresh options adjust the look. Lookups run in the background and pause when the device sleeps. A built-in help section covers each part, and menus are available in several languages.\n\n## Who it suits\n\nIt suits BookOrbit users who already like Bookshelf and want their server library on the home screen.",
+ "install_md": "Copy the `orbitshelf.koplugin` folder into KOReader's `plugins` folder and restart KOReader. Bookshelf and BookOrbit's own plugin must be installed, and BookOrbit signed in.",
+ "faq": [
+  {
+   "q": "What do I need to use OrbitShelf?",
+   "a": "A BookOrbit server, the Bookshelf plugin and BookOrbit's own KOReader plugin, signed in. KOReader 2026.07 or newer."
+  },
+  {
+   "q": "Will it download my whole library?",
+   "a": "No. Books not on the device are only shown; nothing downloads until you ask."
+  },
+  {
+   "q": "Does it work without Wi-Fi?",
+   "a": "Yes. The offline library keeps covers and details, and downloads wait in a queue until Wi-Fi is back."
+  },
+  {
+   "q": "Is it for Grimmory too?",
+   "a": "No. It works with BookOrbit."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2026.07",
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Connects Bookshelf to BookOrbit; library by series, author, etc., including books not on device",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Needs bookshelf.koplugin (6.x recommended) and bookorbit.koplugin signed in; KOReader v2026.07+; tested on Kobo Clara Colour",
+   "source": "README table"
+  },
+  {
+   "claim": "Not-on-device books: Download, Open In BookOrbit, Book Description; nothing downloads until asked",
+   "source": "README Features"
+  },
+  {
+   "claim": "Shelves: Library, recently added/read, Series, Authors, Genres, collections, smart scopes, libraries; Up Next",
+   "source": "README Features"
+  },
+  {
+   "claim": "Show On Device / Not On Device; status on covers; Book Page; reading status; Add To Collection",
+   "source": "README Features"
+  },
+  {
+   "claim": "Bulk Download / Remove; Queue when Wi-Fi off; Remove Finished Books (asks first); Next In Series off by default",
+   "source": "README Features"
+  },
+  {
+   "claim": "Offline Library ~25 KB a book; search BookOrbit offline",
+   "source": "README Features"
+  },
+  {
+   "claim": "Reading Stats (2.2): Book/Stats/All Time; card presets",
+   "source": "README Features"
+  },
+  {
+   "claim": "Colour themes, popup styles, Flash menu; background lookups pause on sleep; built-in help; languages",
+   "source": "README Features"
+  },
+  {
+   "claim": "Version 2.2.17",
+   "source": "README table"
+  }
+ ],
+ "readme_sha": "e8ea1bc2ff1a8dadb9a22f89c4689b7d7142b44a7c96dfbfe08e20fc16ed4a29",
+ "approved": true
+}

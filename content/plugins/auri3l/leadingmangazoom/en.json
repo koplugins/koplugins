@@ -1,0 +1,82 @@
+{
+ "id": "auri3l/leadingmangazoom",
+ "title": "Leading Manga Zoom KOReader Plugin: Zoom Comics and PDFs",
+ "description": "Leading Manga Zoom adds quadrant zoom for manga and comics and free zoom for newspapers and PDFs in KOReader, with page split and auto-rotate. Gestures.",
+ "tagline": "Quadrant zoom for manga and comics, free zoom for newspapers and PDFs, with page split and auto-rotate",
+ "summary_md": "## What Leading Manga Zoom does\n\nOn a six- or seven-inch e-reader, a full comic page or newspaper page is small. Text in speech bubbles and narrow columns can be hard to read, and KOReader's own zoom tools take several steps. Leading Manga Zoom makes reading fixed-layout pages up close quick. It started as a fork of the Maximum plugin and works on manga, comics, newspapers, magazines and textbook PDFs.\n\n## Quadrant zoom for manga and comics\n\nTap with two fingers on any quarter of the page and it zooms straight into that quarter. From there, a swipe, a tap near either edge or a page-button press steps to the next quarter in reading order. Past the last quarter, it turns the page and zooms into the first quarter of the next one. A right-to-left mode reverses the order for manga. Tap the middle to go back to the whole page.\n\n## Free zoom for newspapers and textbooks\n\nSpread two fingers to zoom on that spot, up to eight times the page size, and drag or swipe in any direction, including diagonally, to move across columns. Pinch to zoom out. The screen redraws once when you lift your finger, so it does not flash while you move around. An optional double-tap zoom, off by default, zooms in on the spot you tap at a level you choose; it is handy on small screens.\n\n## Landscape pages\n\nDouble-page spreads can be rotated automatically to fill the screen, or split into two pages, left then right or the other way round.\n\n## Works with your gestures\n\nThe plugin only takes over gestures while it has something to do on a supported document; otherwise your own gesture settings keep working. EPUB and other reflowable books are never affected. On a computer, Ctrl with the mouse wheel zooms, as in desktop readers.\n\n## Formats and updates\n\nIt supports CBZ, CBR, CBT, CB7 and CZB comic archives and PDF files. Settings can be saved as the default for all books by holding a menu option. Updates can be checked and installed from the plugin's menu, without a computer.\n\n## Who it suits\n\nIt suits manga and comic readers on smaller e-readers, and anyone who reads newspapers, magazines or textbook PDFs in KOReader and wants faster zooming.",
+ "install_md": "Copy the `leadingmangazoom.koplugin` folder into KOReader's `plugins` folder and restart KOReader. Open a comic or PDF and tap with two fingers to zoom.",
+ "faq": [
+  {
+   "q": "Does it support right-to-left manga?",
+   "a": "Yes. Turn on right-to-left mode to reverse the quadrant order."
+  },
+  {
+   "q": "Will it change my EPUB books?",
+   "a": "No. Reflowable books such as EPUB and MOBI are never affected."
+  },
+  {
+   "q": "Do I need to change my gesture settings?",
+   "a": "No. The plugin only handles gestures while zoomed or on supported documents; otherwise your own actions run."
+  },
+  {
+   "q": "Which formats are supported?",
+   "a": "CBZ, CBR, CBT, CB7, CZB and PDF."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Fork of Maximum by Shac0x",
+   "source": "README note"
+  },
+  {
+   "claim": "For manga, comics, newspapers, magazines, textbook PDFs",
+   "source": "README intro"
+  },
+  {
+   "claim": "Quadrant zoom by two-finger tap; navigate by swipe, side taps, page buttons; continues to next page; RTL",
+   "source": "README Features; How to Use"
+  },
+  {
+   "claim": "Free zoom: spread up to 8x, drag/swipe any direction, pinch out; redraw on lift",
+   "source": "README How to Use 5; E-ink Friendly"
+  },
+  {
+   "claim": "Double-tap zoom off by default, 1.5x-4x",
+   "source": "README Features; How to Use 6"
+  },
+  {
+   "claim": "Auto-rotate and page split for landscape pages",
+   "source": "README Landscape Handling"
+  },
+  {
+   "claim": "Desktop controls Ctrl + wheel, Ctrl +/-, Ctrl 0",
+   "source": "README Desktop Controls"
+  },
+  {
+   "claim": "Updates from inside KOReader",
+   "source": "README Features"
+  },
+  {
+   "claim": "Gestures only taken while needed; reflowable books never touched",
+   "source": "README Gestures you've already set up"
+  },
+  {
+   "claim": "Formats CBZ, CBR, CBT, CB7, CZB, PDF",
+   "source": "README Supported Formats"
+  },
+  {
+   "claim": "Hold a menu option to set as default for all books",
+   "source": "README How to Use 9"
+  },
+  {
+   "claim": "Category changed from book-sources to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "c9d719da384417157995169e356789bb792ac2ea8b3cd010b71c17c684ae4052",
+ "approved": true
+}

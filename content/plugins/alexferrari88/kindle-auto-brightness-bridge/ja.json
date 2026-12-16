@@ -1,0 +1,27 @@
+{
+ "id": "alexferrari88/kindle-auto-brightness-bridge",
+ "title": "Auto Brightness Bridge：明るさを同期",
+ "description": "Kindle Auto Brightness Bridge は、KOReader のフロントライトの操作を Kindle 自身の明るさ自動調整と同期させ、ライトが急に変わらないようにします。",
+ "tagline": "KOReader のフロントライトを Kindle の明るさ自動調整と同期させ、ライトの飛びを止める",
+ "summary_md": "## できること\n\nいくつかの Kindle は光センサーを持ち、フロントライトを自分で調整できます。Oasis、Voyage、Paperwhite シグニチャーエディション、Scribe です。KOReader を動かしている間も Kindle は裏でライトを調整し続けますが、KOReader はそれに気づきません。自分の明るさの値を覚えているだけです。そのため、暗い部屋で Kindle が画面を暗くしたあと、KOReader で明るさを変えようとスワイプすると、KOReader は古い値から始め、ライトが急に明るく戻ってしまいます。\n\nKindle Auto Brightness Bridge はこれを直します。KOReader がライトの明るさやオンかどうかを尋ねるたびに、プラグインがまず Kindle から本当の値を読みます。明るさのジェスチャー、フロントライトのメニュー、ライトのスイッチは、どれも実際の明るさから始まります。\n\n## 軽くて省電力\n\nプラグインは裏で見張り続けることをしません。スワイプしたときやフロントライトのメニューを開いたときなど、KOReader が尋ねたその瞬間にだけハードウェアを確かめるので、電池を余計に使いません。センサーを読む本当の仕事は Kindle 自身のソフトが行い、プラグインは KOReader に知らせるだけです。KOReader 本体を変える必要はなく、いつでもメニューからオンとオフを切り替えられます。\n\nKOReader で手で明るさを変えると、その変更はふつうどおり適用され、Kindle の明るさ自動調整は新しい明るさから続けます。ライトを消したときは最後の明るさを覚えておくので、点けたときに正しい明るさで戻ります。\n\n## 色温度も\n\n今の色温度を報告できる Kindle では、別のオプションで、Kindle 自身の色温度のスケジュールも含め、Kindle が当てている色温度に KOReader を合わせます。初期設定ではオフです。KOReader 自身の色温度の自動調整プラグインとは組み合わせないでください。二つがぶつかります。\n\n## 設定\n\nKOReader を開く前に、Kindle 本体の設定で明るさの自動調整をオンにします。それから KOReader でその他のツールに進み、Synchronize with Kindle Auto Brightness にチェックを入れます。プラグインは最初オフです。光センサーのない Kindle では、自分でオフになりメニューから隠れます。\n\n## 向いている人\n\n光センサー付きの Kindle を持ち、明るさの自動調整が好きなのに、KOReader でライトが飛ぶのにうんざりしている人に向いています。毎日の小さな不満を取り除く、小さな修正です。",
+ "install_md": "`kindleautobrightness.koplugin` フォルダーを KOReader の plugins フォルダーにコピーし、KOReader を再起動します。Kindle の設定で明るさの自動調整をオンにし、その他のツールで Synchronize with Kindle Auto Brightness にチェックを入れます。",
+ "faq": [
+  {
+   "q": "どの Kindle で使えますか？",
+   "a": "フロントライトと光センサーのある Kindle、たとえば Oasis、Voyage、Paperwhite シグニチャーエディション、Scribe です。"
+  },
+  {
+   "q": "電池を消耗しますか？",
+   "a": "いいえ。裏では何もせず、KOReader が尋ねたときだけライトを確かめます。"
+  },
+  {
+   "q": "明るさが自動で変わりません。なぜですか？",
+   "a": "KOReader の起動前に、Kindle 本体の設定で明るさの自動調整をオンにしておく必要があります。オンにしたら KOReader を再起動してください。"
+  },
+  {
+   "q": "色温度も同期できますか？",
+   "a": "はい、色温度を報告する Kindle なら。初期設定でオフの別のオプションです。"
+  }
+ ],
+ "source_sha": "5b4ea5b55610e8801e1c1e8c3bdf7f5c4822f7902255a4fc1d0c8b0660e5b082"
+}

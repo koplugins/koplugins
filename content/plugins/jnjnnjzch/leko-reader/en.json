@@ -1,0 +1,74 @@
+{
+ "id": "jnjnnjzch/leko-reader",
+ "title": "Leko Reader KOReader Plugin: Web Novels on Your Kindle",
+ "description": "Leko Reader is a web novel reader inside KOReader that works with Legado-style sources you supply, with its own bookshelf, offline caching and EPUB export.",
+ "tagline": "A web novel reader with its own bookshelf, using Legado-style sources you supply, all on the device",
+ "summary_md": "## What Leko Reader does\n\nLegado is a popular Android reading app for Chinese web novels. It does not hold any books itself; instead, users add \"book sources\", small sets of rules that describe how to search a website and read its chapters. Leko Reader, whose name combines Legado and KOReader, brings that model to KOReader. It runs entirely on the e-reader, so no phone app or separate server is needed, and it has its own bookshelf, search, table of contents and reading screen.\n\nThe plugin itself does not include, collect, recommend or distribute any book sources or any novels. You add sources yourself, and the author asks that you only use content you have the right to access. It must not be used to get around paid access or copy protection.\n\n## Getting started\n\nA built-in guide book, \"Welcome to Leko\", sits on the bookshelf from the start. It works without Wi-Fi and walks through every feature in nine chapters, so you can learn the plugin before adding any sources. A JavaScript engine check confirms that sources which need scripts will work.\n\nTo add sources, scan a QR code shown on the e-reader with your phone and send the source from the page that opens. The page runs on the e-reader itself, so nothing passes through an outside QR or upload service.\n\n## Reading\n\nSearch several sources at once and see results as they arrive. Preview a book before adding it to your shelf. Switch to another source or cover when one stops working, and refresh a book's details or chapter list by hand. When checking for updates, Leko only re-reads new or changed chapters where the source allows.\n\nThe reading screen uses any font installed in KOReader, with adjustable size, line spacing, margins, paragraph spacing and indents, applied at once. Tap the middle of the screen for the menu.\n\n## Offline and export\n\nCache a whole book for offline reading, then export it as TXT, EPUB or MOBI. MOBI exports go to the Kindle's documents folder by default, so the Kindle's own library finds them. Storage and cache management keep space in check, and sources can be enabled, disabled, sorted, tested and backed up.\n\n## Who it suits\n\nIt suits readers of Chinese web novels who use KOReader, especially on Kindle, and already know how Legado book sources work. The menus and guide are in Chinese.",
+ "install_md": "Copy the `leko.koplugin` folder into `koreader/plugins`, then fully quit and restart KOReader. Open Leko Reader from the bookshelf icon in the file browser's top bar, or from More tools.",
+ "faq": [
+  {
+   "q": "Does it come with book sources or novels?",
+   "a": "No. It provides no sources and no content. You add sources yourself and should only use content you have the right to access."
+  },
+  {
+   "q": "Do I need a phone or a server?",
+   "a": "No. Everything runs on the e-reader. A phone is only handy for importing sources by QR code."
+  },
+  {
+   "q": "Can I read offline?",
+   "a": "Yes. Cache a whole book first, then read it without Wi-Fi or export it as TXT, EPUB or MOBI."
+  },
+  {
+   "q": "What language is the interface?",
+   "a": "Chinese, including the built-in guide book."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": true,
+ "category": "book-sources",
+ "facts": [
+  {
+   "claim": "Leko = Legado + KOReader; web novel plugin with own bookshelf, search, TOC, reader",
+   "source": "README intro"
+  },
+  {
+   "claim": "Provides/collects/recommends/distributes no third-party sources or content; use only content you may access; not for bypassing paywalls or DRM",
+   "source": "README 说明; 使用与版权声明"
+  },
+  {
+   "claim": "Runs fully on device; no phone Legado or external server",
+   "source": "README 主要功能"
+  },
+  {
+   "claim": "Multi-source search, preview, change source/cover, manual refresh, full-book cache, TXT/EPUB/MOBI export, source management, QR import, JS engine check",
+   "source": "README 主要功能"
+  },
+  {
+   "claim": "Built-in guide book 'Welcome to Leko', nine chapters, offline",
+   "source": "README 第一次打开"
+  },
+  {
+   "claim": "QR import page served from the Kindle; no third-party QR service",
+   "source": "README lines on QR import"
+  },
+  {
+   "claim": "Incremental chapter-list updates where sources support it",
+   "source": "README 主要功能"
+  },
+  {
+   "claim": "Reading settings: installed fonts, size, line spacing, margins, paragraph spacing, indent",
+   "source": "README 阅读设置"
+  },
+  {
+   "claim": "MOBI export defaults to Kindle documents root",
+   "source": "README 缓存全书和导出"
+  },
+  {
+   "claim": "Folder leko.koplugin; full restart needed; top-bar icon or More tools",
+   "source": "README 安装 Leko"
+  }
+ ],
+ "readme_sha": "a04f255dfb2069e1d01cb77607e181f8f397f17f9e04b952fc83fdb0abef1e73",
+ "approved": true
+}

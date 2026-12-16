@@ -1,0 +1,27 @@
+{
+ "id": "xzenlabs/zen-mtp",
+ "title": "ZenMTP：新款 Kindle 的 USB 傳檔",
+ "description": "ZenMTP 讓新款 Kindle 不必拔插傳輸線，就能從 KOReader 一鍵進入 USB 檔案傳輸模式，結束後再回到 KOReader。僅限 Kindle。",
+ "tagline": "新款 Kindle 不必拔線，從 KOReader 一鍵開始 USB 檔案傳輸",
+ "summary_md": "## ZenMTP 能做什麼\n\n大約 2023 年以後的新款 Kindle，接上電腦時不是顯示成 USB 隨身碟，而是用 MTP，也就是手機所用的同一種檔案傳輸方式。Kindle 原廠軟體在你插上傳輸線時會切換到檔案傳輸。但如果你正在執行 KOReader，這件事就不會發生，常見的解法是離開 KOReader，再把線拔掉重插。ZenMTP 把這些步驟換成一個動作。在已經接上線的情況下，點一下 ZenMTP，Kindle 就會切換到檔案傳輸模式，電腦就能使用了。\n\n完成並中斷連線後，KOReader 會自動重新啟動，前光亮度也會恢復原狀。\n\n## 運作方式\n\n外掛新增一個 Zen MTP 動作，可以從選單或手勢執行。裝好外掛後 KOReader 第一次啟動時，會在 Kindle 上安裝兩個小小的輔助腳本，之後每次啟動都會檢查，必要時更新。執行動作時，KOReader 會關閉，出現啟動畫面，由 Kindle 自己的檔案傳輸服務接手。背景中的監看程式會等連線結束，再重新啟動 KOReader。如果檔案傳輸沒能啟動，它也會把 KOReader 帶回來，你不會被丟在空白畫面。\n\n外掛也會防止這些 Kindle 在 KOReader 重新啟動時可能發生的當機。\n\n## 適用的 Kindle\n\nZenMTP 適用於採用新 USB 架構、搭載聯發科處理器的新款 Kindle，大致是 2023 年以後推出的機型。顯示成 USB 隨身碟的舊款 Kindle 不需要它，也不受支援。和所有在 Kindle 上使用 KOReader 的情況一樣，需要已越獄的 Kindle。\n\n## 不用 KOReader\n\n作者也提供一個可從 Kindle 原廠主畫面使用的獨立版本，在發布頁另外下載。本頁的下載是 KOReader 外掛，會自行安裝所需的一切。\n\n## 適合誰\n\n適合使用新款 Kindle 搭配 KOReader、透過 USB 複製書籍，又厭倦每次都要離開 KOReader 再重插傳輸線的人。",
+ "install_md": "把 `zen_mtp.koplugin` 資料夾複製到 KOReader 的 `plugins/` 目錄，然後重新啟動 KOReader。接著在手勢管理器中，把 Zen MTP 動作指定給一個手勢。",
+ "faq": [
+  {
+   "q": "適用於哪些 Kindle？",
+   "a": "大約 2023 年以後、使用 MTP 傳輸檔案的新款 Kindle。顯示成 USB 隨身碟的舊機型不受支援。"
+  },
+  {
+   "q": "需要拔掉傳輸線嗎？",
+   "a": "不需要。先接上傳輸線，再執行 Zen MTP。"
+  },
+  {
+   "q": "要怎麼回到 KOReader？",
+   "a": "中斷和電腦的連線，KOReader 會自動重新啟動。"
+  },
+  {
+   "q": "能在 Kobo 上用嗎？",
+   "a": "不能。它只適用於 Kindle。"
+  }
+ ],
+ "source_sha": "84c19023d648c925685ab910a74ac6ac13bf0cfe323f6bbb6d6bf42f9946d898"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "jimdbh/kokomga",
+ "title": "Kokomga KOReader Plugin: A Komga Client for Comics",
+ "description": "Kokomga connects KOReader to your Komga server to browse, download and read comics and books, with progress sync, next-chapter downloads and manga mode.",
+ "tagline": "Browse, download and read from your Komga server, with progress sync and next-chapter downloads",
+ "summary_md": "## What Kokomga does\n\nKomga is a popular self-hosted server for comics, manga and books. You keep your collection on a home computer or server and read it from any device. KOReader can already reach Komga through its generic OPDS catalogue, but that only offers basic browsing and downloads. Kokomga is a dedicated Komga client: a proper library browser inside KOReader, with downloads, progress sync and features made for reading series.\n\n## Browsing your library\n\nExplore your whole Komga server: libraries, collections, one-shots, recently added books and the on-deck list of what to read next. Covers are shown as thumbnails in a grid or list, and you can filter by read status. If you use the Bookshelf home screen plugin, Kokomga can add Komga shelves to it, such as all series, Keep Reading, On Deck and your collections.\n\n## Downloads\n\nQueue several books at once, or download all the unread books left in a series. Downloads come with their details, such as authors, summaries and series numbers, and folder cover art for file browser plugins that show it.\n\nFor long series, Kokomga can download the next few chapters in the background while you read, and optionally keep only the last few chapters on the device, so storage does not fill up. When you turn the last page of a chapter, it can open the next one straight away if it is already downloaded, even offline, or download it over Wi-Fi and open it.\n\n## Reading progress\n\nYour progress syncs directly with your Komga server, so you can switch between your e-reader and other Komga apps and carry on where you left off. There is no need to set up KOReader's own progress sync server.\n\n## Made for manga\n\nWhen you open a manga that Komga knows about, Kokomga switches KOReader to right-to-left reading automatically.\n\n## Images KOReader cannot show\n\nSome comic archives use newer image formats such as AVIF, JPEG XL or HEIF, which KOReader cannot display. Kokomga detects these archives and converts the pages it cannot show, so they read normally.\n\n## Who it suits\n\nIt suits anyone who keeps comics, manga or books on a Komga server and wants a smooth way to read them in KOReader. A detailed wiki on the project's GitHub page covers setup and troubleshooting.",
+ "install_md": "Copy the `kokomga.koplugin` folder into KOReader's plugins folder and restart KOReader. Then enter your Komga server address and login in the plugin's settings.",
+ "faq": [
+  {
+   "q": "How is it different from KOReader's OPDS catalogue?",
+   "a": "It is a dedicated Komga client with progress sync, bulk and next-chapter downloads, and Bookshelf shelves."
+  },
+  {
+   "q": "Does it sync reading progress?",
+   "a": "Yes, directly with your Komga server, without a separate sync server."
+  },
+  {
+   "q": "Will it fill up my device with a long series?",
+   "a": "Not if you turn on chapter cleanup, which keeps only the last few chapters."
+  },
+  {
+   "q": "Can it read comics with AVIF images?",
+   "a": "Yes. It converts pages KOReader cannot show, such as AVIF, JPEG XL and HEIF."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "library",
+ "facts": [
+  {
+   "claim": "Connects to Komga; library browser; downloads; progress sync",
+   "source": "README intro"
+  },
+  {
+   "claim": "Catalog: libraries, collections, one-shots, recently added, on-deck; thumbnails; list/grid; read status filters",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Bookshelf integration: All Series, Keep Reading, On Deck, recent, one-shots, collections",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Converts AVIF, JXL, HEIF/HEIC pages in CBZ/CBR",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Bulk downloads; all unread in a series",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Background pre-download next N chapters; keep only last N",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Next-chapter transition offline or via Wi-Fi",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Metadata (authors, summaries, series indexes) and folder covers",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Progress sync with Komga without KOSync",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Auto RTL for manga matched with Komga",
+   "source": "README Highlights"
+  },
+  {
+   "claim": "Wiki on GitHub",
+   "source": "README Documentation"
+  },
+  {
+   "claim": "Category changed from other to library (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "b61fdce2ccf4ce1ce69f8e7d37c5b90d85b2d82d8986962fc040978c229f22bc",
+ "approved": true
+}

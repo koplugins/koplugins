@@ -1,0 +1,27 @@
+{
+ "id": "sadke8465/koreader-custom-bookmark-manager",
+ "title": "Dogear Manager：自訂書籤圖示",
+ "description": "Dogear Manager 讓你把 KOReader 的折角書籤換成自己的圖片，並在閱讀時從選單調整大小和位置。說明如何加入設計。",
+ "tagline": "不必改設定檔，從選單更換折角書籤圖示並調整大小與位置",
+ "summary_md": "## Dogear Manager 能做什麼\n\n在 KOReader 中為某一頁加上書籤時，螢幕右上角會出現一個小小的折角，也就是「狗耳」。這是很實用的標記，但樣子永遠一樣。以前要改它，得手動編輯 KOReader 的設定。Dogear Manager 把這一切放進選單：打開一本書，進入「工具 → Dogear Manager」，就能在閱讀時更換圖案、大小和位置。\n\n## 三個選項\n\n- **Change Bookmark Design** 以可捲動的清單列出你加入的所有圖片。點一下，書籤立刻換掉，不必重新啟動。清單最下面的 Reset to Default 會換回 KOReader 原本的狗耳。\n- **Adjust Bookmark Size & Margins** 打開一個對話框，有切換設計的箭頭按鈕、從一半到四倍的大小調整，以及把圖示從角落移開的上邊距和右邊距。按 Apply 會儲存並立即顯示。\n- **Reset to Original Dogear** 一鍵清除你所有的選擇。\n\n## 加入自己的設計\n\n把圖檔放進兩個資料夾之一。外掛自己的圖示資料夾會跟著外掛走；KOReader 設定區中的另一個資料夾，則能在你更新外掛時保住你的設計。兩個資料夾會合併成一份清單。支援 PNG、SVG、BMP 和 JPEG 圖片，以及 KOReader 自己的圖示格式。緞帶、書籤形狀、小星星，任何在黑白下清楚好認的圖案都行；在電子紙上，輪廓分明的簡單圖形最好看。\n\n## 注意事項\n\n外掛把設定存在 KOReader 的全域設定中，所以你的選擇會套用到每一本書。它需要 KOReader 2025.10 或更新版本。作者在第 10 代 Kindle 上測試過，並表示它在任何能執行 KOReader 的裝置上都能用，包括 Kobo。請注意，外掛的資料夾名稱是 `dogearmanager.koplugin`，而不是儲存庫的名稱。\n\n## 適合誰\n\n適合想要符合自己品味、或更容易看見的書籤的讀者，特別是使用大螢幕或高解析度螢幕、預設狗耳顯得太小的人。這是個只做一件事、不打擾你的小外掛。",
+ "install_md": "把 `dogearmanager.koplugin` 資料夾複製到 KOReader 的 plugins 目錄，然後重新啟動 KOReader。打開一本書，選「工具 → Dogear Manager」。",
+ "faq": [
+  {
+   "q": "換了圖示後需要重新啟動 KOReader 嗎？",
+   "a": "不需要。新的書籤圖示會立刻出現。"
+  },
+  {
+   "q": "可以用哪些圖片格式？",
+   "a": "PNG、SVG、BMP 和 JPEG，以及 KOReader 自己的圖示格式。"
+  },
+  {
+   "q": "更新外掛會讓我的設計不見嗎？",
+   "a": "如果你把它們放在 KOReader 設定區的使用者資料夾，而不是外掛自己的資料夾，就不會。"
+  },
+  {
+   "q": "需要哪個版本的 KOReader？",
+   "a": "KOReader 2025.10 或更新版本。"
+  }
+ ],
+ "source_sha": "2e5b9f713effafae16673087e1a22c012b984c55bca004fd3778ee7c84080fda"
+}

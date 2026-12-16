@@ -1,0 +1,66 @@
+{
+ "id": "ducng/digitalclock",
+ "title": "Digital Clock KOReader Plugin: Your E-reader as a Clock",
+ "description": "Digital Clock turns your e-reader into a full-screen clock showing the time, date and a picture of your choice, running for about a week without charging.",
+ "tagline": "Turns your e-reader into a full-screen clock with the time, date and a picture of your choice",
+ "summary_md": "## What Digital Clock does\n\nAn e-ink screen is a good clock. It is easy to read from across the room, it does not glow at night, and it uses almost no power between updates. Digital Clock puts that to use. Start it from the Tools menu and your e-reader shows the time and date in large digits, along with a picture, full screen. It makes a fine bedside or desk clock for an old e-reader, or for your current one when you are not reading.\n\n## Power and battery\n\nWhile the clock runs, KOReader's automatic sleep is turned off, otherwise the device would go to sleep and the clock would stop. The plugin is designed to be efficient all the same. With Wi-Fi and other connections switched off, the author says the clock should run for about a week on one charge. When the battery gets low, a message tells you it is time to charge.\n\n## Your own picture\n\nBy default the clock comes with an image. To use your own, put a picture in the plugin's folder and name it `image.png`, `image.jpg`, `image.jpeg` or `image.svg`. A family photo, a piece of art or a simple pattern all work; black-and-white images with clear contrast look best on e-ink. Keep picture files reasonably small: the author warns that very large images that are not SVG can crash KOReader.\n\n## Language\n\nThe date follows your language settings, so the names of days and months appear in your language. If something looks wrong in yours, the author invites you to report it on the project page.\n\n## Good to know\n\nDigital Clock conflicts with another plugin called Clock. If you have that one installed, remove it before using this one. There is no formal release on GitHub; the download here is built from the project's current code. Opening the clock is a manual action, so you can treat it like a screen saver you start yourself.\n\n## Who it suits\n\nIt suits anyone with a spare e-reader looking for a second life for it, and readers who want a quiet, low-power clock on the nightstand or desk. Pair it with a stand or a case that props the device up, and it can sit on a shelf for days.",
+ "install_md": "Copy the `digitalclock.koplugin` folder into `koreader/plugins` and restart KOReader. Start the clock from Tools, More tools, Digital clock.",
+ "faq": [
+  {
+   "q": "How long does the battery last?",
+   "a": "About a week, according to the author, with Wi-Fi and other connections switched off."
+  },
+  {
+   "q": "Can I change the picture?",
+   "a": "Yes. Put an image named image.png, image.jpg, image.jpeg or image.svg in the plugin's folder."
+  },
+  {
+   "q": "Why does KOReader crash with my picture?",
+   "a": "Very large images that are not SVG can crash KOReader. Use a smaller file or an SVG."
+  },
+  {
+   "q": "Can I use it with the Clock plugin?",
+   "a": "No. The two conflict, so remove Clock first."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Use the e-reader as a clock: time, date and an image",
+   "source": "README intro"
+  },
+  {
+   "claim": "Disables auto suspend while running; about a week without charging with connectivity off; info message when charging needed",
+   "source": "README intro"
+  },
+  {
+   "claim": "Locale aware",
+   "source": "README intro"
+  },
+  {
+   "claim": "Tools > More tools > Digital clock",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Custom image: image.png/jpg/svg/jpeg in the plugin folder",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Conflicts with clock.koplugin; remove it first",
+   "source": "README Warnings"
+  },
+  {
+   "claim": "Large non-SVG images could crash KOReader",
+   "source": "README Warnings"
+  },
+  {
+   "claim": "No GitHub release; no prepared zip on our server",
+   "source": "Catalog; server check"
+  }
+ ],
+ "readme_sha": "18ddd105f9fb6a137156677c062d94f48a1745f38ac14f49313635b2360e1746",
+ "approved": true
+}

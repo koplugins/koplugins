@@ -1,0 +1,70 @@
+{
+ "id": "omer-faruq/applauncher",
+ "title": "App Launcher KOReader Plugin: Organise Your Plugins",
+ "description": "App Launcher gathers the menu entries of your KOReader plugins into icon tabs you arrange yourself, such as Favourites, Tools and Games. How to set it up.",
+ "tagline": "Gather your installed plugins into icon tabs you arrange yourself, such as Favourites, Tools and Games",
+ "summary_md": "## What App Launcher does\n\nOnce you install a few plugins, KOReader's Tools menu gets long. Games sit next to sync tools, dictionaries next to sleep screens, and the plugin you want is often on the second or third page. App Launcher gives your plugins a launcher of their own, a little like the home screen of a phone. It collects the menu entries that your installed plugins add to KOReader and lets you sort them into tabs.\n\n## Tabs you design\n\nEach tab is a category, shown as an icon along the top of the launcher. You decide what the categories are: Favourites, Tools, Games, Reading, Sync or anything else. To put a plugin in a category, open the All apps list in the launcher's settings, long-press the plugin's entry and pick the category. To manage the tabs themselves, open the Top menu settings, tap a category, and rename it, change its icon or delete it.\n\nIcons can come from KOReader's built-in icon set, or you can add your own. Copy an SVG or PNG file into KOReader's icons folder, and its file name becomes the icon's name, ready to choose for a tab.\n\n## Opening it\n\nOpen App Launcher from the Tools menu, or assign it to a gesture, such as a corner tap, so your plugins are one touch away. It works both in the file browser and while reading, and remembers which tab you had open last.\n\n## How it finds plugins\n\nApp Launcher looks at the menu entries plugins register with KOReader and keeps a list of them, so it opens quickly. After installing or removing plugins, refresh the list by hand in the settings. Your categories and assignments are saved in a single settings file in KOReader's settings folder.\n\n## Good to know\n\nThe author notes that the plugin was written with the help of an AI coding tool. It follows KOReader's own licence. Menu entries that plugins only add in specific places, such as in the reader but not the file browser, appear where KOReader shows them.\n\n## Who it suits\n\nIt suits readers who use many plugins and would rather tap an icon in a tidy tab than scroll through a long Tools menu. Pair it with a gesture for the quickest access.",
+ "install_md": "Copy the `applauncher.koplugin` folder to `koreader/plugins/` and restart KOReader. Open it from Tools, App Launcher, or assign a gesture.",
+ "faq": [
+  {
+   "q": "How do I add a plugin to a tab?",
+   "a": "Open Settings, All apps in the launcher, long-press the plugin's entry and choose a category."
+  },
+  {
+   "q": "Can I use my own icons?",
+   "a": "Yes. Copy an SVG or PNG file into KOReader's icons folder and pick it when you change a category's icon."
+  },
+  {
+   "q": "A newly installed plugin is missing. What do I do?",
+   "a": "Refresh the list of actions in the settings."
+  },
+  {
+   "q": "Does it work while reading?",
+   "a": "Yes. It works in both the file browser and the reader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Collects plugin menu entries; organise into icon-based top tabs",
+   "source": "README intro; Features"
+  },
+  {
+   "claim": "Categories configurable (Favorites, Tools, Games...); long-press to assign; rename, change icon, delete",
+   "source": "README Features; Usage"
+  },
+  {
+   "claim": "Cache of discovered actions with manual refresh",
+   "source": "README Features"
+  },
+  {
+   "claim": "Works in File Manager and Reader",
+   "source": "README Features"
+  },
+  {
+   "claim": "Tools > App Launcher; gesture",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Custom icons in koreader/icons; file name = icon name",
+   "source": "README Icons"
+  },
+  {
+   "claim": "Discovers via addToMainMenu(); settings in settings/applauncher.lua incl. last opened tab",
+   "source": "README How actions are discovered; Settings & data"
+  },
+  {
+   "claim": "Same licence as KOReader (GPL-3.0)",
+   "source": "README License; catalog"
+  },
+  {
+   "claim": "Created with Windsurf (AI)",
+   "source": "README Credits"
+  }
+ ],
+ "readme_sha": "f65e1610054e035913e10d39e4b80c50952e53a62ad8bb473b1161f19ff95d89",
+ "approved": true
+}

@@ -1,0 +1,27 @@
+{
+ "id": "browntigerz/orbitshelf",
+ "title": "OrbitShelf：把 BookOrbit 放上書架",
+ "description": "OrbitShelf 把你整個 BookOrbit 書庫顯示在 KOReader 的 Bookshelf 主畫面上，包括還沒下載的書，並附閱讀統計和下載佇列。",
+ "tagline": "整個 BookOrbit 書庫都在 Bookshelf 主畫面上，連還沒下載的書也在",
+ "summary_md": "## OrbitShelf 能做什麼\n\nBookOrbit 是自架的書庫伺服器，Bookshelf 則是一個熱門的 KOReader 外掛，把檔案瀏覽器換成書架和封面組成的主畫面。OrbitShelf 把兩者結合起來。你整個 BookOrbit 書庫會依系列、作者、類型、書單等等出現在 Bookshelf 上，連你還沒下載的書也包括在內。點一下這些書，就能下載、在 BookOrbit 中打開，或閱讀簡介。在你要求之前，什麼都不會下載。\n\n它需要 Bookshelf（最好是版本 6），以及已登入伺服器的 BookOrbit 官方 KOReader 外掛。它需要 KOReader 2026.07 或更新版本，在 Kobo Clara Colour 上測試過。\n\n## 書架與書籍\n\nOrbitShelf 為 Bookshelf 加上 BookOrbit 書架：整個書庫、最近新增和最近閱讀、系列、作者、類型、書單等等。Up Next 書架會列出你每個已開始的系列的下一本。你可以讓書架只顯示已下載的書，或只顯示缺少的書；封面上會標出 BookOrbit 的閱讀狀態和進度。每本書都有一個 Book Page，集中了這本書的一切，包括它的系列和相似的書，你也可以在那裡設定它的 BookOrbit 閱讀狀態，或把它加入書單。\n\n## 下載與佇列\n\nManage Downloads 讓你一次下載或移除很多本書，可以從某個書架、未讀的書、某個系列或作者，或最大的檔案中挑選。Wi-Fi 關閉時，下載和狀態變更會進入佇列，稍後自動執行。Remove Finished Books 會清掉你已讀完、一段時間沒打開的書，而且一定先問過你。你也可以選擇在讀完一本書時，讓它詢問是否下載系列的下一本。\n\n## 離線也能用\n\n離線書庫會儲存每本書的封面和資訊，每本約 25 KB，所以關掉 Wi-Fi 也能看到整個書庫；書檔本身只在你要求時才下載。Bookshelf 的搜尋可以搜你的 BookOrbit 書庫，離線也行。\n\n## 閱讀統計\n\n版本 2.2 在 Book Page 加上了 Reading Stats 檢視：以磚塊顯示時間、速度、預計讀完日等，可看單本或全部時間，可看這台裝置或整個 BookOrbit。卡片可以用預設組合或你自己的版面排列。\n\n## 外觀與說明\n\n色彩主題、彈窗樣式和電子紙刷新選項可以調整外觀。查詢在背景執行，裝置休眠時會暫停。內建的說明涵蓋每個部分，選單提供多種語言。\n\n## 適合誰\n\n適合已經喜歡 Bookshelf、想把伺服器書庫放上主畫面的 BookOrbit 使用者。",
+ "install_md": "把 `orbitshelf.koplugin` 資料夾複製到 KOReader 的 `plugins` 資料夾，然後重新啟動 KOReader。必須已安裝 Bookshelf 和 BookOrbit 官方外掛，並登入 BookOrbit。",
+ "faq": [
+  {
+   "q": "使用 OrbitShelf 需要什麼？",
+   "a": "一台 BookOrbit 伺服器、Bookshelf 外掛，以及已登入的 BookOrbit 官方 KOReader 外掛。需要 KOReader 2026.07 或更新版本。"
+  },
+  {
+   "q": "它會下載我整個書庫嗎？",
+   "a": "不會。裝置上沒有的書只會顯示出來；在你要求之前什麼都不會下載。"
+  },
+  {
+   "q": "沒有 Wi-Fi 能用嗎？",
+   "a": "可以。離線書庫保存了封面和資訊，下載會在佇列中等到 Wi-Fi 恢復。"
+  },
+  {
+   "q": "也能用在 Grimmory 上嗎？",
+   "a": "不能。它是搭配 BookOrbit 使用的。"
+  }
+ ],
+ "source_sha": "d4b066c28ff8931db923be6675c3e8ae0490ff15e44819b807ffe98fcb9f5b15"
+}

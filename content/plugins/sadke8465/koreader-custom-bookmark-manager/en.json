@@ -1,0 +1,74 @@
+{
+ "id": "sadke8465/koreader-custom-bookmark-manager",
+ "title": "Dogear Manager KOReader Plugin: Custom Bookmark Icons",
+ "description": "Dogear Manager lets you swap KOReader's folded-corner bookmark for your own image, resize it and move it, all from a menu while reading. How to add designs.",
+ "tagline": "Swap, resize and reposition KOReader's folded-corner bookmark icon from a menu, without config files",
+ "summary_md": "## What Dogear Manager does\n\nWhen you bookmark a page in KOReader, a small folded corner, the \"dogear\", appears in the top right of the screen. It is a useful signal, but it always looks the same. Changing it used to mean editing KOReader's configuration by hand. Dogear Manager puts the whole thing behind a menu: open a book, go to Tools, Dogear Manager, and you can change the picture, its size and its position while you read.\n\n## Three options\n\n- **Change Bookmark Design** shows a scrolling list of every image you have added. Tap one and the bookmark changes straight away, with no restart. A Reset to Default entry at the bottom brings back KOReader's own dogear.\n- **Adjust Bookmark Size & Margins** opens a dialog with arrow buttons to step through your designs, a size control from half size to four times as large, and top and right margins to move the icon away from the corner. Apply saves the change and shows it live.\n- **Reset to Original Dogear** clears all your choices in one tap.\n\n## Adding your own designs\n\nPut image files in one of two folders. The plugin's own icons folder travels with the plugin; a separate folder in KOReader's settings area keeps your designs safe when you update the plugin. Both folders are combined into one list. PNG, SVG, BMP and JPEG images are supported, as is KOReader's own icon format. A ribbon, a bookmark shape, a small star or anything else that reads well in black and white will work; simple shapes with strong outlines look best on e-ink.\n\n## Good to know\n\nThe plugin keeps its settings in KOReader's general settings, so your choice applies to every book. It needs KOReader 2025.10 or newer. The author tested it on a 10th-generation Kindle and says it works on any device that runs KOReader, including Kobo. Note that the plugin's folder is called `dogearmanager.koplugin`, not the repository's name.\n\n## Who it suits\n\nIt suits readers who want a bookmark that matches their taste or is easier to see, especially on larger or high-resolution screens, where the default dogear can look small. It is a small, focused plugin that does one thing and stays out of the way.",
+ "install_md": "Copy the `dogearmanager.koplugin` folder into KOReader's plugins directory and restart KOReader. Open a book and choose Tools, Dogear Manager.",
+ "faq": [
+  {
+   "q": "Do I need to restart KOReader after changing the icon?",
+   "a": "No. The new bookmark icon appears straight away."
+  },
+  {
+   "q": "Which image formats can I use?",
+   "a": "PNG, SVG, BMP and JPEG, as well as KOReader's own icon format."
+  },
+  {
+   "q": "Will my designs be lost when I update the plugin?",
+   "a": "Not if you keep them in the user folder in KOReader's settings area rather than the plugin's own folder."
+  },
+  {
+   "q": "Which KOReader version does it need?",
+   "a": "KOReader 2025.10 or newer."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": "2025.10",
+ "cjk": null,
+ "category": "interface",
+ "facts": [
+  {
+   "claim": "Change the dogear image, scale and position from a menu while reading",
+   "source": "README intro"
+  },
+  {
+   "claim": "KOReader v2025.10+",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Folder dogearmanager.koplugin; Tools > Dogear Manager",
+   "source": "README Installation; Usage"
+  },
+  {
+   "claim": "Change Bookmark Design: scrollable list, instant, Reset to Default",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Size 0.5x to 4.0x; top and right margins 0-20 steps; Apply; Reset",
+   "source": "README Adjust Bookmark Size & Margins"
+  },
+  {
+   "claim": "Reset to Original Dogear",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Bundled and user-specific folders merged; formats png, svg, bmp, jpg, jpeg, alpha",
+   "source": "README Adding Custom Designs"
+  },
+  {
+   "claim": "Settings stored in G_reader_settings (global)",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Tested on Kindle 10th generation; compatible with any KOReader device including Kobo",
+   "source": "README Testing"
+  },
+  {
+   "claim": "Category changed from other to interface (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "742b42aa8d56192720cb77b8fb69c29786563de621611c3cac4d1a0887326ddf",
+ "approved": true
+}

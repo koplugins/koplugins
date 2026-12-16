@@ -1,0 +1,27 @@
+{
+ "id": "j-v/remotenote",
+ "title": "RemoteNote：用手機輸入筆記",
+ "description": "RemoteNote 讓你透過同一個 Wi-Fi，用手機或電腦輸入 KOReader 的筆記和其他文字，不必用電子紙鍵盤。設定與安全性。",
+ "tagline": "用手機或電腦輸入 KOReader 的筆記和文字，不必用電子紙鍵盤",
+ "summary_md": "## RemoteNote 能做什麼\n\n為畫線加上筆記，是電子書閱讀器最棒的功能之一；在電子紙的螢幕鍵盤上打字，則是最痛苦的事之一。每按一個鍵都很慢，畫面總是慢半拍。RemoteNote 讓你改用另一台裝置輸入：手機、平板或電腦，用實體鍵盤或你習慣的手機鍵盤。\n\n打開後，RemoteNote 會在電子書閱讀器上啟動一個小型網頁伺服器。在同一個 Wi-Fi 下的另一台裝置上，用瀏覽器打開電子書閱讀器的網址，就會看到一個文字框。你在那裡輸入的內容會直接進到 KOReader。\n\n## 兩種用法\n\n- **Remote Note：**在書中畫線一段文字，然後用手機寫它的筆記。\n- **Remote Input：**KOReader 一般的輸入框，例如搜尋欄或書評，都會多一個 Remote input 按鈕，讓你從另一台裝置填寫任何一個。\n\nRemote input 按鈕可以和 KOReader 原本的按鈕排在同一列，也可以單獨一列；如果只想用在筆記上，也能對所有輸入框關閉。\n\n## 安全性\n\n預設情況下，連線是區域網路上未加密的一般網路傳輸。作者建議不要在咖啡店或飯店這類公共網路上使用。你可以在設定中開啟 HTTPS：外掛會自行產生加密憑證，保護你輸入的內容，不過瀏覽器會對自簽憑證發出警告。連接埠預設是 8089，可以更改。\n\n## 版本與裝置\n\n因為產生加密憑證的部分是編譯好的程式，作者為不同處理器發布不同版本。本站的下載是適用大多數裝置的版本，包括所有新款 Kindle、Kobo、PocketBook 和 reMarkable 2。Kindle 3、Kindle DX 或其他舊的 32 位元裝置，以及 reMarkable Paper Pro，請到作者的發布頁下載對應版本。它需要 KOReader 2025.10 或更新版本，作者在一台較舊的 Kindle Paperwhite 上測試過。\n\n目前 KOReader 有個小問題，螢幕鍵盤可能蓋住筆記對話框的按鈕；在 KOReader 修正之前，把 Remote input 按鈕顯示在同一列就能避開。\n\n## 適合誰\n\n適合寫很多筆記或書評、覺得電子紙鍵盤太慢的讀者。",
+ "install_md": "把 `remotenote.koplugin` 資料夾複製到 KOReader 的 plugins 目錄，然後重新啟動 KOReader。設定在「工具 → Remote Note」。",
+ "faq": [
+  {
+   "q": "連線安全嗎？",
+   "a": "預設不安全：它是區域網路上的一般網路傳輸。請在設定中開啟 HTTPS，並避免使用公共網路。"
+  },
+  {
+   "q": "除了筆記，還能填其他輸入框嗎？",
+   "a": "可以。KOReader 的文字輸入對話框，例如搜尋，都會多一個 Remote input 按鈕。"
+  },
+  {
+   "q": "我該下載哪個版本？",
+   "a": "本站的版本適用大多數 Kindle、Kobo 和 PocketBook 裝置。Kindle 3、Kindle DX 和 reMarkable Paper Pro 需要作者的其他版本。"
+  },
+  {
+   "q": "需要哪個版本的 KOReader？",
+   "a": "KOReader 2025.10 或更新版本。"
+  }
+ ],
+ "source_sha": "2d623332b9df9fd7720d8caac562699d356faf79382f846b5198630b15f5feb0"
+}

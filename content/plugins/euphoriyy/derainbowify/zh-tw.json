@@ -1,0 +1,27 @@
+{
+ "id": "euphoriyy/derainbowify",
+ "title": "Derainbowify：消除彩色電子紙的彩虹紋",
+ "description": "Derainbowify 去除彩色電子紙在黑白漫畫上產生的彩虹閃紋，而且不會像一般做法那樣讓畫面變模糊。說明運作方式。",
+ "tagline": "去除彩色電子紙在黑白漫畫上產生的彩虹閃紋",
+ "summary_md": "## Derainbowify 能做什麼\n\n彩色電子紙，例如 Kobo Libra Colour、Kobo Clara Colour 和 Kindle Colorsoft 所用的 Kaleido 3 面板，是在黑白螢幕上蓋一層細密的彩色濾鏡。這對彩色圖片很好，但細紋很多的黑白圖片，例如漫畫的網點或美式漫畫的排線，會冒出不存在的顏色閃紋，也就是彩虹現象。本該是灰色的頁面，看起來布滿紅、綠、藍的條紋。\n\nDerainbowify 在打開文件時，為 KOReader 的對比選單加上 Derainbow 選項。開啟後，每一頁在顯示前都會先處理過，彩虹紋就消失了。\n\n## 有什麼不同\n\nKobo 原廠軟體也有減輕這個現象的方法，但會讓圖片變模糊。這個外掛的做法更精準：它在頁面中找出造成彩虹的規律重複紋路，只把那些去掉，圖片其他部分仍然清晰。方法參考了為電子書閱讀器整理漫畫的知名工具 Kindle Comic Converter 的技術，並建立在先前為 PocketBook InkPad Color 3 所做的成果上。它是回應 KOReader 自家問題追蹤上的需求而做的。\n\n處理需要運算，所以每一頁第一次顯示時會稍慢一點。作者表示，你讀一頁的時間通常就把它蓋過去了，之後的版本也會更快。\n\n## 適用裝置\n\n它是為彩色電子紙閱讀器設計的：Kobo Libra Colour 和 Clara Colour、Kindle Colorsoft、PocketBook InkPad Color 3，以及 Bigme、Boox 和 Meebook 的彩色機型。黑白螢幕上沒有彩虹可消。發行版附有為 Kobo、Kindle、PocketBook 和 Android 編譯好的處理程式。\n\n## 什麼時候用\n\n它對黑白漫畫，以及有細緻陰影的掃描書最有用。彩色漫畫可能還是關掉比較好。因為它是對比選單裡的選項，你可以只在需要的文件上開啟。\n\n## 適合誰\n\n適合用彩色電子紙閱讀器看漫畫或黑白漫畫、又被彩虹現象困擾的人。",
+ "install_md": "把 `derainbowify.koplugin` 資料夾複製到 `koreader/plugins`，然後重新啟動 KOReader。打開一本漫畫，在對比選單中開啟 Derainbow。",
+ "faq": [
+  {
+   "q": "黑白電子書閱讀器需要它嗎？",
+   "a": "不需要。彩虹現象只出現在彩色電子紙上。"
+  },
+  {
+   "q": "頁面會變模糊嗎？",
+   "a": "不會。和一般做法不同，它只去掉造成彩虹的紋路，圖片仍然清晰。"
+  },
+  {
+   "q": "為什麼頁面顯示變慢了？",
+   "a": "每一頁第一次顯示時都要先處理。作者預期之後會更快。"
+  },
+  {
+   "q": "設定在哪裡？",
+   "a": "在打開文件時的對比選單中，名稱是 Derainbow。"
+  }
+ ],
+ "source_sha": "575ba0bb6e208f728445ae908e3bff66299b5c5eccecb888459d6a67398374e8"
+}

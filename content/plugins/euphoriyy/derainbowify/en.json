@@ -1,0 +1,82 @@
+{
+ "id": "euphoriyy/derainbowify",
+ "title": "Derainbowify KOReader Plugin: No Rainbows on Colour E-ink",
+ "description": "Derainbowify removes the rainbow shimmer that colour e-ink screens show on black-and-white comics and manga, without the blur of the usual fix. How it works.",
+ "tagline": "Removes the rainbow shimmer that colour e-ink screens add to black-and-white comics and manga",
+ "summary_md": "## What Derainbowify does\n\nColour e-ink screens, such as the Kaleido 3 panels in the Kobo Libra Colour, Kobo Clara Colour and Kindle Colorsoft, put a fine colour filter over a black-and-white display. That works well for colour pictures, but black-and-white images with fine patterns, like the screentones in manga or the hatching in comics, can produce a shimmer of false colour: the rainbow effect. Pages that should be grey look striped with red, green and blue.\n\nDerainbowify adds a Derainbow option to KOReader's contrast menu while a document is open. With it switched on, each page is cleaned before it is shown, and the rainbow pattern disappears.\n\n## How it differs\n\nKobo's own software has a way of reducing the effect, but it blurs the image. This plugin takes a more precise approach: it analyses the page for the regular, repeating patterns that cause the rainbows and removes just those, so the rest of the picture stays sharp. The method follows the technique used in Kindle Comic Converter, a well-known tool for preparing comics for e-readers, and builds on earlier work for the PocketBook InkPad Color 3. It was made in response to a request on KOReader's own issue tracker.\n\nThe cleaning takes some processing, so a page is a little slower to appear the first time. The author notes that the time you spend reading a page usually hides this, and that speed should improve in later versions.\n\n## Which devices\n\nIt is meant for colour e-ink readers: Kobo Libra Colour and Clara Colour, Kindle Colorsoft, PocketBook InkPad Color 3, and colour models from Bigme, Boox and Meebook. On a black-and-white screen there are no rainbows to remove. The release includes the compiled processing code for Kobo, Kindle, PocketBook and Android devices.\n\n## When to use it\n\nIt is most useful for black-and-white comics and manga, and for scanned books with fine shading. For colour comics you may prefer to leave it off. Since it is an option in the contrast menu, you can switch it on just for the documents that need it.\n\n## Who it suits\n\nIt suits owners of colour e-ink readers who read manga or black-and-white comics and are bothered by the rainbow effect.",
+ "install_md": "Copy the `derainbowify.koplugin` folder into `koreader/plugins` and restart KOReader. Open a comic and switch on Derainbow in the contrast menu.",
+ "faq": [
+  {
+   "q": "Do I need this on a black-and-white e-reader?",
+   "a": "No. The rainbow effect only appears on colour e-ink screens."
+  },
+  {
+   "q": "Will it blur the pages?",
+   "a": "No. Unlike the usual fix, it removes only the patterns that cause the rainbows and keeps the image sharp."
+  },
+  {
+   "q": "Why are pages slower to appear?",
+   "a": "Each page is cleaned the first time it is shown. The author expects this to get faster."
+  },
+  {
+   "q": "Where is the setting?",
+   "a": "In the contrast menu while a document is open, called Derainbow."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Removes rainbow artifacts on Kaleido 3 colour e-ink; mainly for black-and-white comics/manga",
+   "source": "README intro"
+  },
+  {
+   "claim": "Uses Fourier transforms on the fly to target the moiré patterns",
+   "source": "README intro"
+  },
+  {
+   "claim": "Unlike Kobo's method, does not blur the image",
+   "source": "README intro"
+  },
+  {
+   "claim": "Method from Kindle Comic Converter / axu2 video; adapted from Its-my-right's PocketBook InkPad Color 3 work",
+   "source": "README intro; Acknowledgements"
+  },
+  {
+   "claim": "Made for koreader/koreader#11877",
+   "source": "README intro"
+  },
+  {
+   "claim": "First render of each page slower; reading time hides it; performance to improve",
+   "source": "README intro"
+  },
+  {
+   "claim": "Option 'Derainbow' in the Contrast menu when a document is open",
+   "source": "README Installation step 5"
+  },
+  {
+   "claim": "Designed for colour e-ink: Kobo Libra Color, Clara Color, Kindle Colorsoft, PocketBook InkPad Color 3, Bigme, Boox, Meebook",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Compiled for Kobo, Kindle5, KindleHF, PocketBook and Android",
+   "source": "README Building"
+  },
+  {
+   "claim": "Licence GPL-3.0",
+   "source": "README License; catalog"
+  },
+  {
+   "claim": "No prepared zip on our server yet; built on the first download",
+   "source": "Server check 2026-12-16"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "1ce1e5fad918b06da53e7a3a5ab81984db02fc977543503fb6fe044c5c8e9736",
+ "approved": true
+}

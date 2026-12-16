@@ -1,0 +1,27 @@
+{
+ "id": "alexferrari88/kindle-auto-brightness-bridge",
+ "title": "Auto Brightness Bridge：亮度同步",
+ "description": "Kindle Auto Brightness Bridge 讓 KOReader 的前光控制和 Kindle 自己的自動亮度保持同步，亮度不再突然跳動。",
+ "tagline": "讓 KOReader 前光和 Kindle 自動亮度同步，亮度不再跳動",
+ "summary_md": "## 它能做什麼\n\n有幾款 Kindle 配備光感應器，能自己調整前光：Oasis、Voyage、Paperwhite 簽名版和 Scribe。執行 KOReader 時，Kindle 仍會在背景調整亮度，但 KOReader 並不知道。它只記得自己的亮度值。於是 Kindle 在暗房裡把螢幕調暗之後，你在 KOReader 裡滑動調整亮度，KOReader 卻從舊值開始，燈光突然又亮了回去。\n\nKindle Auto Brightness Bridge 解決了這個問題。每當 KOReader 詢問燈有多亮、或燈是否開著時，外掛會先從 Kindle 讀取真正的數值。你的亮度手勢、前光選單和燈光開關，都會從實際的亮度開始。\n\n## 輕巧省電\n\n外掛不會在背景持續輪詢。它只在 KOReader 詢問的那一刻檢查硬體，例如你滑動或打開前光選單時，所以不會額外耗電。讀取感應器的實際工作仍由 Kindle 自己的軟體負責，外掛只是讓 KOReader 跟上。不需要修改 KOReader 本身，隨時都能從選單開關。\n\n如果你在 KOReader 中手動調整亮度，變更會照常生效，Kindle 的自動亮度則從新的亮度繼續調整。關燈時，外掛會記住最後的亮度，重新開燈時就能回到正確的亮度。\n\n## 色溫也行\n\n在能回報目前色溫的 Kindle 上，另一個選項會讓 KOReader 跟上 Kindle 實際套用的色溫，包括 Kindle 自己的色溫排程。它預設關閉。不要和 KOReader 自己的自動色溫外掛一起用，否則兩者會互相干擾。\n\n## 設定方式\n\n在打開 KOReader 之前，先在 Kindle 本身的設定中開啟自動亮度。然後在 KOReader 中進入「更多工具」，勾選 Synchronize with Kindle Auto Brightness。外掛一開始是關閉的。在沒有光感應器的 Kindle 上，它會自動關閉並從選單中隱藏。\n\n## 適合誰\n\n適合擁有光感應器 Kindle、喜歡自動亮度，卻受夠 KOReader 中亮度跳動的人。這是一個消除日常小困擾的小修正。",
+ "install_md": "把 `kindleautobrightness.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。在 Kindle 設定中開啟自動亮度，然後在「更多工具」中勾選 Synchronize with Kindle Auto Brightness。",
+ "faq": [
+  {
+   "q": "適用於哪些 Kindle？",
+   "a": "有前光和光感應器的 Kindle，例如 Oasis、Voyage、Paperwhite 簽名版和 Scribe。"
+  },
+  {
+   "q": "會耗電嗎？",
+   "a": "不會。它在背景什麼都不做，只在 KOReader 詢問時檢查燈光。"
+  },
+  {
+   "q": "亮度沒有自動變化，為什麼？",
+   "a": "必須在 KOReader 啟動前，在 Kindle 本身的設定中開啟自動亮度。開啟後請重新啟動 KOReader。"
+  },
+  {
+   "q": "也能同步色溫嗎？",
+   "a": "可以，限能回報色溫的 Kindle。這是另一個選項，預設關閉。"
+  }
+ ],
+ "source_sha": "5b4ea5b55610e8801e1c1e8c3bdf7f5c4822f7902255a4fc1d0c8b0660e5b082"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "alexferrari88/kindle-auto-brightness-bridge",
+ "title": "Kindle Auto Brightness Bridge: KOReader Light in Sync",
+ "description": "Kindle Auto Brightness Bridge keeps KOReader's front light controls in step with the Kindle's own auto-brightness, so the light stops jumping.",
+ "tagline": "Keeps KOReader's front light in step with the Kindle's auto-brightness, so the light stops jumping",
+ "summary_md": "## What it does\n\nSeveral Kindles have a light sensor and can adjust the front light by themselves: the Oasis, the Voyage, the Paperwhite Signature Edition and the Scribe. When you run KOReader, the Kindle keeps adjusting the light in the background, but KOReader does not notice. It remembers its own brightness value. So the Kindle dims the screen in a dark room, you swipe to change the brightness in KOReader, and KOReader starts from its old value and the light suddenly jumps back up.\n\nKindle Auto Brightness Bridge fixes that. Whenever KOReader asks how bright the light is, or whether it is on, the plugin reads the real value from the Kindle first. Your brightness gestures, the front light menu and the light switch all start from the actual light level.\n\n## Light and efficient\n\nThe plugin does no polling in the background. It only checks the hardware at the moment KOReader asks, such as when you swipe or open the front light menu, so it costs no extra battery. The Kindle's own software still does the real work of reading the sensor; the plugin just keeps KOReader informed. No changes to KOReader itself are needed, and it can be switched on or off from the menu at any time.\n\nIf you change the brightness by hand in KOReader, your change applies as usual and the Kindle's auto-brightness carries on from the new level. When the light is switched off, the plugin remembers the last level so it comes back at the right brightness.\n\n## Warmth too\n\nOn Kindles that can report the current warmth, a separate option keeps KOReader in step with the warmth the Kindle applies, including the Kindle's own warmth schedule. It is off by default. Do not combine it with KOReader's own automatic warmth plugin, or the two will fight.\n\n## Setting it up\n\nTurn on Auto Brightness in the Kindle's own settings before opening KOReader. Then, in KOReader, go to More tools and tick Synchronize with Kindle Auto Brightness. The plugin starts switched off. On Kindles without a light sensor, it turns itself off and hides from the menu.\n\n## Who it suits\n\nIt suits owners of Kindles with a light sensor who like auto-brightness and are tired of the light jumping in KOReader. It is a small fix that removes a daily annoyance.",
+ "install_md": "Copy the `kindleautobrightness.koplugin` folder into KOReader's plugins folder and restart KOReader. Turn on Auto Brightness in the Kindle settings, then tick Synchronize with Kindle Auto Brightness under More tools.",
+ "faq": [
+  {
+   "q": "Which Kindles does it work on?",
+   "a": "Kindles with a front light and light sensor, such as the Oasis, Voyage, Paperwhite Signature Edition and Scribe."
+  },
+  {
+   "q": "Does it drain the battery?",
+   "a": "No. It does nothing in the background and only checks the light when KOReader asks."
+  },
+  {
+   "q": "The brightness does not change automatically. Why?",
+   "a": "Auto Brightness must be on in the Kindle's own settings before KOReader starts. Restart KOReader after turning it on."
+  },
+  {
+   "q": "Can it sync warmth as well?",
+   "a": "Yes, on Kindles that report warmth. It is a separate option, off by default."
+  }
+ ],
+ "works_on": "Kindle",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "For Kindles with ambient light sensors (Oasis, Voyage, Paperwhite SE, Scribe); keeps KOReader brightness and on/off in sync with native auto-brightness",
+   "source": "README intro; Requirements"
+  },
+  {
+   "claim": "Problem: KOReader caches brightness; jumps back on swipe",
+   "source": "README The Problem"
+  },
+  {
+   "claim": "Reads live hardware intensity when KOReader asks; zero background polling",
+   "source": "README What this plugin does"
+  },
+  {
+   "claim": "No core patches; toggle from menu; disabled by default",
+   "source": "README What this plugin does; Installation"
+  },
+  {
+   "claim": "Manual changes apply; remembers last non-zero level when off",
+   "source": "README How it works"
+  },
+  {
+   "claim": "Optional warmth sync, off by default; follows Kindle schedule; conflicts with AutoWarmth if both enabled",
+   "source": "README Optional warmth synchronization"
+  },
+  {
+   "claim": "Enable native Auto Brightness before opening KOReader; More tools > Synchronize with Kindle Auto Brightness",
+   "source": "README Installation; Troubleshooting"
+  },
+  {
+   "claim": "Disables itself and hides on devices without a sensor",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Folder kindleautobrightness.koplugin; licence MIT",
+   "source": "README Installation; License"
+  },
+  {
+   "claim": "Category changed from sync to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "926b36354a2b5bd75a3d0b253e2e5d2d64c78acb6ffef2bab0fa641bc897b0c2",
+ "approved": true
+}

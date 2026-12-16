@@ -1,0 +1,78 @@
+{
+ "id": "kaito0/panelreader",
+ "title": "PanelReader KOReader Plugin: Guided View for Manga",
+ "description": "PanelReader adds a guided, panel-by-panel view for manga and comics to KOReader, using panel data you prepare on a computer. Setup, controls and limits.",
+ "tagline": "Panel-by-panel guided view for manga and comics, using panel maps prepared on a computer",
+ "summary_md": "## What PanelReader does\n\nComic apps on phones and tablets often have a \"guided view\": instead of the whole page, you see one panel at a time, zoomed to fill the screen, in reading order. PanelReader brings that to KOReader, adapted for e-ink, open file formats and good performance on slow devices.\n\nIt takes a different approach from plugins that look for panels while you read. Panel detection is done ahead of time, on a computer, by a separate script. The result is a small file of panel positions stored next to each comic. Because the hard work happens on the computer, reading on the e-reader stays fast and the panels are exactly where the detector found them.\n\n## Preparing your comics\n\nThe repository includes a Python script for Windows or Linux. It unpacks a CBZ or CBR file, finds the panel borders on each page and writes a JSON file with the same name as the comic, such as `manga.json` next to `manga.cbz`. Three detection methods are offered:\n\n- **Kumiko** runs on an ordinary processor and handles simple layouts quickly.\n- **YOLO** and **MAGI** are machine-learning detectors that need an NVIDIA graphics card. The author recommends YOLO for the best results.\n\nSetting this up means installing Python and a few libraries, so expect some work at a computer the first time.\n\n## Reading\n\nIn KOReader, set the zoom to fit the full page and turn page cropping off. Turn on the plugin under Tools, More tools, Panel Zoom Integration. Then long-press anywhere on a page to start panel mode. The screen is split into three tap zones: the left 30% goes back, the right 30% goes forward, and the middle closes the panel view. For manga, the directions are reversed, so tapping still follows the right-to-left reading order. Going forward from the last panel of a page opens the first panel of the next one.\n\n## Limits\n\nA comic without its JSON file cannot be read panel by panel, and the file names must match exactly. Preparing a large collection takes time on the computer. The plugin's folder is called `panelzoom_integration.koplugin`, which differs from the repository's name.\n\n## Who it suits\n\nIt suits manga and comic readers who are comfortable running a script on a computer and want precise, fast panel navigation on their e-reader. If you would rather skip the preparation, plugins that detect panels on the device are an easier start; one of them was inspired by this plugin.",
+ "install_md": "Copy the `panelzoom_integration.koplugin` folder into KOReader's `plugins/` directory and restart KOReader. Prepare a JSON file for each comic with the included script, and keep it next to the comic.",
+ "faq": [
+  {
+   "q": "Do I need a computer?",
+   "a": "Yes. Panel positions are detected by a script on a computer and saved as a JSON file next to each comic."
+  },
+  {
+   "q": "Do I need a graphics card?",
+   "a": "Only for the YOLO and MAGI detectors. Kumiko runs on an ordinary processor."
+  },
+  {
+   "q": "Does it support right-to-left manga?",
+   "a": "Yes. In manga mode the tap zones follow right-to-left reading order."
+  },
+  {
+   "q": "Why are no panels found?",
+   "a": "Check that the JSON file sits next to the comic and has exactly the same name."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "KOReader-native Guided View adapted for open formats, e-ink and performance",
+   "source": "README intro"
+  },
+  {
+   "claim": "Detection algorithms Kumiko (CPU), YOLO and MAGI (CUDA, GTX 1050 Ti 4GB+); YOLO recommended",
+   "source": "README Available detection algorithms"
+  },
+  {
+   "claim": "process_manga.py extracts CBZ/CBR, detects panels, normalises coordinates, writes matching JSON",
+   "source": "README Processing Manga"
+  },
+  {
+   "claim": "Python setup on Linux or Windows",
+   "source": "README Installation 2-3"
+  },
+  {
+   "claim": "Required settings: Zoom fit full page; Page crop none",
+   "source": "README Required KOReader Settings"
+  },
+  {
+   "claim": "Enable at Tools > MoreTools > Panel Zoom Integration; long-press to enter panel mode",
+   "source": "README Navigation and Controls"
+  },
+  {
+   "claim": "Tap zones left 30% back, right 30% forward, centre 40% exit; reversed for RTL; continues to next page",
+   "source": "README Navigation and Controls"
+  },
+  {
+   "claim": "JSON must have the same name as the manga file",
+   "source": "README JSON Data Structure; Troubleshooting"
+  },
+  {
+   "claim": "Plugin folder panelzoom_integration.koplugin",
+   "source": "README Installation 1"
+  },
+  {
+   "claim": "Release v1.075 has no zip asset; no prepared zip on our server (first download builds or falls back to GitHub)",
+   "source": "GitHub releases; server check"
+  },
+  {
+   "claim": "Dynamic Panel Zoom was inspired by this plugin",
+   "source": "jorgethefox/koreader-dynamic-panelzoom README Credits"
+  }
+ ],
+ "readme_sha": "9cd75fcac513fe0f3f69a771f1e75aa88ac6d1f106ff2aabfc0468e26700594b",
+ "approved": true
+}

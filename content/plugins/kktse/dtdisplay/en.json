@@ -1,0 +1,62 @@
+{
+ "id": "kktse/dtdisplay",
+ "title": "Time & Day KOReader Plugin: A Full-Screen Clock Display",
+ "description": "Time & Day shows the time and day full screen in KOReader, turning your e-reader into a simple ambient clock while it charges. How to open and close it.",
+ "tagline": "Shows the time and day full screen, turning your e-reader into a simple clock while it charges",
+ "summary_md": "## What Time & Day does\n\nE-ink screens make good ambient displays. They are readable in daylight, they do not light up a dark bedroom, and they hold an image without using power. The author's idea was simple: when the e-reader is charging and not being read, it might as well be useful, so why not show the time and date? Time & Day does just that. Open it and the screen shows the current time and the day in a large, full-screen layout. Tap anywhere to close it and go back to KOReader.\n\nIt was inspired by an earlier clock plugin for KOReader and by a project that turns Kobo e-readers into information displays.\n\n## How to use it\n\nOpen it from KOReader's tools menu, under More tools, Time & Day. The display appears straight away. There is nothing to set up: no account, no network and no settings to learn. When you want to read again, tap the screen.\n\nA good routine is to open it when you plug the e-reader in at night or on your desk. Since it is meant for charging time, battery use is not a concern.\n\n## Simple by design\n\nTime & Day is a small plugin that does one thing. It does not show pictures, weather or reading statistics, and it has no options for fonts or layout. If you want more, other clock plugins add images and run for longer on battery. If you want a plain, uncluttered clock, this is it.\n\n## Compatibility\n\nThe author tested it with KOReader 2023.03 on a Kobo Clara 2E and in the Linux desktop version of KOReader. Being a simple plugin, it should work on other devices and newer versions, though only those were tested. It has no formal release; the download on this site is built from the project's current code, packaged as a plugin folder.\n\n## Who it suits\n\nIt suits readers who charge their e-reader on a nightstand or desk and want it to show the time meanwhile, and anyone looking for a minimal clock with no setup. It also gives an old e-reader a simple second job.",
+ "install_md": "Copy the `dtdisplay.koplugin` folder into the `koreader/plugins` folder and restart KOReader. Open it from More tools, Time & Day, and tap the screen to close it.",
+ "faq": [
+  {
+   "q": "How do I close the clock?",
+   "a": "Tap anywhere on the screen."
+  },
+  {
+   "q": "Can I change the look?",
+   "a": "No. It is a simple display without settings."
+  },
+  {
+   "q": "Does it keep the device awake on battery?",
+   "a": "It is meant for use while the device is charging."
+  },
+  {
+   "q": "Which devices was it tested on?",
+   "a": "A Kobo Clara 2E and the Linux desktop version of KOReader."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Displays time and day in a fullscreen widget",
+   "source": "README intro"
+  },
+  {
+   "claim": "Motivation: ambient display while charging",
+   "source": "README Motivation"
+  },
+  {
+   "claim": "Inspired by clock.koplugin and kobo-display",
+   "source": "README Motivation"
+  },
+  {
+   "claim": "Open via More tools > Time & Day; tap to close",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Tested with KOReader 2023.03 on Kobo Clara 2E and Linux x86 AppImage",
+   "source": "README Testing"
+  },
+  {
+   "claim": "No release; our zip built from main branch (2026-07-25)",
+   "source": "Server zip name"
+  },
+  {
+   "claim": "Category changed from other to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "b5fbc962cfe622747135c89fd39d7b7c2370053ea3756d30264754a017b85b94",
+ "approved": true
+}

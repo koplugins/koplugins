@@ -1,0 +1,27 @@
+{
+ "id": "jimdbh/kokomga",
+ "title": "Kokomga：漫畫用的 Komga 用戶端",
+ "description": "Kokomga 把 KOReader 連上你的 Komga 伺服器，瀏覽、下載和閱讀漫畫與書籍，附進度同步、下一章下載和漫畫模式。",
+ "tagline": "從你的 Komga 伺服器瀏覽、下載和閱讀，附進度同步和下一章下載",
+ "summary_md": "## Kokomga 能做什麼\n\nKomga 是很受歡迎的自架伺服器，專門放漫畫、日本漫畫和書籍。你把收藏放在家裡的電腦或伺服器上，從任何裝置都能閱讀。KOReader 本來就能透過通用的 OPDS 書目連上 Komga，但只有基本的瀏覽和下載。Kokomga 是專為 Komga 打造的用戶端：在 KOReader 裡提供完整的書庫瀏覽器，附下載、進度同步，以及為閱讀系列作品設計的功能。\n\n## 瀏覽書庫\n\n探索整個 Komga 伺服器：書庫、合集、單行本、最近新增的書，以及接下來要讀的 On Deck 清單。封面以格狀或清單的縮圖顯示，並可依閱讀狀態篩選。如果你使用 Bookshelf 主畫面外掛，Kokomga 可以把 Komga 書架加進去，例如所有系列、Keep Reading、On Deck 和你的合集。\n\n## 下載\n\n一次把好幾本書加入佇列，或下載某個系列剩下的所有未讀書。下載的書會附上作者、簡介和系列編號等資訊，並為會顯示資料夾封面的檔案瀏覽器外掛附上資料夾封面圖。\n\n對於長篇系列，Kokomga 可以在你閱讀時於背景下載接下來的幾章，也可以選擇只在裝置上保留最後幾章，讓儲存空間不會塞滿。翻到某一章的最後一頁時，如果下一章已經下載，即使離線也能立刻打開；否則它會透過 Wi-Fi 下載後打開。\n\n## 閱讀進度\n\n你的進度直接和 Komga 伺服器同步，所以可以在電子書閱讀器和其他 Komga App 之間切換，從上次停下的地方繼續。不需要另外設定 KOReader 自己的進度同步伺服器。\n\n## 為日本漫畫設計\n\n打開 Komga 認得的日本漫畫時，Kokomga 會自動把 KOReader 切換成由右到左閱讀。\n\n## KOReader 無法顯示的圖片\n\n有些漫畫壓縮檔使用 AVIF、JPEG XL 或 HEIF 等較新的圖片格式，KOReader 無法顯示。Kokomga 會偵測這類壓縮檔，轉換無法顯示的頁面，讓它們能正常閱讀。\n\n## 適合誰\n\n適合把漫畫、日本漫畫或書籍放在 Komga 伺服器上，想在 KOReader 中順暢閱讀的人。專案 GitHub 頁面上有詳細的 Wiki，說明設定和疑難排解。",
+ "install_md": "把 `kokomga.koplugin` 資料夾複製到 KOReader 的 plugins 資料夾，然後重新啟動 KOReader。接著在外掛設定中輸入 Komga 伺服器網址和登入資料。",
+ "faq": [
+  {
+   "q": "它和 KOReader 的 OPDS 書目有什麼不同？",
+   "a": "它是 Komga 專用的用戶端，有進度同步、批次和下一章下載，以及 Bookshelf 書架。"
+  },
+  {
+   "q": "會同步閱讀進度嗎？",
+   "a": "會，直接和 Komga 伺服器同步，不需要另外的同步伺服器。"
+  },
+  {
+   "q": "長篇系列會把裝置塞滿嗎？",
+   "a": "只要開啟章節清理，只保留最後幾章，就不會。"
+  },
+  {
+   "q": "能讀用 AVIF 圖片的漫畫嗎？",
+   "a": "可以。它會轉換 KOReader 無法顯示的頁面，例如 AVIF、JPEG XL 和 HEIF。"
+  }
+ ],
+ "source_sha": "5ea5d3ce257a655e7ef87e8b4fba70b6d307ddb30e304516f3e4a9f56718b362"
+}

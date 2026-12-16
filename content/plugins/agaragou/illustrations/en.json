@@ -1,0 +1,86 @@
+{
+ "id": "agaragou/illustrations",
+ "title": "Illustrations KOReader Plugin: Browse a Book's Pictures",
+ "description": "Illustrations collects every picture in an EPUB into a gallery you can browse in KOReader, with a full-screen viewer, favourites and spoiler protection.",
+ "tagline": "Browse all the pictures in an EPUB as a gallery or one by one, with favourites and spoiler protection",
+ "summary_md": "## What Illustrations does\n\nMany books have pictures worth a second look: maps in fantasy novels, plates in art and history books, diagrams in textbooks, drawings in children's books. In KOReader you normally find them again by paging back through the book. Illustrations gathers every image in an EPUB in one place, so you can browse them on their own.\n\nOpen a book and choose Illustrations in the Tools menu. There are two ways to look:\n\n- **Gallery** shows the pictures as thumbnails in a three-by-three grid.\n- **Illustrations** shows one picture at a time, full screen. Tap the right or left side, or use the page-turn buttons, to move between them.\n\nFrom any picture you can jump straight to the page where it appears in the book, so the gallery also works as a visual table of contents.\n\n## No spoilers by default\n\nPictures can give away the plot, especially in illustrated novels. By default the plugin only shows images up to the page you have reached. If you want to see everything, turn on Allow Spoilers in the settings.\n\n## Favourites\n\nMark pictures you like as favourites. The favourites gallery collects them from all your books and can be opened from anywhere, even when no book is open. It is a nice way to keep the maps of a series or the illustrations you return to often.\n\n## Practical details\n\nImages are extracted from the book once and kept in KOReader's cache, so the gallery opens quickly the second time. A minimum size setting hides small images such as decorative dividers and ornaments. You can clear the cache for one book or all books to free space. Gesture actions can open the gallery, the viewer or the favourites directly. The plugin checks for updates and tells you when a new version is available.\n\nIt works with EPUB books; other formats are not mentioned by the author.\n\n## Who it suits\n\nIt suits readers of illustrated books, maps-heavy fantasy, comics in EPUB form and textbooks, and anyone who likes to find a picture again without searching the whole book.",
+ "install_md": "Copy the `illustrations.koplugin` folder into `koreader/plugins/` and restart KOReader. Open a book and choose Tools, Illustrations.",
+ "faq": [
+  {
+   "q": "Will it show pictures from chapters I have not read?",
+   "a": "Not by default. Turn on Allow Spoilers to see all images in the book."
+  },
+  {
+   "q": "Can I jump from a picture to its place in the book?",
+   "a": "Yes. Use Go to Page from the picture's menu."
+  },
+  {
+   "q": "How do I hide small decorative images?",
+   "a": "Raise the minimum image size in the settings."
+  },
+  {
+   "q": "Which formats does it support?",
+   "a": "EPUB books."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "reading",
+ "facts": [
+  {
+   "claim": "Browse, preview and navigate all illustrations in an EPUB",
+   "source": "README intro"
+  },
+  {
+   "claim": "Gallery mode 3x3 grid; Illustrations mode one by one full screen",
+   "source": "README Features"
+  },
+  {
+   "claim": "Favourites gallery available globally, outside books",
+   "source": "README Features"
+  },
+  {
+   "claim": "Spoiler protection: only up to the current page by default; Allow Spoilers toggle",
+   "source": "README Features; Settings"
+  },
+  {
+   "claim": "Tap left/right, top-centre for controls; page-turn and directional keys",
+   "source": "README Features, Navigation"
+  },
+  {
+   "claim": "Go to Page from an image",
+   "source": "README Features; Controls"
+  },
+  {
+   "claim": "Gestures: Show Gallery, Show Illustrations (book only), Show Favorites (global)",
+   "source": "README Gestures"
+  },
+  {
+   "claim": "Images extracted once and cached in koreader/cache/illustrations/; clear per book or all",
+   "source": "README Features; Settings; Storage"
+  },
+  {
+   "claim": "Min Image Size setting",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Update checker",
+   "source": "README Features"
+  },
+  {
+   "claim": "Menu Tools > Illustrations",
+   "source": "README Usage"
+  },
+  {
+   "claim": "Licence AGPL-3.0 (GitHub shows NOASSERTION)",
+   "source": "LICENSE file"
+  },
+  {
+   "claim": "Category changed from other to reading (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "886dac898fc11a4f78bee00402a00e67d833ee9ced44fe17121143ce8881ffdb",
+ "approved": true
+}

@@ -1,0 +1,70 @@
+{
+ "id": "xzenlabs/zen-mtp",
+ "title": "ZenMTP KOReader Plugin: USB File Transfer on New Kindles",
+ "description": "ZenMTP starts USB file transfer mode on newer Kindles from KOReader with one tap, without unplugging the cable, then brings KOReader back. Kindle only.",
+ "tagline": "Start USB file transfer on newer Kindles from KOReader with one tap, without unplugging the cable",
+ "summary_md": "## What ZenMTP does\n\nNewer Kindles, from about 2023 onwards, connect to a computer with MTP, the same file transfer method phones use, instead of appearing as a USB drive. Kindle's own software switches to file transfer when you plug in the cable. If you are running KOReader, that does not happen, and the usual workaround is to leave KOReader, then unplug and replug the cable. ZenMTP replaces that with a single action. With the cable already connected, tap ZenMTP and the Kindle switches to file transfer mode, ready for your computer.\n\nWhen you are done and disconnect, KOReader starts again on its own, and your front light brightness is put back as it was.\n\n## How it works\n\nThe plugin adds a Zen MTP action that you can run from the menu or a gesture. The first time KOReader starts with the plugin, it installs two small helper scripts on the Kindle and checks them again on later starts, updating them if needed. When you run the action, KOReader closes, a splash screen appears and the Kindle's own file transfer service takes over. A watcher in the background waits for the connection to finish, then restarts KOReader. If file transfer fails to start, it brings KOReader back too, so you are not left on a blank screen.\n\nThe plugin also guards against a crash that can happen when KOReader restarts on these Kindles.\n\n## Which Kindles\n\nZenMTP is for newer Kindles with MediaTek processors that use the newer USB system, roughly the models released from 2023. Older Kindles that appear as a USB drive do not need it and are not supported. It requires a jailbroken Kindle with KOReader, as all KOReader setups on Kindle do.\n\n## Without KOReader\n\nThe author also offers a standalone version for the Kindle's own home screen, as a separate download on the release page. This page's download is the KOReader plugin, which installs everything it needs by itself.\n\n## Who it suits\n\nIt suits owners of recent Kindles who use KOReader and copy books over USB, and are tired of quitting KOReader and replugging the cable every time.",
+ "install_md": "Copy the `zen_mtp.koplugin` folder into KOReader's `plugins/` directory and restart KOReader. Then assign the Zen MTP action to a gesture in the gesture manager.",
+ "faq": [
+  {
+   "q": "Which Kindles does it work on?",
+   "a": "Newer Kindles from about 2023 that use MTP for file transfer. Older models that appear as a USB drive are not supported."
+  },
+  {
+   "q": "Do I need to unplug the cable?",
+   "a": "No. Connect the cable first, then run Zen MTP."
+  },
+  {
+   "q": "How do I get back to KOReader?",
+   "a": "Disconnect from the computer. KOReader starts again on its own."
+  },
+  {
+   "q": "Does it work on Kobo?",
+   "a": "No. It is for Kindle only."
+  }
+ ],
+ "works_on": "Kindle",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "tools",
+ "facts": [
+  {
+   "claim": "Enter/exit USB MTP mode on newer Kindles without unplugging",
+   "source": "README intro"
+  },
+  {
+   "claim": "Plugin registers Zen MTP action (gestures, menus); deploys payload on init, hash-verified",
+   "source": "README Architecture 1"
+  },
+  {
+   "claim": "On run launches ZenMTP.sh and quits KOReader; native Kindle MTP takes over",
+   "source": "README Architecture 1"
+  },
+  {
+   "claim": "Patches AutoSuspend to avoid a crash after relaunch",
+   "source": "README Architecture 1"
+  },
+  {
+   "claim": "Script saves frontlight, shows splash; daemon restores KOReader when MTP ends or fails to start; restores brightness",
+   "source": "README Architecture 2-3"
+  },
+  {
+   "claim": "Newer MediaTek Kindles using libcomposite/configfs (2023+); not older g_ether/g_ffs models",
+   "source": "README Compatibility"
+  },
+  {
+   "claim": "Standalone scriptlet ZenMTP.zip separately; our zip is zen_mtp.koplugin with payload",
+   "source": "README Installation; release assets; server zip"
+  },
+  {
+   "claim": "Gesture: Gestures manager > Actions > Zen MTP",
+   "source": "README Assign a gesture"
+  },
+  {
+   "claim": "Category changed from interface to tools (owner to confirm)",
+   "source": "Editorial suggestion"
+  }
+ ],
+ "readme_sha": "c569419ed52d3b29f6c5da2895ddf9fd9f1c96842b58d52801a0382708c61be8",
+ "approved": true
+}

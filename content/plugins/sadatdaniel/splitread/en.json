@@ -1,0 +1,70 @@
+{
+ "id": "sadatdaniel/splitread",
+ "title": "SplitRead KOReader Plugin: Live Translation Under the Page",
+ "description": "SplitRead splits the KOReader screen in two: the book on top and a live translation of the page below, for language learners reading real books. Setup.",
+ "tagline": "The book on top, a live translation of the page below, for language learners reading real books",
+ "summary_md": "## What SplitRead does\n\nReading real books in a language you are learning is one of the best ways to improve, but at an intermediate level it is slow going. Looking up every unclear sentence breaks the flow. SplitRead keeps a translation in view instead. It divides the screen into two halves: the original text on top, as usual, and below it a translation of the page you are on. When you turn the page, the translation updates by itself.\n\nThe idea is not to read the translation instead of the book. You read the original and glance down when a sentence loses you, which keeps you in the story while still learning.\n\n## Translation providers\n\nBy default SplitRead uses Google Translate through KOReader's built-in translator, with no account or key needed. You can switch to Google's Gemini instead. That needs a free API key from Google AI Studio, saved in a small file in the plugin's folder. The author suggests using a separate Google account without a payment method, so you stay on the free tier and cannot be charged by accident. Either way, an internet connection is needed for every page.\n\n## Turning it on\n\nSplitRead is off by default and is turned on for each book separately. Open a book, tap the top of the screen, go to the navigation menu, the one with bookmarks and the table of contents, find splitread and choose Enable for this book. The same menu turns it off again, and the screen goes back to normal.\n\nA gear icon in the corner of the translation panel opens the settings: the book's language, or automatic detection; the language to translate into, English by default; automatic translation on page turns; the provider; and the font size of the panel. Settings apply to all books.\n\n## Limits\n\nIt works with EPUB and other text-based formats, not PDF. Lines at the very top and bottom of a page can be cut off at page breaks; SplitRead joins sentences across pages in the translation to make up for it. Very large panel fonts can clip text. The author tested it with KOReader 2026.03 on a Kobo Libra H2O and on Linux.\n\n## Who it suits\n\nIt suits intermediate language learners who can follow much of a book in the original and want help nearby, rather than graded readers or full translations.",
+ "install_md": "Copy the `splitread.koplugin` folder into `koreader/plugins/` and restart KOReader. Open a book and enable SplitRead from the navigation menu.",
+ "faq": [
+  {
+   "q": "Do I need an API key?",
+   "a": "Not for Google Translate, which is the default. The optional Gemini provider needs a free key from Google AI Studio."
+  },
+  {
+   "q": "Does it work offline?",
+   "a": "No. Each page is translated online, so it needs Wi-Fi."
+  },
+  {
+   "q": "Does it work with PDF files?",
+   "a": "No. It works with EPUB and other text-based formats."
+  },
+  {
+   "q": "Is it on for every book?",
+   "a": "No. You turn it on for each book separately from the navigation menu."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "dictionary",
+ "facts": [
+  {
+   "claim": "Split screen: original top, live translation of visible page bottom; updates on page turn",
+   "source": "README What It Does"
+  },
+  {
+   "claim": "Google Translate via KOReader's built-in translator; no API key; internet needed",
+   "source": "README What It Does; Requirements"
+  },
+  {
+   "claim": "Best for intermediate learners reading authentic books",
+   "source": "README Who Is It For?"
+  },
+  {
+   "claim": "Disabled by default; enable per book in NAVIGATION menu > splitread > Enable for this book",
+   "source": "README Enabling for a book"
+  },
+  {
+   "claim": "Settings via gear: source (auto), target (English default), auto-translate, provider, font size; global",
+   "source": "README Settings"
+  },
+  {
+   "claim": "Gemini provider with API key in keys.lua; separate account recommendation",
+   "source": "README Getting a Gemini API Key"
+  },
+  {
+   "claim": "Tested on KOReader v2026.03, Kobo Libra H2O, Linux AppImage",
+   "source": "README Requirements; Tested On"
+  },
+  {
+   "claim": "EPUB/text formats; PDF not supported",
+   "source": "README Requirements"
+  },
+  {
+   "claim": "Known limitations: lines cut at page boundaries (stitched), large fonts clip, needs Wi-Fi per page",
+   "source": "README Known Limitations"
+  }
+ ],
+ "readme_sha": "a33b4528e8fcd932cdeb65be06a4150e1c9cbcd88ca8172faa0755afd55dc19b",
+ "approved": true
+}

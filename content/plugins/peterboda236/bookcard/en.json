@@ -1,0 +1,74 @@
+{
+ "id": "peterboda236/bookcard",
+ "title": "Book Card KOReader Plugin: A Reading Summary Sleep Screen",
+ "description": "Book Card turns KOReader's sleep screen into a card with the cover, progress, reading time, streaks and an estimated finish date. Setup, Android and PocketBook.",
+ "tagline": "A sleep screen card with the cover, progress, time left, reading streaks and estimated finish date",
+ "summary_md": "## What Book Card does\n\nWhen you put your e-reader down, the sleep screen is what you see most. Book Card fills it with a summary of the book you are reading, laid out as a card. The cover sits at the top in a frame with rounded corners. Below it come the title, author and series, then the numbers: time spent reading, time left, progress, your daily average, pages per minute, how many days you have been reading the book and when you started, and the day you finished or are likely to finish. The battery level, your daily and weekly reading streaks and your \"reader type\" round it off.\n\nThe reader type says when you read most: night, morning, afternoon or evening, judged from all your reading time. The statistics are calculated the same way as in the Reading Insights plugin, so the two agree.\n\n## Making it yours\n\nChoose Book Card as the sleep screen wallpaper in KOReader's screen settings, or from Tools, Book card. The same menu has a preview and the settings:\n\n- **Background:** follow night mode, light or dark, or a picture of your own with a see-through panel behind the text so it stays readable.\n- **Cover:** rounded corners, shadow and spacing.\n- **Colours and fonts.**\n- **Card elements:** show or hide the battery, streaks and reader type, and choose, order and separate the statistics rows. Extra rows, off by default, show pages read today and daily or weekly reading goals.\n- **Orientation:** keep the current one, or force portrait or landscape for the sleep screen only.\n\nIf you lock the device while reading, the card shows live data. If you lock it from the file browser, it shows the last book you had open.\n\n## Android and PocketBook\n\nOn Android the system's own lock screen takes over, so KOReader's sleep screen never appears. Instead Book Card can save the card as a picture, kept up to date on a timer and when you open a book, in PNG, JPG or BMP format. It can also copy the picture to a shared folder so you can use it as your Android wallpaper. On PocketBook, the same option can save the card as the device's power-off and boot logo.\n\n## Who it suits\n\nIt suits readers who like to see their progress at a glance and want a sleep screen that is useful rather than decorative.",
+ "install_md": "Copy the `bookcard.koplugin` folder to `koreader/plugins/` and restart KOReader. Then choose Book card as the sleep screen wallpaper.",
+ "faq": [
+  {
+   "q": "Does it work on Android?",
+   "a": "Not as a sleep screen, because Android shows its own lock screen. Book Card can save the card as a picture to use as your wallpaper instead."
+  },
+  {
+   "q": "What happens if I lock the device from the file browser?",
+   "a": "The card shows the last book you had open."
+  },
+  {
+   "q": "Can I use my own background picture?",
+   "a": "Yes. Put images in the plugin's wallpapers folder and pick one in the background settings."
+  },
+  {
+   "q": "Where do the numbers come from?",
+   "a": "From KOReader's reading statistics, calculated the same way as the Reading Insights plugin."
+  }
+ ],
+ "works_on": "any",
+ "koreader_min": null,
+ "cjk": null,
+ "category": "sleep-screen",
+ "facts": [
+  {
+   "claim": "Card: framed rounded cover, title, author, series, reading time, time left, progress, daily average, pages/min, days + start date, finish/estimated finish, battery, daily + weekly streak, reader type",
+   "source": "README intro"
+  },
+  {
+   "claim": "Settings > Screen > Sleep screen > Wallpaper > Book card, or Tools > Book card > Use as sleep screen",
+   "source": "README Use"
+  },
+  {
+   "claim": "Locking in a book: live data; from file manager: cached last book (rebuilt from sidecar + statistics DB)",
+   "source": "README Use"
+  },
+  {
+   "claim": "Background follow night mode/light/dark, wallpaper picture, text background opacity; cover corners, shadow, spacing; colours; fonts; card element toggles; stats rows show/hide/order/separators; goals",
+   "source": "README Use; Wallpaper; Configuring"
+  },
+  {
+   "claim": "Orientation default / force portrait / force landscape for the sleep screen only",
+   "source": "README Orientation"
+  },
+  {
+   "claim": "Stats computed like Reading Insights; reader type = part of day with most reading time",
+   "source": "README Numbers"
+  },
+  {
+   "claim": "Pages read today and daily/weekly goals rows off by default",
+   "source": "README Goals and pages today"
+  },
+  {
+   "claim": "Android: native sleep screen never shown; image export PNG/JPG/BMP, auto-refresh, on book open, copy to shared folder",
+   "source": "README Android"
+  },
+  {
+   "claim": "PocketBook: optional power-off / boot logo",
+   "source": "README PocketBook"
+  },
+  {
+   "claim": "Wallpapers read from settings/bookcard/wallpapers/",
+   "source": "README Wallpaper"
+  }
+ ],
+ "readme_sha": "f8ae058f13aab78bc9e8886ba34360fa2df41e62f37631749a4be612ebe7ec51",
+ "approved": true
+}
