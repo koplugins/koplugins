@@ -2,6 +2,9 @@
  "abrahamnm/filesync": {
   "category": "tools"
  },
+ "emirertorer/cyberui": {
+  "category": "interface"
+ },
  "emirertorer/ink-away": {
   "category": "tools"
  },
@@ -11,13 +14,37 @@
  "greywolf1499/opds_plus": {
   "category": "book-sources"
  },
+ "grimmory-tools/grimmory": {
+  "category": "sync"
+ },
+ "gytwo/pinyin_enhancement": {
+  "category": "interface"
+ },
+ "kristanlaimon/panelsplus": {
+  "category": "reading"
+ },
+ "lalocaballero/readmastery": {
+  "category": "reading"
+ },
  "mysticknits/pencil": {
   "category": "tools"
+ },
+ "naleo/audiobookshelf": {
+  "category": "book-sources"
  },
  "ogkevin/kobo": {
   "category": "library"
  },
+ "stevenzamora1/reading-log": {
+  "category": "reading"
+ },
  "victoria-riley-barnett/koreader-tailscale": {
   "category": "tools"
+ },
+ "xusoo/shortcutstoolbar": {
+  "category": "interface"
+ },
+ "yuchen971/kodashboard": {
+  "category": "reading"
  }
 }
