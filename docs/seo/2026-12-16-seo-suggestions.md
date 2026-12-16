@@ -48,13 +48,17 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `AnkioTomas/moon`: already on the denylist; it shows in the queue only because `catalog.json` is from the Dec 9 crawl.
   - `korcomic/comicreader` (held in batch 3): its release zip ships a replacement `statistics.koplugin` that overwrites KOReader's built-in Statistics plugin.
   - `kaikozlov/acsm` (held in batch 3): its main feature is turning Adobe-DRM library loans into plain EPUB.
+  - `brendanlefebvre/supersync` (skipped in batch 5): the author's README says not to use it yet; an AI-written prototype with no release. README-only until the author says it is ready.
+  - `norude/tts` (skipped in batch 5): too little to say (tiny README, no release, needs a separate speech server). README-only for now.
 - Seven category corrections are in `data/meta.json`. They take effect at the next `kop crawl`.
 - **2026-12-16, batch 3:** 25 plugins got approved English texts (owner approved all fact sheets as written); fact sheets are in `drafts/factsheets-2026-12-16-batch3.txt`. Nine more category corrections were added to `data/meta.json`. Translated into Japanese and Traditional Chinese, local build passed `check_site`, deployed on 2026-12-16 (`8171b79`): live sitemaps list 69 URLs per language, and 75 new URLs were sent to IndexNow.
 - **2026-12-16, batch 4:** 25 more plugins approved (owner approved all fact sheets as written) and translated; fact sheets in `drafts/factsheets-2026-12-16-batch4.txt`; 14 more category corrections in `data/meta.json`. Local build passed `check_site` with 94 URLs per language.
-- **Skipped in batch 4, ruled OK by the owner (2026-12-16), to be written first in batch 5:**
-  - `gytwo/quickui`: one built-in quick action launches a Z-Library plugin if installed; the owner keeps it listed (like InkSurf). Write its text without mentioning that action.
-  - `kbarni/kinamp`: our hosted zip holds only the Lua plugin folder, without the native player, so it does not work. Proposed: switch it to GitHub downloads (`opted_out` in `data/hosting.json`, remove our zip on the server, Cloudflare purge) and explain the full install in its text. Waiting for the owner's go-ahead.
-  - `artemartemenko/koreader_multiuser`: needs a user patch (`1-multiuser.lua`) besides the plugin folder. Same proposal as KinAMP.
+- **Skipped in batch 4, ruled OK by the owner (2026-12-16), written in batch 5:**
+  - `gytwo/quickui`: one built-in quick action launches a Z-Library plugin if installed; the owner keeps it listed (like InkSurf). Its text does not mention that action. The same applies to `renandeivison/quicksettings` (batch 5).
+  - `kbarni/kinamp`: our hosted zip held only the Lua plugin folder, without the native player. Switched to GitHub downloads on 2026-12-16 (`cb4f501`: `opted_out` in `data/hosting.json`, our zip removed on the server, Cloudflare purge); its text explains the full install.
+  - `artemartemenko/koreader_multiuser`: needs a user patch (`1-multiuser.lua`) besides the plugin folder. Switched to GitHub downloads with KinAMP.
+- **2026-12-16, batch 5:** 25 plugins approved (owner approved all fact sheets as written); fact sheets in `drafts/factsheets-2026-12-16-batch5.txt`; 11 more category corrections in `data/meta.json`. Translated; local build passed `check_site` with 119 URLs per language.
+- **Not yet done:** 48 featured plugins have no prepared zip on the server (probably GitHub's unauthenticated rate limit during the single launch `kop releases` run); their first download builds one on demand. Building them ahead of time is optional.
 
 ## Suggestions, most important first
 
