@@ -57,7 +57,7 @@ After a look at the Dec 9 design (`docs/superpowers/specs/2026-12-09-koplugins-r
   - `gytwo/quickui`: one built-in quick action launches a Z-Library plugin if installed; the owner keeps it listed (like InkSurf). Its text does not mention that action. The same applies to `renandeivison/quicksettings` (batch 5).
   - `kbarni/kinamp`: our hosted zip held only the Lua plugin folder, without the native player. Switched to GitHub downloads on 2026-12-16 (`cb4f501`: `opted_out` in `data/hosting.json`, our zip removed on the server, Cloudflare purge); its text explains the full install.
   - `artemartemenko/koreader_multiuser`: needs a user patch (`1-multiuser.lua`) besides the plugin folder. Switched to GitHub downloads with KinAMP.
-- **2026-12-16, batch 5:** 25 plugins approved (owner approved all fact sheets as written); fact sheets in `drafts/factsheets-2026-12-16-batch5.txt`; 11 more category corrections in `data/meta.json`. Translated; local build passed `check_site` with 119 URLs per language.
+- **2026-12-16, batch 5:** 25 plugins approved (owner approved all fact sheets as written); fact sheets in `drafts/factsheets-2026-12-16-batch5.txt`; 11 more category corrections in `data/meta.json`. Translated; local build passed `check_site` with 119 URLs per language. Deployed on 2026-12-16 (`997902d`): live sitemaps list 119 URLs per language; 75 new URLs sent to IndexNow. About 60 plugins at 20+ stars remain: 3 batches (25, 25, 10).
 - **Not yet done:** 48 featured plugins have no prepared zip on the server (probably GitHub's unauthenticated rate limit during the single launch `kop releases` run); their first download builds one on demand. Building them ahead of time is optional.
 
 ## Suggestions, most important first
