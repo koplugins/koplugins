@@ -17,7 +17,7 @@
 <meta property="og:url" content="{{ page.canonical }}">
 {% if page.jsonld %}<script type="application/ld+json">{{ page.jsonld|safe }}</script>
 {% endif %}</head>
-<body data-lang="{{ lang }}"{% if ga_id %} data-ga-id="{{ ga_id }}"{% endif %}>
+<body data-lang="{{ lang }}"{% if ga_id %} data-ga-id="{{ ga_id }}"{% endif %}{% if ahrefs_key %} data-ahrefs-key="{{ ahrefs_key }}"{% endif %}>
 <a class="skip" href="#main">{{ t.skip_link }}</a>
 <header class="masthead">
   <div class="frame masthead-row">

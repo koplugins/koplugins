@@ -31,7 +31,7 @@
   function fmt(s, vars) { return String(s || "").replace(/\{(\w+)\}/g, function (_, k) { return vars[k]; }); }
   function stars(n) { var s = ""; for (var i = 1; i <= 5; i++) s += i <= n ? "★" : "☆"; return s; }
 
-  /* ---------- Google Analytics ---------- */
+  /* ---------- Analytics (Google Analytics, Ahrefs Web Analytics) ---------- */
   // Disclosed on the Privacy page. Visitors who send Do Not Track or Global Privacy Control are not counted.
   function loadGA(id) {
     var s = el("script", { async: "", src: "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id) });
@@ -41,11 +41,16 @@
     window.gtag("js", new Date());
     window.gtag("config", id, { anonymize_ip: true });
   }
+  function loadAhrefs(key) {
+    // Same tag Ahrefs gives: <script src="https://analytics.ahrefs.com/analytics.js" data-key="..." async>
+    document.head.appendChild(el("script", { async: "", src: "https://analytics.ahrefs.com/analytics.js", "data-key": key }));
+  }
   (function analytics() {
-    var id = document.body.getAttribute("data-ga-id");
-    if (!id) return;
     if (navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true) return;
-    loadGA(id);
+    var ga = document.body.getAttribute("data-ga-id");
+    var ahrefs = document.body.getAttribute("data-ahrefs-key");
+    if (ga) loadGA(ga);
+    if (ahrefs) loadAhrefs(ahrefs);
   })();
 
   /* ---------- plugin page ---------- */

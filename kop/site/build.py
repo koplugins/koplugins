@@ -148,7 +148,8 @@ class Builder:
         t = strings(lang)
         return {"lang": lang, "html_lang": HTML_LANG[lang], "t": t, "prefix": prefix(lang), "langs": self.d.langs,
                 "lang_names": {lg: strings(lg)["lang_name"] for lg in self.d.langs}, "static_v": self.static_v,
-                "ga_id": self.d.settings.ga_id, "year": self.d.now.year, "guides_path": self.guides_path,
+                "ga_id": self.d.settings.ga_id, "ahrefs_key": self.d.settings.ahrefs_key,
+                "year": self.d.now.year, "guides_path": self.guides_path,
                 "new_users_path": self.new_users_path,
                 "downloads_text": lambda n, t=t: t["downloads_one" if n == 1 else "downloads_other"].format(n=n),
                 "date_text": lambda iso, lang=lang: fmt_date(iso, lang),

@@ -18,6 +18,7 @@ class Settings:
     google_client_id: str = ""
     google_client_secret: str = ""
     ga_id: str = ""
+    ahrefs_key: str = ""
     indexnow_key: str = ""
     hc_crawl: str = ""
     hc_releases: str = ""
@@ -67,6 +68,7 @@ class Settings:
             google_client_id=e.get("GOOGLE_CLIENT_ID", ""),
             google_client_secret=e.get("GOOGLE_CLIENT_SECRET", ""),
             ga_id=e.get("GA_MEASUREMENT_ID", ""),
+            ahrefs_key=e.get("AHREFS_ANALYTICS_KEY", ""),
             indexnow_key=e.get("INDEXNOW_KEY", ""),
             hc_crawl=e.get("HC_CRAWL", ""),
             hc_releases=e.get("HC_RELEASES", ""),

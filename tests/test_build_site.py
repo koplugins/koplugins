@@ -152,3 +152,15 @@ def test_no_cookie_banner_and_analytics_id_is_in_every_page(site):
     assert "data-consent" not in html and "consent" not in html.lower()
     assert 'data-ga-id="G-TEST123"' in html
     assert "googletagmanager.com" not in html  # the script itself is added by script.js, never inlined
+
+
+def test_ahrefs_analytics_key_is_in_every_page_but_script_is_not_inlined(site):
+    from dataclasses import replace
+    site.settings = replace(site.settings, ahrefs_key="TESTKEY123")
+    html = site.build().read("index.html")
+    assert 'data-ahrefs-key="TESTKEY123"' in html
+    assert "analytics.ahrefs.com" not in html  # added by script.js, same as Google Analytics
+
+
+def test_no_ahrefs_attribute_without_a_key(site):
+    assert "data-ahrefs-key" not in site.build().read("index.html")
