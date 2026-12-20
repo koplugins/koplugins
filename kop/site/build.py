@@ -102,6 +102,13 @@ def fmt_date(iso: str, lang: str) -> str:
     return f"{d} {MONTHS[m - 1]} {y}" if lang == "en" else f"{y}年{m}月{d}日"
 
 
+def article_ld(headline: str, lang: str, date: str) -> dict:
+    """schema.org Article for a guide; the guide's date is both when it was published and when it last changed."""
+    return {"@type": "Article", "headline": headline, "inLanguage": HREFLANG[lang],
+            "datePublished": date, "dateModified": date,
+            "publisher": {"@type": "Organization", "name": "koplugins", "url": SITE}}
+
+
 def fmt_month(ym: str, lang: str) -> str:
     """'2026-03' -> 'Mar 2026' in English, '2026年3月' in Japanese and Chinese."""
     y, m = int(ym[:4]), int(ym[5:7])
@@ -373,11 +380,14 @@ class Builder:
                 doc, noindex = self.page_text(name, lang)
                 if not doc:
                     continue  # unapproved drafts are never published
+                h1 = doc.get("h1") or doc["title"]
+                date = en.get("date", "") if en.get("guide") else ""  # a dated guide outside /guides/, like /install
                 page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
+                        "lastmod": date or None,
                         "alternates": {} if noindex else self.alternates("page", name, en["path"]),
-                        "jsonld": self.jsonld([], doc.get("faq"))}
-                self.write("page.html", en["path"], lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
-                           body_html=md(doc.get("body_md"), lang))
+                        "jsonld": self.jsonld([], doc.get("faq"), [article_ld(h1, lang, date)] if date else None)}
+                self.write("page.html", en["path"], lang, page, doc=doc, h1=h1,
+                           body_html=md(doc.get("body_md"), lang), date=fmt_date(date, lang))
 
     def picks(self, html: str, lang: str) -> tuple[str, list[dict]]:
         """Swap each [[plugins: owner/name, ...]] paragraph for plugin cards; return the html and every card shown.
@@ -416,9 +426,7 @@ class Builder:
                 for v in intro_cards + body_cards:
                     seen.setdefault(v["id"], v)
                 h1 = doc.get("h1") or doc["title"]
-                extra = [{"@type": "Article", "headline": h1, "inLanguage": HREFLANG[lang],
-                          "datePublished": en["date"], "dateModified": en["date"],
-                          "publisher": {"@type": "Organization", "name": "koplugins", "url": SITE}}]
+                extra = [article_ld(h1, lang, en["date"])]
                 if seen:
                     extra.append({"@type": "ItemList", "itemListElement": [
                         {"@type": "ListItem", "position": n + 1, "name": v["name"], "url": SITE + v["url"]}
@@ -435,8 +443,12 @@ class Builder:
         path = self.guides_path
         if not path:
             return
+        # The hub changes when a guide does, or when its own text does (an optional "date" on the hub's English doc).
+        hub_en = self.d.content.page("guides", "en") or {}
+        modified = max([en.get("date", "") for _, en in self.guides] + [hub_en.get("date", "")])
         for lang in self.d.langs:
             doc, noindex = self.page_text("guides", lang)
+            h1 = doc.get("h1") or doc["title"]
             items = []
             for name, en in self.guides:
                 g, _ = self.page_text(name, lang)
@@ -445,13 +457,20 @@ class Builder:
             items.sort(key=lambda it: GUIDE_KINDS.index(it["kind"]) if it["kind"] in GUIDE_KINDS else len(GUIDE_KINDS))
             groups = [(k, [it for it in items if it["kind"] == k]) for k in GUIDE_KINDS]
             groups = [(k, its) for k, its in groups if its]
+            extra = []
+            if modified:
+                extra.append({"@type": "CollectionPage", "name": h1, "url": SITE + lang_path(lang, path),
+                              "inLanguage": HREFLANG[lang], "dateModified": modified})
+            if items:
+                extra.append({"@type": "ItemList", "itemListElement": [
+                    {"@type": "ListItem", "position": n + 1, "name": it["title"], "url": SITE + it["url"]}
+                    for n, it in enumerate(items)]})
             page = {"title": doc["title"], "description": doc["description"], "noindex": noindex,
+                    "lastmod": modified or None,
                     "alternates": {} if noindex else self.alternates("page", "guides", path),
-                    "jsonld": self.jsonld(self.guide_crumbs(lang), None, [{"@type": "ItemList", "itemListElement": [
-                        {"@type": "ListItem", "position": n + 1, "name": it["title"], "url": SITE + it["url"]}
-                        for n, it in enumerate(items)]}] if items else None)}
-            self.write("guides.html", path, lang, page, doc=doc, h1=doc.get("h1") or doc["title"],
-                       body_html=md(doc.get("body_md"), lang), groups=groups)
+                    "jsonld": self.jsonld(self.guide_crumbs(lang), None, extra)}
+            self.write("guides.html", path, lang, page, doc=doc, h1=h1,
+                       body_html=md(doc.get("body_md"), lang), groups=groups, date=fmt_date(modified, lang))
 
     def not_found(self) -> None:
         t = strings("en")

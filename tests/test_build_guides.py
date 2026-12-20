@@ -128,3 +128,34 @@ def test_featured_in_links_stay_in_the_page_language(site):
               guide_doc("ja", checked=True, source_sha=source_sha(guide_doc())))
     ja = site.build().read("ja/plugin/alice/simpleui.html")
     assert f'href="/ja{PATH}"' in ja
+
+
+def with_install(site, date="2026-12-09"):
+    write_doc(site.settings.content_dir, "page", "install", "en",
+              page_doc("install", guide=True, kind="howto", date=date))
+    return site
+
+
+def test_hub_says_it_changed_when_its_newest_guide_did(site):
+    out = with_guide(with_install(site)).build()  # guides dated 2026-12-09 and 2026-12-17
+    hub = out.read("guides.html")
+    page = next(g for g in jsonld(hub) if g["@type"] == "CollectionPage")
+    assert page["dateModified"] == "2026-12-17"
+    assert '<p class="dateline">Updated 17 Dec 2026</p>' in hub
+    assert "<loc>https://koplugins.com/guides</loc><lastmod>2026-12-17</lastmod>" in out.read("sitemap-en.xml")
+
+
+def test_hub_date_moves_when_its_own_text_changes_later(site):
+    out = with_guide(site, hub=False)
+    write_doc(site.settings.content_dir, "page", "guides", "en", page_doc("guides", date="2026-12-21"))
+    hub = out.build().read("guides.html")
+    assert next(g for g in jsonld(hub) if g["@type"] == "CollectionPage")["dateModified"] == "2026-12-21"
+
+
+def test_dated_guide_outside_the_guides_folder_carries_its_date(site):
+    out = with_guide(with_install(site)).build()
+    html = out.read("install.html")
+    article = next(g for g in jsonld(html) if g["@type"] == "Article")
+    assert article["datePublished"] == article["dateModified"] == "2026-12-09"
+    assert '<p class="dateline">Updated 9 Dec 2026</p>' in html
+    assert "<loc>https://koplugins.com/install</loc><lastmod>2026-12-09</lastmod>" in out.read("sitemap-en.xml")

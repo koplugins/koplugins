@@ -2,6 +2,7 @@
 {% block main %}
 <article class="prose text-page">
   <h1>{{ h1 }}</h1>
+  {% if date %}<p class="dateline">{{ t.guide_updated.format(date=date) }}</p>{% endif %}
   {{ body_html|safe }}
   {% with faq = doc.faq %}{% include "partials/faq.html" %}{% endwith %}
 </article>
