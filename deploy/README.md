@@ -76,7 +76,10 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 
     ```sh
     curl -sI https://koplugins.com/ | head -1                                        # HTTP/2 200
-    curl -sI https://koplugins.com/download/omer-faruq/appstore/latest | grep -iE '^HTTP|cache-control|location'
+    curl -sI https://koplugins.com/download/omer-faruq/appstore/latest | grep -iE '^HTTP|cf-mitigated'
+                                                                                     # 403, cf-mitigated: challenge (the Cloudflare rule in step 11)
+    # on the server, straight to the API (skips Cloudflare); GET only, and a "bot" user agent so it isn't counted:
+    curl -s -o /dev/null -D - -A smoke-test-bot http://127.0.0.1:8081/download/omer-faruq/appstore/latest | grep -iE '^HTTP|cache-control|location'
                                                                                      # 302, cache-control: no-store, location: /files/...
     curl -s https://koplugins.com/api/v1/me                                           # {"signed_in":false,...}
     curl -s https://koplugins.com/api/v1/catalog.json | head -c 200
@@ -84,6 +87,7 @@ Everything runs on one Debian/Ubuntu VPS behind Cloudflare: the static site and 
 
 11. **Cloudflare settings**
     - Caching → Cache Rules: **bypass** cache for `/api/*` and `/download/*` (except `/api/v1/catalog.json` and `/api/v1/known.json`, which may be cached); **cache everything** for `/files/*` (edge TTL: respect origin).
+    - Security → WAF → Custom rules: **Managed Challenge** when `starts_with(http.request.uri.path, "/download/")` (rule name "Challenge downloads"). Since 2026-12-19 a scraper on rotating residential IPs, with full Chrome headers, has been requesting `/download/` links without opening any page; the challenge keeps it out, and people pass it once and keep a `cf_clearance` cookie (Challenge Passage, default 30 minutes). It also blocks `curl`/`wget` on `/download/`; no app or KOReader client uses those links (checked in the access logs on 2026-12-21). Disclosed on the Privacy page.
     - Email → Email Routing: forward `support@koplugins.com` to your inbox.
     - After launch: verify the site in Google Search Console and Bing Webmaster Tools and submit `https://koplugins.com/sitemap.xml`.
 
