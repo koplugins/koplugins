@@ -40,6 +40,14 @@
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
     window.gtag("config", id, { anonymize_ip: true });
+    // Downloads go through /download/<owner>/<name>/<version> on our own domain with no .zip at the end, so GA's
+    // automatic file_download never sees them. Sending our own event lets a "download" key event mark the visit engaged.
+    document.addEventListener("click", function (ev) {
+      for (var a = ev.target; a && a.getAttribute; a = a.parentNode) {
+        var m = a.nodeName === "A" && /^\/download\/([^\/]+\/[^\/]+)\//.exec(a.getAttribute("href") || "");
+        if (m) return window.gtag("event", "download", { plugin_id: m[1], link_url: a.href });
+      }
+    });
   }
   function loadAhrefs(key) {
     // Same tag Ahrefs gives: <script src="https://analytics.ahrefs.com/analytics.js" data-key="..." async>
