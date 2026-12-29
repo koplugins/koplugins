@@ -52965,6 +52965,65 @@
    "featured": false,
    "maintained": true,
    "category": "sync"
+  },
+  {
+   "id": "wesleysmyth/portolan",
+   "details": {
+    "node_id": "R_kgDOWievhA",
+    "owner": "wesleysmyth",
+    "name": "portolan.koplugin",
+    "url": "https://github.com/wesleysmyth/portolan.koplugin",
+    "description": "The books you have read, drawn as an old sea chart. A KOReader plugin, also for the sleep screen, and a web page that reads your Kobo, Kindle history, Libby, Goodreads or StoryGraph.",
+    "stars": 7,
+    "pushed_at": "2026-12-29T07:47:27Z",
+    "created_at": "2026-12-26T13:08:34Z",
+    "is_fork": false,
+    "is_archived": false,
+    "has_readme": true,
+    "plugin_dirs": [],
+    "has_meta_lua": true,
+    "default_branch": "main",
+    "license": "MIT",
+    "topics": [
+     "e-reader",
+     "eink",
+     "koreader",
+     "koreader-plugin",
+     "reading-statistics",
+     "screensaver",
+     "data-visualization",
+     "generative-art",
+     "goodreads",
+     "kindle",
+     "kobo",
+     "map",
+     "reading-tracker",
+     "storygraph",
+     "year-in-review",
+     "crosspoint",
+     "xteink",
+     "xteink-x4",
+     "reading-stats",
+     "wrapped"
+    ],
+    "latest_release": {
+     "tag": "v0.4.1",
+     "published_at": "2026-12-28T22:10:37Z",
+     "zip_assets": [
+      "https://github.com/wesleysmyth/portolan.koplugin/releases/download/v0.4.1/portolan.koplugin.zip"
+     ]
+    },
+    "head_oid": "5d3c36dee013493f015de0f645f61eaed3e18f3b",
+    "head_date": "2026-12-28T21:44:02Z",
+    "discovered_by": [
+     "topic",
+     "name"
+    ]
+   },
+   "level": "listed",
+   "featured": false,
+   "maintained": true,
+   "category": "reading"
   }
  ]
 }
