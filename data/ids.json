@@ -1,1 +1,6752 @@
-{}
+{
+ "MDEwOlJlcG9zaXRvcnkzMDIxNzQyNjE=": {
+  "base": "yparitcher/chitas",
+  "id": "yparitcher/chitas",
+  "old": []
+ },
+ "MDEwOlJlcG9zaXRvcnkzMDQ4MTQzNjA=": {
+  "base": "tva2000hn/wlnreader",
+  "id": "tva2000hn/wlnreader",
+  "old": []
+ },
+ "MDEwOlJlcG9zaXRvcnkzMTAyNjg4MTE=": {
+  "base": "jperon/clock",
+  "id": "jperon/clock",
+  "old": []
+ },
+ "MDEwOlJlcG9zaXRvcnkzMzQ4MzY4MjY=": {
+  "base": "yparitcher/zmanim",
+  "id": "yparitcher/zmanim",
+  "old": []
+ },
+ "R_kgDOGggeFg": {
+  "base": "roygbyte/crossword",
+  "id": "roygbyte/crossword",
+  "old": []
+ },
+ "R_kgDOGiXJNw": {
+  "base": "yparitcher/tuya",
+  "id": "yparitcher/tuya",
+  "old": []
+ },
+ "R_kgDOHCtdBg": {
+  "base": "nbngoc93/vocabulary",
+  "id": "nbngoc93/vocabulary",
+  "old": []
+ },
+ "R_kgDOHfcibg": {
+  "base": "roygbyte/gazette",
+  "id": "roygbyte/gazette",
+  "old": []
+ },
+ "R_kgDOHulSew": {
+  "base": "stelzch/zotero",
+  "id": "stelzch/zotero",
+  "old": []
+ },
+ "R_kgDOHumkDw": {
+  "base": "extraltodeus/koreader-autorotate",
+  "id": "extraltodeus/koreader-autorotate",
+  "old": []
+ },
+ "R_kgDOI8BQlQ": {
+  "base": "xdhampus/ereolen",
+  "id": "xdhampus/ereolen",
+  "old": []
+ },
+ "R_kgDOIBshpQ": {
+  "base": "roygbyte/sudoku",
+  "id": "roygbyte/sudoku",
+  "old": []
+ },
+ "R_kgDOJ2xlvg": {
+  "base": "asayake-b5/jpdb",
+  "id": "asayake-b5/jpdb",
+  "old": []
+ },
+ "R_kgDOJ7kTNw": {
+  "base": "ckilb/dictionarymode",
+  "id": "ckilb/dictionarymode",
+  "old": []
+ },
+ "R_kgDOJ9R-Jw": {
+  "base": "ckilb/pocketbooksync",
+  "id": "ckilb/pocketbooksync",
+  "old": []
+ },
+ "R_kgDOJBRTCw": {
+  "base": "ajatt-tools/anki",
+  "id": "ajatt-tools/anki",
+  "old": []
+ },
+ "R_kgDOJCzAfg": {
+  "base": "schembora/anemoi",
+  "id": "schembora/anemoi",
+  "old": []
+ },
+ "R_kgDOJN0K1Q": {
+  "base": "kktse/dtdisplay",
+  "id": "kktse/dtdisplay",
+  "old": []
+ },
+ "R_kgDOJ_nRUA": {
+  "base": "ckilb/pocketbookcover",
+  "id": "ckilb/pocketbookcover",
+  "old": []
+ },
+ "R_kgDOJrCYJw": {
+  "base": "stelzch/zeitdownloader",
+  "id": "stelzch/zeitdownloader",
+  "old": []
+ },
+ "R_kgDOK6LP-Q": {
+  "base": "arthurrump/syncthing",
+  "id": "arthurrump/syncthing",
+  "old": []
+ },
+ "R_kgDOKBbOBg": {
+  "base": "clach04/wallabag2",
+  "id": "clach04/wallabag2",
+  "old": []
+ },
+ "R_kgDOKzSuFQ": {
+  "base": "notmarek/stoka",
+  "id": "notmarek/stoka",
+  "old": []
+ },
+ "R_kgDOL0qDwA": {
+  "base": "raddystar1/pinyin_enhancement.koplugin-flypy",
+  "id": "raddystar1/pinyin_enhancement.koplugin-flypy",
+  "old": []
+ },
+ "R_kgDOL4wvIQ": {
+  "base": "sadke8465/koreader-custom-bookmark-manager",
+  "id": "sadke8465/koreader-custom-bookmark-manager",
+  "old": []
+ },
+ "R_kgDOLdoCOQ": {
+  "base": "cbrxyz/beeminder",
+  "id": "cbrxyz/beeminder",
+  "old": []
+ },
+ "R_kgDOM_ZVxw": {
+  "base": "readest/readest",
+  "id": "readest/readest",
+  "old": []
+ },
+ "R_kgDOMcJ0SA": {
+  "base": "edoput/gotobed",
+  "id": "edoput/gotobed",
+  "old": []
+ },
+ "R_kgDOMcXBgw": {
+  "base": "b/libgen-opds",
+  "id": "b/libgen-opds",
+  "old": []
+ },
+ "R_kgDON2Vq_Q": {
+  "base": "reuerendo/pocketbook-db-calibre",
+  "id": "reuerendo/pocketbook-db-calibre",
+  "old": []
+ },
+ "R_kgDON84Ohg": {
+  "base": "jwillikers/koreader-break-timer",
+  "id": "jwillikers/koreader-break-timer",
+  "old": []
+ },
+ "R_kgDONAB1_Q": {
+  "base": "fairlygood/omnivore",
+  "id": "fairlygood/omnivore",
+  "old": []
+ },
+ "R_kgDONMUsVg": {
+  "base": "kodeshkit/tabbedreader",
+  "id": "kodeshkit/tabbedreader",
+  "old": []
+ },
+ "R_kgDONQ8wjw": {
+  "base": "billiam/hardcoverapp",
+  "id": "billiam/hardcoverapp",
+  "old": []
+ },
+ "R_kgDONaZAZQ": {
+  "base": "billiam/charactersheet",
+  "id": "billiam/charactersheet",
+  "old": []
+ },
+ "R_kgDONpA9dA": {
+  "base": "billiam/crashlog",
+  "id": "billiam/crashlog",
+  "old": []
+ },
+ "R_kgDOO1SBsw": {
+  "base": "h-sigma/rfcreader",
+  "id": "h-sigma/rfcreader",
+  "old": []
+ },
+ "R_kgDOO1wm5g": {
+  "base": "algusdark/miniflux",
+  "id": "algusdark/miniflux",
+  "old": []
+ },
+ "R_kgDOO7fYOw": {
+  "base": "ebandev/iconschanger",
+  "id": "ebandev/iconschanger",
+  "old": []
+ },
+ "R_kgDOO8J0Aw": {
+  "base": "syakhisk/mdns",
+  "id": "syakhisk/mdns",
+  "old": []
+ },
+ "R_kgDOO8KW4A": {
+  "base": "endle/readwisereader",
+  "id": "endle/readwisereader",
+  "old": []
+ },
+ "R_kgDOOKM1fw": {
+  "base": "matthewashton-k/pixelart",
+  "id": "matthewashton-k/pixelart",
+  "old": []
+ },
+ "R_kgDOOKyzwg": {
+  "base": "matthewashton-k/todo-koplugin",
+  "id": "matthewashton-k/todo-koplugin",
+  "old": []
+ },
+ "R_kgDOORoFVw": {
+  "base": "pengcw/legado",
+  "id": "pengcw/legado",
+  "old": []
+ },
+ "R_kgDOOUevDQ": {
+  "base": "fairlygood/provider-webdav-highlights",
+  "id": "fairlygood/provider-webdav-highlights",
+  "old": []
+ },
+ "R_kgDOOWlhfA": {
+  "base": "odrling/connections",
+  "id": "odrling/connections",
+  "old": []
+ },
+ "R_kgDOOXtcpg": {
+  "base": "naleo/audiobookshelf",
+  "id": "naleo/audiobookshelf",
+  "old": []
+ },
+ "R_kgDOOYwmlQ": {
+  "base": "iceyear/readeck",
+  "id": "iceyear/readeck",
+  "old": []
+ },
+ "R_kgDOOZBVrw": {
+  "base": "introvertedmage/ao3downloader",
+  "id": "introvertedmage/ao3downloader",
+  "old": []
+ },
+ "R_kgDOOZe4VQ": {
+  "base": "flip-rossi/readeck",
+  "id": "flip-rossi/readeck",
+  "old": []
+ },
+ "R_kgDOOfF1PQ": {
+  "base": "ducng/digitalclock",
+  "id": "ducng/digitalclock",
+  "old": []
+ },
+ "R_kgDOOfKhlg": {
+  "base": "syakhisk/readingruler",
+  "id": "syakhisk/readingruler",
+  "old": []
+ },
+ "R_kgDOOgAOvA": {
+  "base": "profblack/ao3updater",
+  "id": "profblack/ao3updater",
+  "old": []
+ },
+ "R_kgDOOgGpHw": {
+  "base": "prasy-loyola/notes",
+  "id": "prasy-loyola/notes",
+  "old": []
+ },
+ "R_kgDOOjVRcA": {
+  "base": "evgeniy-94/telegramdownloader",
+  "id": "evgeniy-94/telegramdownloader",
+  "old": []
+ },
+ "R_kgDOOkmtPg": {
+  "base": "korcomic/comicmeta",
+  "id": "korcomic/comicmeta",
+  "old": []
+ },
+ "R_kgDOOlmO5g": {
+  "base": "kodermike/airplanemode",
+  "id": "kodermike/airplanemode",
+  "old": []
+ },
+ "R_kgDOOlohRg": {
+  "base": "holyspiritomb/weather",
+  "id": "holyspiritomb/weather",
+  "old": []
+ },
+ "R_kgDOOotjRw": {
+  "base": "gitalexcampos/highlightsync",
+  "id": "gitalexcampos/highlightsync",
+  "old": []
+ },
+ "R_kgDOOs5Utw": {
+  "base": "0xmiki/telegramhighlights",
+  "id": "0xmiki/telegramhighlights",
+  "old": []
+ },
+ "R_kgDOOtBcww": {
+  "base": "pydude9/zlibrary",
+  "id": "pydude9/zlibrary",
+  "old": []
+ },
+ "R_kgDOOzEcwA": {
+  "base": "karpushchenko/fastreader",
+  "id": "karpushchenko/fastreader",
+  "old": []
+ },
+ "R_kgDOP-0MOQ": {
+  "base": "omer-faruq/webbrowser",
+  "id": "omer-faruq/webbrowser",
+  "old": []
+ },
+ "R_kgDOP-qnPA": {
+  "base": "ebandev/instapaper",
+  "id": "ebandev/instapaper",
+  "old": []
+ },
+ "R_kgDOP3916w": {
+  "base": "monk-blade/multiline-toc-koreader",
+  "id": "monk-blade/multiline-toc-koreader",
+  "old": []
+ },
+ "R_kgDOP8vQPA": {
+  "base": "patelneeraj/filebrowserplus",
+  "id": "patelneeraj/filebrowserplus",
+  "old": []
+ },
+ "R_kgDOPBT2lQ": {
+  "base": "roygbyte/weather",
+  "id": "roygbyte/weather",
+  "old": []
+ },
+ "R_kgDOPD_pFA": {
+  "base": "tva2000hn/wnreader",
+  "id": "tva2000hn/wnreader",
+  "old": []
+ },
+ "R_kgDOPEA76Q": {
+  "base": "joebumm/koreader-menu-customizer",
+  "id": "joebumm/koreader-menu-customizer",
+  "old": []
+ },
+ "R_kgDOPIvNlg": {
+  "base": "cristenger/gota.koplugin-for-raindrop",
+  "id": "cristenger/gota.koplugin-for-raindrop",
+  "old": []
+ },
+ "R_kgDOPKaspA": {
+  "base": "zeeyado/koassistant",
+  "id": "zeeyado/koassistant",
+  "old": []
+ },
+ "R_kgDOPP13lw": {
+  "base": "consoleaf/hello",
+  "id": "consoleaf/hello",
+  "old": []
+ },
+ "R_kgDOPP6Rog": {
+  "base": "consoleaf/repl",
+  "id": "consoleaf/repl",
+  "old": []
+ },
+ "R_kgDOPRC7BA": {
+  "base": "5ecret99/grep",
+  "id": "5ecret99/grep",
+  "old": []
+ },
+ "R_kgDOPXJe2g": {
+  "base": "brendanlefebvre/supersync",
+  "id": "brendanlefebvre/supersync",
+  "old": []
+ },
+ "R_kgDOPXgDzQ": {
+  "base": "algusdark/karakeep",
+  "id": "algusdark/karakeep",
+  "old": []
+ },
+ "R_kgDOPaPa9Q": {
+  "base": "lena2309/pinpad_screenlock_plugin",
+  "id": "lena2309/pinpad_screenlock_plugin",
+  "old": []
+ },
+ "R_kgDOPd3d0w": {
+  "base": "cyanjnpr/copytoxochitl",
+  "id": "cyanjnpr/copytoxochitl",
+  "old": []
+ },
+ "R_kgDOPdlgnA": {
+  "base": "kristianpennacchia/wordreference",
+  "id": "kristianpennacchia/wordreference",
+  "old": []
+ },
+ "R_kgDOPf562g": {
+  "base": "ogkevin/statistics",
+  "id": "ogkevin/statistics",
+  "old": []
+ },
+ "R_kgDOPfIWrA": {
+  "base": "korcomic/comicreader",
+  "id": "korcomic/comicreader",
+  "old": []
+ },
+ "R_kgDOPfUyJA": {
+  "base": "norude/tts",
+  "id": "norude/tts",
+  "old": []
+ },
+ "R_kgDOPgfXog": {
+  "base": "kristianpennacchia/zzz-readermenuredesign",
+  "id": "kristianpennacchia/zzz-readermenuredesign",
+  "old": []
+ },
+ "R_kgDOPnFMEw": {
+  "base": "dani84bs/annotationsync",
+  "id": "dani84bs/annotationsync",
+  "old": []
+ },
+ "R_kgDOPnUziQ": {
+  "base": "tns-hun/kokobo",
+  "id": "tns-hun/kokobo",
+  "old": []
+ },
+ "R_kgDOPnlaNw": {
+  "base": "bubblegumisnice/chinese",
+  "id": "bubblegumisnice/chinese",
+  "old": []
+ },
+ "R_kgDOPr67qQ": {
+  "base": "code2344/calculator",
+  "id": "code2344/calculator",
+  "old": []
+ },
+ "R_kgDOPrD9Pw": {
+  "base": "kikytokamuro/weighttracker",
+  "id": "kikytokamuro/weighttracker",
+  "old": []
+ },
+ "R_kgDOPvYxLA": {
+  "base": "iddu01dotme/kohome",
+  "id": "iddu01dotme/kohome",
+  "old": []
+ },
+ "R_kgDOPwcltA": {
+  "base": "frenzie/webbrowser",
+  "id": "frenzie/webbrowser",
+  "old": []
+ },
+ "R_kgDOQ-9wUg": {
+  "base": "maerlin/screenmargins",
+  "id": "maerlin/screenmargins",
+  "old": []
+ },
+ "R_kgDOQ0-A1A": {
+  "base": "maxcaplan/readinglist",
+  "id": "maxcaplan/readinglist",
+  "old": []
+ },
+ "R_kgDOQ1PVdw": {
+  "base": "right9code/sleepwaketracker",
+  "id": "right9code/sleepwaketracker",
+  "old": []
+ },
+ "R_kgDOQ1U48Q": {
+  "base": "right9code/fontswitcher",
+  "id": "right9code/fontswitcher",
+  "old": []
+ },
+ "R_kgDOQ1wMgw": {
+  "base": "uttam-salamander/koreader-life-tracker",
+  "id": "uttam-salamander/koreader-life-tracker",
+  "old": []
+ },
+ "R_kgDOQ22yVA": {
+  "base": "xblain/annotationsviewer",
+  "id": "xblain/annotationsviewer",
+  "old": []
+ },
+ "R_kgDOQ238Fg": {
+  "base": "mysticknits/pencil",
+  "id": "mysticknits/pencil",
+  "old": []
+ },
+ "R_kgDOQ2H-Mw": {
+  "base": "right9code/imagesearch",
+  "id": "right9code/imagesearch",
+  "old": []
+ },
+ "R_kgDOQ305Zw": {
+  "base": "tomasdileo/pageturner",
+  "id": "tomasdileo/pageturner",
+  "old": []
+ },
+ "R_kgDOQ3VsTw": {
+  "base": "s4m-mo/pomodoro",
+  "id": "s4m-mo/pomodoro",
+  "old": []
+ },
+ "R_kgDOQ3XUyA": {
+  "base": "anezih/bubblezoom",
+  "id": "anezih/bubblezoom",
+  "old": []
+ },
+ "R_kgDOQ3epxw": {
+  "base": "darkivist/loc",
+  "id": "darkivist/loc",
+  "old": []
+ },
+ "R_kgDOQ3tFDg": {
+  "base": "mm-malkani/screenshotorganizer",
+  "id": "mm-malkani/screenshotorganizer",
+  "old": []
+ },
+ "R_kgDOQ4Tk-g": {
+  "base": "gustjose/sidekick",
+  "id": "gustjose/sidekick",
+  "old": []
+ },
+ "R_kgDOQ5gPaA": {
+  "base": "monch1962/fleeting-notes",
+  "id": "monch1962/fleeting-notes",
+  "old": []
+ },
+ "R_kgDOQ68XqQ": {
+  "base": "lheimbs/kosync-cloud",
+  "id": "lheimbs/kosync-cloud",
+  "old": []
+ },
+ "R_kgDOQ8cF5A": {
+  "base": "laughedelic/mcp",
+  "id": "laughedelic/mcp",
+  "old": []
+ },
+ "R_kgDOQCkTjw": {
+  "base": "oleasteo/koreader-screenlockpin",
+  "id": "oleasteo/koreader-screenlockpin",
+  "old": []
+ },
+ "R_kgDOQDfYJw": {
+  "base": "sahandmalaei/ai-dictionary-koreader",
+  "id": "sahandmalaei/ai-dictionary-koreader",
+  "old": []
+ },
+ "R_kgDOQH-Acg": {
+  "base": "omer-faruq/rssreader",
+  "id": "omer-faruq/rssreader",
+  "old": []
+ },
+ "R_kgDOQIHzuw": {
+  "base": "breno5g/koreadersync",
+  "id": "breno5g/koreadersync",
+  "old": []
+ },
+ "R_kgDOQIhPGw": {
+  "base": "fpammer/kamare",
+  "id": "fpammer/kamare",
+  "old": []
+ },
+ "R_kgDOQIxN8A": {
+  "base": "acanoe/forcerefresh",
+  "id": "acanoe/forcerefresh",
+  "old": []
+ },
+ "R_kgDOQJC-qA": {
+  "base": "bogorad/koreader-chapter-summarizer",
+  "id": "bogorad/koreader-chapter-summarizer",
+  "old": []
+ },
+ "R_kgDOQKdIvQ": {
+  "base": "victoria-riley-barnett/koreader-tailscale",
+  "id": "victoria-riley-barnett/koreader-tailscale",
+  "old": []
+ },
+ "R_kgDOQKqh1A": {
+  "base": "reuerendo/homepage",
+  "id": "reuerendo/homepage",
+  "old": []
+ },
+ "R_kgDOQNR5HA": {
+  "base": "omer-faruq/memobook",
+  "id": "omer-faruq/memobook",
+  "old": []
+ },
+ "R_kgDOQN_RWg": {
+  "base": "marinov752/emailtokoreader",
+  "id": "marinov752/emailtokoreader",
+  "old": []
+ },
+ "R_kgDOQO7Xgg": {
+  "base": "breeze101792/ailearning",
+  "id": "breeze101792/ailearning",
+  "old": []
+ },
+ "R_kgDOQOfSQg": {
+  "base": "advokatb/readingstreak",
+  "id": "advokatb/readingstreak",
+  "old": []
+ },
+ "R_kgDOQP4TAQ": {
+  "base": "loeffner/weatherlockscreen",
+  "id": "loeffner/weatherlockscreen",
+  "old": []
+ },
+ "R_kgDOQPGHug": {
+  "base": "hongducdev/doconline",
+  "id": "hongducdev/doconline",
+  "old": []
+ },
+ "R_kgDOQQfYAg": {
+  "base": "abertellini2810-dev/whitakers_words",
+  "id": "abertellini2810-dev/whitakers_words",
+  "old": []
+ },
+ "R_kgDOQQmiNg": {
+  "base": "tphlatte/tadoku",
+  "id": "tphlatte/tadoku",
+  "old": []
+ },
+ "R_kgDOQQzp9Q": {
+  "base": "bozo22/imagebookmarks",
+  "id": "bozo22/imagebookmarks",
+  "old": []
+ },
+ "R_kgDOQSGYJg": {
+  "base": "midastruth/caudex",
+  "id": "midastruth/caudex",
+  "old": []
+ },
+ "R_kgDOQSY5fQ": {
+  "base": "onatbas/htmlreplacer",
+  "id": "onatbas/htmlreplacer",
+  "old": []
+ },
+ "R_kgDOQTD9jA": {
+  "base": "lunabirkeland/ao3",
+  "id": "lunabirkeland/ao3",
+  "old": []
+ },
+ "R_kgDOQTIpag": {
+  "base": "magyarapointe/mokuroreader-koreader",
+  "id": "magyarapointe/mokuroreader-koreader",
+  "old": []
+ },
+ "R_kgDOQUeSow": {
+  "base": "ogkevin/kobo",
+  "id": "ogkevin/kobo",
+  "old": []
+ },
+ "R_kgDOQUj_ZQ": {
+  "base": "advokatb/updatesmanager",
+  "id": "advokatb/updatesmanager",
+  "old": []
+ },
+ "R_kgDOQVkpRw": {
+  "base": "nhanhhunter/ai_dictionary",
+  "id": "nhanhhunter/ai_dictionary",
+  "old": []
+ },
+ "R_kgDOQW4Nzw": {
+  "base": "greywolf1499/opds_plus",
+  "id": "greywolf1499/opds_plus",
+  "old": []
+ },
+ "R_kgDOQWVUQg": {
+  "base": "omer-faruq/sudoku",
+  "id": "omer-faruq/sudoku",
+  "old": []
+ },
+ "R_kgDOQX2doQ": {
+  "base": "beatrizcastex/smartcollections",
+  "id": "beatrizcastex/smartcollections",
+  "old": []
+ },
+ "R_kgDOQX4XLA": {
+  "base": "omer-faruq/wordsearch",
+  "id": "omer-faruq/wordsearch",
+  "old": []
+ },
+ "R_kgDOQZwhWg": {
+  "base": "agaragou/illustrations",
+  "id": "agaragou/illustrations",
+  "old": []
+ },
+ "R_kgDOQ_xcGg": {
+  "base": "myengapi/koreader-translatorchanger",
+  "id": "myengapi/koreader-translatorchanger",
+  "old": []
+ },
+ "R_kgDOQbCpTA": {
+  "base": "omer-faruq/appstore",
+  "id": "omer-faruq/appstore",
+  "old": []
+ },
+ "R_kgDOQc0LwA": {
+  "base": "kodeshkit/simplemenu",
+  "id": "kodeshkit/simplemenu",
+  "old": []
+ },
+ "R_kgDOQcxYTg": {
+  "base": "omer-faruq/tbrplanner",
+  "id": "omer-faruq/tbrplanner",
+  "old": []
+ },
+ "R_kgDOQdFwzw": {
+  "base": "agustingalante19/readit",
+  "id": "agustingalante19/readit",
+  "old": []
+ },
+ "R_kgDOQe9e-w": {
+  "base": "tomasdileo/lightsout",
+  "id": "tomasdileo/lightsout",
+  "old": []
+ },
+ "R_kgDOQeN-Kw": {
+  "base": "omer-faruq/nonogram",
+  "id": "omer-faruq/nonogram",
+  "old": []
+ },
+ "R_kgDOQf24vQ": {
+  "base": "lysak-yurii/lingueez",
+  "id": "lysak-yurii/lingueez",
+  "old": []
+ },
+ "R_kgDOQfKoJA": {
+  "base": "tomasdileo/sumpuzzle",
+  "id": "tomasdileo/sumpuzzle",
+  "old": []
+ },
+ "R_kgDOQfMUuw": {
+  "base": "koesac/opdsfoldersync",
+  "id": "koesac/opdsfoldersync",
+  "old": []
+ },
+ "R_kgDOQfSyCQ": {
+  "base": "moritz-john/homeassistant",
+  "id": "moritz-john/homeassistant",
+  "old": []
+ },
+ "R_kgDOQfxcpQ": {
+  "base": "markleenders/stopwatchtimer",
+  "id": "markleenders/stopwatchtimer",
+  "old": []
+ },
+ "R_kgDOQhL44A": {
+  "base": "reuerendo/pocketbooktools",
+  "id": "reuerendo/pocketbooktools",
+  "old": []
+ },
+ "R_kgDOQhu9HA": {
+  "base": "omer-biz/capture",
+  "id": "omer-biz/capture",
+  "old": []
+ },
+ "R_kgDOQjomZA": {
+  "base": "archbtww/vncviewer",
+  "id": "archbtww/vncviewer",
+  "old": []
+ },
+ "R_kgDOQk8tMA": {
+  "base": "omer-faruq/ankiviewer",
+  "id": "omer-faruq/ankiviewer",
+  "old": []
+ },
+ "R_kgDOQl7qOw": {
+  "base": "dourofficer/assistant",
+  "id": "dourofficer/assistant",
+  "old": []
+ },
+ "R_kgDOQlro8w": {
+  "base": "tekofx/coppermind",
+  "id": "tekofx/coppermind",
+  "old": []
+ },
+ "R_kgDOQlzpoQ": {
+  "base": "tomasdileo/killersudoku",
+  "id": "tomasdileo/killersudoku",
+  "old": []
+ },
+ "R_kgDOQnKSqw": {
+  "base": "shac0x/maximum",
+  "id": "shac0x/maximum",
+  "old": []
+ },
+ "R_kgDOQnSHaQ": {
+  "base": "declanchidlow/koreader-jellyfin-plugin",
+  "id": "declanchidlow/koreader-jellyfin-plugin",
+  "old": []
+ },
+ "R_kgDOQoLl8w": {
+  "base": "omer-faruq/applauncher",
+  "id": "omer-faruq/applauncher",
+  "old": []
+ },
+ "R_kgDOQp_CbA": {
+  "base": "denisovichdev/randomquote",
+  "id": "denisovichdev/randomquote",
+  "old": []
+ },
+ "R_kgDOQqjENw": {
+  "base": "milinami/opentgc",
+  "id": "milinami/opentgc",
+  "old": []
+ },
+ "R_kgDOQr74Lw": {
+  "base": "nojux-official/highlightimport",
+  "id": "nojux-official/highlightimport",
+  "old": []
+ },
+ "R_kgDOQrU9yw": {
+  "base": "agaragou/errol",
+  "id": "agaragou/errol",
+  "old": []
+ },
+ "R_kgDOQsE-cg": {
+  "base": "dhaizon/korekindle",
+  "id": "dhaizon/korekindle",
+  "old": []
+ },
+ "R_kgDOQsLMwA": {
+  "base": "lalocaballero/readmastery",
+  "id": "lalocaballero/readmastery",
+  "old": []
+ },
+ "R_kgDOQsp8cQ": {
+  "base": "zoyahav/dropboxsync",
+  "id": "zoyahav/dropboxsync",
+  "old": []
+ },
+ "R_kgDOQt6TdQ": {
+  "base": "kbarni/kinamp",
+  "id": "kbarni/kinamp",
+  "old": []
+ },
+ "R_kgDOQtUvDA": {
+  "base": "cezarypukownik/notionsync",
+  "id": "cezarypukownik/notionsync",
+  "old": []
+ },
+ "R_kgDOQu1FnA": {
+  "base": "yanyan-alien/acsm",
+  "id": "yanyan-alien/acsm",
+  "old": []
+ },
+ "R_kgDOQuMCdw": {
+  "base": "omer-faruq/notificationlistener",
+  "id": "omer-faruq/notificationlistener",
+  "old": []
+ },
+ "R_kgDOQuh_eg": {
+  "base": "kodermike/opds_plus_plus",
+  "id": "kodermike/opds_plus_plus",
+  "old": []
+ },
+ "R_kgDOQvldRg": {
+  "base": "adnaanbheda/autosyncthing",
+  "id": "adnaanbheda/autosyncthing",
+  "old": []
+ },
+ "R_kgDOQwACaQ": {
+  "base": "duongital/zlockscreen",
+  "id": "duongital/zlockscreen",
+  "old": []
+ },
+ "R_kgDOQwP4Bg": {
+  "base": "crossbill-app/koreader-plugin",
+  "id": "crossbill-app/koreader-plugin",
+  "old": []
+ },
+ "R_kgDOQwjJ8Q": {
+  "base": "lalocaballero/solitaire",
+  "id": "lalocaballero/solitaire",
+  "old": []
+ },
+ "R_kgDOQy_2yg": {
+  "base": "senorgpt/fliptap",
+  "id": "senorgpt/fliptap",
+  "old": []
+ },
+ "R_kgDOQzNb2Q": {
+  "base": "eliasbuenosdias/koreader-kindle-sync",
+  "id": "eliasbuenosdias/koreader-kindle-sync",
+  "old": []
+ },
+ "R_kgDOQzm1oQ": {
+  "base": "thepixelpro366/kostatsmulti-plugin",
+  "id": "thepixelpro366/kostatsmulti-plugin",
+  "old": []
+ },
+ "R_kgDOQzqJiQ": {
+  "base": "kkris0/focus_mode",
+  "id": "kkris0/focus_mode",
+  "old": []
+ },
+ "R_kgDOR-qOOA": {
+  "base": "ethicalhacker92/inkfire",
+  "id": "ethicalhacker92/inkfire",
+  "old": []
+ },
+ "R_kgDOR2TnSA": {
+  "base": "andyhazz/readingspeedinspector",
+  "id": "andyhazz/readingspeedinspector",
+  "old": []
+ },
+ "R_kgDOR3NYAA": {
+  "base": "sirozha1337/fastdictlookup",
+  "id": "sirozha1337/fastdictlookup",
+  "old": []
+ },
+ "R_kgDOR3ZNpw": {
+  "base": "kaikozlov/acsm",
+  "id": "kaikozlov/acsm",
+  "old": []
+ },
+ "R_kgDOR3ifEQ": {
+  "base": "avatoavenue/calibre-to-koreader_metadataexporter",
+  "id": "avatoavenue/calibre-to-koreader_metadataexporter",
+  "old": []
+ },
+ "R_kgDOR3sJpw": {
+  "base": "tokisaki-galaxy/koreader-kosync2.kolpugin",
+  "id": "tokisaki-galaxy/koreader-kosync2.kolpugin",
+  "old": []
+ },
+ "R_kgDOR5YSBQ": {
+  "base": "gilgulgamesh/readest",
+  "id": "gilgulgamesh/readest",
+  "old": []
+ },
+ "R_kgDOR6CwSQ": {
+  "base": "jonparmesan/appleiie",
+  "id": "jonparmesan/appleiie",
+  "old": []
+ },
+ "R_kgDOR6QivA": {
+  "base": "gilgulgamesh/xkcd",
+  "id": "gilgulgamesh/xkcd",
+  "old": []
+ },
+ "R_kgDOR6ykPw": {
+  "base": "euphoriyy/appearance",
+  "id": "euphoriyy/appearance",
+  "old": []
+ },
+ "R_kgDOR74pYQ": {
+  "base": "shac0x/charactertracker",
+  "id": "shac0x/charactertracker",
+  "old": []
+ },
+ "R_kgDOR7r4VQ": {
+  "base": "dwigunakd/collectionsmosaic",
+  "id": "dwigunakd/collectionsmosaic",
+  "old": []
+ },
+ "R_kgDOR8U_IA": {
+  "base": "adapik/hebrew",
+  "id": "adapik/hebrew",
+  "old": []
+ },
+ "R_kgDOR9nHUw": {
+  "base": "benwoody/bookwyrm",
+  "id": "benwoody/bookwyrm",
+  "old": []
+ },
+ "R_kgDORAjgpg": {
+  "base": "kaito0/panelreader",
+  "id": "kaito0/panelreader",
+  "old": []
+ },
+ "R_kgDORAv3Vw": {
+  "base": "agluck91/koreader-notionsync",
+  "id": "agluck91/koreader-notionsync",
+  "old": []
+ },
+ "R_kgDORBdjlQ": {
+  "base": "highlibrarian/bookkeeper",
+  "id": "highlibrarian/bookkeeper",
+  "old": []
+ },
+ "R_kgDOREKQ6w": {
+  "base": "ahzelesteak/komgasync",
+  "id": "ahzelesteak/komgasync",
+  "old": []
+ },
+ "R_kgDORELDLw": {
+  "base": "simonliu423/eraser",
+  "id": "simonliu423/eraser",
+  "old": []
+ },
+ "R_kgDORFvd9g": {
+  "base": "haukecornell/mtastop",
+  "id": "haukecornell/mtastop",
+  "old": []
+ },
+ "R_kgDORHpZ0g": {
+  "base": "pxlflux/customisablesleepscreen",
+  "id": "pxlflux/customisablesleepscreen",
+  "old": []
+ },
+ "R_kgDORIILfA": {
+  "base": "inkee08/webdav-autosync",
+  "id": "inkee08/webdav-autosync",
+  "old": []
+ },
+ "R_kgDORKervA": {
+  "base": "oraliahdz/closebookonsuspend",
+  "id": "oraliahdz/closebookonsuspend",
+  "old": []
+ },
+ "R_kgDORMcV3Q": {
+  "base": "heredos/vnds",
+  "id": "heredos/vnds",
+  "old": []
+ },
+ "R_kgDORMgA1Q": {
+  "base": "thekimberleyann/cozyhome",
+  "id": "thekimberleyann/cozyhome",
+  "old": []
+ },
+ "R_kgDORNeBVg": {
+  "base": "j-v/remotenote",
+  "id": "j-v/remotenote",
+  "old": []
+ },
+ "R_kgDOROsBnw": {
+  "base": "finlater/kindlebtcontroller",
+  "id": "finlater/kindlebtcontroller",
+  "old": []
+ },
+ "R_kgDORPY9dQ": {
+  "base": "tukks/onyxbooxsync",
+  "id": "tukks/onyxbooxsync",
+  "old": []
+ },
+ "R_kgDORQTx4Q": {
+  "base": "stradichenko/audiobook",
+  "id": "stradichenko/audiobook",
+  "old": []
+ },
+ "R_kgDORQvySw": {
+  "base": "omer-faruq/phrasedeck",
+  "id": "omer-faruq/phrasedeck",
+  "old": []
+ },
+ "R_kgDORR1EPg": {
+  "base": "omer-faruq/instapaper",
+  "id": "omer-faruq/instapaper",
+  "old": []
+ },
+ "R_kgDORSC1Vg": {
+  "base": "majjam/usbssh",
+  "id": "majjam/usbssh",
+  "old": []
+ },
+ "R_kgDORTGz8w": {
+  "base": "majjam/bluetooth",
+  "id": "majjam/bluetooth",
+  "old": []
+ },
+ "R_kgDORTHsTw": {
+  "base": "t2ym5u/sudoku",
+  "id": "t2ym5u/sudoku",
+  "old": []
+ },
+ "R_kgDORUG-XQ": {
+  "base": "fvelsg/timesync-fork",
+  "id": "fvelsg/timesync-fork",
+  "old": []
+ },
+ "R_kgDORUfSOg": {
+  "base": "tphlatte/ankiconnect",
+  "id": "tphlatte/ankiconnect",
+  "old": []
+ },
+ "R_kgDORVR2MA": {
+  "base": "w31n3r/ircchat-koreader",
+  "id": "w31n3r/ircchat-koreader",
+  "old": []
+ },
+ "R_kgDORWYQEQ": {
+  "base": "lgallard/anki-flashcards-koreader",
+  "id": "lgallard/anki-flashcards-koreader",
+  "old": []
+ },
+ "R_kgDORXVNvg": {
+  "base": "yuchen971/kodashboard",
+  "id": "yuchen971/kodashboard",
+  "old": []
+ },
+ "R_kgDORXcO9Q": {
+  "base": "saterz/betterwifi",
+  "id": "saterz/betterwifi",
+  "old": []
+ },
+ "R_kgDORY1ayA": {
+  "base": "stefan-misik/game2048",
+  "id": "stefan-misik/game2048",
+  "old": []
+ },
+ "R_kgDORZb1EQ": {
+  "base": "fvelsg/autosuspend-fork",
+  "id": "fvelsg/autosuspend-fork",
+  "old": []
+ },
+ "R_kgDOR_f2_A": {
+  "base": "dwigunakd/classicscover",
+  "id": "dwigunakd/classicscover",
+  "old": []
+ },
+ "R_kgDOR_ptgg": {
+  "base": "gytwo/cloudlibrary",
+  "id": "gytwo/cloudlibrary",
+  "old": []
+ },
+ "R_kgDOR_ypcw": {
+  "base": "auri3l/leadingmangazoom",
+  "id": "auri3l/leadingmangazoom",
+  "old": []
+ },
+ "R_kgDORaLi1A": {
+  "base": "ysfsvm/kagi-news",
+  "id": "ysfsvm/kagi-news",
+  "old": []
+ },
+ "R_kgDORb1TMw": {
+  "base": "jandamm/wpmstats",
+  "id": "jandamm/wpmstats",
+  "old": []
+ },
+ "R_kgDORcLNgQ": {
+  "base": "qewer33/quickrss",
+  "id": "qewer33/quickrss",
+  "old": []
+ },
+ "R_kgDORgwY4w": {
+  "base": "diegoshan/ext_dict_switcher",
+  "id": "diegoshan/ext_dict_switcher",
+  "old": []
+ },
+ "R_kgDORhZQrA": {
+  "base": "karlb/webdavfetcher",
+  "id": "karlb/webdavfetcher",
+  "old": []
+ },
+ "R_kgDORjrumA": {
+  "base": "bps/syncthing",
+  "id": "bps/syncthing",
+  "old": []
+ },
+ "R_kgDORkH7gg": {
+  "base": "it-yohan/annas",
+  "id": "it-yohan/annas",
+  "old": []
+ },
+ "R_kgDORkYQPA": {
+  "base": "arthurrump/logseq-highlights",
+  "id": "arthurrump/logseq-highlights",
+  "old": []
+ },
+ "R_kgDORlR4aA": {
+  "base": "lheimbs/wireguard",
+  "id": "lheimbs/wireguard",
+  "old": []
+ },
+ "R_kgDORmGkeA": {
+  "base": "doctorhetfield-cmd/simpleui",
+  "id": "doctorhetfield-cmd/simpleui",
+  "old": []
+ },
+ "R_kgDORnrSqw": {
+  "base": "wolfazzo/koreader-page-calculator",
+  "id": "wolfazzo/koreader-page-calculator",
+  "old": []
+ },
+ "R_kgDORoDOtA": {
+  "base": "craftwork2720/incognito",
+  "id": "craftwork2720/incognito",
+  "old": []
+ },
+ "R_kgDORoeq9w": {
+  "base": "wolfazzo/myexport",
+  "id": "wolfazzo/myexport",
+  "old": []
+ },
+ "R_kgDORojUxw": {
+  "base": "nefelodamon/kocharacters",
+  "id": "nefelodamon/kocharacters",
+  "old": []
+ },
+ "R_kgDORovUEA": {
+  "base": "lheimbs/ssh-android",
+  "id": "lheimbs/ssh-android",
+  "old": []
+ },
+ "R_kgDORr-rXA": {
+  "base": "jorgethefox/koreader-dynamic-panelzoom",
+  "id": "jorgethefox/koreader-dynamic-panelzoom",
+  "old": []
+ },
+ "R_kgDORrXgkw": {
+  "base": "moritz-john/heartbeat",
+  "id": "moritz-john/heartbeat",
+  "old": []
+ },
+ "R_kgDORsXBFA": {
+  "base": "abrahamnm/filesync",
+  "id": "abrahamnm/filesync",
+  "old": []
+ },
+ "R_kgDORt3cxw": {
+  "base": "narendraj9/german_daily",
+  "id": "narendraj9/german_daily",
+  "old": []
+ },
+ "R_kgDORu4xIg": {
+  "base": "mf1-labs/schulte_table",
+  "id": "mf1-labs/schulte_table",
+  "old": []
+ },
+ "R_kgDORus2GQ": {
+  "base": "artemartemenko/koreader_multiuser",
+  "id": "artemartemenko/koreader_multiuser",
+  "old": []
+ },
+ "R_kgDORuwwRw": {
+  "base": "33mic/bongocat",
+  "id": "33mic/bongocat",
+  "old": []
+ },
+ "R_kgDORv-UzA": {
+  "base": "danhenrydev/highlightcompose",
+  "id": "danhenrydev/highlightcompose",
+  "old": []
+ },
+ "R_kgDORv6caQ": {
+  "base": "j-v/slopquiz",
+  "id": "j-v/slopquiz",
+  "old": []
+ },
+ "R_kgDORv9knQ": {
+  "base": "tokeloshe/tomo",
+  "id": "tokeloshe/tomo",
+  "old": []
+ },
+ "R_kgDORw0N7w": {
+  "base": "omer-faruq/kotranslate",
+  "id": "omer-faruq/kotranslate",
+  "old": []
+ },
+ "R_kgDORxS_MA": {
+  "base": "tasty-murder/wizlight",
+  "id": "tasty-murder/wizlight",
+  "old": []
+ },
+ "R_kgDORyLmOg": {
+  "base": "timmykug/koreader-tailscale",
+  "id": "timmykug/koreader-tailscale",
+  "old": []
+ },
+ "R_kgDORyt7SA": {
+  "base": "xzenlabs/zen-os",
+  "id": "xzenlabs/zen-os",
+  "old": []
+ },
+ "R_kgDORyyDyQ": {
+  "base": "andyhazz/bookends",
+  "id": "andyhazz/bookends",
+  "old": []
+ },
+ "R_kgDORzx2_g": {
+  "base": "rmmr111/statsqr-koreader",
+  "id": "rmmr111/statsqr-koreader",
+  "old": []
+ },
+ "R_kgDOS02ETQ": {
+  "base": "rayanestefani8-collab/translatordoc",
+  "id": "rayanestefani8-collab/translatordoc",
+  "old": []
+ },
+ "R_kgDOS0Fn3g": {
+  "base": "t2ym5u/hypersudoku",
+  "id": "t2ym5u/hypersudoku",
+  "old": []
+ },
+ "R_kgDOS0Fntg": {
+  "base": "t2ym5u/sudokux",
+  "id": "t2ym5u/sudokux",
+  "old": []
+ },
+ "R_kgDOS0Fo4w": {
+  "base": "t2ym5u/colornonogram",
+  "id": "t2ym5u/colornonogram",
+  "old": []
+ },
+ "R_kgDOS0FoAw": {
+  "base": "t2ym5u/windoku",
+  "id": "t2ym5u/windoku",
+  "old": []
+ },
+ "R_kgDOS0FoLg": {
+  "base": "t2ym5u/thermosudoku",
+  "id": "t2ym5u/thermosudoku",
+  "old": []
+ },
+ "R_kgDOS0FoXQ": {
+  "base": "t2ym5u/arrowsudoku",
+  "id": "t2ym5u/arrowsudoku",
+  "old": []
+ },
+ "R_kgDOS0FokA": {
+  "base": "t2ym5u/sandwichsudoku",
+  "id": "t2ym5u/sandwichsudoku",
+  "old": []
+ },
+ "R_kgDOS0FotA": {
+  "base": "t2ym5u/betweenlines",
+  "id": "t2ym5u/betweenlines",
+  "old": []
+ },
+ "R_kgDOS0Fp2w": {
+  "base": "t2ym5u/anagram",
+  "id": "t2ym5u/anagram",
+  "old": []
+ },
+ "R_kgDOS0FpCw": {
+  "base": "t2ym5u/shikaku",
+  "id": "t2ym5u/shikaku",
+  "old": []
+ },
+ "R_kgDOS0FpNw": {
+  "base": "t2ym5u/masyu",
+  "id": "t2ym5u/masyu",
+  "old": []
+ },
+ "R_kgDOS0FpWQ": {
+  "base": "t2ym5u/fillomino",
+  "id": "t2ym5u/fillomino",
+  "old": []
+ },
+ "R_kgDOS0FpeA": {
+  "base": "t2ym5u/arrowwords",
+  "id": "t2ym5u/arrowwords",
+  "old": []
+ },
+ "R_kgDOS0FprA": {
+  "base": "t2ym5u/wordsearch",
+  "id": "t2ym5u/wordsearch",
+  "old": []
+ },
+ "R_kgDOS0Fq8Q": {
+  "base": "t2ym5u/bridges",
+  "id": "t2ym5u/bridges",
+  "old": []
+ },
+ "R_kgDOS0FqBw": {
+  "base": "t2ym5u/cryptogram",
+  "id": "t2ym5u/cryptogram",
+  "old": []
+ },
+ "R_kgDOS0FqKA": {
+  "base": "t2ym5u/hidato",
+  "id": "t2ym5u/hidato",
+  "old": []
+ },
+ "R_kgDOS0FqVA": {
+  "base": "t2ym5u/numbrix",
+  "id": "t2ym5u/numbrix",
+  "old": []
+ },
+ "R_kgDOS0FqhQ": {
+  "base": "t2ym5u/skyscraper",
+  "id": "t2ym5u/skyscraper",
+  "old": []
+ },
+ "R_kgDOS0Fqpw": {
+  "base": "t2ym5u/suguru",
+  "id": "t2ym5u/suguru",
+  "old": []
+ },
+ "R_kgDOS0Fqyw": {
+  "base": "t2ym5u/starbattle",
+  "id": "t2ym5u/starbattle",
+  "old": []
+ },
+ "R_kgDOS0Fr-Q": {
+  "base": "t2ym5u/hanoi",
+  "id": "t2ym5u/hanoi",
+  "old": []
+ },
+ "R_kgDOS0Fr1Q": {
+  "base": "t2ym5u/pickomino",
+  "id": "t2ym5u/pickomino",
+  "old": []
+ },
+ "R_kgDOS0FrGQ": {
+  "base": "t2ym5u/galaxies",
+  "id": "t2ym5u/galaxies",
+  "old": []
+ },
+ "R_kgDOS0FrPg": {
+  "base": "t2ym5u/tatami",
+  "id": "t2ym5u/tatami",
+  "old": []
+ },
+ "R_kgDOS0FrYQ": {
+  "base": "t2ym5u/tapa",
+  "id": "t2ym5u/tapa",
+  "old": []
+ },
+ "R_kgDOS0FriA": {
+  "base": "t2ym5u/cave",
+  "id": "t2ym5u/cave",
+  "old": []
+ },
+ "R_kgDOS0FrrA": {
+  "base": "t2ym5u/rippleeffect",
+  "id": "t2ym5u/rippleeffect",
+  "old": []
+ },
+ "R_kgDOS0FsHQ": {
+  "base": "t2ym5u/balance",
+  "id": "t2ym5u/balance",
+  "old": []
+ },
+ "R_kgDOS0HFng": {
+  "base": "lolwierd/codex",
+  "id": "lolwierd/codex",
+  "old": []
+ },
+ "R_kgDOS0HLTw": {
+  "base": "lolwierd/scratchpad",
+  "id": "lolwierd/scratchpad",
+  "old": []
+ },
+ "R_kgDOS1rF3Q": {
+  "base": "mgrimace/startrakuyomi",
+  "id": "mgrimace/startrakuyomi",
+  "old": []
+ },
+ "R_kgDOS27yfg": {
+  "base": "samfoy/marginalia",
+  "id": "samfoy/marginalia",
+  "old": []
+ },
+ "R_kgDOS38LMQ": {
+  "base": "caleblingit/pokedex-koplugin",
+  "id": "caleblingit/pokedex-koplugin",
+  "old": []
+ },
+ "R_kgDOS4MiUQ": {
+  "base": "titandrive/bluetoothconfigurator",
+  "id": "titandrive/bluetoothconfigurator",
+  "old": []
+ },
+ "R_kgDOS4pR4w": {
+  "base": "martus0/autowarmth",
+  "id": "martus0/autowarmth",
+  "old": []
+ },
+ "R_kgDOS4zBJw": {
+  "base": "jbreizh/quickmenu",
+  "id": "jbreizh/quickmenu",
+  "old": []
+ },
+ "R_kgDOS5NGHQ": {
+  "base": "last-available-username/pocketbook-bluetooth",
+  "id": "last-available-username/pocketbook-bluetooth",
+  "old": []
+ },
+ "R_kgDOS5a9Ow": {
+  "base": "t2ym5u/mentalmath",
+  "id": "t2ym5u/mentalmath",
+  "old": []
+ },
+ "R_kgDOS5a9uQ": {
+  "base": "t2ym5u/chesscourse",
+  "id": "t2ym5u/chesscourse",
+  "old": []
+ },
+ "R_kgDOS5cOBw": {
+  "base": "hashi173/truyenviet",
+  "id": "hashi173/truyenviet",
+  "old": []
+ },
+ "R_kgDOS5nOww": {
+  "base": "t2ym5u/chess",
+  "id": "t2ym5u/chess",
+  "old": []
+ },
+ "R_kgDOS5pL9g": {
+  "base": "sypianski/hairline",
+  "id": "sypianski/hairline",
+  "old": []
+ },
+ "R_kgDOS5s14A": {
+  "base": "t2ym5u/gomoku",
+  "id": "t2ym5u/gomoku",
+  "old": []
+ },
+ "R_kgDOS68Lqw": {
+  "base": "manorianotp/grimmory-koreader-client",
+  "id": "manorianotp/grimmory-koreader-client",
+  "old": []
+ },
+ "R_kgDOS6BaTA": {
+  "base": "caleblingit/eyerest",
+  "id": "caleblingit/eyerest",
+  "old": []
+ },
+ "R_kgDOS6JA3w": {
+  "base": "t2ym5u/pluginmanager",
+  "id": "t2ym5u/pluginmanager",
+  "old": []
+ },
+ "R_kgDOS6JACg": {
+  "base": "t2ym5u/memory",
+  "id": "t2ym5u/memory",
+  "old": []
+ },
+ "R_kgDOS6JAVg": {
+  "base": "t2ym5u/numberlink",
+  "id": "t2ym5u/numberlink",
+  "old": []
+ },
+ "R_kgDOS6JAoA": {
+  "base": "t2ym5u/othello",
+  "id": "t2ym5u/othello",
+  "old": []
+ },
+ "R_kgDOS6JBAA": {
+  "base": "t2ym5u/connect4",
+  "id": "t2ym5u/connect4",
+  "old": []
+ },
+ "R_kgDOS6JBgA": {
+  "base": "t2ym5u/slitherlink",
+  "id": "t2ym5u/slitherlink",
+  "old": []
+ },
+ "R_kgDOS6tQaw": {
+  "base": "cdrso/backlog",
+  "id": "cdrso/backlog",
+  "old": []
+ },
+ "R_kgDOS81cOw": {
+  "base": "titandrive/koboard",
+  "id": "titandrive/koboard",
+  "old": []
+ },
+ "R_kgDOS8hGDQ": {
+  "base": "t2ym5u/pictionary",
+  "id": "t2ym5u/pictionary",
+  "old": []
+ },
+ "R_kgDOS8hGJQ": {
+  "base": "t2ym5u/taboo",
+  "id": "t2ym5u/taboo",
+  "old": []
+ },
+ "R_kgDOS8hGUQ": {
+  "base": "t2ym5u/quiz",
+  "id": "t2ym5u/quiz",
+  "old": []
+ },
+ "R_kgDOS8hGhg": {
+  "base": "t2ym5u/numletters",
+  "id": "t2ym5u/numletters",
+  "old": []
+ },
+ "R_kgDOS8iAbg": {
+  "base": "t2ym5u/boggleparty",
+  "id": "t2ym5u/boggleparty",
+  "old": []
+ },
+ "R_kgDOS8xOmg": {
+  "base": "ramonhpr/todoist",
+  "id": "ramonhpr/todoist",
+  "old": []
+ },
+ "R_kgDOS91vWQ": {
+  "base": "william9923/folderlock",
+  "id": "william9923/folderlock",
+  "old": []
+ },
+ "R_kgDOS987lg": {
+  "base": "bitesized/annasarchive",
+  "id": "bitesized/annasarchive",
+  "old": []
+ },
+ "R_kgDOS9XWbw": {
+  "base": "rayanestefani8-collab/bibliogram",
+  "id": "rayanestefani8-collab/bibliogram",
+  "old": []
+ },
+ "R_kgDOS9qOug": {
+  "base": "kitanacode/boardgames",
+  "id": "kitanacode/boardgames",
+  "old": []
+ },
+ "R_kgDOSA8K4g": {
+  "base": "kaikozlov/kindle",
+  "id": "kaikozlov/kindle",
+  "old": []
+ },
+ "R_kgDOSBiMlg": {
+  "base": "pedromachado1/kopet",
+  "id": "pedromachado1/kopet",
+  "old": []
+ },
+ "R_kgDOSCSqTw": {
+  "base": "exhen/kosync_plus",
+  "id": "exhen/kosync_plus",
+  "old": []
+ },
+ "R_kgDOSCvi2g": {
+  "base": "xusoo/shortcutstoolbar",
+  "id": "xusoo/shortcutstoolbar",
+  "old": []
+ },
+ "R_kgDOSCvxBQ": {
+  "base": "graphirus-prog/koreader-session-cleaner",
+  "id": "graphirus-prog/koreader-session-cleaner",
+  "old": []
+ },
+ "R_kgDOSEKmWQ": {
+  "base": "priyanshupansari/booksyncer",
+  "id": "priyanshupansari/booksyncer",
+  "old": []
+ },
+ "R_kgDOSELTDQ": {
+  "base": "moohaad/gdrive",
+  "id": "moohaad/gdrive",
+  "old": []
+ },
+ "R_kgDOSFj7kA": {
+  "base": "omer-faruq/smartdeck",
+  "id": "omer-faruq/smartdeck",
+  "old": []
+ },
+ "R_kgDOSG0ZPg": {
+  "base": "omer-faruq/send2tasks",
+  "id": "omer-faruq/send2tasks",
+  "old": []
+ },
+ "R_kgDOSGlgNQ": {
+  "base": "mjcopper/koboko",
+  "id": "mjcopper/koboko",
+  "old": []
+ },
+ "R_kgDOSGp0VA": {
+  "base": "omer-faruq/send2telegram",
+  "id": "omer-faruq/send2telegram",
+  "old": []
+ },
+ "R_kgDOSGrKew": {
+  "base": "omer-faruq/send2notion",
+  "id": "omer-faruq/send2notion",
+  "old": []
+ },
+ "R_kgDOSGxbEg": {
+  "base": "lk4d4/statusstats",
+  "id": "lk4d4/statusstats",
+  "old": []
+ },
+ "R_kgDOSH5Auw": {
+  "base": "lk4d4/statusbardisabler",
+  "id": "lk4d4/statusbardisabler",
+  "old": []
+ },
+ "R_kgDOSIevdw": {
+  "base": "lk4d4/suwayomi",
+  "id": "lk4d4/suwayomi",
+  "old": []
+ },
+ "R_kgDOSJ5MLA": {
+  "base": "omer-faruq/slidepuzzle",
+  "id": "omer-faruq/slidepuzzle",
+  "old": []
+ },
+ "R_kgDOSKlBlQ": {
+  "base": "davidmakin/royalroad",
+  "id": "davidmakin/royalroad",
+  "old": []
+ },
+ "R_kgDOSMsu7g": {
+  "base": "kelvinalfaro/cwamagicdownload",
+  "id": "kelvinalfaro/cwamagicdownload",
+  "old": []
+ },
+ "R_kgDOSNyw3g": {
+  "base": "gytwo/pinyin_enhancement",
+  "id": "gytwo/pinyin_enhancement",
+  "old": []
+ },
+ "R_kgDOSP33iQ": {
+  "base": "wuyscc/opdsnav",
+  "id": "wuyscc/opdsnav",
+  "old": []
+ },
+ "R_kgDOSPGZNA": {
+  "base": "sirozha1337/storytellersync",
+  "id": "sirozha1337/storytellersync",
+  "old": []
+ },
+ "R_kgDOSQQhbQ": {
+  "base": "vardan-developer/20-20-20",
+  "id": "vardan-developer/20-20-20",
+  "old": []
+ },
+ "R_kgDOSQVHjg": {
+  "base": "kbarni/checkers",
+  "id": "kbarni/checkers",
+  "old": []
+ },
+ "R_kgDOSRqxmw": {
+  "base": "craftwork2720/foldermemory",
+  "id": "craftwork2720/foldermemory",
+  "old": []
+ },
+ "R_kgDOSS86TA": {
+  "base": "mjcopper/simplewiki",
+  "id": "mjcopper/simplewiki",
+  "old": []
+ },
+ "R_kgDOSSzmGQ": {
+  "base": "esaaksvu/srtviewer",
+  "id": "esaaksvu/srtviewer",
+  "old": []
+ },
+ "R_kgDOSTN_rg": {
+  "base": "quanganhdo/plainui",
+  "id": "quanganhdo/plainui",
+  "old": []
+ },
+ "R_kgDOSTVeAA": {
+  "base": "anezih/imageprocessing",
+  "id": "anezih/imageprocessing",
+  "old": []
+ },
+ "R_kgDOSUA1MA": {
+  "base": "kbarni/sokoban",
+  "id": "kbarni/sokoban",
+  "old": []
+ },
+ "R_kgDOSUmnLw": {
+  "base": "andyhazz/bookshelf",
+  "id": "andyhazz/bookshelf",
+  "old": []
+ },
+ "R_kgDOSV44ew": {
+  "base": "ankitchouhan1020/flowread",
+  "id": "ankitchouhan1020/flowread",
+  "old": []
+ },
+ "R_kgDOSVgEzQ": {
+  "base": "jgarcia24n/readaloud",
+  "id": "jgarcia24n/readaloud",
+  "old": []
+ },
+ "R_kgDOSXHYag": {
+  "base": "grimmory-tools/grimmory",
+  "id": "grimmory-tools/grimmory",
+  "old": []
+ },
+ "R_kgDOSXIQCg": {
+  "base": "anatoly314/speakword",
+  "id": "anatoly314/speakword",
+  "old": []
+ },
+ "R_kgDOSZ99bA": {
+  "base": "euphoriyy/derainbowify",
+  "id": "euphoriyy/derainbowify",
+  "old": []
+ },
+ "R_kgDOSZYWEw": {
+  "base": "aronnaxm/hitokoto",
+  "id": "aronnaxm/hitokoto",
+  "old": []
+ },
+ "R_kgDOSZgkWg": {
+  "base": "valentderah/sleepscreenwidgets",
+  "id": "valentderah/sleepscreenwidgets",
+  "old": []
+ },
+ "R_kgDOSZkjqg": {
+  "base": "yupmoon/timesyncplus",
+  "id": "yupmoon/timesyncplus",
+  "old": []
+ },
+ "R_kgDOSZsaWQ": {
+  "base": "russellr725/fantasydict",
+  "id": "russellr725/fantasydict",
+  "old": []
+ },
+ "R_kgDOS_8d8A": {
+  "base": "dsyang/simple-journal",
+  "id": "dsyang/simple-journal",
+  "old": []
+ },
+ "R_kgDOS_Rj2w": {
+  "base": "eernie/komga",
+  "id": "eernie/komga",
+  "old": []
+ },
+ "R_kgDOS_hHgA": {
+  "base": "unitreign/vocabgrid",
+  "id": "unitreign/vocabgrid",
+  "old": []
+ },
+ "R_kgDOS_vA5g": {
+  "base": "renandeivison/quicksettings",
+  "id": "renandeivison/quicksettings",
+  "old": []
+ },
+ "R_kgDOSacexw": {
+  "base": "jenningsb2/matter",
+  "id": "jenningsb2/matter",
+  "old": []
+ },
+ "R_kgDOSc7gpA": {
+  "base": "sirprodigle/maki",
+  "id": "sirprodigle/maki",
+  "old": []
+ },
+ "R_kgDOSd4Xdw": {
+  "base": "xzenlabs/zen-mtp",
+  "id": "xzenlabs/zen-mtp",
+  "old": []
+ },
+ "R_kgDOSdT8jw": {
+  "base": "sirprodigle/tana",
+  "id": "sirprodigle/tana",
+  "old": []
+ },
+ "R_kgDOSdp7kw": {
+  "base": "right9code/githubbrowser",
+  "id": "right9code/githubbrowser",
+  "old": []
+ },
+ "R_kgDOSdqdBA": {
+  "base": "m-tky/koreader-skk",
+  "id": "m-tky/koreader-skk",
+  "old": []
+ },
+ "R_kgDOSeNbfg": {
+  "base": "mangowini/skyremote",
+  "id": "mangowini/skyremote",
+  "old": []
+ },
+ "R_kgDOSf5gHA": {
+  "base": "frenzie/stardictbook",
+  "id": "frenzie/stardictbook",
+  "old": []
+ },
+ "R_kgDOSgG_Yw": {
+  "base": "right9code/annas-fetch",
+  "id": "right9code/annas-fetch",
+  "old": []
+ },
+ "R_kgDOSgI_Hg": {
+  "base": "komadorirobin/library-sync",
+  "id": "komadorirobin/library-sync",
+  "old": []
+ },
+ "R_kgDOSgaUNg": {
+  "base": "cusanity/settingsync",
+  "id": "cusanity/settingsync",
+  "old": []
+ },
+ "R_kgDOShRzTA": {
+  "base": "ndieschburg/varbook",
+  "id": "ndieschburg/varbook",
+  "old": []
+ },
+ "R_kgDOShuSFQ": {
+  "base": "omer-faruq/crossword",
+  "id": "omer-faruq/crossword",
+  "old": []
+ },
+ "R_kgDOSj6QYg": {
+  "base": "shuvashish76/calculator",
+  "id": "shuvashish76/calculator",
+  "old": []
+ },
+ "R_kgDOSjc1yw": {
+  "base": "right9code/obsidian-sync",
+  "id": "right9code/obsidian-sync",
+  "old": []
+ },
+ "R_kgDOSjdW9g": {
+  "base": "chaulagainrupak/bookorbit-koplugin",
+  "id": "chaulagainrupak/bookorbit-koplugin",
+  "old": []
+ },
+ "R_kgDOSjjd1A": {
+  "base": "kristanlaimon/panelsplus",
+  "id": "kristanlaimon/panelsplus",
+  "old": []
+ },
+ "R_kgDOSkZlww": {
+  "base": "omer-faruq/simpleui_ext",
+  "id": "omer-faruq/simpleui_ext",
+  "old": []
+ },
+ "R_kgDOSkkjZA": {
+  "base": "zha30/metadata",
+  "id": "zha30/metadata",
+  "old": []
+ },
+ "R_kgDOSl6n8A": {
+  "base": "ura23/batterygraph",
+  "id": "ura23/batterygraph",
+  "old": []
+ },
+ "R_kgDOSlrBoA": {
+  "base": "zucker-jex/testsyn",
+  "id": "zucker-jex/testsyn",
+  "old": []
+ },
+ "R_kgDOSmBmaQ": {
+  "base": "sypianski/keyreader",
+  "id": "sypianski/keyreader",
+  "old": []
+ },
+ "R_kgDOSmBmdA": {
+  "base": "sypianski/kopad",
+  "id": "sypianski/kopad",
+  "old": []
+ },
+ "R_kgDOSmcV2w": {
+  "base": "markleenders/stoicquote",
+  "id": "markleenders/stoicquote",
+  "old": []
+ },
+ "R_kgDOSmq9Uw": {
+  "base": "anezih/offlinetranslator",
+  "id": "anezih/offlinetranslator",
+  "old": []
+ },
+ "R_kgDOSmqpdw": {
+  "base": "limploomp/dictwarmup",
+  "id": "limploomp/dictwarmup",
+  "old": []
+ },
+ "R_kgDOSnTtig": {
+  "base": "hudsonbrendon/hatelemetry",
+  "id": "hudsonbrendon/hatelemetry",
+  "old": []
+ },
+ "R_kgDOSnnVYQ": {
+  "base": "yupmoon/vocabdeck",
+  "id": "yupmoon/vocabdeck",
+  "old": []
+ },
+ "R_kgDOSo2VOg": {
+  "base": "intedai/sendtodiscord",
+  "id": "intedai/sendtodiscord",
+  "old": []
+ },
+ "R_kgDOSpr8ug": {
+  "base": "kitanacode/booknookcharms",
+  "id": "kitanacode/booknookcharms",
+  "old": []
+ },
+ "R_kgDOSqmrKg": {
+  "base": "markus1189/bookbuddy",
+  "id": "markus1189/bookbuddy",
+  "old": []
+ },
+ "R_kgDOSrWvHA": {
+  "base": "mcurmi05/contextcreator",
+  "id": "mcurmi05/contextcreator",
+  "old": []
+ },
+ "R_kgDOSrrDHQ": {
+  "base": "luizcorreia/metaguiding",
+  "id": "luizcorreia/metaguiding",
+  "old": []
+ },
+ "R_kgDOSs5UQQ": {
+  "base": "bitboss2/time-and-day-clock",
+  "id": "bitboss2/time-and-day-clock",
+  "old": []
+ },
+ "R_kgDOSsOmew": {
+  "base": "je09/kindle-koreader-airplay",
+  "id": "je09/kindle-koreader-airplay",
+  "old": []
+ },
+ "R_kgDOSsabtQ": {
+  "base": "dani84bs/kojump",
+  "id": "dani84bs/kojump",
+  "old": []
+ },
+ "R_kgDOSuFylg": {
+  "base": "t2ym5u/sudokukiller",
+  "id": "t2ym5u/sudokukiller",
+  "old": []
+ },
+ "R_kgDOSuHFRQ": {
+  "base": "kbarni/frotz",
+  "id": "kbarni/frotz",
+  "old": []
+ },
+ "R_kgDOSufVXQ": {
+  "base": "sulaimanlmn/wordmaster",
+  "id": "sulaimanlmn/wordmaster",
+  "old": []
+ },
+ "R_kgDOSv6OjQ": {
+  "base": "hudsonbrendon/koremote",
+  "id": "hudsonbrendon/koremote",
+  "old": []
+ },
+ "R_kgDOSvNrlA": {
+  "base": "yanllsama/koreader-enhanced-currently-reading",
+  "id": "yanllsama/koreader-enhanced-currently-reading",
+  "old": []
+ },
+ "R_kgDOSxNqXw": {
+  "base": "dani84bs/remotelibrary",
+  "id": "dani84bs/remotelibrary",
+  "old": []
+ },
+ "R_kgDOSxd7DA": {
+  "base": "hudsonbrendon/anki",
+  "id": "hudsonbrendon/anki",
+  "old": []
+ },
+ "R_kgDOSyBKQQ": {
+  "base": "alexkucera/absaudio",
+  "id": "alexkucera/absaudio",
+  "old": []
+ },
+ "R_kgDOSyLU-g": {
+  "base": "t2ym5u/skeleton",
+  "id": "t2ym5u/skeleton",
+  "old": []
+ },
+ "R_kgDOSyLUzA": {
+  "base": "t2ym5u/2048",
+  "id": "t2ym5u/2048",
+  "old": []
+ },
+ "R_kgDOSyLV6w": {
+  "base": "t2ym5u/futoshiki",
+  "id": "t2ym5u/futoshiki",
+  "old": []
+ },
+ "R_kgDOSyLVKQ": {
+  "base": "t2ym5u/battleship",
+  "id": "t2ym5u/battleship",
+  "old": []
+ },
+ "R_kgDOSyLVWQ": {
+  "base": "t2ym5u/boggle",
+  "id": "t2ym5u/boggle",
+  "old": []
+ },
+ "R_kgDOSyLVuA": {
+  "base": "t2ym5u/fifteen",
+  "id": "t2ym5u/fifteen",
+  "old": []
+ },
+ "R_kgDOSyLWIA": {
+  "base": "t2ym5u/hangman",
+  "id": "t2ym5u/hangman",
+  "old": []
+ },
+ "R_kgDOSyLWWQ": {
+  "base": "t2ym5u/hitori",
+  "id": "t2ym5u/hitori",
+  "old": []
+ },
+ "R_kgDOSyM9fA": {
+  "base": "momadacoding/provider-acorny-highlights",
+  "id": "momadacoding/provider-acorny-highlights",
+  "old": []
+ },
+ "R_kgDOSyMtwQ": {
+  "base": "t2ym5u/kakuro",
+  "id": "t2ym5u/kakuro",
+  "old": []
+ },
+ "R_kgDOSyPyOQ": {
+  "base": "t2ym5u/kenken",
+  "id": "t2ym5u/kenken",
+  "old": []
+ },
+ "R_kgDOSyPycw": {
+  "base": "t2ym5u/lightup",
+  "id": "t2ym5u/lightup",
+  "old": []
+ },
+ "R_kgDOSyQ5XQ": {
+  "base": "t2ym5u/mastermind",
+  "id": "t2ym5u/mastermind",
+  "old": []
+ },
+ "R_kgDOSyQ5kg": {
+  "base": "t2ym5u/minesweeper",
+  "id": "t2ym5u/minesweeper",
+  "old": []
+ },
+ "R_kgDOSyRp3g": {
+  "base": "t2ym5u/nonogram",
+  "id": "t2ym5u/nonogram",
+  "old": []
+ },
+ "R_kgDOSySajQ": {
+  "base": "t2ym5u/nurikabe",
+  "id": "t2ym5u/nurikabe",
+  "old": []
+ },
+ "R_kgDOSyVCqQ": {
+  "base": "t2ym5u/sokoban",
+  "id": "t2ym5u/sokoban",
+  "old": []
+ },
+ "R_kgDOSyVtgg": {
+  "base": "t2ym5u/startmenu",
+  "id": "t2ym5u/startmenu",
+  "old": []
+ },
+ "R_kgDOSyVtqQ": {
+  "base": "t2ym5u/tents",
+  "id": "t2ym5u/tents",
+  "old": []
+ },
+ "R_kgDOSyWSTQ": {
+  "base": "t2ym5u/wordle",
+  "id": "t2ym5u/wordle",
+  "old": []
+ },
+ "R_kgDOSys9tg": {
+  "base": "d0nizam/kosyncthing_plus",
+  "id": "d0nizam/kosyncthing_plus",
+  "old": []
+ },
+ "R_kgDOSzGzeQ": {
+  "base": "rafaelmeirim/metafileextract",
+  "id": "rafaelmeirim/metafileextract",
+  "old": []
+ },
+ "R_kgDOSzK1xw": {
+  "base": "reubensinha/jnc-reader",
+  "id": "reubensinha/jnc-reader",
+  "old": []
+ },
+ "R_kgDOSzLNTA": {
+  "base": "dhaizon/tabbar",
+  "id": "dhaizon/tabbar",
+  "old": []
+ },
+ "R_kgDOSzYcXg": {
+  "base": "finlater/weread",
+  "id": "finlater/weread",
+  "old": []
+ },
+ "R_kgDOSzq70Q": {
+  "base": "wtb04/wireguard",
+  "id": "wtb04/wireguard",
+  "old": []
+ },
+ "R_kgDOT-JUSA": {
+  "base": "anhnn2010/kocloud",
+  "id": "anhnn2010/kocloud",
+  "old": []
+ },
+ "R_kgDOT-_O1A": {
+  "base": "droidthug/reddle",
+  "id": "droidthug/reddle",
+  "old": []
+ },
+ "R_kgDOT0DNwQ": {
+  "base": "sabristratos/seekquel-koreader-plugin",
+  "id": "sabristratos/seekquel-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOT0IYnw": {
+  "base": "ksamask123/batterymonitor",
+  "id": "ksamask123/batterymonitor",
+  "old": []
+ },
+ "R_kgDOT0OpbQ": {
+  "base": "lidal/koreaderduo",
+  "id": "lidal/koreaderduo",
+  "old": []
+ },
+ "R_kgDOT0Rcgg": {
+  "base": "h4rryhaller/todotxt",
+  "id": "h4rryhaller/todotxt",
+  "old": []
+ },
+ "R_kgDOT0VSaQ": {
+  "base": "ankiotomas/moon",
+  "id": "ankiotomas/moon",
+  "old": []
+ },
+ "R_kgDOT0mUgQ": {
+  "base": "craftwork2720/pagenumbercrop",
+  "id": "craftwork2720/pagenumbercrop",
+  "old": []
+ },
+ "R_kgDOT13mZg": {
+  "base": "exhen/epubimageenhance",
+  "id": "exhen/epubimageenhance",
+  "old": []
+ },
+ "R_kgDOT1uC7g": {
+  "base": "jadehawk/bookorbit",
+  "id": "jadehawk/bookorbit",
+  "old": []
+ },
+ "R_kgDOT1wHYg": {
+  "base": "garionbracken/pagepair",
+  "id": "garionbracken/pagepair",
+  "old": []
+ },
+ "R_kgDOT217LQ": {
+  "base": "serioushornet/vos",
+  "id": "serioushornet/vos",
+  "old": []
+ },
+ "R_kgDOT22Bgw": {
+  "base": "fiddelis/linefocus",
+  "id": "fiddelis/linefocus",
+  "old": []
+ },
+ "R_kgDOT25FjQ": {
+  "base": "4285f4/dither256",
+  "id": "4285f4/dither256",
+  "old": []
+ },
+ "R_kgDOT2c9zQ": {
+  "base": "zackify/picturefeed",
+  "id": "zackify/picturefeed",
+  "old": []
+ },
+ "R_kgDOT3PJCQ": {
+  "base": "encodedlife/karabridge",
+  "id": "encodedlife/karabridge",
+  "old": []
+ },
+ "R_kgDOT3UIdQ": {
+  "base": "zwipfy/autoturnplus",
+  "id": "zwipfy/autoturnplus",
+  "old": []
+ },
+ "R_kgDOT3UxOQ": {
+  "base": "jsfaint/zhihudaily",
+  "id": "jsfaint/zhihudaily",
+  "old": []
+ },
+ "R_kgDOT3_VAw": {
+  "base": "noame19/webdav",
+  "id": "noame19/webdav",
+  "old": []
+ },
+ "R_kgDOT3f6mA": {
+  "base": "garlicwjj/fanqielite",
+  "id": "garlicwjj/fanqielite",
+  "old": []
+ },
+ "R_kgDOT3ksTQ": {
+  "base": "kerwin75631591/xray-zh",
+  "id": "kerwin75631591/xray-zh",
+  "old": []
+ },
+ "R_kgDOT3lxsw": {
+  "base": "kerwin75631591/assistant_zh",
+  "id": "kerwin75631591/assistant_zh",
+  "old": []
+ },
+ "R_kgDOT40jqw": {
+  "base": "littlehaku/quotecard",
+  "id": "littlehaku/quotecard",
+  "old": []
+ },
+ "R_kgDOT4RVqQ": {
+  "base": "parzivalsan/koreader-pagecalc-auto",
+  "id": "parzivalsan/koreader-pagecalc-auto",
+  "old": []
+ },
+ "R_kgDOT4zcpQ": {
+  "base": "jdsnyke/koreader-metadata-scraper",
+  "id": "jdsnyke/koreader-metadata-scraper",
+  "old": []
+ },
+ "R_kgDOT5ANvw": {
+  "base": "dpolarov/mailpush-for-kindle",
+  "id": "dpolarov/mailpush-for-kindle",
+  "old": []
+ },
+ "R_kgDOT5GGBg": {
+  "base": "dwarfsawman/readest-webdav",
+  "id": "dwarfsawman/readest-webdav",
+  "old": []
+ },
+ "R_kgDOT5OHQQ": {
+  "base": "pabsan-0/wireguard",
+  "id": "pabsan-0/wireguard",
+  "old": []
+ },
+ "R_kgDOT5P5Dw": {
+  "base": "borisvl/sudokuplus",
+  "id": "borisvl/sudokuplus",
+  "old": []
+ },
+ "R_kgDOT5f5VA": {
+  "base": "usag1r/penscribe",
+  "id": "usag1r/penscribe",
+  "old": []
+ },
+ "R_kgDOT5rM2w": {
+  "base": "stiandel/ankiplus",
+  "id": "stiandel/ankiplus",
+  "old": []
+ },
+ "R_kgDOT5w3gw": {
+  "base": "nicotapiero/underlinesentences",
+  "id": "nicotapiero/underlinesentences",
+  "old": []
+ },
+ "R_kgDOT6F2rg": {
+  "base": "estela-zelin84/clipboardsync",
+  "id": "estela-zelin84/clipboardsync",
+  "old": []
+ },
+ "R_kgDOT6HusA": {
+  "base": "tofe98/arxiv",
+  "id": "tofe98/arxiv",
+  "old": []
+ },
+ "R_kgDOT6ajBg": {
+  "base": "derschmachtin/dicechess",
+  "id": "derschmachtin/dicechess",
+  "old": []
+ },
+ "R_kgDOT71UaQ": {
+  "base": "tzhvh/lanfetch",
+  "id": "tzhvh/lanfetch",
+  "old": []
+ },
+ "R_kgDOT8G9Nw": {
+  "base": "heliosyep/plugin_enhancements",
+  "id": "heliosyep/plugin_enhancements",
+  "old": []
+ },
+ "R_kgDOT8ODvw": {
+  "base": "treetrum/koreader-stable-page-count",
+  "id": "treetrum/koreader-stable-page-count",
+  "old": []
+ },
+ "R_kgDOT8sbYA": {
+  "base": "fusuyfusuy/storify",
+  "id": "fusuyfusuy/storify",
+  "old": []
+ },
+ "R_kgDOT8zGog": {
+  "base": "jln-lab90/paperless_export",
+  "id": "jln-lab90/paperless_export",
+  "old": []
+ },
+ "R_kgDOT9E6hQ": {
+  "base": "the-xsx/iconpackmanager",
+  "id": "the-xsx/iconpackmanager",
+  "old": []
+ },
+ "R_kgDOT9tgxA": {
+  "base": "somethingsomethinginternet/later-thoughts-koreader",
+  "id": "somethingsomethinginternet/later-thoughts-koreader",
+  "old": []
+ },
+ "R_kgDOT9ySIg": {
+  "base": "rspilk/picturepin",
+  "id": "rspilk/picturepin",
+  "old": []
+ },
+ "R_kgDOTAEr2A": {
+  "base": "jimdbh/kokomga",
+  "id": "jimdbh/kokomga",
+  "old": []
+ },
+ "R_kgDOTBp-pA": {
+  "base": "sntc06/qrsharescreenshot",
+  "id": "sntc06/qrsharescreenshot",
+  "old": []
+ },
+ "R_kgDOTBsRpg": {
+  "base": "sadatdaniel/splitread",
+  "id": "sadatdaniel/splitread",
+  "old": []
+ },
+ "R_kgDOTBvwIg": {
+  "base": "rootson-hen/cloudflareaccess",
+  "id": "rootson-hen/cloudflareaccess",
+  "old": []
+ },
+ "R_kgDOTCKWeg": {
+  "base": "mgrimace/stretch",
+  "id": "mgrimace/stretch",
+  "old": []
+ },
+ "R_kgDOTCNRZQ": {
+  "base": "akamuraasai/koreader-komga",
+  "id": "akamuraasai/koreader-komga",
+  "old": []
+ },
+ "R_kgDOTCkdOg": {
+  "base": "fank1/foot-cream",
+  "id": "fank1/foot-cream",
+  "old": []
+ },
+ "R_kgDOTD-Z6Q": {
+  "base": "sypianski/rosetta",
+  "id": "sypianski/rosetta",
+  "old": []
+ },
+ "R_kgDOTDIvwg": {
+  "base": "sypianski/textolimiti",
+  "id": "sypianski/textolimiti",
+  "old": []
+ },
+ "R_kgDOTDJgjw": {
+  "base": "sypianski/marjenoti",
+  "id": "sypianski/marjenoti",
+  "old": []
+ },
+ "R_kgDOTDJpLA": {
+  "base": "sypianski/kotheme",
+  "id": "sypianski/kotheme",
+  "old": []
+ },
+ "R_kgDOTDSYiQ": {
+  "base": "d0nizam/syncery",
+  "id": "d0nizam/syncery",
+  "old": []
+ },
+ "R_kgDOTDaD2w": {
+  "base": "lamida/calibreplus",
+  "id": "lamida/calibreplus",
+  "old": []
+ },
+ "R_kgDOTDiE6A": {
+  "base": "aureliofng/screensaver-overlay",
+  "id": "aureliofng/screensaver-overlay",
+  "old": []
+ },
+ "R_kgDOTDqgJg": {
+  "base": "stanevt/chitanka",
+  "id": "stanevt/chitanka",
+  "old": []
+ },
+ "R_kgDOTFJdbA": {
+  "base": "titandrive/syncest",
+  "id": "titandrive/syncest",
+  "old": []
+ },
+ "R_kgDOTFUeHg": {
+  "base": "discordimpound/yomitan",
+  "id": "discordimpound/yomitan",
+  "old": []
+ },
+ "R_kgDOTGxBaw": {
+  "base": "devsur11/bookmeta",
+  "id": "devsur11/bookmeta",
+  "old": []
+ },
+ "R_kgDOTGxM_g": {
+  "base": "ashbruh/pluginlauncher",
+  "id": "ashbruh/pluginlauncher",
+  "old": []
+ },
+ "R_kgDOTGyImg": {
+  "base": "genusovismachismo683/syncery",
+  "id": "genusovismachismo683/syncery",
+  "old": []
+ },
+ "R_kgDOTHGSdg": {
+  "base": "rayanestefani8-collab/autonightmode",
+  "id": "rayanestefani8-collab/autonightmode",
+  "old": []
+ },
+ "R_kgDOTHiYsA": {
+  "base": "matthewbriggs/fetcher",
+  "id": "matthewbriggs/fetcher",
+  "old": []
+ },
+ "R_kgDOTIA_nw": {
+  "base": "dhaizon/mangapanel",
+  "id": "dhaizon/mangapanel",
+  "old": []
+ },
+ "R_kgDOTIAnaQ": {
+  "base": "dhaizon/pinnedelements",
+  "id": "dhaizon/pinnedelements",
+  "old": []
+ },
+ "R_kgDOTIAx3w": {
+  "base": "dhaizon/imagecrop",
+  "id": "dhaizon/imagecrop",
+  "old": []
+ },
+ "R_kgDOTJZlcw": {
+  "base": "stevenzamora1/covercalendar",
+  "id": "stevenzamora1/covercalendar",
+  "old": []
+ },
+ "R_kgDOTJn3sA": {
+  "base": "sabrina553/bluetooth",
+  "id": "sabrina553/bluetooth",
+  "old": []
+ },
+ "R_kgDOTKOIOA": {
+  "base": "peterboda236/readinginsights",
+  "id": "peterboda236/readinginsights",
+  "old": []
+ },
+ "R_kgDOTKuDxg": {
+  "base": "owofeima/monochromereigns",
+  "id": "owofeima/monochromereigns",
+  "old": []
+ },
+ "R_kgDOTKzsqA": {
+  "base": "kairosmeer/readerheader",
+  "id": "kairosmeer/readerheader",
+  "old": []
+ },
+ "R_kgDOTM4XCg": {
+  "base": "tmotdev/sketchplugin",
+  "id": "tmotdev/sketchplugin",
+  "old": []
+ },
+ "R_kgDOTMqtvA": {
+  "base": "rixx/koreader-scriptorium",
+  "id": "rixx/koreader-scriptorium",
+  "old": []
+ },
+ "R_kgDOTNGfag": {
+  "base": "gytwo/quickui",
+  "id": "gytwo/quickui",
+  "old": []
+ },
+ "R_kgDOTNxT9w": {
+  "base": "disastrouspatience83/floating-dictionary",
+  "id": "disastrouspatience83/floating-dictionary",
+  "old": []
+ },
+ "R_kgDOTOCpxA": {
+  "base": "5kxh2dxqmd-afk/kindle-koreader-airplay",
+  "id": "5kxh2dxqmd-afk/kindle-koreader-airplay",
+  "old": []
+ },
+ "R_kgDOTOOB8g": {
+  "base": "koplugin-swipe-animation/swipe_animation",
+  "id": "koplugin-swipe-animation/swipe_animation",
+  "old": []
+ },
+ "R_kgDOTOOqCQ": {
+  "base": "5kxh2dxqmd-afk/instaparserquickrss",
+  "id": "5kxh2dxqmd-afk/instaparserquickrss",
+  "old": []
+ },
+ "R_kgDOTOV3Aw": {
+  "base": "yanllsama/neo-quicksettings-for-koreader",
+  "id": "yanllsama/neo-quicksettings-for-koreader",
+  "old": []
+ },
+ "R_kgDOTPVxNA": {
+  "base": "asxelot/fastdict",
+  "id": "asxelot/fastdict",
+  "old": []
+ },
+ "R_kgDOTPsnQw": {
+  "base": "asxelot/wifiindicator",
+  "id": "asxelot/wifiindicator",
+  "old": []
+ },
+ "R_kgDOTQDTZg": {
+  "base": "ashbruh/metafetch",
+  "id": "ashbruh/metafetch",
+  "old": []
+ },
+ "R_kgDOTQrZUg": {
+  "base": "t2ym5u/dashboard",
+  "id": "t2ym5u/dashboard",
+  "old": []
+ },
+ "R_kgDOTQv6qw": {
+  "base": "finlater/one",
+  "id": "finlater/one",
+  "old": []
+ },
+ "R_kgDOTR_E1Q": {
+  "base": "echoriiku/notesnook",
+  "id": "echoriiku/notesnook",
+  "old": []
+ },
+ "R_kgDOTS4orw": {
+  "base": "lolwierd/flickturn",
+  "id": "lolwierd/flickturn",
+  "old": []
+ },
+ "R_kgDOTSEHrw": {
+  "base": "tadeasf/chartingsleepscreen_koplugin",
+  "id": "tadeasf/chartingsleepscreen_koplugin",
+  "old": []
+ },
+ "R_kgDOTSo5hg": {
+  "base": "lnbentes/voltorbflip",
+  "id": "lnbentes/voltorbflip",
+  "old": []
+ },
+ "R_kgDOTSyx9Q": {
+  "base": "yangyingchao/chinese",
+  "id": "yangyingchao/chinese",
+  "old": []
+ },
+ "R_kgDOTT9_lg": {
+  "base": "lawshinpersona/einkfixer",
+  "id": "lawshinpersona/einkfixer",
+  "old": []
+ },
+ "R_kgDOTU1V5g": {
+  "base": "omer-faruq/calendar",
+  "id": "omer-faruq/calendar",
+  "old": []
+ },
+ "R_kgDOTU27vw": {
+  "base": "hoseanrc/kdeconnect",
+  "id": "hoseanrc/kdeconnect",
+  "old": []
+ },
+ "R_kgDOTUL_kw": {
+  "base": "zhouwt/pinyin",
+  "id": "zhouwt/pinyin",
+  "old": []
+ },
+ "R_kgDOTUw82Q": {
+  "base": "dodgemaster42/komahjong",
+  "id": "dodgemaster42/komahjong",
+  "old": []
+ },
+ "R_kgDOTVECNw": {
+  "base": "omer-faruq/merchant",
+  "id": "omer-faruq/merchant",
+  "old": []
+ },
+ "R_kgDOTVlxuw": {
+  "base": "helitra/koreader-remote",
+  "id": "helitra/koreader-remote",
+  "old": []
+ },
+ "R_kgDOTWelvQ": {
+  "base": "new-usemame/cwasync",
+  "id": "new-usemame/cwasync",
+  "old": []
+ },
+ "R_kgDOTWgDYA": {
+  "base": "iav/taskscheduler",
+  "id": "iav/taskscheduler",
+  "old": []
+ },
+ "R_kgDOTXn2xw": {
+  "base": "federico1176-wq/page_turn_animation",
+  "id": "federico1176-wq/page_turn_animation",
+  "old": []
+ },
+ "R_kgDOTY43hg": {
+  "base": "fisalazarm/wallpaperscreensaver",
+  "id": "fisalazarm/wallpaperscreensaver",
+  "old": []
+ },
+ "R_kgDOTYNgsg": {
+  "base": "aisaiev/rork",
+  "id": "aisaiev/rork",
+  "old": []
+ },
+ "R_kgDOTYZPNw": {
+  "base": "arduinodude456/quicky",
+  "id": "arduinodude456/quicky",
+  "old": []
+ },
+ "R_kgDOTYxYiQ": {
+  "base": "taheralfayad/cool-koreader-plugin",
+  "id": "taheralfayad/cool-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOTZRsxA": {
+  "base": "t2ym5u/binairo",
+  "id": "t2ym5u/binairo",
+  "old": []
+ },
+ "R_kgDOTZSVCA": {
+  "base": "asxelot/wordwise",
+  "id": "asxelot/wordwise",
+  "old": []
+ },
+ "R_kgDOTZWePw": {
+  "base": "t2ym5u/doubleornothing",
+  "id": "t2ym5u/doubleornothing",
+  "old": []
+ },
+ "R_kgDOTZp8cQ": {
+  "base": "omer-faruq/inlinehints",
+  "id": "omer-faruq/inlinehints",
+  "old": []
+ },
+ "R_kgDOT_J5kw": {
+  "base": "zivshek/assistant",
+  "id": "zivshek/assistant",
+  "old": []
+ },
+ "R_kgDOT_JSVQ": {
+  "base": "nraikm/reordermenus",
+  "id": "nraikm/reordermenus",
+  "old": []
+ },
+ "R_kgDOT_WF1Q": {
+  "base": "exhen/wereadlite",
+  "id": "exhen/wereadlite",
+  "old": []
+ },
+ "R_kgDOT_c9-A": {
+  "base": "jackchensky/koocomic",
+  "id": "jackchensky/koocomic",
+  "old": []
+ },
+ "R_kgDOTaBlYw": {
+  "base": "trunghaiy/bookstreak",
+  "id": "trunghaiy/bookstreak",
+  "old": []
+ },
+ "R_kgDOTb71Zw": {
+  "base": "linsyking/bluetooth",
+  "id": "linsyking/bluetooth",
+  "old": []
+ },
+ "R_kgDOTbaVXw": {
+  "base": "t2ym5u/wordladder",
+  "id": "t2ym5u/wordladder",
+  "old": []
+ },
+ "R_kgDOTbclJQ": {
+  "base": "t2ym5u/solitaire",
+  "id": "t2ym5u/solitaire",
+  "old": []
+ },
+ "R_kgDOTbfX3Q": {
+  "base": "t2ym5u/go",
+  "id": "t2ym5u/go",
+  "old": []
+ },
+ "R_kgDOTbgBug": {
+  "base": "t2ym5u/backgammon",
+  "id": "t2ym5u/backgammon",
+  "old": []
+ },
+ "R_kgDOTbhfbA": {
+  "base": "t2ym5u/dice",
+  "id": "t2ym5u/dice",
+  "old": []
+ },
+ "R_kgDOTbkVjQ": {
+  "base": "arduinodude456/square",
+  "id": "arduinodude456/square",
+  "old": []
+ },
+ "R_kgDOTbq9DA": {
+  "base": "merpyzf/pinyinime",
+  "id": "merpyzf/pinyinime",
+  "old": []
+ },
+ "R_kgDOTc-FNg": {
+  "base": "right9code/kocalculator",
+  "id": "right9code/kocalculator",
+  "old": []
+ },
+ "R_kgDOTc3xww": {
+  "base": "hluiz2628-blip/biscoitodasorte",
+  "id": "hluiz2628-blip/biscoitodasorte",
+  "old": []
+ },
+ "R_kgDOTd9t-A": {
+  "base": "abhignan-rakshith/kindle-askai",
+  "id": "abhignan-rakshith/kindle-askai",
+  "old": []
+ },
+ "R_kgDOTdK6ng": {
+  "base": "hesan1232/fanqie",
+  "id": "hesan1232/fanqie",
+  "old": []
+ },
+ "R_kgDOTdMXog": {
+  "base": "naraxian/palmasleepscreen",
+  "id": "naraxian/palmasleepscreen",
+  "old": []
+ },
+ "R_kgDOTdN9nQ": {
+  "base": "ura23/customtapzones",
+  "id": "ura23/customtapzones",
+  "old": []
+ },
+ "R_kgDOTdNBEQ": {
+  "base": "hluiz2628-blip/tarot",
+  "id": "hluiz2628-blip/tarot",
+  "old": []
+ },
+ "R_kgDOTddziA": {
+  "base": "fank1/glimpse",
+  "id": "fank1/glimpse",
+  "old": []
+ },
+ "R_kgDOTdj5cw": {
+  "base": "sam-don/kogrim",
+  "id": "sam-don/kogrim",
+  "old": []
+ },
+ "R_kgDOTdwH2w": {
+  "base": "rachelmgaldino/iconbrowser",
+  "id": "rachelmgaldino/iconbrowser",
+  "old": []
+ },
+ "R_kgDOTe7cvQ": {
+  "base": "jperon/excludehistory",
+  "id": "jperon/excludehistory",
+  "old": []
+ },
+ "R_kgDOTeU2RA": {
+  "base": "rachelmgaldino/anilistsync",
+  "id": "rachelmgaldino/anilistsync",
+  "old": []
+ },
+ "R_kgDOTedWtg": {
+  "base": "leocg/dreamdiary",
+  "id": "leocg/dreamdiary",
+  "old": []
+ },
+ "R_kgDOTf8JpQ": {
+  "base": "rameezk/rebind",
+  "id": "rameezk/rebind",
+  "old": []
+ },
+ "R_kgDOTfPkfQ": {
+  "base": "arduinodude456/tiktok",
+  "id": "arduinodude456/tiktok",
+  "old": []
+ },
+ "R_kgDOTfYoFQ": {
+  "base": "luizcorreia/meclivros",
+  "id": "luizcorreia/meclivros",
+  "old": []
+ },
+ "R_kgDOTf_edg": {
+  "base": "bjane658/chapterinsights",
+  "id": "bjane658/chapterinsights",
+  "old": []
+ },
+ "R_kgDOTfxqxg": {
+  "base": "thorondir/hotspot",
+  "id": "thorondir/hotspot",
+  "old": []
+ },
+ "R_kgDOTg6ZUA": {
+  "base": "khady/tap_zone_guides",
+  "id": "khady/tap_zone_guides",
+  "old": []
+ },
+ "R_kgDOTh4Kwg": {
+  "base": "fdsfds123/matrix",
+  "id": "fdsfds123/matrix",
+  "old": []
+ },
+ "R_kgDOTh60sg": {
+  "base": "trigon1998/wordwise.koplugin-custom",
+  "id": "trigon1998/wordwise.koplugin-custom",
+  "old": []
+ },
+ "R_kgDOThl0Ug": {
+  "base": "owaranai/shuangpin",
+  "id": "owaranai/shuangpin",
+  "old": []
+ },
+ "R_kgDOTicnSA": {
+  "base": "montalvito02/kindle-loc-calc",
+  "id": "montalvito02/kindle-loc-calc",
+  "old": []
+ },
+ "R_kgDOTj4gwA": {
+  "base": "loshady/mangapinch",
+  "id": "loshady/mangapinch",
+  "old": []
+ },
+ "R_kgDOTjBtUQ": {
+  "base": "saya6k/kobosync",
+  "id": "saya6k/kobosync",
+  "old": []
+ },
+ "R_kgDOTjZfXw": {
+  "base": "zeeyado/quran",
+  "id": "zeeyado/quran",
+  "old": []
+ },
+ "R_kgDOTk-YfA": {
+  "base": "mr54233/pickthought",
+  "id": "mr54233/pickthought",
+  "old": []
+ },
+ "R_kgDOTk3EXw": {
+  "base": "leshier/weui",
+  "id": "leshier/weui",
+  "old": []
+ },
+ "R_kgDOTkH5VQ": {
+  "base": "neodb-social/neodb",
+  "id": "neodb-social/neodb",
+  "old": []
+ },
+ "R_kgDOTkVx6w": {
+  "base": "mewforest/androidapplauncher",
+  "id": "mewforest/androidapplauncher",
+  "old": []
+ },
+ "R_kgDOTkiryw": {
+  "base": "the-xsx/readingfolio",
+  "id": "the-xsx/readingfolio",
+  "old": []
+ },
+ "R_kgDOTkjs5w": {
+  "base": "the-xsx/typefolio",
+  "id": "the-xsx/typefolio",
+  "old": []
+ },
+ "R_kgDOTlCyaQ": {
+  "base": "komadorirobin/koreader-sdr-backup",
+  "id": "komadorirobin/koreader-sdr-backup",
+  "old": []
+ },
+ "R_kgDOTlHJtQ": {
+  "base": "titandrive/momentsofzen",
+  "id": "titandrive/momentsofzen",
+  "old": []
+ },
+ "R_kgDOTli6RA": {
+  "base": "lautaroelkin/page_scrubber",
+  "id": "lautaroelkin/page_scrubber",
+  "old": []
+ },
+ "R_kgDOTm7VjA": {
+  "base": "loshady/doctorbattery",
+  "id": "loshady/doctorbattery",
+  "old": []
+ },
+ "R_kgDOTmLHjg": {
+  "base": "eznas/plugin_manager",
+  "id": "eznas/plugin_manager",
+  "old": []
+ },
+ "R_kgDOTmTa4w": {
+  "base": "bastonta/foliosync",
+  "id": "bastonta/foliosync",
+  "old": []
+ },
+ "R_kgDOTmhN5g": {
+  "base": "saterz/diffs",
+  "id": "saterz/diffs",
+  "old": []
+ },
+ "R_kgDOTmwUoQ": {
+  "base": "zhangweiii/wereaddesktop",
+  "id": "zhangweiii/wereaddesktop",
+  "old": []
+ },
+ "R_kgDOTn2gtg": {
+  "base": "titandrive/rotator",
+  "id": "titandrive/rotator",
+  "old": []
+ },
+ "R_kgDOTnvDCg": {
+  "base": "denialbb/syncnotes",
+  "id": "denialbb/syncnotes",
+  "old": []
+ },
+ "R_kgDOTnvDDA": {
+  "base": "denialbb/markdownreader",
+  "id": "denialbb/markdownreader",
+  "old": []
+ },
+ "R_kgDOTpTK0g": {
+  "base": "farengeyt451/unitlens",
+  "id": "farengeyt451/unitlens",
+  "old": []
+ },
+ "R_kgDOTqB_Dg": {
+  "base": "estela-zelin84/inkstain",
+  "id": "estela-zelin84/inkstain",
+  "old": []
+ },
+ "R_kgDOTqBwKA": {
+  "base": "aoguside/legadosync",
+  "id": "aoguside/legadosync",
+  "old": []
+ },
+ "R_kgDOTqjY-g": {
+  "base": "kerivin/stylus-annotations",
+  "id": "kerivin/stylus-annotations",
+  "old": []
+ },
+ "R_kgDOTqmuRA": {
+  "base": "milh0usec/touchlockbuttons",
+  "id": "milh0usec/touchlockbuttons",
+  "old": []
+ },
+ "R_kgDOTs6R3g": {
+  "base": "quad-plex/komahjong-solitaire",
+  "id": "quad-plex/komahjong-solitaire",
+  "old": []
+ },
+ "R_kgDOTsHbqQ": {
+  "base": "exhen/koreader-pinyin",
+  "id": "exhen/koreader-pinyin",
+  "old": []
+ },
+ "R_kgDOTsZRQg": {
+  "base": "eikopf/paragraph-spacing",
+  "id": "eikopf/paragraph-spacing",
+  "old": []
+ },
+ "R_kgDOTsrnwg": {
+  "base": "morevista/pixiv",
+  "id": "morevista/pixiv",
+  "old": []
+ },
+ "R_kgDOTtZh0Q": {
+  "base": "rubyxs/koreader-menu-organizer",
+  "id": "rubyxs/koreader-menu-organizer",
+  "old": []
+ },
+ "R_kgDOTtrMAQ": {
+  "base": "dororo42/weread_k4",
+  "id": "dororo42/weread_k4",
+  "old": []
+ },
+ "R_kgDOTtvPqg": {
+  "base": "fundacja-reborn/offlinetranslate-koplugin",
+  "id": "fundacja-reborn/offlinetranslate-koplugin",
+  "old": []
+ },
+ "R_kgDOTuRrxg": {
+  "base": "aoguside/portable-reading-archive",
+  "id": "aoguside/portable-reading-archive",
+  "old": []
+ },
+ "R_kgDOTulyFw": {
+  "base": "wtfffffffff511/koreader-lightflow",
+  "id": "wtfffffffff511/koreader-lightflow",
+  "old": []
+ },
+ "R_kgDOTuplPw": {
+  "base": "wtfffffffff511/koreader-kobolike-dogear",
+  "id": "wtfffffffff511/koreader-kobolike-dogear",
+  "old": []
+ },
+ "R_kgDOTv3Oiw": {
+  "base": "hesan1232/reading",
+  "id": "hesan1232/reading",
+  "old": []
+ },
+ "R_kgDOTv3TsQ": {
+  "base": "hesan1232/koobone",
+  "id": "hesan1232/koobone",
+  "old": []
+ },
+ "R_kgDOTwp-1g": {
+  "base": "alfajrd/kindle-quran",
+  "id": "alfajrd/kindle-quran",
+  "old": []
+ },
+ "R_kgDOTwqYDg": {
+  "base": "drdtr001/fulltextunderline",
+  "id": "drdtr001/fulltextunderline",
+  "old": []
+ },
+ "R_kgDOTx3Bqw": {
+  "base": "jnjnnjzch/leko-reader",
+  "id": "jnjnnjzch/leko-reader",
+  "old": []
+ },
+ "R_kgDOTxHWZw": {
+  "base": "unitreign/mythos",
+  "id": "unitreign/mythos",
+  "old": []
+ },
+ "R_kgDOTxV5IQ": {
+  "base": "denialbb/flashcards",
+  "id": "denialbb/flashcards",
+  "old": []
+ },
+ "R_kgDOTxpmNg": {
+  "base": "jyliuu/insightful",
+  "id": "jyliuu/insightful",
+  "old": []
+ },
+ "R_kgDOTyIGXA": {
+  "base": "potatoinfinity/kolichess",
+  "id": "potatoinfinity/kolichess",
+  "old": []
+ },
+ "R_kgDOTySKHg": {
+  "base": "wtfffffffff511/kindle-menu",
+  "id": "wtfffffffff511/kindle-menu",
+  "old": []
+ },
+ "R_kgDOTywPAA": {
+  "base": "codep-alt/bookdrop",
+  "id": "codep-alt/bookdrop",
+  "old": []
+ },
+ "R_kgDOTz1h7Q": {
+  "base": "ksamask123/artgallery",
+  "id": "ksamask123/artgallery",
+  "old": []
+ },
+ "R_kgDOTz5tfw": {
+  "base": "ksamask123/poker24",
+  "id": "ksamask123/poker24",
+  "old": []
+ },
+ "R_kgDOTzBipQ": {
+  "base": "idynbek/kazakh",
+  "id": "idynbek/kazakh",
+  "old": []
+ },
+ "R_kgDOTzb_Ow": {
+  "base": "paulbockewitz/kocatchup",
+  "id": "paulbockewitz/kocatchup",
+  "old": []
+ },
+ "R_kgDOTzyRjA": {
+  "base": "estela-zelin84/tomatodo",
+  "id": "estela-zelin84/tomatodo",
+  "old": []
+ },
+ "R_kgDOTzzpTg": {
+  "base": "noame19/copyparty",
+  "id": "noame19/copyparty",
+  "old": []
+ },
+ "R_kgDOU--B4w": {
+  "base": "soundczech/library-sync-fiction",
+  "id": "soundczech/library-sync-fiction",
+  "old": []
+ },
+ "R_kgDOU-TtFA": {
+  "base": "yes1do/scheduleddisplay",
+  "id": "yes1do/scheduleddisplay",
+  "old": []
+ },
+ "R_kgDOU-pqtA": {
+  "base": "jordy-a/provider-pastreads",
+  "id": "jordy-a/provider-pastreads",
+  "old": []
+ },
+ "R_kgDOU-yIGA": {
+  "base": "seilesi/charactertracker",
+  "id": "seilesi/charactertracker",
+  "old": []
+ },
+ "R_kgDOU05AOw": {
+  "base": "dmscode/ajbk",
+  "id": "dmscode/ajbk",
+  "old": []
+ },
+ "R_kgDOU0nDBw": {
+  "base": "atelier-recherche/moveto-koreader",
+  "id": "atelier-recherche/moveto-koreader",
+  "old": []
+ },
+ "R_kgDOU1N-Nw": {
+  "base": "t2ym5u/opdsdir",
+  "id": "t2ym5u/opdsdir",
+  "old": []
+ },
+ "R_kgDOU1ol_A": {
+  "base": "pxlflux/solariconpack",
+  "id": "pxlflux/solariconpack",
+  "old": []
+ },
+ "R_kgDOU1pw4g": {
+  "base": "mabbamog/liturgical-companion",
+  "id": "mabbamog/liturgical-companion",
+  "old": []
+ },
+ "R_kgDOU1tVjg": {
+  "base": "nessnos/kindleui",
+  "id": "nessnos/kindleui",
+  "old": []
+ },
+ "R_kgDOU1vz5w": {
+  "base": "nessnos/kindletoolbar",
+  "id": "nessnos/kindletoolbar",
+  "old": []
+ },
+ "R_kgDOU30Ekw": {
+  "base": "apastuszak/coverprogresspocketbook",
+  "id": "apastuszak/coverprogresspocketbook",
+  "old": []
+ },
+ "R_kgDOU39hYw": {
+  "base": "bailigebai/mangaweb",
+  "id": "bailigebai/mangaweb",
+  "old": []
+ },
+ "R_kgDOU39mQw": {
+  "base": "bailigebai/webdavmanga",
+  "id": "bailigebai/webdavmanga",
+  "old": []
+ },
+ "R_kgDOU3DERA": {
+  "base": "mellocoding/kindle-klock",
+  "id": "mellocoding/kindle-klock",
+  "old": []
+ },
+ "R_kgDOU3Ko3Q": {
+  "base": "huynlx/forcerefresh",
+  "id": "huynlx/forcerefresh",
+  "old": []
+ },
+ "R_kgDOU3rrYw": {
+  "base": "mohamedyousof/wordwise-cefr",
+  "id": "mohamedyousof/wordwise-cefr",
+  "old": []
+ },
+ "R_kgDOU4UlYQ": {
+  "base": "termynat0r/segmentedpageturn",
+  "id": "termynat0r/segmentedpageturn",
+  "old": []
+ },
+ "R_kgDOU4gdkQ": {
+  "base": "rc-apc/audiobook-cn-tts",
+  "id": "rc-apc/audiobook-cn-tts",
+  "old": []
+ },
+ "R_kgDOU4gw6Q": {
+  "base": "michaelignat/opdsfoldersync",
+  "id": "michaelignat/opdsfoldersync",
+  "old": []
+ },
+ "R_kgDOU53vpA": {
+  "base": "sirence/crosssync",
+  "id": "sirence/crosssync",
+  "old": []
+ },
+ "R_kgDOU5RQSw": {
+  "base": "komadorirobin/orbitui",
+  "id": "komadorirobin/orbitui",
+  "old": []
+ },
+ "R_kgDOU5X04Q": {
+  "base": "glaucon1984/colourtemp",
+  "id": "glaucon1984/colourtemp",
+  "old": []
+ },
+ "R_kgDOU5XnmQ": {
+  "base": "anotherroot/wormhole",
+  "id": "anotherroot/wormhole",
+  "old": []
+ },
+ "R_kgDOU5Z0Vg": {
+  "base": "myviscariaalc-droid/koreader-print",
+  "id": "myviscariaalc-droid/koreader-print",
+  "old": []
+ },
+ "R_kgDOU5ZNxA": {
+  "base": "glaucon1984/autowarmthasym",
+  "id": "glaucon1984/autowarmthasym",
+  "old": []
+ },
+ "R_kgDOU5iRsA": {
+  "base": "maiquocthinh/koreader-tts-plugin",
+  "id": "maiquocthinh/koreader-tts-plugin",
+  "old": []
+ },
+ "R_kgDOU6Zcnw": {
+  "base": "imanedr/voicecompanion",
+  "id": "imanedr/voicecompanion",
+  "old": []
+ },
+ "R_kgDOU6n_-A": {
+  "base": "soundczech/library-sync-nonfiction",
+  "id": "soundczech/library-sync-nonfiction",
+  "old": []
+ },
+ "R_kgDOU6oPJQ": {
+  "base": "jopidovba-a11y/kofetch",
+  "id": "jopidovba-a11y/kofetch",
+  "old": []
+ },
+ "R_kgDOU6rOlw": {
+  "base": "bitesized/covercustompng",
+  "id": "bitesized/covercustompng",
+  "old": []
+ },
+ "R_kgDOU6stKA": {
+  "base": "rc-apc/workbuddy_monitor",
+  "id": "rc-apc/workbuddy_monitor",
+  "old": []
+ },
+ "R_kgDOU6whRQ": {
+  "base": "finlater/sendtokoreader",
+  "id": "finlater/sendtokoreader",
+  "old": []
+ },
+ "R_kgDOU77DNA": {
+  "base": "ygud/lofter",
+  "id": "ygud/lofter",
+  "old": []
+ },
+ "R_kgDOU7MboQ": {
+  "base": "itsparassharma/pokepal-for-kindle",
+  "id": "itsparassharma/pokepal-for-kindle",
+  "old": []
+ },
+ "R_kgDOU7NI2Q": {
+  "base": "kiiot/wordcount",
+  "id": "kiiot/wordcount",
+  "old": []
+ },
+ "R_kgDOU7yYCA": {
+  "base": "vishnumad/minimenu",
+  "id": "vishnumad/minimenu",
+  "old": []
+ },
+ "R_kgDOU8a0uQ": {
+  "base": "9990ex/inkbridge",
+  "id": "9990ex/inkbridge",
+  "old": []
+ },
+ "R_kgDOU9QISQ": {
+  "base": "akachiina/kotavern",
+  "id": "akachiina/kotavern",
+  "old": []
+ },
+ "R_kgDOU9Xryg": {
+  "base": "icecomfort/schultetable",
+  "id": "icecomfort/schultetable",
+  "old": []
+ },
+ "R_kgDOUAk0ig": {
+  "base": "smusamashah/fingerink",
+  "id": "smusamashah/fingerink",
+  "old": []
+ },
+ "R_kgDOUAkeGw": {
+  "base": "rubyxs/koreader-webdav-inbox",
+  "id": "rubyxs/koreader-webdav-inbox",
+  "old": []
+ },
+ "R_kgDOUB4T_A": {
+  "base": "jadehawk/deluxe-sync",
+  "id": "jadehawk/deluxe-sync",
+  "old": []
+ },
+ "R_kgDOUBSqvQ": {
+  "base": "arduinodude456/videoplayer",
+  "id": "arduinodude456/videoplayer",
+  "old": []
+ },
+ "R_kgDOUBaySg": {
+  "base": "plateaukao/sharik",
+  "id": "plateaukao/sharik",
+  "old": []
+ },
+ "R_kgDOUBkMdA": {
+  "base": "asuplive/zhihu",
+  "id": "asuplive/zhihu",
+  "old": []
+ },
+ "R_kgDOUBmZRA": {
+  "base": "arduinodude456/androidhome",
+  "id": "arduinodude456/androidhome",
+  "old": []
+ },
+ "R_kgDOUC0Q3w": {
+  "base": "dani84bs/beforesleep",
+  "id": "dani84bs/beforesleep",
+  "old": []
+ },
+ "R_kgDOUCOWbQ": {
+  "base": "nobelliu/home",
+  "id": "nobelliu/home",
+  "old": []
+ },
+ "R_kgDOUCaL6A": {
+  "base": "blithe-chiang/rime",
+  "id": "blithe-chiang/rime",
+  "old": []
+ },
+ "R_kgDOUCoxyw": {
+  "base": "blacktiev2/libby-dashboard",
+  "id": "blacktiev2/libby-dashboard",
+  "old": []
+ },
+ "R_kgDOUCtqiA": {
+  "base": "arin-chin/quickcenter",
+  "id": "arin-chin/quickcenter",
+  "old": []
+ },
+ "R_kgDOUCyeyw": {
+  "base": "msreverie/weread_annotation_lite",
+  "id": "msreverie/weread_annotation_lite",
+  "old": []
+ },
+ "R_kgDOUD-d4Q": {
+  "base": "just-for-death/simpleui",
+  "id": "just-for-death/simpleui",
+  "old": []
+ },
+ "R_kgDOUDf0vg": {
+  "base": "arduinodude456/appdock",
+  "id": "arduinodude456/appdock",
+  "old": []
+ },
+ "R_kgDOUDyXIw": {
+  "base": "lyfts/shelfsync",
+  "id": "lyfts/shelfsync",
+  "old": []
+ },
+ "R_kgDOUEJX2Q": {
+  "base": "pierspad/notebook",
+  "id": "pierspad/notebook",
+  "old": []
+ },
+ "R_kgDOUEJXVA": {
+  "base": "alexferrari88/kindle-auto-brightness-bridge",
+  "id": "alexferrari88/kindle-auto-brightness-bridge",
+  "old": []
+ },
+ "R_kgDOUEjqxw": {
+  "base": "nirajkamal/myclippings",
+  "id": "nirajkamal/myclippings",
+  "old": []
+ },
+ "R_kgDOUEoJUQ": {
+  "base": "dmscode/remoteinput",
+  "id": "dmscode/remoteinput",
+  "old": []
+ },
+ "R_kgDOUEqh5A": {
+  "base": "trigon1998/wordwise-learning",
+  "id": "trigon1998/wordwise-learning",
+  "old": []
+ },
+ "R_kgDOUEtCWg": {
+  "base": "hhoangg/kindleui",
+  "id": "hhoangg/kindleui",
+  "old": []
+ },
+ "R_kgDOUEtyww": {
+  "base": "hhoangg/xtreader",
+  "id": "hhoangg/xtreader",
+  "old": []
+ },
+ "R_kgDOUExYRg": {
+  "base": "advokatb/livelib",
+  "id": "advokatb/livelib",
+  "old": []
+ },
+ "R_kgDOUF1J9Q": {
+  "base": "jdbway/assistantextractor",
+  "id": "jdbway/assistantextractor",
+  "old": []
+ },
+ "R_kgDOUFPgFg": {
+  "base": "lis1991/author_today",
+  "id": "lis1991/author_today",
+  "old": []
+ },
+ "R_kgDOUFT9jA": {
+  "base": "omer-faruq/readingstyle",
+  "id": "omer-faruq/readingstyle",
+  "old": []
+ },
+ "R_kgDOUFXj_g": {
+  "base": "abeant/hansel",
+  "id": "abeant/hansel",
+  "old": []
+ },
+ "R_kgDOUFkPUQ": {
+  "base": "dmscode/dms-x-ray",
+  "id": "dmscode/dms-x-ray",
+  "old": []
+ },
+ "R_kgDOUFofeg": {
+  "base": "mangust1/coverframe",
+  "id": "mangust1/coverframe",
+  "old": []
+ },
+ "R_kgDOUFsM9Q": {
+  "base": "jdbway/vocabdeckextractor",
+  "id": "jdbway/vocabdeckextractor",
+  "old": []
+ },
+ "R_kgDOUFuukQ": {
+  "base": "advokatb/goodreads",
+  "id": "advokatb/goodreads",
+  "old": []
+ },
+ "R_kgDOUG8gWA": {
+  "base": "nestorespuch/webdavsync",
+  "id": "nestorespuch/webdavsync",
+  "old": []
+ },
+ "R_kgDOUGgK8Q": {
+  "base": "alfajrd/cardstation",
+  "id": "alfajrd/cardstation",
+  "old": []
+ },
+ "R_kgDOUH1AKg": {
+  "base": "cherishtaozi/myexporter",
+  "id": "cherishtaozi/myexporter",
+  "old": []
+ },
+ "R_kgDOUH2YkQ": {
+  "base": "mazenoss/safahat",
+  "id": "mazenoss/safahat",
+  "old": []
+ },
+ "R_kgDOUHYFAQ": {
+  "base": "shenliucn-prog/daypane",
+  "id": "shenliucn-prog/daypane",
+  "old": []
+ },
+ "R_kgDOUHl4jQ": {
+  "base": "jopidovba-a11y/charge-limit-for-kobo-clara-bw-koreader-plugin",
+  "id": "jopidovba-a11y/charge-limit-for-kobo-clara-bw-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOUHqgQQ": {
+  "base": "zivshek/tts",
+  "id": "zivshek/tts",
+  "old": []
+ },
+ "R_kgDOUI7SAw": {
+  "base": "advokatb/bookcup",
+  "id": "advokatb/bookcup",
+  "old": []
+ },
+ "R_kgDOUIJF6w": {
+  "base": "new-usemame/cwngsync",
+  "id": "new-usemame/cwngsync",
+  "old": []
+ },
+ "R_kgDOUITBlQ": {
+  "base": "monishth/imprint",
+  "id": "monishth/imprint",
+  "old": []
+ },
+ "R_kgDOUIsgHA": {
+  "base": "komadorirobin/myanimelist",
+  "id": "komadorirobin/myanimelist",
+  "old": []
+ },
+ "R_kgDOUJ8X1w": {
+  "base": "birosrichard/resumemarker",
+  "id": "birosrichard/resumemarker",
+  "old": []
+ },
+ "R_kgDOUJIlRQ": {
+  "base": "lettuceketchup/magium-koreader",
+  "id": "lettuceketchup/magium-koreader",
+  "old": []
+ },
+ "R_kgDOUJn4JQ": {
+  "base": "smusamashah/textpopup",
+  "id": "smusamashah/textpopup",
+  "old": []
+ },
+ "R_kgDOUJzOMw": {
+  "base": "karsyboy/pronunciation",
+  "id": "karsyboy/pronunciation",
+  "old": []
+ },
+ "R_kgDOUK2rkw": {
+  "base": "flyswing/scheduledlightcontrol",
+  "id": "flyswing/scheduledlightcontrol",
+  "old": []
+ },
+ "R_kgDOUKDe6Q": {
+  "base": "emirertorer/mobi2epub",
+  "id": "emirertorer/mobi2epub",
+  "old": []
+ },
+ "R_kgDOUKTDNA": {
+  "base": "azac/tapless",
+  "id": "azac/tapless",
+  "old": []
+ },
+ "R_kgDOUKWqzQ": {
+  "base": "s3vro-h1/twolines",
+  "id": "s3vro-h1/twolines",
+  "old": []
+ },
+ "R_kgDOUKexgg": {
+  "base": "mohammed4bs/shamela",
+  "id": "mohammed4bs/shamela",
+  "old": []
+ },
+ "R_kgDOUKt8NA": {
+  "base": "afzafri/charart",
+  "id": "afzafri/charart",
+  "old": []
+ },
+ "R_kgDOUKvtqQ": {
+  "base": "emirertorer/backgammon",
+  "id": "emirertorer/backgammon",
+  "old": []
+ },
+ "R_kgDOULOS6Q": {
+  "base": "atharva-babar/koffeelab",
+  "id": "atharva-babar/koffeelab",
+  "old": []
+ },
+ "R_kgDOULX-8w": {
+  "base": "mazenoss/footnotebubble",
+  "id": "mazenoss/footnotebubble",
+  "old": []
+ },
+ "R_kgDOULih5Q": {
+  "base": "michael-galaxy/toc_extractor",
+  "id": "michael-galaxy/toc_extractor",
+  "old": []
+ },
+ "R_kgDOULlyiw": {
+  "base": "thefactor1/koreader-bookbridge-plugin",
+  "id": "thefactor1/koreader-bookbridge-plugin",
+  "old": []
+ },
+ "R_kgDOUMMZUw": {
+  "base": "willger/cancelwifiprompt",
+  "id": "willger/cancelwifiprompt",
+  "old": []
+ },
+ "R_kgDOUMTQzQ": {
+  "base": "hashb/typoscope",
+  "id": "hashb/typoscope",
+  "old": []
+ },
+ "R_kgDOUMmacg": {
+  "base": "rc-apc/dashwallpaper",
+  "id": "rc-apc/dashwallpaper",
+  "old": []
+ },
+ "R_kgDOUMn-6A": {
+  "base": "rc-apc/dashviewer",
+  "id": "rc-apc/dashviewer",
+  "old": []
+ },
+ "R_kgDOUNO7sg": {
+  "base": "hongducdev/booxbook",
+  "id": "hongducdev/booxbook",
+  "old": []
+ },
+ "R_kgDOUNVpMA": {
+  "base": "stormseasons/inkmate",
+  "id": "stormseasons/inkmate",
+  "old": []
+ },
+ "R_kgDOUNy8ow": {
+  "base": "michael-galaxy/localtranslator",
+  "id": "michael-galaxy/localtranslator",
+  "old": []
+ },
+ "R_kgDOUORgsg": {
+  "base": "codedamage/inkrpg",
+  "id": "codedamage/inkrpg",
+  "old": []
+ },
+ "R_kgDOUOys-A": {
+  "base": "bunkford/whispersync",
+  "id": "bunkford/whispersync",
+  "old": []
+ },
+ "R_kgDOUP4d5g": {
+  "base": "arin-chin/kocloud",
+  "id": "arin-chin/kocloud",
+  "old": []
+ },
+ "R_kgDOUPMYCg": {
+  "base": "yeyinying/koreader-dual-wiki",
+  "id": "yeyinying/koreader-dual-wiki",
+  "old": []
+ },
+ "R_kgDOUPMrnw": {
+  "base": "cckinfo/statspeed",
+  "id": "cckinfo/statspeed",
+  "old": []
+ },
+ "R_kgDOUPWSBQ": {
+  "base": "rc-apc/weatherdash",
+  "id": "rc-apc/weatherdash",
+  "old": []
+ },
+ "R_kgDOUPzW8g": {
+  "base": "mahmoudgomaa001/prayertimes",
+  "id": "mahmoudgomaa001/prayertimes",
+  "old": []
+ },
+ "R_kgDOUQOGdA": {
+  "base": "ksamask123/book-receipt",
+  "id": "ksamask123/book-receipt",
+  "old": []
+ },
+ "R_kgDOUQS7gA": {
+  "base": "gkgangavarapu/koreader-orp-highlighting",
+  "id": "gkgangavarapu/koreader-orp-highlighting",
+  "old": []
+ },
+ "R_kgDOUR0olA": {
+  "base": "rachelmgaldino/hardcovershelf",
+  "id": "rachelmgaldino/hardcovershelf",
+  "old": []
+ },
+ "R_kgDOURlnRw": {
+  "base": "csohaib/koreader-chat",
+  "id": "csohaib/koreader-chat",
+  "old": []
+ },
+ "R_kgDOURpKiQ": {
+  "base": "smusamashah/koplugin-experiments",
+  "id": "smusamashah/koplugin-experiments",
+  "old": []
+ },
+ "R_kgDOURwwWQ": {
+  "base": "rumi-note/ruminote",
+  "id": "rumi-note/ruminote",
+  "old": []
+ },
+ "R_kgDOUSE9Gw": {
+  "base": "joekw/storylines",
+  "id": "joekw/storylines",
+  "old": []
+ },
+ "R_kgDOUSNDKA": {
+  "base": "stone-arch-studio/libraryextractor",
+  "id": "stone-arch-studio/libraryextractor",
+  "old": []
+ },
+ "R_kgDOUSYV3w": {
+  "base": "mahmoudfa/arabicenhancement",
+  "id": "mahmoudfa/arabicenhancement",
+  "old": []
+ },
+ "R_kgDOUSZEzw": {
+  "base": "coldfish486/suwayomi",
+  "id": "coldfish486/suwayomi",
+  "old": []
+ },
+ "R_kgDOUShnMA": {
+  "base": "emirertorer/ink-away",
+  "id": "emirertorer/ink-away",
+  "old": []
+ },
+ "R_kgDOUTxy_Q": {
+  "base": "johackim/goodreads",
+  "id": "johackim/goodreads",
+  "old": []
+ },
+ "R_kgDOUUD1XA": {
+  "base": "pierre-x/mdns",
+  "id": "pierre-x/mdns",
+  "old": []
+ },
+ "R_kgDOUVHodw": {
+  "base": "chandujr/wikireader",
+  "id": "chandujr/wikireader",
+  "old": []
+ },
+ "R_kgDOUVz0bg": {
+  "base": "craftwork2720/meguru",
+  "id": "craftwork2720/meguru",
+  "old": []
+ },
+ "R_kgDOUW2FOQ": {
+  "base": "komadorirobin/ereader-patch-manager",
+  "id": "komadorirobin/ereader-patch-manager",
+  "old": []
+ },
+ "R_kgDOUWUSMw": {
+  "base": "nirajkamal/dailypages",
+  "id": "nirajkamal/dailypages",
+  "old": []
+ },
+ "R_kgDOUWmlgg": {
+  "base": "drdtr001/sidetoc",
+  "id": "drdtr001/sidetoc",
+  "old": []
+ },
+ "R_kgDOUWwv2A": {
+  "base": "insouciant21/legado-full",
+  "id": "insouciant21/legado-full",
+  "old": []
+ },
+ "R_kgDOUWzF9w": {
+  "base": "federico1176-wq/quickmenu_custom",
+  "id": "federico1176-wq/quickmenu_custom",
+  "old": []
+ },
+ "R_kgDOUXa-1g": {
+  "base": "alsharifs/pomodoro",
+  "id": "alsharifs/pomodoro",
+  "old": []
+ },
+ "R_kgDOUXeiIw": {
+  "base": "moooyo/bilicomics",
+  "id": "moooyo/bilicomics",
+  "old": []
+ },
+ "R_kgDOUXkZVg": {
+  "base": "zvakanaka/scripturegoto",
+  "id": "zvakanaka/scripturegoto",
+  "old": []
+ },
+ "R_kgDOUY3tMQ": {
+  "base": "gkgangavarapu/goodreadskosync",
+  "id": "gkgangavarapu/goodreadskosync",
+  "old": []
+ },
+ "R_kgDOUY6CQQ": {
+  "base": "fiksr/morningpaper",
+  "id": "fiksr/morningpaper",
+  "old": []
+ },
+ "R_kgDOUY6NwQ": {
+  "base": "golgoth85/komix",
+  "id": "golgoth85/komix",
+  "old": []
+ },
+ "R_kgDOUY6P6Q": {
+  "base": "fiksr/mindmap",
+  "id": "fiksr/mindmap",
+  "old": []
+ },
+ "R_kgDOUY6hNw": {
+  "base": "fiksr/dualread",
+  "id": "fiksr/dualread",
+  "old": []
+ },
+ "R_kgDOUYD0Kg": {
+  "base": "fiksr/bookrecap",
+  "id": "fiksr/bookrecap",
+  "old": []
+ },
+ "R_kgDOUYD0_w": {
+  "base": "fiksr/habitreads",
+  "id": "fiksr/habitreads",
+  "old": []
+ },
+ "R_kgDOUYD0kA": {
+  "base": "fiksr/deepfocus",
+  "id": "fiksr/deepfocus",
+  "old": []
+ },
+ "R_kgDOUYD1-A": {
+  "base": "fiksr/nativeservers",
+  "id": "fiksr/nativeservers",
+  "old": []
+ },
+ "R_kgDOUYD1fg": {
+  "base": "fiksr/dynamicscreensaver",
+  "id": "fiksr/dynamicscreensaver",
+  "old": []
+ },
+ "R_kgDOUYDttw": {
+  "base": "fiksr/quotecraft",
+  "id": "fiksr/quotecraft",
+  "old": []
+ },
+ "R_kgDOUYUSrg": {
+  "base": "smusamashah/page-turn-animation",
+  "id": "smusamashah/page-turn-animation",
+  "old": []
+ },
+ "R_kgDOUYlTeQ": {
+  "base": "eznas/drawingboard",
+  "id": "eznas/drawingboard",
+  "old": []
+ },
+ "R_kgDOUZ1G0A": {
+  "base": "michael-galaxy/sdrcleaner",
+  "id": "michael-galaxy/sdrcleaner",
+  "old": []
+ },
+ "R_kgDOUZGtkw": {
+  "base": "right9code/bigmelight",
+  "id": "right9code/bigmelight",
+  "old": []
+ },
+ "R_kgDOUZJ3Vw": {
+  "base": "toastiez/pagenotes",
+  "id": "toastiez/pagenotes",
+  "old": []
+ },
+ "R_kgDOU_Ci8A": {
+  "base": "swagtoy/koneko",
+  "id": "swagtoy/koneko",
+  "old": []
+ },
+ "R_kgDOU_L8AQ": {
+  "base": "dmaglio/dnd5e-sheets",
+  "id": "dmaglio/dnd5e-sheets",
+  "old": []
+ },
+ "R_kgDOU_kmRw": {
+  "base": "rubyxs/pdftranslationpopup",
+  "id": "rubyxs/pdftranslationpopup",
+  "old": []
+ },
+ "R_kgDOUaMVrA": {
+  "base": "hugo1120/opdsforcomic",
+  "id": "hugo1120/opdsforcomic",
+  "old": []
+ },
+ "R_kgDOUalZlQ": {
+  "base": "pixxel123/zenos-heatmap",
+  "id": "pixxel123/zenos-heatmap",
+  "old": []
+ },
+ "R_kgDOUb2TUw": {
+  "base": "devilinthecode/casino",
+  "id": "devilinthecode/casino",
+  "old": []
+ },
+ "R_kgDOUbA8SA": {
+  "base": "theryanmc/audiobookshelfbridge",
+  "id": "theryanmc/audiobookshelfbridge",
+  "old": []
+ },
+ "R_kgDOUbF5pA": {
+  "base": "johnborillo/substack.koplugin-plus",
+  "id": "johnborillo/substack.koplugin-plus",
+  "old": []
+ },
+ "R_kgDOUbRIlA": {
+  "base": "yogurut/lightnovel",
+  "id": "yogurut/lightnovel",
+  "old": []
+ },
+ "R_kgDOUcE3tg": {
+  "base": "smusamashah/harrypotter",
+  "id": "smusamashah/harrypotter",
+  "old": []
+ },
+ "R_kgDOUcOLqg": {
+  "base": "arturzurawski/lardo",
+  "id": "arturzurawski/lardo",
+  "old": []
+ },
+ "R_kgDOUcaRow": {
+  "base": "liskin/units",
+  "id": "liskin/units",
+  "old": []
+ },
+ "R_kgDOUcjqSA": {
+  "base": "ultimatejimmy/backup",
+  "id": "ultimatejimmy/backup",
+  "old": []
+ },
+ "R_kgDOUdH9bg": {
+  "base": "sharefoo/pencil-handwriting",
+  "id": "sharefoo/pencil-handwriting",
+  "old": []
+ },
+ "R_kgDOUdN_BA": {
+  "base": "xkhanhs/inkdoku",
+  "id": "xkhanhs/inkdoku",
+  "old": []
+ },
+ "R_kgDOUdU2kQ": {
+  "base": "bailigebai/wuziqi",
+  "id": "bailigebai/wuziqi",
+  "old": []
+ },
+ "R_kgDOUdU3nA": {
+  "base": "bailigebai/smartambientlight",
+  "id": "bailigebai/smartambientlight",
+  "old": []
+ },
+ "R_kgDOUdU42g": {
+  "base": "bailigebai/sokoban",
+  "id": "bailigebai/sokoban",
+  "old": []
+ },
+ "R_kgDOUdU6JQ": {
+  "base": "bailigebai/legado",
+  "id": "bailigebai/legado",
+  "old": []
+ },
+ "R_kgDOUdUuNg": {
+  "base": "bailigebai/ink2048",
+  "id": "bailigebai/ink2048",
+  "old": []
+ },
+ "R_kgDOUdZf-w": {
+  "base": "bailigebai/pluginhealth",
+  "id": "bailigebai/pluginhealth",
+  "old": []
+ },
+ "R_kgDOUdaCsQ": {
+  "base": "bailigebai/qiqiappstore",
+  "id": "bailigebai/qiqiappstore",
+  "old": []
+ },
+ "R_kgDOUdbpSA": {
+  "base": "dhalang-schildpad/arrowword",
+  "id": "dhalang-schildpad/arrowword",
+  "old": []
+ },
+ "R_kgDOUdguEQ": {
+  "base": "randolph-huang/calendar_lockscreen",
+  "id": "randolph-huang/calendar_lockscreen",
+  "old": []
+ },
+ "R_kgDOUe-1fA": {
+  "base": "doudou-xsz/txtstyle",
+  "id": "doudou-xsz/txtstyle",
+  "old": []
+ },
+ "R_kgDOUeI0Ug": {
+  "base": "vitoriadalek/bookvault",
+  "id": "vitoriadalek/bookvault",
+  "old": []
+ },
+ "R_kgDOUf6MTA": {
+  "base": "devilinthecode/qsp",
+  "id": "devilinthecode/qsp",
+  "old": []
+ },
+ "R_kgDOUfaV3w": {
+  "base": "itsmeyaw/assistant",
+  "id": "itsmeyaw/assistant",
+  "old": []
+ },
+ "R_kgDOUfqlJQ": {
+  "base": "oweneldridge/audiobook",
+  "id": "oweneldridge/audiobook",
+  "old": []
+ },
+ "R_kgDOUgN_QA": {
+  "base": "xnteabdsc/ireader",
+  "id": "xnteabdsc/ireader",
+  "old": []
+ },
+ "R_kgDOUgTK6g": {
+  "base": "bomdia/kostabber",
+  "id": "bomdia/kostabber",
+  "old": []
+ },
+ "R_kgDOUgj9Cw": {
+  "base": "seaneasysaid/readingstats",
+  "id": "seaneasysaid/readingstats",
+  "old": []
+ },
+ "R_kgDOUgueNg": {
+  "base": "hchsoon/komga",
+  "id": "hchsoon/komga",
+  "old": []
+ },
+ "R_kgDOUh883g": {
+  "base": "waynechen1994/yuanwangbookfriend",
+  "id": "waynechen1994/yuanwangbookfriend",
+  "old": []
+ },
+ "R_kgDOUhF98Q": {
+  "base": "mariusgassen/zeit",
+  "id": "mariusgassen/zeit",
+  "old": []
+ },
+ "R_kgDOUhP-vA": {
+  "base": "seaneasysaid/legadocomic",
+  "id": "seaneasysaid/legadocomic",
+  "old": []
+ },
+ "R_kgDOUhPDqA": {
+  "base": "enneaa/dualtranslate",
+  "id": "enneaa/dualtranslate",
+  "old": []
+ },
+ "R_kgDOUhf0nA": {
+  "base": "ivneetsingh813-arch/pomodoro_total",
+  "id": "ivneetsingh813-arch/pomodoro_total",
+  "old": []
+ },
+ "R_kgDOUhf4lw": {
+  "base": "runixlad/flashcardviewer",
+  "id": "runixlad/flashcardviewer",
+  "old": []
+ },
+ "R_kgDOUhis8w": {
+  "base": "san53sm/pin",
+  "id": "san53sm/pin",
+  "old": []
+ },
+ "R_kgDOUhmUPQ": {
+  "base": "decko/scielo",
+  "id": "decko/scielo",
+  "old": []
+ },
+ "R_kgDOUhtfUA": {
+  "base": "nessnos/pinlock",
+  "id": "nessnos/pinlock",
+  "old": []
+ },
+ "R_kgDOUhueTQ": {
+  "base": "poostoon/charcards.koreader",
+  "id": "poostoon/charcards.koreader",
+  "old": []
+ },
+ "R_kgDOUhveOw": {
+  "base": "jopidovba-a11y/paperdots-for-koreader",
+  "id": "jopidovba-a11y/paperdots-for-koreader",
+  "old": []
+ },
+ "R_kgDOUi051Q": {
+  "base": "golgoth85/cwsync",
+  "id": "golgoth85/cwsync",
+  "old": []
+ },
+ "R_kgDOUi0Y_w": {
+  "base": "totokatz/borges",
+  "id": "totokatz/borges",
+  "old": []
+ },
+ "R_kgDOUi5RIw": {
+  "base": "skywalker541/boldonic",
+  "id": "skywalker541/boldonic",
+  "old": []
+ },
+ "R_kgDOUihN7g": {
+  "base": "inkpane/inkpane-device",
+  "id": "inkpane/inkpane-device",
+  "old": []
+ },
+ "R_kgDOUjDhgw": {
+  "base": "one97zy/danxiangli",
+  "id": "one97zy/danxiangli",
+  "old": []
+ },
+ "R_kgDOUjEdVA": {
+  "base": "iswordsun/zhifou",
+  "id": "iswordsun/zhifou",
+  "old": []
+ },
+ "R_kgDOUjVnfA": {
+  "base": "peterboda236/bookcard",
+  "id": "peterboda236/bookcard",
+  "old": []
+ },
+ "R_kgDOUj__1Q": {
+  "base": "pawgtank/flatfield",
+  "id": "pawgtank/flatfield",
+  "old": []
+ },
+ "R_kgDOUjyrUw": {
+  "base": "equwal/subread",
+  "id": "equwal/subread",
+  "old": []
+ },
+ "R_kgDOUkPqFA": {
+  "base": "nessnos/vertical_library_scroll",
+  "id": "nessnos/vertical_library_scroll",
+  "old": []
+ },
+ "R_kgDOUkWRUA": {
+  "base": "kevintcoughlin/shoutkit",
+  "id": "kevintcoughlin/shoutkit",
+  "old": []
+ },
+ "R_kgDOUkWRyA": {
+  "base": "kevintcoughlin/podcast",
+  "id": "kevintcoughlin/podcast",
+  "old": []
+ },
+ "R_kgDOUkjbWw": {
+  "base": "squeaks72/kouchiyomi",
+  "id": "squeaks72/kouchiyomi",
+  "old": []
+ },
+ "R_kgDOUl7owg": {
+  "base": "mazenoss/swipeunlock",
+  "id": "mazenoss/swipeunlock",
+  "old": []
+ },
+ "R_kgDOUm-j2g": {
+  "base": "qqrush/smart-webtoon-scroll",
+  "id": "qqrush/smart-webtoon-scroll",
+  "old": []
+ },
+ "R_kgDOUm2mRg": {
+  "base": "gangye293/ai_translator",
+  "id": "gangye293/ai_translator",
+  "old": []
+ },
+ "R_kgDOUm4ccw": {
+  "base": "gangye293/wordgloss",
+  "id": "gangye293/wordgloss",
+  "old": []
+ },
+ "R_kgDOUn3NUg": {
+  "base": "kairosecrans/fabledlands",
+  "id": "kairosecrans/fabledlands",
+  "old": []
+ },
+ "R_kgDOUp7zfw": {
+  "base": "ultimatejimmy/beeline",
+  "id": "ultimatejimmy/beeline",
+  "old": []
+ },
+ "R_kgDOUpz_2w": {
+  "base": "pickles4evaaaa/mybibliotheca",
+  "id": "pickles4evaaaa/mybibliotheca",
+  "old": []
+ },
+ "R_kgDOUq9ENA": {
+  "base": "bailigebai/pinyinqiehuan",
+  "id": "bailigebai/pinyinqiehuan",
+  "old": []
+ },
+ "R_kgDOUqEkeg": {
+  "base": "anasrih/cloudlibsync",
+  "id": "anasrih/cloudlibsync",
+  "old": []
+ },
+ "R_kgDOUsI6Qg": {
+  "base": "raelales/fineko",
+  "id": "raelales/fineko",
+  "old": []
+ },
+ "R_kgDOUsOS3Q": {
+  "base": "brandon-deyoung/beholdcamelot",
+  "id": "brandon-deyoung/beholdcamelot",
+  "old": []
+ },
+ "R_kgDOUt-B4w": {
+  "base": "gouthamganesan/coverlet",
+  "id": "gouthamganesan/coverlet",
+  "old": []
+ },
+ "R_kgDOUtFeAQ": {
+  "base": "imanubdesigner/tomedown",
+  "id": "imanubdesigner/tomedown",
+  "old": []
+ },
+ "R_kgDOUtOCgw": {
+  "base": "fiksr/digital_illustrator",
+  "id": "fiksr/digital_illustrator",
+  "old": []
+ },
+ "R_kgDOUtSDzw": {
+  "base": "atelier-recherche/zoteroatelier",
+  "id": "atelier-recherche/zoteroatelier",
+  "old": []
+ },
+ "R_kgDOUuAd4g": {
+  "base": "critterforks/ennui",
+  "id": "critterforks/ennui",
+  "old": []
+ },
+ "R_kgDOUuZM_A": {
+  "base": "chempeng/k2eudic",
+  "id": "chempeng/k2eudic",
+  "old": []
+ },
+ "R_kgDOUugJ6A": {
+  "base": "blithe-chiang/customkeymapper",
+  "id": "blithe-chiang/customkeymapper",
+  "old": []
+ },
+ "R_kgDOUuz3vg": {
+  "base": "ampresent/lookback",
+  "id": "ampresent/lookback",
+  "old": []
+ },
+ "R_kgDOUvDTrQ": {
+  "base": "jadehawk/send2ereader",
+  "id": "jadehawk/send2ereader",
+  "old": []
+ },
+ "R_kgDOUvRlZw": {
+  "base": "taiporto/capi",
+  "id": "taiporto/capi",
+  "old": []
+ },
+ "R_kgDOUvdACg": {
+  "base": "bitesized/favouritesettings",
+  "id": "bitesized/favouritesettings",
+  "old": []
+ },
+ "R_kgDOUvfvLg": {
+  "base": "tangshui9527/mailpush-android",
+  "id": "tangshui9527/mailpush-android",
+  "old": []
+ },
+ "R_kgDOUwNTeQ": {
+  "base": "rc-apc/tts_cn",
+  "id": "rc-apc/tts_cn",
+  "old": []
+ },
+ "R_kgDOUwg7BQ": {
+  "base": "schudt/booxgestures",
+  "id": "schudt/booxgestures",
+  "old": []
+ },
+ "R_kgDOUwwQ1g": {
+  "base": "hwhw/vnc",
+  "id": "hwhw/vnc",
+  "old": []
+ },
+ "R_kgDOUxSU7w": {
+  "base": "isaiahaguilera/wifistatus",
+  "id": "isaiahaguilera/wifistatus",
+  "old": []
+ },
+ "R_kgDOUxi6tw": {
+  "base": "araponga321/sleepribbon",
+  "id": "araponga321/sleepribbon",
+  "old": []
+ },
+ "R_kgDOUyXLsQ": {
+  "base": "toolboxmd/deepread",
+  "id": "toolboxmd/deepread",
+  "old": []
+ },
+ "R_kgDOV-gKrA": {
+  "base": "krall1q1/viceink-koplugin",
+  "id": "krall1q1/viceink-koplugin",
+  "old": []
+ },
+ "R_kgDOV-oI-w": {
+  "base": "color-hub/leaf.koreader-plugin",
+  "id": "color-hub/leaf.koreader-plugin",
+  "old": []
+ },
+ "R_kgDOV0-z6g": {
+  "base": "charliechin/linelength",
+  "id": "charliechin/linelength",
+  "old": []
+ },
+ "R_kgDOV0D33A": {
+  "base": "mkdayyyy/kindle-eink-contrast",
+  "id": "mkdayyyy/kindle-eink-contrast",
+  "old": []
+ },
+ "R_kgDOV0F0Jw": {
+  "base": "llyram/literotica",
+  "id": "llyram/literotica",
+  "old": []
+ },
+ "R_kgDOV0KSpQ": {
+  "base": "t2ym5u/letterpyramid",
+  "id": "t2ym5u/letterpyramid",
+  "old": []
+ },
+ "R_kgDOV0br3w": {
+  "base": "ultimatejimmy/nimbus",
+  "id": "ultimatejimmy/nimbus",
+  "old": []
+ },
+ "R_kgDOV0r-Sg": {
+  "base": "jaeusamio/zotero-cite",
+  "id": "jaeusamio/zotero-cite",
+  "old": []
+ },
+ "R_kgDOV0vaeQ": {
+  "base": "kurabiyedelisi/binkitap",
+  "id": "kurabiyedelisi/binkitap",
+  "old": []
+ },
+ "R_kgDOV0vjLQ": {
+  "base": "renkasiyas/kindlefetch",
+  "id": "renkasiyas/kindlefetch",
+  "old": []
+ },
+ "R_kgDOV0xT6g": {
+  "base": "wroblisko/homeassistant-koreader-dashboard",
+  "id": "wroblisko/homeassistant-koreader-dashboard",
+  "old": []
+ },
+ "R_kgDOV1PMNg": {
+  "base": "gracezou/pokemon",
+  "id": "gracezou/pokemon",
+  "old": []
+ },
+ "R_kgDOV1k6vA": {
+  "base": "sabrina553/pocketbookplus",
+  "id": "sabrina553/pocketbookplus",
+  "old": []
+ },
+ "R_kgDOV22M_w": {
+  "base": "lmart89/k3aplayer",
+  "id": "lmart89/k3aplayer",
+  "old": []
+ },
+ "R_kgDOV2CnPg": {
+  "base": "elchamaco1/koreader_multidict",
+  "id": "elchamaco1/koreader_multidict",
+  "old": []
+ },
+ "R_kgDOV2DVbg": {
+  "base": "seshakiran/dogearbooks",
+  "id": "seshakiran/dogearbooks",
+  "old": []
+ },
+ "R_kgDOV2FU4g": {
+  "base": "ironicsans/fingertips",
+  "id": "ironicsans/fingertips",
+  "old": []
+ },
+ "R_kgDOV2Ln0w": {
+  "base": "eznas/fastpage",
+  "id": "eznas/fastpage",
+  "old": []
+ },
+ "R_kgDOV2a7zQ": {
+  "base": "englishcompiler/readwise_kindle_plugin",
+  "id": "englishcompiler/readwise_kindle_plugin",
+  "old": []
+ },
+ "R_kgDOV2aoaQ": {
+  "base": "takemoto-wa/webdavsync",
+  "id": "takemoto-wa/webdavsync",
+  "old": []
+ },
+ "R_kgDOV2iz9A": {
+  "base": "wolfazzo/dogearbooks-koreader",
+  "id": "wolfazzo/dogearbooks-koreader",
+  "old": []
+ },
+ "R_kgDOV2yhhg": {
+  "base": "bomberstudios/ko-android-keyboard",
+  "id": "bomberstudios/ko-android-keyboard",
+  "old": []
+ },
+ "R_kgDOV36ZGA": {
+  "base": "trf223/musicplayer",
+  "id": "trf223/musicplayer",
+  "old": []
+ },
+ "R_kgDOV3LWkQ": {
+  "base": "helloparthshah/dailygames",
+  "id": "helloparthshah/dailygames",
+  "old": []
+ },
+ "R_kgDOV3dHuQ": {
+  "base": "chriotte/squarechess",
+  "id": "chriotte/squarechess",
+  "old": []
+ },
+ "R_kgDOV4YdJw": {
+  "base": "glmbv-tech/homescreen",
+  "id": "glmbv-tech/homescreen",
+  "old": []
+ },
+ "R_kgDOV4hkTw": {
+  "base": "moritz-john/homeassistant2",
+  "id": "moritz-john/homeassistant2",
+  "old": []
+ },
+ "R_kgDOV4rrjQ": {
+  "base": "hemil2005/ko3",
+  "id": "hemil2005/ko3",
+  "old": []
+ },
+ "R_kgDOV4yHXg": {
+  "base": "rcdri/signal",
+  "id": "rcdri/signal",
+  "old": []
+ },
+ "R_kgDOV5BbjA": {
+  "base": "syntaxsorcerer7/shelfmark",
+  "id": "syntaxsorcerer7/shelfmark",
+  "old": []
+ },
+ "R_kgDOV5YrYQ": {
+  "base": "ironicsans/booksheet",
+  "id": "ironicsans/booksheet",
+  "old": []
+ },
+ "R_kgDOV66NFA": {
+  "base": "bobymoby/bookorbitswitcher",
+  "id": "bobymoby/bookorbitswitcher",
+  "old": []
+ },
+ "R_kgDOV6BR2Q": {
+  "base": "bingkuomiao/xread-koplugin",
+  "id": "bingkuomiao/xread-koplugin",
+  "old": []
+ },
+ "R_kgDOV6RUNQ": {
+  "base": "biggy-spoon/goodreads-sync",
+  "id": "biggy-spoon/goodreads-sync",
+  "old": []
+ },
+ "R_kgDOV6odvw": {
+  "base": "akrota/koreader-comic-display",
+  "id": "akrota/koreader-comic-display",
+  "old": []
+ },
+ "R_kgDOV6oe-A": {
+  "base": "akrota/koreader-comic-panel-zoom",
+  "id": "akrota/koreader-comic-panel-zoom",
+  "old": []
+ },
+ "R_kgDOV6oeUw": {
+  "base": "akrota/koreader-zen-page-browser-gesture",
+  "id": "akrota/koreader-zen-page-browser-gesture",
+  "old": []
+ },
+ "R_kgDOV6ofqA": {
+  "base": "akrota/koreader-comic-dual-page",
+  "id": "akrota/koreader-comic-dual-page",
+  "old": []
+ },
+ "R_kgDOV6og5w": {
+  "base": "akrota/koreader-cbz-converter",
+  "id": "akrota/koreader-cbz-converter",
+  "old": []
+ },
+ "R_kgDOV6ogTQ": {
+  "base": "akrota/koreader-story-recall",
+  "id": "akrota/koreader-story-recall",
+  "old": []
+ },
+ "R_kgDOV6ohiQ": {
+  "base": "akrota/koreader-guitar-tab-reader",
+  "id": "akrota/koreader-guitar-tab-reader",
+  "old": []
+ },
+ "R_kgDOV6pPsg": {
+  "base": "akrota/koreader-comic-levels",
+  "id": "akrota/koreader-comic-levels",
+  "old": []
+ },
+ "R_kgDOV6pQgw": {
+  "base": "akrota/koreader-folder-to-series",
+  "id": "akrota/koreader-folder-to-series",
+  "old": []
+ },
+ "R_kgDOV6pRMQ": {
+  "base": "akrota/koreader-wifi-while-charging",
+  "id": "akrota/koreader-wifi-while-charging",
+  "old": []
+ },
+ "R_kgDOV6rsPA": {
+  "base": "akrota/koreader-drive-library",
+  "id": "akrota/koreader-drive-library",
+  "old": []
+ },
+ "R_kgDOV6smpg": {
+  "base": "dejalavidavolar/ajedrez",
+  "id": "dejalavidavolar/ajedrez",
+  "old": []
+ },
+ "R_kgDOV6spww": {
+  "base": "dejalavidavolar/calendario",
+  "id": "dejalavidavolar/calendario",
+  "old": []
+ },
+ "R_kgDOV7KD-Q": {
+  "base": "mrhrtz/focusline",
+  "id": "mrhrtz/focusline",
+  "old": []
+ },
+ "R_kgDOV7NCWA": {
+  "base": "mrhizen/readquest",
+  "id": "mrhizen/readquest",
+  "old": []
+ },
+ "R_kgDOV7U3eQ": {
+  "base": "shxxyz/toumo",
+  "id": "shxxyz/toumo",
+  "old": []
+ },
+ "R_kgDOV8DZUQ": {
+  "base": "lukas1/dicttonote",
+  "id": "lukas1/dicttonote",
+  "old": []
+ },
+ "R_kgDOV8YVJQ": {
+  "base": "kokomobanana/alephxray",
+  "id": "kokomobanana/alephxray",
+  "old": []
+ },
+ "R_kgDOV92gVg": {
+  "base": "6801318d8d/koreader-scroll-tuning",
+  "id": "6801318d8d/koreader-scroll-tuning",
+  "old": []
+ },
+ "R_kgDOV9IQeA": {
+  "base": "florianschroevers/rclonesync",
+  "id": "florianschroevers/rclonesync",
+  "old": []
+ },
+ "R_kgDOV9LIQQ": {
+  "base": "danz0rr/versecodex",
+  "id": "danz0rr/versecodex",
+  "old": []
+ },
+ "R_kgDOV9hNAA": {
+  "base": "faniquito-labs/fuxico",
+  "id": "faniquito-labs/fuxico",
+  "old": []
+ },
+ "R_kgDOV9unrQ": {
+  "base": "guillaumecharbonnier/kobosurf",
+  "id": "guillaumecharbonnier/kobosurf",
+  "old": []
+ },
+ "R_kgDOV9xnZA": {
+  "base": "6801318d8d/koreader-follow-rotation",
+  "id": "6801318d8d/koreader-follow-rotation",
+  "old": []
+ },
+ "R_kgDOVASenQ": {
+  "base": "bailigebai/graydither",
+  "id": "bailigebai/graydither",
+  "old": []
+ },
+ "R_kgDOVAVmng": {
+  "base": "glorywingsa-coder/koreader-ima",
+  "id": "glorywingsa-coder/koreader-ima",
+  "old": []
+ },
+ "R_kgDOVAgVdA": {
+  "base": "yuki-1panda/yueyi",
+  "id": "yuki-1panda/yueyi",
+  "old": []
+ },
+ "R_kgDOVApSIg": {
+  "base": "khhf/autowords",
+  "id": "khhf/autowords",
+  "old": []
+ },
+ "R_kgDOVB13ag": {
+  "base": "virinvictus/saforums",
+  "id": "virinvictus/saforums",
+  "old": []
+ },
+ "R_kgDOVB6QEg": {
+  "base": "extricator/koreader-coversearch",
+  "id": "extricator/koreader-coversearch",
+  "old": []
+ },
+ "R_kgDOVBOIdA": {
+  "base": "ura23/menucustomizer",
+  "id": "ura23/menucustomizer",
+  "old": []
+ },
+ "R_kgDOVCAtiw": {
+  "base": "tigeregreat/handwrite",
+  "id": "tigeregreat/handwrite",
+  "old": []
+ },
+ "R_kgDOVCZf8Q": {
+  "base": "thatnameistaken/narcissu-kindle",
+  "id": "thatnameistaken/narcissu-kindle",
+  "old": []
+ },
+ "R_kgDOVCnPNg": {
+  "base": "superespaditas/f1management",
+  "id": "superespaditas/f1management",
+  "old": []
+ },
+ "R_kgDOVCpe-g": {
+  "base": "derschmachtin/coverscene",
+  "id": "derschmachtin/coverscene",
+  "old": []
+ },
+ "R_kgDOVCrAeg": {
+  "base": "superespaditas/pokewordle",
+  "id": "superespaditas/pokewordle",
+  "old": []
+ },
+ "R_kgDOVD7N0Q": {
+  "base": "henri93/nullsync-koplugin",
+  "id": "henri93/nullsync-koplugin",
+  "old": []
+ },
+ "R_kgDOVDUd8g": {
+  "base": "enneaa/booksync",
+  "id": "enneaa/booksync",
+  "old": []
+ },
+ "R_kgDOVE1F8w": {
+  "base": "qqrush/smart-comics-scroll",
+  "id": "qqrush/smart-comics-scroll",
+  "old": []
+ },
+ "R_kgDOVE9sFg": {
+  "base": "lingering-app/lingering",
+  "id": "lingering-app/lingering",
+  "old": []
+ },
+ "R_kgDOVESlKQ": {
+  "base": "ahmetcanaltun/calibreshelf",
+  "id": "ahmetcanaltun/calibreshelf",
+  "old": []
+ },
+ "R_kgDOVEfvbw": {
+  "base": "zacharykim88/inkshare",
+  "id": "zacharykim88/inkshare",
+  "old": []
+ },
+ "R_kgDOVEpCXg": {
+  "base": "ajay9634/mathpuzzle",
+  "id": "ajay9634/mathpuzzle",
+  "old": []
+ },
+ "R_kgDOVEsfxQ": {
+  "base": "tristinbaker/ntfy",
+  "id": "tristinbaker/ntfy",
+  "old": []
+ },
+ "R_kgDOVFLawg": {
+  "base": "longelas/modern_menu",
+  "id": "longelas/modern_menu",
+  "old": []
+ },
+ "R_kgDOVFNbug": {
+  "base": "maxim432/hn",
+  "id": "maxim432/hn",
+  "old": []
+ },
+ "R_kgDOVFPVvA": {
+  "base": "nessnos/koboui",
+  "id": "nessnos/koboui",
+  "old": []
+ },
+ "R_kgDOVFazXQ": {
+  "base": "rc-apc/aivision",
+  "id": "rc-apc/aivision",
+  "old": []
+ },
+ "R_kgDOVG2QLg": {
+  "base": "qrtn/koreader-tailscale",
+  "id": "qrtn/koreader-tailscale",
+  "old": []
+ },
+ "R_kgDOVGE3vA": {
+  "base": "nessnos/kobotoolbar",
+  "id": "nessnos/kobotoolbar",
+  "old": []
+ },
+ "R_kgDOVGEteQ": {
+  "base": "ironicsans/livelight",
+  "id": "ironicsans/livelight",
+  "old": []
+ },
+ "R_kgDOVGMIJw": {
+  "base": "glaucon1984/kosyncwifi",
+  "id": "glaucon1984/kosyncwifi",
+  "old": []
+ },
+ "R_kgDOVGRvtg": {
+  "base": "jipsierksma/piclo",
+  "id": "jipsierksma/piclo",
+  "old": []
+ },
+ "R_kgDOVGVd5w": {
+  "base": "mcsamuel/readmargin",
+  "id": "mcsamuel/readmargin",
+  "old": []
+ },
+ "R_kgDOVGezSg": {
+  "base": "faysu/bookorbit-scopes",
+  "id": "faysu/bookorbit-scopes",
+  "old": []
+ },
+ "R_kgDOVGzNWg": {
+  "base": "yumanuralfath/yumanga",
+  "id": "yumanuralfath/yumanga",
+  "old": []
+ },
+ "R_kgDOVHkZKA": {
+  "base": "screvi/screvi-koreader-plugin",
+  "id": "screvi/screvi-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOVIML2w": {
+  "base": "pkrystian/koreader-peer-sync",
+  "id": "pkrystian/koreader-peer-sync",
+  "old": []
+ },
+ "R_kgDOVImmwA": {
+  "base": "adayag/kopanda",
+  "id": "adayag/kopanda",
+  "old": []
+ },
+ "R_kgDOVIwxJA": {
+  "base": "maoyunyi/perbooksaver",
+  "id": "maoyunyi/perbooksaver",
+  "old": []
+ },
+ "R_kgDOVJ-FBg": {
+  "base": "louiskl/inkdeck",
+  "id": "louiskl/inkdeck",
+  "old": []
+ },
+ "R_kgDOVJ1JVA": {
+  "base": "unitreign/kobold",
+  "id": "unitreign/kobold",
+  "old": []
+ },
+ "R_kgDOVJBX6w": {
+  "base": "galavernag/gitsync",
+  "id": "galavernag/gitsync",
+  "old": []
+ },
+ "R_kgDOVKEjBA": {
+  "base": "1231246/kindle-clone-ui",
+  "id": "1231246/kindle-clone-ui",
+  "old": []
+ },
+ "R_kgDOVKRrdA": {
+  "base": "nevatrix/myanimelist-autotrack",
+  "id": "nevatrix/myanimelist-autotrack",
+  "old": []
+ },
+ "R_kgDOVL0fSg": {
+  "base": "0lum0/reflections",
+  "id": "0lum0/reflections",
+  "old": []
+ },
+ "R_kgDOVLg-Yg": {
+  "base": "tiagocristiano/inkwell",
+  "id": "tiagocristiano/inkwell",
+  "old": []
+ },
+ "R_kgDOVLvw7A": {
+  "base": "danihrndzld/kindlemtp",
+  "id": "danihrndzld/kindlemtp",
+  "old": []
+ },
+ "R_kgDOVLwdZg": {
+  "base": "ankiotomas/ko-adarkroom",
+  "id": "ankiotomas/ko-adarkroom",
+  "old": []
+ },
+ "R_kgDOVM6OGQ": {
+  "base": "ankiotomas/ko-paper-sprite",
+  "id": "ankiotomas/ko-paper-sprite",
+  "old": []
+ },
+ "R_kgDOVMbqqQ": {
+  "base": "jtorregrosa/usbms",
+  "id": "jtorregrosa/usbms",
+  "old": []
+ },
+ "R_kgDOVN40HA": {
+  "base": "fabo2303/drivebooks",
+  "id": "fabo2303/drivebooks",
+  "old": []
+ },
+ "R_kgDOVNIt2Q": {
+  "base": "ankiotomas/ko-games",
+  "id": "ankiotomas/ko-games",
+  "old": []
+ },
+ "R_kgDOVNT5lQ": {
+  "base": "jpestanasalinas/ai_lookup",
+  "id": "jpestanasalinas/ai_lookup",
+  "old": []
+ },
+ "R_kgDOVNX54Q": {
+  "base": "magniswerfer/shelfsync",
+  "id": "magniswerfer/shelfsync",
+  "old": []
+ },
+ "R_kgDOVNdBhg": {
+  "base": "apastuszak/pbpowersettings",
+  "id": "apastuszak/pbpowersettings",
+  "old": []
+ },
+ "R_kgDOVNtyFg": {
+  "base": "raymond-exe/koprinter",
+  "id": "raymond-exe/koprinter",
+  "old": []
+ },
+ "R_kgDOVO7efQ": {
+  "base": "stevenzamora1/reading-log",
+  "id": "stevenzamora1/reading-log",
+  "old": []
+ },
+ "R_kgDOVOFYfg": {
+  "base": "dougneo/tabnews_kindle",
+  "id": "dougneo/tabnews_kindle",
+  "old": []
+ },
+ "R_kgDOVOM9kQ": {
+  "base": "digitalpalidictionary/dpd-koreader",
+  "id": "digitalpalidictionary/dpd-koreader",
+  "old": []
+ },
+ "R_kgDOVOauyQ": {
+  "base": "laosongi/calendarsleepscreen",
+  "id": "laosongi/calendarsleepscreen",
+  "old": []
+ },
+ "R_kgDOVOo2Pw": {
+  "base": "fenny013/fan",
+  "id": "fenny013/fan",
+  "old": []
+ },
+ "R_kgDOVPFzPg": {
+  "base": "yumanuralfath/kolibri",
+  "id": "yumanuralfath/kolibri",
+  "old": []
+ },
+ "R_kgDOVQ7Wcw": {
+  "base": "li-junlei/komikku",
+  "id": "li-junlei/komikku",
+  "old": []
+ },
+ "R_kgDOVQK-Sg": {
+  "base": "auri3l/calibreorganizer",
+  "id": "auri3l/calibreorganizer",
+  "old": []
+ },
+ "R_kgDOVQP-UA": {
+  "base": "unneao/huaweieink",
+  "id": "unneao/huaweieink",
+  "old": []
+ },
+ "R_kgDOVQRP5Q": {
+  "base": "ghepting/shelfspace",
+  "id": "ghepting/shelfspace",
+  "old": []
+ },
+ "R_kgDOVQRdFg": {
+  "base": "ellipticalshadowfax/openaiclient",
+  "id": "ellipticalshadowfax/openaiclient",
+  "old": []
+ },
+ "R_kgDOVQVE9Q": {
+  "base": "m-tky/yomitan",
+  "id": "m-tky/yomitan",
+  "old": []
+ },
+ "R_kgDOVQXjyA": {
+  "base": "eszn/paperboy",
+  "id": "eszn/paperboy",
+  "old": []
+ },
+ "R_kgDOVQXpjQ": {
+  "base": "tim-mer/hello",
+  "id": "tim-mer/hello",
+  "old": []
+ },
+ "R_kgDOVQijlQ": {
+  "base": "pihokkerr/inksurf",
+  "id": "pihokkerr/inksurf",
+  "old": []
+ },
+ "R_kgDOVQz1sw": {
+  "base": "ankiotomas/ko-pageturner",
+  "id": "ankiotomas/ko-pageturner",
+  "old": []
+ },
+ "R_kgDOVRFiNw": {
+  "base": "bvdr/folio-koreader",
+  "id": "bvdr/folio-koreader",
+  "old": []
+ },
+ "R_kgDOVRHFtQ": {
+  "base": "manxiangtas/classicui",
+  "id": "manxiangtas/classicui",
+  "old": []
+ },
+ "R_kgDOVRVgNA": {
+  "base": "midshipmanorg/btremote",
+  "id": "midshipmanorg/btremote",
+  "old": []
+ },
+ "R_kgDOVRbGsg": {
+  "base": "oscargull/multisync-progress",
+  "id": "oscargull/multisync-progress",
+  "old": []
+ },
+ "R_kgDOVRmb-g": {
+  "base": "seshakiran/kindlefetch",
+  "id": "seshakiran/kindlefetch",
+  "old": []
+ },
+ "R_kgDOVSNlrA": {
+  "base": "9gcity/mtglife",
+  "id": "9gcity/mtglife",
+  "old": []
+ },
+ "R_kgDOVStArg": {
+  "base": "cethap/rosario",
+  "id": "cethap/rosario",
+  "old": []
+ },
+ "R_kgDOVSvZFw": {
+  "base": "thepixelpro366/bookorbit-dashboard",
+  "id": "thepixelpro366/bookorbit-dashboard",
+  "old": []
+ },
+ "R_kgDOVT6bHQ": {
+  "base": "adamboutcher/kofever",
+  "id": "adamboutcher/kofever",
+  "old": []
+ },
+ "R_kgDOVT7EXA": {
+  "base": "cethap/oraciones",
+  "id": "cethap/oraciones",
+  "old": []
+ },
+ "R_kgDOVThtNQ": {
+  "base": "w-874/minimalui",
+  "id": "w-874/minimalui",
+  "old": []
+ },
+ "R_kgDOVTiImA": {
+  "base": "ufoalastor/koreader_picayomi",
+  "id": "ufoalastor/koreader_picayomi",
+  "old": []
+ },
+ "R_kgDOVU-utw": {
+  "base": "mcp20091/kindle-koreader-apps",
+  "id": "mcp20091/kindle-koreader-apps",
+  "old": []
+ },
+ "R_kgDOVU8VFw": {
+  "base": "cisidro93/kindle-sync",
+  "id": "cisidro93/kindle-sync",
+  "old": []
+ },
+ "R_kgDOVUcJxw": {
+  "base": "appy013-tdl/watersort",
+  "id": "appy013-tdl/watersort",
+  "old": []
+ },
+ "R_kgDOVUgrXw": {
+  "base": "emirertorer/cyberui",
+  "id": "emirertorer/cyberui",
+  "old": []
+ },
+ "R_kgDOVUuXKw": {
+  "base": "no39utopia/tap_to_top",
+  "id": "no39utopia/tap_to_top",
+  "old": []
+ },
+ "R_kgDOVVGhdw": {
+  "base": "orkunseyman/koplay",
+  "id": "orkunseyman/koplay",
+  "old": []
+ },
+ "R_kgDOVVZOMA": {
+  "base": "pad-mac/zoterosync-koplugin",
+  "id": "pad-mac/zoterosync-koplugin",
+  "old": []
+ },
+ "R_kgDOVVZvYA": {
+  "base": "pad-mac/newsreader-koplugin",
+  "id": "pad-mac/newsreader-koplugin",
+  "old": []
+ },
+ "R_kgDOVVeFOQ": {
+  "base": "javiclement/storykore-koplugin",
+  "id": "javiclement/storykore-koplugin",
+  "old": []
+ },
+ "R_kgDOVVxf3A": {
+  "base": "mitokm/kobo-sage-clock",
+  "id": "mitokm/kobo-sage-clock",
+  "old": []
+ },
+ "R_kgDOVW04ig": {
+  "base": "jouskaio/babel",
+  "id": "jouskaio/babel",
+  "old": []
+ },
+ "R_kgDOVW0zIg": {
+  "base": "guillaume-elambert/mdns",
+  "id": "guillaume-elambert/mdns",
+  "old": []
+ },
+ "R_kgDOVW4aBg": {
+  "base": "sandarulj/koreader-authorinfo",
+  "id": "sandarulj/koreader-authorinfo",
+  "old": []
+ },
+ "R_kgDOVW7lxg": {
+  "base": "beuself/readingreceipt",
+  "id": "beuself/readingreceipt",
+  "old": []
+ },
+ "R_kgDOVW_w-A": {
+  "base": "kon3gor/tailscale-koplugin",
+  "id": "kon3gor/tailscale-koplugin",
+  "old": []
+ },
+ "R_kgDOVWavcQ": {
+  "base": "mitokm/koreader-bigmenu",
+  "id": "mitokm/koreader-bigmenu",
+  "old": []
+ },
+ "R_kgDOVXC6Ow": {
+  "base": "glaucon1984/pbfixes",
+  "id": "glaucon1984/pbfixes",
+  "old": []
+ },
+ "R_kgDOVXG9Tg": {
+  "base": "akendrick/goreader",
+  "id": "akendrick/goreader",
+  "old": []
+ },
+ "R_kgDOVXVE7g": {
+  "base": "jopidovba-a11y/flybreak",
+  "id": "jopidovba-a11y/flybreak",
+  "old": []
+ },
+ "R_kgDOVXZG2A": {
+  "base": "manzoliw/orca",
+  "id": "manzoliw/orca",
+  "old": []
+ },
+ "R_kgDOVXe37Q": {
+  "base": "thenicksanchez/spotlight",
+  "id": "thenicksanchez/spotlight",
+  "old": []
+ },
+ "R_kgDOVY8gwg": {
+  "base": "groove-dharma/kairos-tts-koplugin",
+  "id": "groove-dharma/kairos-tts-koplugin",
+  "old": []
+ },
+ "R_kgDOVYCKkg": {
+  "base": "sas-web/suwayomi-koreader",
+  "id": "sas-web/suwayomi-koreader",
+  "old": []
+ },
+ "R_kgDOVYHFWg": {
+  "base": "cporcellijr/bridgesync",
+  "id": "cporcellijr/bridgesync",
+  "old": []
+ },
+ "R_kgDOVYfRDQ": {
+  "base": "glaucon1984/standbycover",
+  "id": "glaucon1984/standbycover",
+  "old": []
+ },
+ "R_kgDOVYzOeQ": {
+  "base": "fightingjoey/kremote",
+  "id": "fightingjoey/kremote",
+  "old": []
+ },
+ "R_kgDOVZ3iQw": {
+  "base": "lautaroelkin/kikomescrubber",
+  "id": "lautaroelkin/kikomescrubber",
+  "old": []
+ },
+ "R_kgDOVZcQew": {
+  "base": "harshvardhaniimi/woodland-journal",
+  "id": "harshvardhaniimi/woodland-journal",
+  "old": []
+ },
+ "R_kgDOVZu-yQ": {
+  "base": "josiahdunn97/sshclient",
+  "id": "josiahdunn97/sshclient",
+  "old": []
+ },
+ "R_kgDOV_0H5g": {
+  "base": "madskittles/airead",
+  "id": "madskittles/airead",
+  "old": []
+ },
+ "R_kgDOV_cdXA": {
+  "base": "constasj/acanthis-koplugin",
+  "id": "constasj/acanthis-koplugin",
+  "old": []
+ },
+ "R_kgDOV_f4KA": {
+  "base": "rodrickrk/kinda",
+  "id": "rodrickrk/kinda",
+  "old": []
+ },
+ "R_kgDOV_uUeQ": {
+  "base": "kiker-innovations/arborr-kindle",
+  "id": "kiker-innovations/arborr-kindle",
+  "old": []
+ },
+ "R_kgDOVaGdsw": {
+  "base": "hytaoist/macintosh1984",
+  "id": "hytaoist/macintosh1984",
+  "old": []
+ },
+ "R_kgDOVadOmw": {
+  "base": "sasalinlin/readingbuddy",
+  "id": "sasalinlin/readingbuddy",
+  "old": []
+ },
+ "R_kgDOVadw5Q": {
+  "base": "reinowis/readerbrowser",
+  "id": "reinowis/readerbrowser",
+  "old": []
+ },
+ "R_kgDOVakoSA": {
+  "base": "stream-l/koreader-quotecard",
+  "id": "stream-l/koreader-quotecard",
+  "old": []
+ },
+ "R_kgDOVb8Bag": {
+  "base": "kmfrick/internazionale",
+  "id": "kmfrick/internazionale",
+  "old": []
+ },
+ "R_kgDOVbIwXQ": {
+  "base": "hmcneill46/kodrop",
+  "id": "hmcneill46/kodrop",
+  "old": []
+ },
+ "R_kgDOVcADSg": {
+  "base": "dhhp2k1/sendtophone",
+  "id": "dhhp2k1/sendtophone",
+  "old": []
+ },
+ "R_kgDOVcEy8w": {
+  "base": "dev-adribot/discord",
+  "id": "dev-adribot/discord",
+  "old": []
+ },
+ "R_kgDOVcLNyw": {
+  "base": "thepixelpro366/chessuite",
+  "id": "thepixelpro366/chessuite",
+  "old": []
+ },
+ "R_kgDOVcLf6g": {
+  "base": "victorchauvet31-beep/halfpageturn",
+  "id": "victorchauvet31-beep/halfpageturn",
+  "old": []
+ },
+ "R_kgDOVcR-bg": {
+  "base": "glaucon1984/pbposition",
+  "id": "glaucon1984/pbposition",
+  "old": []
+ },
+ "R_kgDOVcSTIw": {
+  "base": "voantony/koreader-library-gui",
+  "id": "voantony/koreader-library-gui",
+  "old": []
+ },
+ "R_kgDOVcWFEA": {
+  "base": "lskupincardosa/wookieepedia",
+  "id": "lskupincardosa/wookieepedia",
+  "old": []
+ },
+ "R_kgDOVc_YJA": {
+  "base": "joey5403/mimo-tts",
+  "id": "joey5403/mimo-tts",
+  "old": []
+ },
+ "R_kgDOVdACwg": {
+  "base": "t2ym5u/aquarium",
+  "id": "t2ym5u/aquarium",
+  "old": []
+ },
+ "R_kgDOVdAEcg": {
+  "base": "t2ym5u/magnets",
+  "id": "t2ym5u/magnets",
+  "old": []
+ },
+ "R_kgDOVdAF3g": {
+  "base": "t2ym5u/netwalk",
+  "id": "t2ym5u/netwalk",
+  "old": []
+ },
+ "R_kgDOVdAFJg": {
+  "base": "t2ym5u/dominosa",
+  "id": "t2ym5u/dominosa",
+  "old": []
+ },
+ "R_kgDOVdAGmg": {
+  "base": "t2ym5u/lightsout",
+  "id": "t2ym5u/lightsout",
+  "old": []
+ },
+ "R_kgDOVdAH5g": {
+  "base": "t2ym5u/spellingbee",
+  "id": "t2ym5u/spellingbee",
+  "old": []
+ },
+ "R_kgDOVdAHOw": {
+  "base": "t2ym5u/signpost",
+  "id": "t2ym5u/signpost",
+  "old": []
+ },
+ "R_kgDOVdAIjA": {
+  "base": "t2ym5u/tsumego",
+  "id": "t2ym5u/tsumego",
+  "old": []
+ },
+ "R_kgDOVdAJ5A": {
+  "base": "t2ym5u/morris",
+  "id": "t2ym5u/morris",
+  "old": []
+ },
+ "R_kgDOVdAJNw": {
+  "base": "t2ym5u/awale",
+  "id": "t2ym5u/awale",
+  "old": []
+ },
+ "R_kgDOVdAKeQ": {
+  "base": "t2ym5u/dotsandboxes",
+  "id": "t2ym5u/dotsandboxes",
+  "old": []
+ },
+ "R_kgDOVdALIg": {
+  "base": "t2ym5u/hex",
+  "id": "t2ym5u/hex",
+  "old": []
+ },
+ "R_kgDOVdALxA": {
+  "base": "t2ym5u/yahtzee",
+  "id": "t2ym5u/yahtzee",
+  "old": []
+ },
+ "R_kgDOVdAMaw": {
+  "base": "t2ym5u/farkle",
+  "id": "t2ym5u/farkle",
+  "old": []
+ },
+ "R_kgDOVdD-8w": {
+  "base": "theusmaoliveiras/silverfish",
+  "id": "theusmaoliveiras/silverfish",
+  "old": []
+ },
+ "R_kgDOVdD0Og": {
+  "base": "t2ym5u/mosaic",
+  "id": "t2ym5u/mosaic",
+  "old": []
+ },
+ "R_kgDOVdDwwA": {
+  "base": "t2ym5u/lits",
+  "id": "t2ym5u/lits",
+  "old": []
+ },
+ "R_kgDOVdDxuw": {
+  "base": "t2ym5u/norinori",
+  "id": "t2ym5u/norinori",
+  "old": []
+ },
+ "R_kgDOVdDyiQ": {
+  "base": "t2ym5u/heyawake",
+  "id": "t2ym5u/heyawake",
+  "old": []
+ },
+ "R_kgDOVdDzYA": {
+  "base": "t2ym5u/tracks",
+  "id": "t2ym5u/tracks",
+  "old": []
+ },
+ "R_kgDOVdITRQ": {
+  "base": "t2ym5u/bookdrop",
+  "id": "t2ym5u/bookdrop",
+  "old": []
+ },
+ "R_kgDOVdIcOQ": {
+  "base": "oauei/bookshelf-hybrid",
+  "id": "oauei/bookshelf-hybrid",
+  "old": []
+ },
+ "R_kgDOVdIe5A": {
+  "base": "oauei/kokomga-bookshelf-bridge",
+  "id": "oauei/kokomga-bookshelf-bridge",
+  "old": []
+ },
+ "R_kgDOVdIiFA": {
+  "base": "oauei/boox-cover-sync",
+  "id": "oauei/boox-cover-sync",
+  "old": []
+ },
+ "R_kgDOVdTEtQ": {
+  "base": "t2ym5u/undercover",
+  "id": "t2ym5u/undercover",
+  "old": []
+ },
+ "R_kgDOVdTFmA": {
+  "base": "t2ym5u/werewolf",
+  "id": "t2ym5u/werewolf",
+  "old": []
+ },
+ "R_kgDOVdTGdg": {
+  "base": "t2ym5u/codewords",
+  "id": "t2ym5u/codewords",
+  "old": []
+ },
+ "R_kgDOVdTHWA": {
+  "base": "t2ym5u/whoami",
+  "id": "t2ym5u/whoami",
+  "old": []
+ },
+ "R_kgDOVdTIPA": {
+  "base": "t2ym5u/categories",
+  "id": "t2ym5u/categories",
+  "old": []
+ },
+ "R_kgDOVdTJJQ": {
+  "base": "t2ym5u/threerounds",
+  "id": "t2ym5u/threerounds",
+  "old": []
+ },
+ "R_kgDOVdTK1w": {
+  "base": "t2ym5u/liarsdice",
+  "id": "t2ym5u/liarsdice",
+  "old": []
+ },
+ "R_kgDOVdTKDg": {
+  "base": "t2ym5u/estimation",
+  "id": "t2ym5u/estimation",
+  "old": []
+ },
+ "R_kgDOVdTLmg": {
+  "base": "t2ym5u/partyquestions",
+  "id": "t2ym5u/partyquestions",
+  "old": []
+ },
+ "R_kgDOVdTMjQ": {
+  "base": "t2ym5u/textadventure",
+  "id": "t2ym5u/textadventure",
+  "old": []
+ },
+ "R_kgDOVdTNTw": {
+  "base": "t2ym5u/gamebook",
+  "id": "t2ym5u/gamebook",
+  "old": []
+ },
+ "R_kgDOVdTO0A": {
+  "base": "moopoint-dev/mdict",
+  "id": "moopoint-dev/mdict",
+  "old": []
+ },
+ "R_kgDOVdTOKA": {
+  "base": "t2ym5u/detective",
+  "id": "t2ym5u/detective",
+  "old": []
+ },
+ "R_kgDOVdTO_Q": {
+  "base": "t2ym5u/fireworks",
+  "id": "t2ym5u/fireworks",
+  "old": []
+ },
+ "R_kgDOVdU6pw": {
+  "base": "t2ym5u/passeword",
+  "id": "t2ym5u/passeword",
+  "old": []
+ },
+ "R_kgDOVdWr-g": {
+  "base": "t2ym5u/wordpyramid",
+  "id": "t2ym5u/wordpyramid",
+  "old": []
+ },
+ "R_kgDOVd_w-Q": {
+  "base": "mzimandl/songbook",
+  "id": "mzimandl/songbook",
+  "old": []
+ },
+ "R_kgDOVdgGOQ": {
+  "base": "anotherroot/todoist",
+  "id": "anotherroot/todoist",
+  "old": []
+ },
+ "R_kgDOVdh6sg": {
+  "base": "seshakiran/pagescribe",
+  "id": "seshakiran/pagescribe",
+  "old": []
+ },
+ "R_kgDOVdjXNQ": {
+  "base": "seshakiran/dictionary-audio",
+  "id": "seshakiran/dictionary-audio",
+  "old": []
+ },
+ "R_kgDOVdwQEw": {
+  "base": "bitesized/betterlibrary",
+  "id": "bitesized/betterlibrary",
+  "old": []
+ },
+ "R_kgDOVe08UQ": {
+  "base": "nnccii/suguruplus",
+  "id": "nnccii/suguruplus",
+  "old": []
+ },
+ "R_kgDOVe9NmQ": {
+  "base": "unending4459/usbms-k4",
+  "id": "unending4459/usbms-k4",
+  "old": []
+ },
+ "R_kgDOVeBzIw": {
+  "base": "freeadf9b/kindleclick",
+  "id": "freeadf9b/kindleclick",
+  "old": []
+ },
+ "R_kgDOVeEFpQ": {
+  "base": "pnhuy/cas",
+  "id": "pnhuy/cas",
+  "old": []
+ },
+ "R_kgDOVeFAWg": {
+  "base": "kageetai/readwisebooks",
+  "id": "kageetai/readwisebooks",
+  "old": []
+ },
+ "R_kgDOVeNsTw": {
+  "base": "finlater/tomato",
+  "id": "finlater/tomato",
+  "old": []
+ },
+ "R_kgDOVelScg": {
+  "base": "craftwork2720/mupdftwopage",
+  "id": "craftwork2720/mupdftwopage",
+  "old": []
+ },
+ "R_kgDOVf1L1w": {
+  "base": "t2ym5u/trafficjam",
+  "id": "t2ym5u/trafficjam",
+  "old": []
+ },
+ "R_kgDOVfBx8g": {
+  "base": "lana-code3/koreader-genre-filter",
+  "id": "lana-code3/koreader-genre-filter",
+  "old": []
+ },
+ "R_kgDOVfD9kQ": {
+  "base": "fjordmaage/chaptergen",
+  "id": "fjordmaage/chaptergen",
+  "old": []
+ },
+ "R_kgDOVfSK3Q": {
+  "base": "iketsuki/textreflow",
+  "id": "iketsuki/textreflow",
+  "old": []
+ },
+ "R_kgDOVfXsaA": {
+  "base": "medio4/kobo-webbrowser",
+  "id": "medio4/kobo-webbrowser",
+  "old": []
+ },
+ "R_kgDOVgItBQ": {
+  "base": "genrudko/alreaderbridge",
+  "id": "genrudko/alreaderbridge",
+  "old": []
+ },
+ "R_kgDOVgPwZA": {
+  "base": "t2ym5u/chesspuzzles",
+  "id": "t2ym5u/chesspuzzles",
+  "old": []
+ },
+ "R_kgDOVgPxeQ": {
+  "base": "t2ym5u/klotski",
+  "id": "t2ym5u/klotski",
+  "old": []
+ },
+ "R_kgDOVgPykw": {
+  "base": "t2ym5u/pegsolitaire",
+  "id": "t2ym5u/pegsolitaire",
+  "old": []
+ },
+ "R_kgDOVgPzpg": {
+  "base": "t2ym5u/mahjong",
+  "id": "t2ym5u/mahjong",
+  "old": []
+ },
+ "R_kgDOVgTJDQ": {
+  "base": "denmaier/netbird",
+  "id": "denmaier/netbird",
+  "old": []
+ },
+ "R_kgDOVgdDPg": {
+  "base": "shiori-koreader/mecbook",
+  "id": "shiori-koreader/mecbook",
+  "old": []
+ },
+ "R_kgDOVgm9Og": {
+  "base": "federico1176-wq/bookshelf_mascota",
+  "id": "federico1176-wq/bookshelf_mascota",
+  "old": []
+ },
+ "R_kgDOVgyAPw": {
+  "base": "rmmr111/capitulares",
+  "id": "rmmr111/capitulares",
+  "old": []
+ },
+ "R_kgDOVgz9Ww": {
+  "base": "gh9518/txt2epub",
+  "id": "gh9518/txt2epub",
+  "old": []
+ },
+ "R_kgDOVh36pQ": {
+  "base": "gallowsdove/ao3lib",
+  "id": "gallowsdove/ao3lib",
+  "old": []
+ },
+ "R_kgDOVhGfWA": {
+  "base": "iamzhangjinpeng/liuju",
+  "id": "iamzhangjinpeng/liuju",
+  "old": []
+ },
+ "R_kgDOVhKzhw": {
+  "base": "iamzhangjinpeng/yiyan",
+  "id": "iamzhangjinpeng/yiyan",
+  "old": []
+ },
+ "R_kgDOVhXS8Q": {
+  "base": "sirsharanchakradhar/koreader-navidrome-player",
+  "id": "sirsharanchakradhar/koreader-navidrome-player",
+  "old": []
+ },
+ "R_kgDOVhYbdw": {
+  "base": "kar1walsh/chapter_summariser",
+  "id": "kar1walsh/chapter_summariser",
+  "old": []
+ },
+ "R_kgDOVhdOHA": {
+  "base": "sirsharanchakradhar/koreader-home-screen",
+  "id": "sirsharanchakradhar/koreader-home-screen",
+  "old": []
+ },
+ "R_kgDOVhfSxw": {
+  "base": "xmb03/kolumen",
+  "id": "xmb03/kolumen",
+  "old": []
+ },
+ "R_kgDOVhjF8w": {
+  "base": "mrhrtz/marumanga",
+  "id": "mrhrtz/marumanga",
+  "old": []
+ },
+ "R_kgDOVhskSg": {
+  "base": "t2ym5u/quickcalc",
+  "id": "t2ym5u/quickcalc",
+  "old": []
+ },
+ "R_kgDOVhslTA": {
+  "base": "t2ym5u/converter",
+  "id": "t2ym5u/converter",
+  "old": []
+ },
+ "R_kgDOVhsmKQ": {
+  "base": "t2ym5u/scoresheet",
+  "id": "t2ym5u/scoresheet",
+  "old": []
+ },
+ "R_kgDOVhsnNQ": {
+  "base": "t2ym5u/randomizer",
+  "id": "t2ym5u/randomizer",
+  "old": []
+ },
+ "R_kgDOVhsoEw": {
+  "base": "t2ym5u/stopwatch",
+  "id": "t2ym5u/stopwatch",
+  "old": []
+ },
+ "R_kgDOVhso_A": {
+  "base": "t2ym5u/almanac",
+  "id": "t2ym5u/almanac",
+  "old": []
+ },
+ "R_kgDOVhsp6Q": {
+  "base": "t2ym5u/reference",
+  "id": "t2ym5u/reference",
+  "old": []
+ },
+ "R_kgDOVhyLbg": {
+  "base": "songbachhoang/afterword",
+  "id": "songbachhoang/afterword",
+  "old": []
+ },
+ "R_kgDOVi3aBw": {
+  "base": "beater-studios/vocabulo_game",
+  "id": "beater-studios/vocabulo_game",
+  "old": []
+ },
+ "R_kgDOVi6BAg": {
+  "base": "navidard/glossator",
+  "id": "navidard/glossator",
+  "old": []
+ },
+ "R_kgDOViIP1g": {
+  "base": "vishnumad/automargin",
+  "id": "vishnumad/automargin",
+  "old": []
+ },
+ "R_kgDOVieDPw": {
+  "base": "proairos/wordahead",
+  "id": "proairos/wordahead",
+  "old": []
+ },
+ "R_kgDOVihZdQ": {
+  "base": "mzimandl/battleshipswifi",
+  "id": "mzimandl/battleshipswifi",
+  "old": []
+ },
+ "R_kgDOVityCw": {
+  "base": "beater-studios/sindico_game",
+  "id": "beater-studios/sindico_game",
+  "old": []
+ },
+ "R_kgDOVj3KgA": {
+  "base": "mzimandl/backgammonwifi",
+  "id": "mzimandl/backgammonwifi",
+  "old": []
+ },
+ "R_kgDOVjLYbg": {
+  "base": "davydmaker/book_rewind",
+  "id": "davydmaker/book_rewind",
+  "old": []
+ },
+ "R_kgDOVjMrkA": {
+  "base": "craftwork2720/dufs",
+  "id": "craftwork2720/dufs",
+  "old": []
+ },
+ "R_kgDOVjNOYQ": {
+  "base": "jopidovba-a11y/obscurus",
+  "id": "jopidovba-a11y/obscurus",
+  "old": []
+ },
+ "R_kgDOVjXjfA": {
+  "base": "shiori-koreader/yomimon",
+  "id": "shiori-koreader/yomimon",
+  "old": []
+ },
+ "R_kgDOVj_A5A": {
+  "base": "captaincamin/kanban",
+  "id": "captaincamin/kanban",
+  "old": []
+ },
+ "R_kgDOVjkvqw": {
+  "base": "wj-fr/bionic",
+  "id": "wj-fr/bionic",
+  "old": []
+ },
+ "R_kgDOVkDSCg": {
+  "base": "yyyaniv/prayer-service",
+  "id": "yyyaniv/prayer-service",
+  "old": []
+ },
+ "R_kgDOVkMxPA": {
+  "base": "davydmaker/book_drop",
+  "id": "davydmaker/book_drop",
+  "old": []
+ },
+ "R_kgDOVkOxJg": {
+  "base": "anamolia/koreader-calibre-keepawake",
+  "id": "anamolia/koreader-calibre-keepawake",
+  "old": []
+ },
+ "R_kgDOVkPMuQ": {
+  "base": "theryanmc/kodevicesync",
+  "id": "theryanmc/kodevicesync",
+  "old": []
+ },
+ "R_kgDOVkelxA": {
+  "base": "jopidovba-a11y/whoisx",
+  "id": "jopidovba-a11y/whoisx",
+  "old": []
+ },
+ "R_kgDOVkmw_g": {
+  "base": "mewforest/gdriveshelf",
+  "id": "mewforest/gdriveshelf",
+  "old": []
+ },
+ "R_kgDOVkpIVw": {
+  "base": "mlnunes/koreader-podcast-player",
+  "id": "mlnunes/koreader-podcast-player",
+  "old": []
+ },
+ "R_kgDOVkuOVw": {
+  "base": "browntigerz/orbitshelf",
+  "id": "browntigerz/orbitshelf",
+  "old": []
+ },
+ "R_kgDOVky5Xw": {
+  "base": "hytaoist/windows98",
+  "id": "hytaoist/windows98",
+  "old": []
+ },
+ "R_kgDOVl0eBQ": {
+  "base": "junhma/korean",
+  "id": "junhma/korean",
+  "old": []
+ },
+ "R_kgDOVl2qfw": {
+  "base": "kolibby/kolibby",
+  "id": "kolibby/kolibby",
+  "old": []
+ },
+ "R_kgDOVl9rOQ": {
+  "base": "harrysuen626/linguacompanion",
+  "id": "harrysuen626/linguacompanion",
+  "old": []
+ },
+ "R_kgDOVlJ9HQ": {
+  "base": "mooocow124/framework",
+  "id": "mooocow124/framework",
+  "old": []
+ },
+ "R_kgDOVlKy4w": {
+  "base": "mlnunes/free90mib",
+  "id": "mlnunes/free90mib",
+  "old": []
+ },
+ "R_kgDOVlQVwg": {
+  "base": "ivo-hr/apikomicreader",
+  "id": "ivo-hr/apikomicreader",
+  "old": []
+ },
+ "R_kgDOVlZ_vQ": {
+  "base": "franud/estante",
+  "id": "franud/estante",
+  "old": []
+ },
+ "R_kgDOVlaAQw": {
+  "base": "franud/ventana",
+  "id": "franud/ventana",
+  "old": []
+ },
+ "R_kgDOVlxODw": {
+  "base": "beater-studios/ink_knight",
+  "id": "beater-studios/ink_knight",
+  "old": []
+ },
+ "R_kgDOVm55UQ": {
+  "base": "iamzhangjinpeng/onepage",
+  "id": "iamzhangjinpeng/onepage",
+  "old": []
+ },
+ "R_kgDOVmHeyg": {
+  "base": "eznas/vterm",
+  "id": "eznas/vterm",
+  "old": []
+ },
+ "R_kgDOVmRxgg": {
+  "base": "ioannde/kindle-yaknigi-client",
+  "id": "ioannde/kindle-yaknigi-client",
+  "old": []
+ },
+ "R_kgDOVmrpmg": {
+  "base": "szxypi/weread",
+  "id": "szxypi/weread",
+  "old": []
+ },
+ "R_kgDOVmsTvA": {
+  "base": "mm0x1/readhouse",
+  "id": "mm0x1/readhouse",
+  "old": []
+ },
+ "R_kgDOVmuVvg": {
+  "base": "beater-studios/warmer_game",
+  "id": "beater-studios/warmer_game",
+  "old": []
+ },
+ "R_kgDOVmvXow": {
+  "base": "dukko/quickmenu_bookorbit",
+  "id": "dukko/quickmenu_bookorbit",
+  "old": []
+ },
+ "R_kgDOVmvYRw": {
+  "base": "dukko/quickmenu_bookshelf",
+  "id": "dukko/quickmenu_bookshelf",
+  "old": []
+ },
+ "R_kgDOVnJgsg": {
+  "base": "atelier-recherche/koreaderhistory",
+  "id": "atelier-recherche/koreaderhistory",
+  "old": []
+ },
+ "R_kgDOVnO2cQ": {
+  "base": "atelier-recherche/koreader-multibook",
+  "id": "atelier-recherche/koreader-multibook",
+  "old": []
+ },
+ "R_kgDOVnOfeg": {
+  "base": "atelier-recherche/koreader-autorotate",
+  "id": "atelier-recherche/koreader-autorotate",
+  "old": []
+ },
+ "R_kgDOVnOw5g": {
+  "base": "alocan2002/moodlesync",
+  "id": "alocan2002/moodlesync",
+  "old": []
+ },
+ "R_kgDOVnVAgQ": {
+  "base": "ratherdashing/murdoku",
+  "id": "ratherdashing/murdoku",
+  "old": []
+ },
+ "R_kgDOVo-uPA": {
+  "base": "jmixson/bulkprogresssync",
+  "id": "jmixson/bulkprogresssync",
+  "old": []
+ },
+ "R_kgDOVo1Asg": {
+  "base": "blizhan/magpie",
+  "id": "blizhan/magpie",
+  "old": []
+ },
+ "R_kgDOVoWOzA": {
+  "base": "pirafrank/arxiv",
+  "id": "pirafrank/arxiv",
+  "old": []
+ },
+ "R_kgDOVoecZg": {
+  "base": "lara-2-ko/aleph",
+  "id": "lara-2-ko/aleph",
+  "old": []
+ },
+ "R_kgDOVoeyVg": {
+  "base": "oauei/performance-guard",
+  "id": "oauei/performance-guard",
+  "old": []
+ },
+ "R_kgDOVoitaw": {
+  "base": "tvventykeys/focusreader",
+  "id": "tvventykeys/focusreader",
+  "old": []
+ },
+ "R_kgDOVorOrQ": {
+  "base": "speedgp/pluginlauncher",
+  "id": "speedgp/pluginlauncher",
+  "old": []
+ },
+ "R_kgDOVp81oQ": {
+  "base": "taiminator-opds/shelftechui",
+  "id": "taiminator-opds/shelftechui",
+  "old": []
+ },
+ "R_kgDOVpC3yw": {
+  "base": "heliakos/quickpanel",
+  "id": "heliakos/quickpanel",
+  "old": []
+ },
+ "R_kgDOVpGI2g": {
+  "base": "chmouel/liseur",
+  "id": "chmouel/liseur",
+  "old": []
+ },
+ "R_kgDOVpMPIg": {
+  "base": "emirertorer/solarui",
+  "id": "emirertorer/solarui",
+  "old": []
+ },
+ "R_kgDOVpfEOA": {
+  "base": "scartoon/koreader-chinese-helper",
+  "id": "scartoon/koreader-chinese-helper",
+  "old": []
+ },
+ "R_kgDOVpfp7Q": {
+  "base": "rolschewsky/grimmory-ui",
+  "id": "rolschewsky/grimmory-ui",
+  "old": []
+ },
+ "R_kgDOVpkH-w": {
+  "base": "beater-studios/matkeeper",
+  "id": "beater-studios/matkeeper",
+  "old": []
+ },
+ "R_kgDOVplsGg": {
+  "base": "apastuszak/eightbitdo",
+  "id": "apastuszak/eightbitdo",
+  "old": []
+ },
+ "R_kgDOVpo8UA": {
+  "base": "pierre-x/koprinter",
+  "id": "pierre-x/koprinter",
+  "old": []
+ },
+ "R_kgDOVpuIVQ": {
+  "base": "johnbumstead/kindle-dashboard",
+  "id": "johnbumstead/kindle-dashboard",
+  "old": []
+ },
+ "R_kgDOVpuwUg": {
+  "base": "capoelmate/dndsheet",
+  "id": "capoelmate/dndsheet",
+  "old": []
+ },
+ "R_kgDOVpylnQ": {
+  "base": "beater-studios/catchink",
+  "id": "beater-studios/catchink",
+  "old": []
+ },
+ "R_kgDOVq7uVQ": {
+  "base": "jebbster88/inkaway-xnotes",
+  "id": "jebbster88/inkaway-xnotes",
+  "old": []
+ },
+ "R_kgDOVqYlxg": {
+  "base": "arduinodude456/android",
+  "id": "arduinodude456/android",
+  "old": []
+ },
+ "R_kgDOVqiz9A": {
+  "base": "rmmr111/fbd-koplugin",
+  "id": "rmmr111/fbd-koplugin",
+  "old": []
+ },
+ "R_kgDOVqwY-A": {
+  "base": "gh9518/kofb",
+  "id": "gh9518/kofb",
+  "old": []
+ },
+ "R_kgDOVr4mTw": {
+  "base": "fightme-cmd/fixmyscan",
+  "id": "fightme-cmd/fixmyscan",
+  "old": []
+ },
+ "R_kgDOVr7NQA": {
+  "base": "kageetai/note-templates",
+  "id": "kageetai/note-templates",
+  "old": []
+ },
+ "R_kgDOVr8gpw": {
+  "base": "guitarwag/koreader-nordvpn",
+  "id": "guitarwag/koreader-nordvpn",
+  "old": []
+ },
+ "R_kgDOVrL7OA": {
+  "base": "medio4/powerrescue",
+  "id": "medio4/powerrescue",
+  "old": []
+ },
+ "R_kgDOVrVakg": {
+  "base": "luizfelipe-zip/koreader-ponte-usb",
+  "id": "luizfelipe-zip/koreader-ponte-usb",
+  "old": []
+ },
+ "R_kgDOVrXG0w": {
+  "base": "medio4/quicklight",
+  "id": "medio4/quicklight",
+  "old": []
+ },
+ "R_kgDOVrYxyQ": {
+  "base": "winrich/dashboard",
+  "id": "winrich/dashboard",
+  "old": []
+ },
+ "R_kgDOVrlbww": {
+  "base": "t2ym5u/navalduel",
+  "id": "t2ym5u/navalduel",
+  "old": []
+ },
+ "R_kgDOVrlcnA": {
+  "base": "t2ym5u/spotdiff",
+  "id": "t2ym5u/spotdiff",
+  "old": []
+ },
+ "R_kgDOVrldUg": {
+  "base": "t2ym5u/mazeguide",
+  "id": "t2ym5u/mazeguide",
+  "old": []
+ },
+ "R_kgDOVrld_g": {
+  "base": "t2ym5u/mysteryface",
+  "id": "t2ym5u/mysteryface",
+  "old": []
+ },
+ "R_kgDOVrlexA": {
+  "base": "t2ym5u/stealthsubs",
+  "id": "t2ym5u/stealthsubs",
+  "old": []
+ },
+ "R_kgDOVrlfhA": {
+  "base": "t2ym5u/defuser",
+  "id": "t2ym5u/defuser",
+  "old": []
+ },
+ "R_kgDOVrz3DQ": {
+  "base": "tomoemami/webdav-viewer",
+  "id": "tomoemami/webdav-viewer",
+  "old": []
+ },
+ "R_kgDOVsIPjw": {
+  "base": "brneor/personalinfo",
+  "id": "brneor/personalinfo",
+  "old": []
+ },
+ "R_kgDOVspCiA": {
+  "base": "oauei/boox-refresh-manager",
+  "id": "oauei/boox-refresh-manager",
+  "old": []
+ },
+ "R_kgDOVswnWA": {
+  "base": "shahri7ar/ganjoor-koreader",
+  "id": "shahri7ar/ganjoor-koreader",
+  "old": []
+ },
+ "R_kgDOVt09qw": {
+  "base": "bitesized/manager",
+  "id": "bitesized/manager",
+  "old": []
+ },
+ "R_kgDOVt1oKQ": {
+  "base": "zjsycwmrbig/provider-library-bridge",
+  "id": "zjsycwmrbig/provider-library-bridge",
+  "old": []
+ },
+ "R_kgDOVt4csw": {
+  "base": "zjsycwmrbig/koreader-bupt-login",
+  "id": "zjsycwmrbig/koreader-bupt-login",
+  "old": []
+ },
+ "R_kgDOVtU7SQ": {
+  "base": "ddd2951/whitakerlib-kindle",
+  "id": "ddd2951/whitakerlib-kindle",
+  "old": []
+ },
+ "R_kgDOVtaIfw": {
+  "base": "jaeusamio/popref",
+  "id": "jaeusamio/popref",
+  "old": []
+ },
+ "R_kgDOVteFgQ": {
+  "base": "micheleo/koreader-ipa-overlay",
+  "id": "micheleo/koreader-ipa-overlay",
+  "old": []
+ },
+ "R_kgDOVtiGMg": {
+  "base": "nar-io/localwiki",
+  "id": "nar-io/localwiki",
+  "old": []
+ },
+ "R_kgDOVtlYdw": {
+  "base": "readinpixels/literary-clock",
+  "id": "readinpixels/literary-clock",
+  "old": []
+ },
+ "R_kgDOVttn9Q": {
+  "base": "nar-io/shanshui",
+  "id": "nar-io/shanshui",
+  "old": []
+ },
+ "R_kgDOVu4JQg": {
+  "base": "einklabs/flipside",
+  "id": "einklabs/flipside",
+  "old": []
+ },
+ "R_kgDOVuALYA": {
+  "base": "lamberjoe/booklexicon",
+  "id": "lamberjoe/booklexicon",
+  "old": []
+ },
+ "R_kgDOVuAUJg": {
+  "base": "yasmintazi/gibb",
+  "id": "yasmintazi/gibb",
+  "old": []
+ },
+ "R_kgDOVuAvfA": {
+  "base": "binoy-d/webtoon",
+  "id": "binoy-d/webtoon",
+  "old": []
+ },
+ "R_kgDOVuFn9w": {
+  "base": "hronek/gdriveplus",
+  "id": "hronek/gdriveplus",
+  "old": []
+ },
+ "R_kgDOVuRsYg": {
+  "base": "grubbyfans/pluginsync",
+  "id": "grubbyfans/pluginsync",
+  "old": []
+ },
+ "R_kgDOVudIQg": {
+  "base": "lamberjoe/thoughtfulreading",
+  "id": "lamberjoe/thoughtfulreading",
+  "old": []
+ },
+ "R_kgDOVvHr8Q": {
+  "base": "eznas/imeplus",
+  "id": "eznas/imeplus",
+  "old": []
+ },
+ "R_kgDOVva37Q": {
+  "base": "shyndaliu/kropkisudoku",
+  "id": "shyndaliu/kropkisudoku",
+  "old": []
+ },
+ "R_kgDOVvotyw": {
+  "base": "migpbor/kindle-bt-pageturner",
+  "id": "migpbor/kindle-bt-pageturner",
+  "old": []
+ },
+ "R_kgDOVvpHhw": {
+  "base": "bahadirefeoglu/koreader-backgammon",
+  "id": "bahadirefeoglu/koreader-backgammon",
+  "old": []
+ },
+ "R_kgDOVvqY4g": {
+  "base": "dd-personal/fetchanna",
+  "id": "dd-personal/fetchanna",
+  "old": []
+ },
+ "R_kgDOVw-sLQ": {
+  "base": "kar1walsh/droogtionary",
+  "id": "kar1walsh/droogtionary",
+  "old": []
+ },
+ "R_kgDOVwMKPw": {
+  "base": "rolschewsky/immich-gallery",
+  "id": "rolschewsky/immich-gallery",
+  "old": []
+ },
+ "R_kgDOVwrYZQ": {
+  "base": "jaeusamio/huelens",
+  "id": "jaeusamio/huelens",
+  "old": []
+ },
+ "R_kgDOVwz6pQ": {
+  "base": "felipemarelli/chessboard",
+  "id": "felipemarelli/chessboard",
+  "old": []
+ },
+ "R_kgDOVxGTiQ": {
+  "base": "1gqz/moon-beautify",
+  "id": "1gqz/moon-beautify",
+  "old": []
+ },
+ "R_kgDOVxIRag": {
+  "base": "ghepting/afterword",
+  "id": "ghepting/afterword",
+  "old": []
+ },
+ "R_kgDOVxu14Q": {
+  "base": "zjsycwmrbig/manga-reader-enhancements",
+  "id": "zjsycwmrbig/manga-reader-enhancements",
+  "old": []
+ },
+ "R_kgDOVy502A": {
+  "base": "wblack79/schedulelock",
+  "id": "wblack79/schedulelock",
+  "old": []
+ },
+ "R_kgDOVyZ0QA": {
+  "base": "mehmeteminakkaya/year-in-pages",
+  "id": "mehmeteminakkaya/year-in-pages",
+  "old": []
+ },
+ "R_kgDOVyuR6w": {
+  "base": "bbsteel/localsend-lite",
+  "id": "bbsteel/localsend-lite",
+  "old": []
+ },
+ "R_kgDOVyvqnA": {
+  "base": "impossible-ad587/substack",
+  "id": "impossible-ad587/substack",
+  "old": []
+ },
+ "R_kgDOVyyCcA": {
+  "base": "optimus-ook-prime-gluk/tapsleep",
+  "id": "optimus-ook-prime-gluk/tapsleep",
+  "old": []
+ },
+ "R_kgDOVyyhfg": {
+  "base": "tvventykeys/pocketchess",
+  "id": "tvventykeys/pocketchess",
+  "old": []
+ },
+ "R_kgDOVyz_WA": {
+  "base": "vincenthardouin/pigeon",
+  "id": "vincenthardouin/pigeon",
+  "old": []
+ },
+ "R_kgDOVzICJg": {
+  "base": "pau00x/aire",
+  "id": "pau00x/aire",
+  "old": []
+ },
+ "R_kgDOVzKLhg": {
+  "base": "wolfazzo/koreader-epubeditlite",
+  "id": "wolfazzo/koreader-epubeditlite",
+  "old": []
+ },
+ "R_kgDOVzKoKA": {
+  "base": "anyin233/usbdebug",
+  "id": "anyin233/usbdebug",
+  "old": []
+ },
+ "R_kgDOVzOrTg": {
+  "base": "eznas/imebar",
+  "id": "eznas/imebar",
+  "old": []
+ },
+ "R_kgDOVzSZug": {
+  "base": "kaptancanavar/pencil",
+  "id": "kaptancanavar/pencil",
+  "old": []
+ },
+ "R_kgDOVzVM_A": {
+  "base": "tonybenoy/coverfetch",
+  "id": "tonybenoy/coverfetch",
+  "old": []
+ },
+ "R_kgDOVzVxHQ": {
+  "base": "tonybenoy/smbclient",
+  "id": "tonybenoy/smbclient",
+  "old": []
+ },
+ "R_kgDOVzcOAg": {
+  "base": "tonybenoy/autoorganizer",
+  "id": "tonybenoy/autoorganizer",
+  "old": []
+ },
+ "R_kgDOVzdfPA": {
+  "base": "kopiascsaba/vncoxide",
+  "id": "kopiascsaba/vncoxide",
+  "old": []
+ },
+ "R_kgDOVzobAA": {
+  "base": "misko903/knihovnicek",
+  "id": "misko903/knihovnicek",
+  "old": []
+ },
+ "R_kgDOWA3-cA": {
+  "base": "papa-yoda/bombadil",
+  "id": "papa-yoda/bombadil",
+  "old": []
+ },
+ "R_kgDOWA60-A": {
+  "base": "jperon/gabc",
+  "id": "jperon/gabc",
+  "old": []
+ },
+ "R_kgDOWAAYZw": {
+  "base": "speedgp/onboarder",
+  "id": "speedgp/onboarder",
+  "old": []
+ },
+ "R_kgDOWARxeA": {
+  "base": "danpetrv/lacet",
+  "id": "danpetrv/lacet",
+  "old": []
+ },
+ "R_kgDOWAT0oQ": {
+  "base": "cooperaj/pbui",
+  "id": "cooperaj/pbui",
+  "old": []
+ },
+ "R_kgDOWAV6eg": {
+  "base": "beauxclash/bookorbitstore",
+  "id": "beauxclash/bookorbitstore",
+  "old": []
+ },
+ "R_kgDOWAVTOA": {
+  "base": "beauxclash/bookorbitsync",
+  "id": "beauxclash/bookorbitsync",
+  "old": []
+ },
+ "R_kgDOWAgjOQ": {
+  "base": "lambda3141/dialoguehighlight",
+  "id": "lambda3141/dialoguehighlight",
+  "old": []
+ },
+ "R_kgDOWAi84Q": {
+  "base": "bkruggel/koreader-darker",
+  "id": "bkruggel/koreader-darker",
+  "old": []
+ },
+ "R_kgDOWAmdBQ": {
+  "base": "first-uninteresting-username/pyscratch",
+  "id": "first-uninteresting-username/pyscratch",
+  "old": []
+ },
+ "R_kgDOWAsFug": {
+  "base": "jperon/score",
+  "id": "jperon/score",
+  "old": []
+ },
+ "R_kgDOWAu9GA": {
+  "base": "asuplive/hipda",
+  "id": "asuplive/hipda",
+  "old": []
+ },
+ "R_kgDOWAv33Q": {
+  "base": "speedgp/kindleinbox",
+  "id": "speedgp/kindleinbox",
+  "old": []
+ },
+ "R_kgDOWBAgkg": {
+  "base": "terrenceee/koreader-flomo",
+  "id": "terrenceee/koreader-flomo",
+  "old": []
+ },
+ "R_kgDOWBjm0Q": {
+  "base": "salvatorem-io/gtasks",
+  "id": "salvatorem-io/gtasks",
+  "old": []
+ },
+ "R_kgDOWBs56A": {
+  "base": "felix-95/graspium-koreader",
+  "id": "felix-95/graspium-koreader",
+  "old": []
+ },
+ "R_kgDOWBt8xQ": {
+  "base": "t2ym5u/jigsawsudoku",
+  "id": "t2ym5u/jigsawsudoku",
+  "old": []
+ },
+ "R_kgDOWBt94w": {
+  "base": "t2ym5u/oddevensudoku",
+  "id": "t2ym5u/oddevensudoku",
+  "old": []
+ },
+ "R_kgDOWBt_CA": {
+  "base": "t2ym5u/dotsudoku",
+  "id": "t2ym5u/dotsudoku",
+  "old": []
+ },
+ "R_kgDOWBuAKA": {
+  "base": "t2ym5u/xvsudoku",
+  "id": "t2ym5u/xvsudoku",
+  "old": []
+ },
+ "R_kgDOWBuBNQ": {
+  "base": "t2ym5u/chinesecheckers",
+  "id": "t2ym5u/chinesecheckers",
+  "old": []
+ },
+ "R_kgDOWBuCRA": {
+  "base": "t2ym5u/ygame",
+  "id": "t2ym5u/ygame",
+  "old": []
+ },
+ "R_kgDOWBuDeg": {
+  "base": "t2ym5u/havannah",
+  "id": "t2ym5u/havannah",
+  "old": []
+ },
+ "R_kgDOWC6FHQ": {
+  "base": "eslzzyl/easytier",
+  "id": "eslzzyl/easytier",
+  "old": []
+ },
+ "R_kgDOWCJVfA": {
+  "base": "the-xsx/inkbuddy",
+  "id": "the-xsx/inkbuddy",
+  "old": []
+ },
+ "R_kgDOWCRonQ": {
+  "base": "miraclebanks/orbitloop",
+  "id": "miraclebanks/orbitloop",
+  "old": []
+ },
+ "R_kgDOWCowvg": {
+  "base": "vyasvihaanv-cyber/paperos",
+  "id": "vyasvihaanv-cyber/paperos",
+  "old": []
+ },
+ "R_kgDOWCsebQ": {
+  "base": "helloparthshah/btmedia",
+  "id": "helloparthshah/btmedia",
+  "old": []
+ },
+ "R_kgDOWCzgWA": {
+  "base": "x1y9/games",
+  "id": "x1y9/games",
+  "old": []
+ },
+ "R_kgDOWDByVA": {
+  "base": "pepe-pl/kwordle",
+  "id": "pepe-pl/kwordle",
+  "old": []
+ },
+ "R_kgDOWDTD6A": {
+  "base": "dotmavriq/dialtimer",
+  "id": "dotmavriq/dialtimer",
+  "old": []
+ },
+ "R_kgDOWD_euA": {
+  "base": "lambda3141/offlinexray",
+  "id": "lambda3141/offlinexray",
+  "old": []
+ },
+ "R_kgDOWDbmmQ": {
+  "base": "paranormalm/lincho",
+  "id": "paranormalm/lincho",
+  "old": []
+ },
+ "R_kgDOWDzDHg": {
+  "base": "vyasvihaanv-cyber/gdrivestream",
+  "id": "vyasvihaanv-cyber/gdrivestream",
+  "old": []
+ },
+ "R_kgDOWE24sg": {
+  "base": "danz0rr/brickwild",
+  "id": "danz0rr/brickwild",
+  "old": []
+ },
+ "R_kgDOWEGCdA": {
+  "base": "kovalama/underlex",
+  "id": "kovalama/underlex",
+  "old": []
+ },
+ "R_kgDOWESaMg": {
+  "base": "siklosi/liter",
+  "id": "siklosi/liter",
+  "old": []
+ },
+ "R_kgDOWEWeeg": {
+  "base": "ghepting/bluetooth",
+  "id": "ghepting/bluetooth",
+  "old": []
+ },
+ "R_kgDOWE_Z4w": {
+  "base": "iamzhangjinpeng/bookofanswers",
+  "id": "iamzhangjinpeng/bookofanswers",
+  "old": []
+ },
+ "R_kgDOWEeYKw": {
+  "base": "justifytechexpenses/craft",
+  "id": "justifytechexpenses/craft",
+  "old": []
+ },
+ "R_kgDOWElAJw": {
+  "base": "lambda3141/quickselect",
+  "id": "lambda3141/quickselect",
+  "old": []
+ },
+ "R_kgDOWErX_A": {
+  "base": "paranormalm/gordincho",
+  "id": "paranormalm/gordincho",
+  "old": []
+ },
+ "R_kgDOWEuA4g": {
+  "base": "kh-o/multistats",
+  "id": "kh-o/multistats",
+  "old": []
+ },
+ "R_kgDOWF3V7g": {
+  "base": "hronek/wifisleep",
+  "id": "hronek/wifisleep",
+  "old": []
+ },
+ "R_kgDOWF4WIQ": {
+  "base": "tech0001/codeshape-koreader",
+  "id": "tech0001/codeshape-koreader",
+  "old": []
+ },
+ "R_kgDOWFVXAw": {
+  "base": "k4ttitude/ruledlines",
+  "id": "k4ttitude/ruledlines",
+  "old": []
+ },
+ "R_kgDOWGH1kg": {
+  "base": "myviscariaalc-droid/koshell",
+  "id": "myviscariaalc-droid/koshell",
+  "old": []
+ },
+ "R_kgDOWGRspA": {
+  "base": "iamzhangjinpeng/artistwallpaper",
+  "id": "iamzhangjinpeng/artistwallpaper",
+  "old": []
+ },
+ "R_kgDOWGaktg": {
+  "base": "yuhouhong1981/wordwise-cn",
+  "id": "yuhouhong1981/wordwise-cn",
+  "old": []
+ },
+ "R_kgDOWH8RSg": {
+  "base": "qttc/hardcover-offline-sync",
+  "id": "qttc/hardcover-offline-sync",
+  "old": []
+ },
+ "R_kgDOWHFe7A": {
+  "base": "crosspoint-reader/crosspoint-koreader-plugin",
+  "id": "crosspoint-reader/crosspoint-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOWHYiuQ": {
+  "base": "vishnumad/orbitsync",
+  "id": "vishnumad/orbitsync",
+  "old": []
+ },
+ "R_kgDOWHjP5Q": {
+  "base": "indicreader/gutenberg",
+  "id": "indicreader/gutenberg",
+  "old": []
+ },
+ "R_kgDOWHnOOA": {
+  "base": "indicreader/kotheme",
+  "id": "indicreader/kotheme",
+  "old": []
+ },
+ "R_kgDOWHumoQ": {
+  "base": "zjsycwmrbig/ai-reading-summary",
+  "id": "zjsycwmrbig/ai-reading-summary",
+  "old": []
+ },
+ "R_kgDOWHwcgw": {
+  "base": "itlvd/tangthu",
+  "id": "itlvd/tangthu",
+  "old": []
+ },
+ "R_kgDOWI7vNg": {
+  "base": "liuchao0807/ugnas-koreader",
+  "id": "liuchao0807/ugnas-koreader",
+  "old": []
+ },
+ "R_kgDOWIUnTw": {
+  "base": "opinsky/musescore",
+  "id": "opinsky/musescore",
+  "old": []
+ },
+ "R_kgDOWIZjhw": {
+  "base": "dylan-cairns/koreader-cover-fallback",
+  "id": "dylan-cairns/koreader-cover-fallback",
+  "old": []
+ },
+ "R_kgDOWI_vig": {
+  "base": "0xstillb/ireaderlight",
+  "id": "0xstillb/ireaderlight",
+  "old": []
+ },
+ "R_kgDOWImbKg": {
+  "base": "guaderxx/komail",
+  "id": "guaderxx/komail",
+  "old": []
+ },
+ "R_kgDOWImzoA": {
+  "base": "lis1991/author-today-pbapp",
+  "id": "lis1991/author-today-pbapp",
+  "old": []
+ },
+ "R_kgDOWJCiSg": {
+  "base": "yanmu-666/zhiye",
+  "id": "yanmu-666/zhiye",
+  "old": []
+ },
+ "R_kgDOWJIkdA": {
+  "base": "jperon/boardgames",
+  "id": "jperon/boardgames",
+  "old": []
+ },
+ "R_kgDOWJVfLA": {
+  "base": "asxelot/ondevicetranslate",
+  "id": "asxelot/ondevicetranslate",
+  "old": []
+ },
+ "R_kgDOWJXeEA": {
+  "base": "muazt/koreader-bluetooth-remote",
+  "id": "muazt/koreader-bluetooth-remote",
+  "old": []
+ },
+ "R_kgDOWJZg1A": {
+  "base": "first-uninteresting-username/mathpad",
+  "id": "first-uninteresting-username/mathpad",
+  "old": []
+ },
+ "R_kgDOWJerow": {
+  "base": "8bither0/borrowbox",
+  "id": "8bither0/borrowbox",
+  "old": []
+ },
+ "R_kgDOWJmP6w": {
+  "base": "zahintapadar/cyrisia",
+  "id": "zahintapadar/cyrisia",
+  "old": []
+ },
+ "R_kgDOWK7eXw": {
+  "base": "wbh1/readwise-books",
+  "id": "wbh1/readwise-books",
+  "old": []
+ },
+ "R_kgDOWKOYpQ": {
+  "base": "kadaliao/wereader",
+  "id": "kadaliao/wereader",
+  "old": []
+ },
+ "R_kgDOWKXcPQ": {
+  "base": "craftwork2720/magnifier",
+  "id": "craftwork2720/magnifier",
+  "old": []
+ },
+ "R_kgDOWKqpxQ": {
+  "base": "ihton/kobosync",
+  "id": "ihton/kobosync",
+  "old": []
+ },
+ "R_kgDOWKsScA": {
+  "base": "alexanderwilsoniet/mangaenhanced",
+  "id": "alexanderwilsoniet/mangaenhanced",
+  "old": []
+ },
+ "R_kgDOWKvIRA": {
+  "base": "ivans-11/offlinemap",
+  "id": "ivans-11/offlinemap",
+  "old": []
+ },
+ "R_kgDOWLGkgA": {
+  "base": "vrazo-2006/koreader-ui",
+  "id": "vrazo-2006/koreader-ui",
+  "old": []
+ },
+ "R_kgDOWLHijQ": {
+  "base": "priyanshitaneja/substack-koplugin",
+  "id": "priyanshitaneja/substack-koplugin",
+  "old": []
+ },
+ "R_kgDOWLL_2Q": {
+  "base": "xiaoshuaie/koreeder",
+  "id": "xiaoshuaie/koreeder",
+  "old": []
+ },
+ "R_kgDOWLS75g": {
+  "base": "darking404/floatingtranslate",
+  "id": "darking404/floatingtranslate",
+  "old": []
+ },
+ "R_kgDOWLoDCw": {
+  "base": "odmrs/koreader-wordwatch",
+  "id": "odmrs/koreader-wordwatch",
+  "old": []
+ },
+ "R_kgDOWLupqw": {
+  "base": "thaiphucc/lexiread",
+  "id": "thaiphucc/lexiread",
+  "old": []
+ },
+ "R_kgDOWMR8zw": {
+  "base": "sizhuo123bit/defectlineguard",
+  "id": "sizhuo123bit/defectlineguard",
+  "old": []
+ },
+ "R_kgDOWMU86A": {
+  "base": "cschlicht/openingmessage",
+  "id": "cschlicht/openingmessage",
+  "old": []
+ },
+ "R_kgDOWgp1Iw": {
+  "base": "nhoelterhoff/githubsync",
+  "id": "nhoelterhoff/githubsync",
+  "old": []
+ },
+ "R_kgDOWievhA": {
+  "base": "wesleysmyth/portolan",
+  "id": "wesleysmyth/portolan",
+  "old": []
+ }
+}
