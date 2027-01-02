@@ -1,4 +1,19 @@
 {
+ "MDEwOlJlcG9zaXRvcnk0NzMzNDY2Mg==": {
+  "base": "stanley1984/kopluginsdk",
+  "id": "stanley1984/kopluginsdk",
+  "old": []
+ },
+ "MDEwOlJlcG9zaXRvcnk2MzkxNzQ0MQ==": {
+  "base": "jonsmith2017/koreader-ecosystem",
+  "id": "jonsmith2017/koreader-ecosystem",
+  "old": []
+ },
+ "MDEwOlJlcG9zaXRvcnkxMTkyODExNTk=": {
+  "base": "cxzx150133/philosopher",
+  "id": "cxzx150133/philosopher",
+  "old": []
+ },
  "MDEwOlJlcG9zaXRvcnkzMDIxNzQyNjE=": {
   "base": "yparitcher/chitas",
   "id": "yparitcher/chitas",
@@ -54,6 +69,11 @@
   "id": "xdhampus/ereolen",
   "old": []
  },
+ "R_kgDOIB63tA": {
+  "base": "bartvelp/zim-converter",
+  "id": "bartvelp/zim-converter",
+  "old": []
+ },
  "R_kgDOIBshpQ": {
   "base": "roygbyte/sudoku",
   "id": "roygbyte/sudoku",
@@ -99,9 +119,19 @@
   "id": "stelzch/zeitdownloader",
   "old": []
  },
+ "R_kgDOK-kLkA": {
+  "base": "evanreichard/antholume",
+  "id": "evanreichard/antholume",
+  "old": []
+ },
  "R_kgDOK6LP-Q": {
   "base": "arthurrump/syncthing",
   "id": "arthurrump/syncthing",
+  "old": []
+ },
+ "R_kgDOK8WKJQ": {
+  "base": "heyparty/reading-log",
+  "id": "heyparty/reading-log",
   "old": []
  },
  "R_kgDOKBbOBg": {
@@ -144,6 +174,16 @@
   "id": "b/libgen-opds",
   "old": []
  },
+ "R_kgDOMfkpxQ": {
+  "base": "onatbas/bluetooth",
+  "id": "onatbas/bluetooth",
+  "old": []
+ },
+ "R_kgDOMwH7mw": {
+  "base": "zeeyado/quran-ebook",
+  "id": "zeeyado/quran-ebook",
+  "old": []
+ },
  "R_kgDON2Vq_Q": {
   "base": "reuerendo/pocketbook-db-calibre",
   "id": "reuerendo/pocketbook-db-calibre",
@@ -182,6 +222,11 @@
  "R_kgDOO1SBsw": {
   "base": "h-sigma/rfcreader",
   "id": "h-sigma/rfcreader",
+  "old": []
+ },
+ "R_kgDOO1mZIg": {
+  "base": "rfcddemo/koreader-patches",
+  "id": "rfcddemo/koreader-patches",
   "old": []
  },
  "R_kgDOO1wm5g": {
@@ -224,6 +269,11 @@
   "id": "fairlygood/provider-webdav-highlights",
   "old": []
  },
+ "R_kgDOOVnKWQ": {
+  "base": "ko-insight/koinsight",
+  "id": "ko-insight/koinsight",
+  "old": []
+ },
  "R_kgDOOWlhfA": {
   "base": "odrling/connections",
   "id": "odrling/connections",
@@ -247,6 +297,11 @@
  "R_kgDOOZe4VQ": {
   "base": "flip-rossi/readeck",
   "id": "flip-rossi/readeck",
+  "old": []
+ },
+ "R_kgDOOe9Pag": {
+  "base": "syakhisk/roller",
+  "id": "syakhisk/roller",
   "old": []
  },
  "R_kgDOOfF1PQ": {
@@ -287,6 +342,11 @@
  "R_kgDOOlohRg": {
   "base": "holyspiritomb/weather",
   "id": "holyspiritomb/weather",
+  "old": []
+ },
+ "R_kgDOOmvu4A": {
+  "base": "zlibraryko/zlibrary",
+  "id": "zlibraryko/zlibrary",
   "old": []
  },
  "R_kgDOOotjRw": {
@@ -369,6 +429,11 @@
   "id": "5ecret99/grep",
   "old": []
  },
+ "R_kgDOPVFYZA": {
+  "base": "isaachsanu/jsonviewer-koplugin",
+  "id": "isaachsanu/jsonviewer-koplugin",
+  "old": []
+ },
  "R_kgDOPXJe2g": {
   "base": "brendanlefebvre/supersync",
   "id": "brendanlefebvre/supersync",
@@ -392,6 +457,11 @@
  "R_kgDOPdlgnA": {
   "base": "kristianpennacchia/wordreference",
   "id": "kristianpennacchia/wordreference",
+  "old": []
+ },
+ "R_kgDOPe7sqA": {
+  "base": "mystery1747/koreader-obsidian-sync",
+  "id": "mystery1747/koreader-obsidian-sync",
   "old": []
  },
  "R_kgDOPf562g": {
@@ -429,6 +499,11 @@
   "id": "bubblegumisnice/chinese",
   "old": []
  },
+ "R_kgDOPoAPRg": {
+  "base": "paulakfleck/kobo-dashboard",
+  "id": "paulakfleck/kobo-dashboard",
+  "old": []
+ },
  "R_kgDOPr67qQ": {
   "base": "code2344/calculator",
   "id": "code2344/calculator",
@@ -437,6 +512,11 @@
  "R_kgDOPrD9Pw": {
   "base": "kikytokamuro/weighttracker",
   "id": "kikytokamuro/weighttracker",
+  "old": []
+ },
+ "R_kgDOPsF7WQ": {
+  "base": "mutemini/puzzle",
+  "id": "mutemini/puzzle",
   "old": []
  },
  "R_kgDOPvYxLA": {
@@ -544,6 +624,11 @@
   "id": "sahandmalaei/ai-dictionary-koreader",
   "old": []
  },
+ "R_kgDOQE_5Mg": {
+  "base": "nightlydegen/soxplayer",
+  "id": "nightlydegen/soxplayer",
+  "old": []
+ },
  "R_kgDOQH-Acg": {
   "base": "omer-faruq/rssreader",
   "id": "omer-faruq/rssreader",
@@ -594,6 +679,11 @@
   "id": "breeze101792/ailearning",
   "old": []
  },
+ "R_kgDOQO8W7A": {
+  "base": "tmfsd/koreader-icon-for-pocketbook-devices",
+  "id": "tmfsd/koreader-icon-for-pocketbook-devices",
+  "old": []
+ },
  "R_kgDOQOfSQg": {
   "base": "advokatb/readingstreak",
   "id": "advokatb/readingstreak",
@@ -627,6 +717,11 @@
  "R_kgDOQSGYJg": {
   "base": "midastruth/caudex",
   "id": "midastruth/caudex",
+  "old": []
+ },
+ "R_kgDOQSHbnA": {
+  "base": "crossbill-app/crossbill-web",
+  "id": "crossbill-app/crossbill-web",
   "old": []
  },
  "R_kgDOQSY5fQ": {
@@ -679,6 +774,11 @@
   "id": "omer-faruq/wordsearch",
   "old": []
  },
+ "R_kgDOQXO9dg": {
+  "base": "maomao-corp/maomao-dict",
+  "id": "maomao-corp/maomao-dict",
+  "old": []
+ },
  "R_kgDOQZwhWg": {
   "base": "agaragou/illustrations",
   "id": "agaragou/illustrations",
@@ -697,6 +797,11 @@
  "R_kgDOQc0LwA": {
   "base": "kodeshkit/simplemenu",
   "id": "kodeshkit/simplemenu",
+  "old": []
+ },
+ "R_kgDOQcXYGQ": {
+  "base": "dimon40001/foss-koreader-json2markdown",
+  "id": "dimon40001/foss-koreader-json2markdown",
   "old": []
  },
  "R_kgDOQcxYTg": {
@@ -797,6 +902,11 @@
  "R_kgDOQp_CbA": {
   "base": "denisovichdev/randomquote",
   "id": "denisovichdev/randomquote",
+  "old": []
+ },
+ "R_kgDOQpqAuQ": {
+  "base": "tokisaki-galaxy/kindle-koreader-custom-translator",
+  "id": "tokisaki-galaxy/kindle-koreader-custom-translator",
   "old": []
  },
  "R_kgDOQqjENw": {
@@ -959,6 +1069,11 @@
   "id": "adapik/hebrew",
   "old": []
  },
+ "R_kgDOR96eEw": {
+  "base": "faulander/chapterlane",
+  "id": "faulander/chapterlane",
+  "old": []
+ },
  "R_kgDOR9nHUw": {
   "base": "benwoody/bookwyrm",
   "id": "benwoody/bookwyrm",
@@ -1054,15 +1169,22 @@
   "id": "majjam/usbssh",
   "old": []
  },
+ "R_kgDORSzX0w": {
+  "base": "igarizio/pocketbook8bitdo",
+  "id": "igarizio/pocketbook8bitdo",
+  "old": []
+ },
  "R_kgDORTGz8w": {
   "base": "majjam/bluetooth",
   "id": "majjam/bluetooth",
   "old": []
  },
  "R_kgDORTHsTw": {
-  "base": "t2ym5u/sudoku",
-  "id": "t2ym5u/sudoku",
-  "old": []
+  "base": "ko-toolbox/sudoku",
+  "id": "ko-toolbox/sudoku",
+  "old": [
+   "t2ym5u/sudoku"
+  ]
  },
  "R_kgDORUG-XQ": {
   "base": "fvelsg/timesync-fork",
@@ -1072,6 +1194,11 @@
  "R_kgDORUfSOg": {
   "base": "tphlatte/ankiconnect",
   "id": "tphlatte/ankiconnect",
+  "old": []
+ },
+ "R_kgDORUqx0Q": {
+  "base": "inku0/lazierlibrarian",
+  "id": "inku0/lazierlibrarian",
   "old": []
  },
  "R_kgDORVR2MA": {
@@ -1104,6 +1231,11 @@
   "id": "fvelsg/autosuspend-fork",
   "old": []
  },
+ "R_kgDOR_9DFw": {
+  "base": "sdice9/gloss",
+  "id": "sdice9/gloss",
+  "old": []
+ },
  "R_kgDOR_f2_A": {
   "base": "dwigunakd/classicscover",
   "id": "dwigunakd/classicscover",
@@ -1134,6 +1266,16 @@
   "id": "qewer33/quickrss",
   "old": []
  },
+ "R_kgDORfgvGg": {
+  "base": "thekimberleyann/tp1_pageturner",
+  "id": "thekimberleyann/tp1_pageturner",
+  "old": []
+ },
+ "R_kgDORgRqDg": {
+  "base": "guerrasa/notionkosync",
+  "id": "guerrasa/notionkosync",
+  "old": []
+ },
  "R_kgDORgwY4w": {
   "base": "diegoshan/ext_dict_switcher",
   "id": "diegoshan/ext_dict_switcher",
@@ -1157,6 +1299,11 @@
  "R_kgDORkYQPA": {
   "base": "arthurrump/logseq-highlights",
   "id": "arthurrump/logseq-highlights",
+  "old": []
+ },
+ "R_kgDORl2Upw": {
+  "base": "sudashiii/sake",
+  "id": "sudashiii/sake",
   "old": []
  },
  "R_kgDORlR4aA": {
@@ -1202,6 +1349,11 @@
  "R_kgDORrXgkw": {
   "base": "moritz-john/heartbeat",
   "id": "moritz-john/heartbeat",
+  "old": []
+ },
+ "R_kgDORrb66A": {
+  "base": "wolfazzo/custom-folder-icon",
+  "id": "wolfazzo/custom-folder-icon",
   "old": []
  },
  "R_kgDORsXBFA": {
@@ -1280,149 +1432,207 @@
   "old": []
  },
  "R_kgDOS0Fn3g": {
-  "base": "t2ym5u/hypersudoku",
-  "id": "t2ym5u/hypersudoku",
-  "old": []
+  "base": "ko-toolbox/hypersudoku",
+  "id": "ko-toolbox/hypersudoku",
+  "old": [
+   "t2ym5u/hypersudoku"
+  ]
  },
  "R_kgDOS0Fntg": {
-  "base": "t2ym5u/sudokux",
-  "id": "t2ym5u/sudokux",
-  "old": []
+  "base": "ko-toolbox/sudokux",
+  "id": "ko-toolbox/sudokux",
+  "old": [
+   "t2ym5u/sudokux"
+  ]
  },
  "R_kgDOS0Fo4w": {
-  "base": "t2ym5u/colornonogram",
-  "id": "t2ym5u/colornonogram",
-  "old": []
+  "base": "ko-toolbox/colornonogram",
+  "id": "ko-toolbox/colornonogram",
+  "old": [
+   "t2ym5u/colornonogram"
+  ]
  },
  "R_kgDOS0FoAw": {
-  "base": "t2ym5u/windoku",
-  "id": "t2ym5u/windoku",
-  "old": []
+  "base": "ko-toolbox/windoku",
+  "id": "ko-toolbox/windoku",
+  "old": [
+   "t2ym5u/windoku"
+  ]
  },
  "R_kgDOS0FoLg": {
-  "base": "t2ym5u/thermosudoku",
-  "id": "t2ym5u/thermosudoku",
-  "old": []
+  "base": "ko-toolbox/thermosudoku",
+  "id": "ko-toolbox/thermosudoku",
+  "old": [
+   "t2ym5u/thermosudoku"
+  ]
  },
  "R_kgDOS0FoXQ": {
-  "base": "t2ym5u/arrowsudoku",
-  "id": "t2ym5u/arrowsudoku",
-  "old": []
+  "base": "ko-toolbox/arrowsudoku",
+  "id": "ko-toolbox/arrowsudoku",
+  "old": [
+   "t2ym5u/arrowsudoku"
+  ]
  },
  "R_kgDOS0FokA": {
-  "base": "t2ym5u/sandwichsudoku",
-  "id": "t2ym5u/sandwichsudoku",
-  "old": []
+  "base": "ko-toolbox/sandwichsudoku",
+  "id": "ko-toolbox/sandwichsudoku",
+  "old": [
+   "t2ym5u/sandwichsudoku"
+  ]
  },
  "R_kgDOS0FotA": {
-  "base": "t2ym5u/betweenlines",
-  "id": "t2ym5u/betweenlines",
-  "old": []
+  "base": "ko-toolbox/betweenlines",
+  "id": "ko-toolbox/betweenlines",
+  "old": [
+   "t2ym5u/betweenlines"
+  ]
  },
  "R_kgDOS0Fp2w": {
-  "base": "t2ym5u/anagram",
-  "id": "t2ym5u/anagram",
-  "old": []
+  "base": "ko-toolbox/anagram",
+  "id": "ko-toolbox/anagram",
+  "old": [
+   "t2ym5u/anagram"
+  ]
  },
  "R_kgDOS0FpCw": {
-  "base": "t2ym5u/shikaku",
-  "id": "t2ym5u/shikaku",
-  "old": []
+  "base": "ko-toolbox/shikaku",
+  "id": "ko-toolbox/shikaku",
+  "old": [
+   "t2ym5u/shikaku"
+  ]
  },
  "R_kgDOS0FpNw": {
-  "base": "t2ym5u/masyu",
-  "id": "t2ym5u/masyu",
-  "old": []
+  "base": "ko-toolbox/masyu",
+  "id": "ko-toolbox/masyu",
+  "old": [
+   "t2ym5u/masyu"
+  ]
  },
  "R_kgDOS0FpWQ": {
-  "base": "t2ym5u/fillomino",
-  "id": "t2ym5u/fillomino",
-  "old": []
+  "base": "ko-toolbox/fillomino",
+  "id": "ko-toolbox/fillomino",
+  "old": [
+   "t2ym5u/fillomino"
+  ]
  },
  "R_kgDOS0FpeA": {
-  "base": "t2ym5u/arrowwords",
-  "id": "t2ym5u/arrowwords",
-  "old": []
+  "base": "ko-toolbox/arrowwords",
+  "id": "ko-toolbox/arrowwords",
+  "old": [
+   "t2ym5u/arrowwords"
+  ]
  },
  "R_kgDOS0FprA": {
-  "base": "t2ym5u/wordsearch",
-  "id": "t2ym5u/wordsearch",
-  "old": []
+  "base": "ko-toolbox/wordsearch",
+  "id": "ko-toolbox/wordsearch",
+  "old": [
+   "t2ym5u/wordsearch"
+  ]
  },
  "R_kgDOS0Fq8Q": {
-  "base": "t2ym5u/bridges",
-  "id": "t2ym5u/bridges",
-  "old": []
+  "base": "ko-toolbox/bridges",
+  "id": "ko-toolbox/bridges",
+  "old": [
+   "t2ym5u/bridges"
+  ]
  },
  "R_kgDOS0FqBw": {
-  "base": "t2ym5u/cryptogram",
-  "id": "t2ym5u/cryptogram",
-  "old": []
+  "base": "ko-toolbox/cryptogram",
+  "id": "ko-toolbox/cryptogram",
+  "old": [
+   "t2ym5u/cryptogram"
+  ]
  },
  "R_kgDOS0FqKA": {
-  "base": "t2ym5u/hidato",
-  "id": "t2ym5u/hidato",
-  "old": []
+  "base": "ko-toolbox/hidato",
+  "id": "ko-toolbox/hidato",
+  "old": [
+   "t2ym5u/hidato"
+  ]
  },
  "R_kgDOS0FqVA": {
-  "base": "t2ym5u/numbrix",
-  "id": "t2ym5u/numbrix",
-  "old": []
+  "base": "ko-toolbox/numbrix",
+  "id": "ko-toolbox/numbrix",
+  "old": [
+   "t2ym5u/numbrix"
+  ]
  },
  "R_kgDOS0FqhQ": {
-  "base": "t2ym5u/skyscraper",
-  "id": "t2ym5u/skyscraper",
-  "old": []
+  "base": "ko-toolbox/skyscraper",
+  "id": "ko-toolbox/skyscraper",
+  "old": [
+   "t2ym5u/skyscraper"
+  ]
  },
  "R_kgDOS0Fqpw": {
-  "base": "t2ym5u/suguru",
-  "id": "t2ym5u/suguru",
-  "old": []
+  "base": "ko-toolbox/suguru",
+  "id": "ko-toolbox/suguru",
+  "old": [
+   "t2ym5u/suguru"
+  ]
  },
  "R_kgDOS0Fqyw": {
-  "base": "t2ym5u/starbattle",
-  "id": "t2ym5u/starbattle",
-  "old": []
+  "base": "ko-toolbox/starbattle",
+  "id": "ko-toolbox/starbattle",
+  "old": [
+   "t2ym5u/starbattle"
+  ]
  },
  "R_kgDOS0Fr-Q": {
-  "base": "t2ym5u/hanoi",
-  "id": "t2ym5u/hanoi",
-  "old": []
+  "base": "ko-toolbox/hanoi",
+  "id": "ko-toolbox/hanoi",
+  "old": [
+   "t2ym5u/hanoi"
+  ]
  },
  "R_kgDOS0Fr1Q": {
-  "base": "t2ym5u/pickomino",
-  "id": "t2ym5u/pickomino",
-  "old": []
+  "base": "ko-toolbox/pickomino",
+  "id": "ko-toolbox/pickomino",
+  "old": [
+   "t2ym5u/pickomino"
+  ]
  },
  "R_kgDOS0FrGQ": {
-  "base": "t2ym5u/galaxies",
-  "id": "t2ym5u/galaxies",
-  "old": []
+  "base": "ko-toolbox/galaxies",
+  "id": "ko-toolbox/galaxies",
+  "old": [
+   "t2ym5u/galaxies"
+  ]
  },
  "R_kgDOS0FrPg": {
-  "base": "t2ym5u/tatami",
-  "id": "t2ym5u/tatami",
-  "old": []
+  "base": "ko-toolbox/tatami",
+  "id": "ko-toolbox/tatami",
+  "old": [
+   "t2ym5u/tatami"
+  ]
  },
  "R_kgDOS0FrYQ": {
-  "base": "t2ym5u/tapa",
-  "id": "t2ym5u/tapa",
-  "old": []
+  "base": "ko-toolbox/tapa",
+  "id": "ko-toolbox/tapa",
+  "old": [
+   "t2ym5u/tapa"
+  ]
  },
  "R_kgDOS0FriA": {
-  "base": "t2ym5u/cave",
-  "id": "t2ym5u/cave",
-  "old": []
+  "base": "ko-toolbox/cave",
+  "id": "ko-toolbox/cave",
+  "old": [
+   "t2ym5u/cave"
+  ]
  },
  "R_kgDOS0FrrA": {
-  "base": "t2ym5u/rippleeffect",
-  "id": "t2ym5u/rippleeffect",
-  "old": []
+  "base": "ko-toolbox/rippleeffect",
+  "id": "ko-toolbox/rippleeffect",
+  "old": [
+   "t2ym5u/rippleeffect"
+  ]
  },
  "R_kgDOS0FsHQ": {
-  "base": "t2ym5u/balance",
-  "id": "t2ym5u/balance",
-  "old": []
+  "base": "ko-toolbox/balance",
+  "id": "ko-toolbox/balance",
+  "old": [
+   "t2ym5u/balance"
+  ]
  },
  "R_kgDOS0HFng": {
   "base": "lolwierd/codex",
@@ -1432,6 +1642,11 @@
  "R_kgDOS0HLTw": {
   "base": "lolwierd/scratchpad",
   "id": "lolwierd/scratchpad",
+  "old": []
+ },
+ "R_kgDOS18EzQ": {
+  "base": "yiori/simpleui",
+  "id": "yiori/simpleui",
   "old": []
  },
  "R_kgDOS1rF3Q": {
@@ -1454,6 +1669,11 @@
   "id": "titandrive/bluetoothconfigurator",
   "old": []
  },
+ "R_kgDOS4m3IA": {
+  "base": "myrly/bionicreading",
+  "id": "myrly/bionicreading",
+  "old": []
+ },
  "R_kgDOS4pR4w": {
   "base": "martus0/autowarmth",
   "id": "martus0/autowarmth",
@@ -1470,14 +1690,18 @@
   "old": []
  },
  "R_kgDOS5a9Ow": {
-  "base": "t2ym5u/mentalmath",
-  "id": "t2ym5u/mentalmath",
-  "old": []
+  "base": "ko-toolbox/mentalmath",
+  "id": "ko-toolbox/mentalmath",
+  "old": [
+   "t2ym5u/mentalmath"
+  ]
  },
  "R_kgDOS5a9uQ": {
-  "base": "t2ym5u/chesscourse",
-  "id": "t2ym5u/chesscourse",
-  "old": []
+  "base": "ko-toolbox/chesscourse",
+  "id": "ko-toolbox/chesscourse",
+  "old": [
+   "t2ym5u/chesscourse"
+  ]
  },
  "R_kgDOS5cOBw": {
   "base": "hashi173/truyenviet",
@@ -1485,9 +1709,11 @@
   "old": []
  },
  "R_kgDOS5nOww": {
-  "base": "t2ym5u/chess",
-  "id": "t2ym5u/chess",
-  "old": []
+  "base": "ko-toolbox/chess",
+  "id": "ko-toolbox/chess",
+  "old": [
+   "t2ym5u/chess"
+  ]
  },
  "R_kgDOS5pL9g": {
   "base": "sypianski/hairline",
@@ -1495,9 +1721,11 @@
   "old": []
  },
  "R_kgDOS5s14A": {
-  "base": "t2ym5u/gomoku",
-  "id": "t2ym5u/gomoku",
-  "old": []
+  "base": "ko-toolbox/gomoku",
+  "id": "ko-toolbox/gomoku",
+  "old": [
+   "t2ym5u/gomoku"
+  ]
  },
  "R_kgDOS68Lqw": {
   "base": "manorianotp/grimmory-koreader-client",
@@ -1510,34 +1738,46 @@
   "old": []
  },
  "R_kgDOS6JA3w": {
-  "base": "t2ym5u/pluginmanager",
-  "id": "t2ym5u/pluginmanager",
-  "old": []
+  "base": "ko-toolbox/pluginmanager",
+  "id": "ko-toolbox/pluginmanager",
+  "old": [
+   "t2ym5u/pluginmanager"
+  ]
  },
  "R_kgDOS6JACg": {
-  "base": "t2ym5u/memory",
-  "id": "t2ym5u/memory",
-  "old": []
+  "base": "ko-toolbox/memory",
+  "id": "ko-toolbox/memory",
+  "old": [
+   "t2ym5u/memory"
+  ]
  },
  "R_kgDOS6JAVg": {
-  "base": "t2ym5u/numberlink",
-  "id": "t2ym5u/numberlink",
-  "old": []
+  "base": "ko-toolbox/numberlink",
+  "id": "ko-toolbox/numberlink",
+  "old": [
+   "t2ym5u/numberlink"
+  ]
  },
  "R_kgDOS6JAoA": {
-  "base": "t2ym5u/othello",
-  "id": "t2ym5u/othello",
-  "old": []
+  "base": "ko-toolbox/othello",
+  "id": "ko-toolbox/othello",
+  "old": [
+   "t2ym5u/othello"
+  ]
  },
  "R_kgDOS6JBAA": {
-  "base": "t2ym5u/connect4",
-  "id": "t2ym5u/connect4",
-  "old": []
+  "base": "ko-toolbox/connect4",
+  "id": "ko-toolbox/connect4",
+  "old": [
+   "t2ym5u/connect4"
+  ]
  },
  "R_kgDOS6JBgA": {
-  "base": "t2ym5u/slitherlink",
-  "id": "t2ym5u/slitherlink",
-  "old": []
+  "base": "ko-toolbox/slitherlink",
+  "id": "ko-toolbox/slitherlink",
+  "old": [
+   "t2ym5u/slitherlink"
+  ]
  },
  "R_kgDOS6tQaw": {
   "base": "cdrso/backlog",
@@ -1550,29 +1790,39 @@
   "old": []
  },
  "R_kgDOS8hGDQ": {
-  "base": "t2ym5u/pictionary",
-  "id": "t2ym5u/pictionary",
-  "old": []
+  "base": "ko-toolbox/pictionary",
+  "id": "ko-toolbox/pictionary",
+  "old": [
+   "t2ym5u/pictionary"
+  ]
  },
  "R_kgDOS8hGJQ": {
-  "base": "t2ym5u/taboo",
-  "id": "t2ym5u/taboo",
-  "old": []
+  "base": "ko-toolbox/taboo",
+  "id": "ko-toolbox/taboo",
+  "old": [
+   "t2ym5u/taboo"
+  ]
  },
  "R_kgDOS8hGUQ": {
-  "base": "t2ym5u/quiz",
-  "id": "t2ym5u/quiz",
-  "old": []
+  "base": "ko-toolbox/quiz",
+  "id": "ko-toolbox/quiz",
+  "old": [
+   "t2ym5u/quiz"
+  ]
  },
  "R_kgDOS8hGhg": {
-  "base": "t2ym5u/numletters",
-  "id": "t2ym5u/numletters",
-  "old": []
+  "base": "ko-toolbox/numletters",
+  "id": "ko-toolbox/numletters",
+  "old": [
+   "t2ym5u/numletters"
+  ]
  },
  "R_kgDOS8iAbg": {
-  "base": "t2ym5u/boggleparty",
-  "id": "t2ym5u/boggleparty",
-  "old": []
+  "base": "ko-toolbox/boggleparty",
+  "id": "ko-toolbox/boggleparty",
+  "old": [
+   "t2ym5u/boggleparty"
+  ]
  },
  "R_kgDOS8xOmg": {
   "base": "ramonhpr/todoist",
@@ -1669,6 +1919,11 @@
   "id": "lk4d4/statusbardisabler",
   "old": []
  },
+ "R_kgDOSIL8aQ": {
+  "base": "ginqi7/calibredb-reading-tracking",
+  "id": "ginqi7/calibredb-reading-tracking",
+  "old": []
+ },
  "R_kgDOSIevdw": {
   "base": "lk4d4/suwayomi",
   "id": "lk4d4/suwayomi",
@@ -1714,6 +1969,11 @@
   "id": "kbarni/checkers",
   "old": []
  },
+ "R_kgDOSQvqOQ": {
+  "base": "saterz/kanisync",
+  "id": "saterz/kanisync",
+  "old": []
+ },
  "R_kgDOSRqxmw": {
   "base": "craftwork2720/foldermemory",
   "id": "craftwork2720/foldermemory",
@@ -1744,6 +2004,11 @@
   "id": "kbarni/sokoban",
   "old": []
  },
+ "R_kgDOSUldJQ": {
+  "base": "c5e3/koreader_wikipedia",
+  "id": "c5e3/koreader_wikipedia",
+  "old": []
+ },
  "R_kgDOSUmnLw": {
   "base": "andyhazz/bookshelf",
   "id": "andyhazz/bookshelf",
@@ -1752,6 +2017,11 @@
  "R_kgDOSV44ew": {
   "base": "ankitchouhan1020/flowread",
   "id": "ankitchouhan1020/flowread",
+  "old": []
+ },
+ "R_kgDOSVcHng": {
+  "base": "kaikozlov/koplugin-dev",
+  "id": "kaikozlov/koplugin-dev",
   "old": []
  },
  "R_kgDOSVgEzQ": {
@@ -1984,6 +2254,11 @@
   "id": "bitboss2/time-and-day-clock",
   "old": []
  },
+ "R_kgDOSsM22A": {
+  "base": "yanllsama/koreader-physical-page-sync",
+  "id": "yanllsama/koreader-physical-page-sync",
+  "old": []
+ },
  "R_kgDOSsOmew": {
   "base": "je09/kindle-koreader-airplay",
   "id": "je09/kindle-koreader-airplay",
@@ -1995,9 +2270,11 @@
   "old": []
  },
  "R_kgDOSuFylg": {
-  "base": "t2ym5u/sudokukiller",
-  "id": "t2ym5u/sudokukiller",
-  "old": []
+  "base": "ko-toolbox/sudokukiller",
+  "id": "ko-toolbox/sudokukiller",
+  "old": [
+   "t2ym5u/sudokukiller"
+  ]
  },
  "R_kgDOSuHFRQ": {
   "base": "kbarni/frotz",
@@ -2040,39 +2317,53 @@
   "old": []
  },
  "R_kgDOSyLUzA": {
-  "base": "t2ym5u/2048",
-  "id": "t2ym5u/2048",
-  "old": []
+  "base": "ko-toolbox/2048",
+  "id": "ko-toolbox/2048",
+  "old": [
+   "t2ym5u/2048"
+  ]
  },
  "R_kgDOSyLV6w": {
-  "base": "t2ym5u/futoshiki",
-  "id": "t2ym5u/futoshiki",
-  "old": []
+  "base": "ko-toolbox/futoshiki",
+  "id": "ko-toolbox/futoshiki",
+  "old": [
+   "t2ym5u/futoshiki"
+  ]
  },
  "R_kgDOSyLVKQ": {
-  "base": "t2ym5u/battleship",
-  "id": "t2ym5u/battleship",
-  "old": []
+  "base": "ko-toolbox/battleship",
+  "id": "ko-toolbox/battleship",
+  "old": [
+   "t2ym5u/battleship"
+  ]
  },
  "R_kgDOSyLVWQ": {
-  "base": "t2ym5u/boggle",
-  "id": "t2ym5u/boggle",
-  "old": []
+  "base": "ko-toolbox/boggle",
+  "id": "ko-toolbox/boggle",
+  "old": [
+   "t2ym5u/boggle"
+  ]
  },
  "R_kgDOSyLVuA": {
-  "base": "t2ym5u/fifteen",
-  "id": "t2ym5u/fifteen",
-  "old": []
+  "base": "ko-toolbox/fifteen",
+  "id": "ko-toolbox/fifteen",
+  "old": [
+   "t2ym5u/fifteen"
+  ]
  },
  "R_kgDOSyLWIA": {
-  "base": "t2ym5u/hangman",
-  "id": "t2ym5u/hangman",
-  "old": []
+  "base": "ko-toolbox/hangman",
+  "id": "ko-toolbox/hangman",
+  "old": [
+   "t2ym5u/hangman"
+  ]
  },
  "R_kgDOSyLWWQ": {
-  "base": "t2ym5u/hitori",
-  "id": "t2ym5u/hitori",
-  "old": []
+  "base": "ko-toolbox/hitori",
+  "id": "ko-toolbox/hitori",
+  "old": [
+   "t2ym5u/hitori"
+  ]
  },
  "R_kgDOSyM9fA": {
   "base": "momadacoding/provider-acorny-highlights",
@@ -2080,59 +2371,81 @@
   "old": []
  },
  "R_kgDOSyMtwQ": {
-  "base": "t2ym5u/kakuro",
-  "id": "t2ym5u/kakuro",
-  "old": []
+  "base": "ko-toolbox/kakuro",
+  "id": "ko-toolbox/kakuro",
+  "old": [
+   "t2ym5u/kakuro"
+  ]
  },
  "R_kgDOSyPyOQ": {
-  "base": "t2ym5u/kenken",
-  "id": "t2ym5u/kenken",
-  "old": []
+  "base": "ko-toolbox/kenken",
+  "id": "ko-toolbox/kenken",
+  "old": [
+   "t2ym5u/kenken"
+  ]
  },
  "R_kgDOSyPycw": {
-  "base": "t2ym5u/lightup",
-  "id": "t2ym5u/lightup",
-  "old": []
+  "base": "ko-toolbox/lightup",
+  "id": "ko-toolbox/lightup",
+  "old": [
+   "t2ym5u/lightup"
+  ]
  },
  "R_kgDOSyQ5XQ": {
-  "base": "t2ym5u/mastermind",
-  "id": "t2ym5u/mastermind",
-  "old": []
+  "base": "ko-toolbox/mastermind",
+  "id": "ko-toolbox/mastermind",
+  "old": [
+   "t2ym5u/mastermind"
+  ]
  },
  "R_kgDOSyQ5kg": {
-  "base": "t2ym5u/minesweeper",
-  "id": "t2ym5u/minesweeper",
-  "old": []
+  "base": "ko-toolbox/minesweeper",
+  "id": "ko-toolbox/minesweeper",
+  "old": [
+   "t2ym5u/minesweeper"
+  ]
  },
  "R_kgDOSyRp3g": {
-  "base": "t2ym5u/nonogram",
-  "id": "t2ym5u/nonogram",
-  "old": []
+  "base": "ko-toolbox/nonogram",
+  "id": "ko-toolbox/nonogram",
+  "old": [
+   "t2ym5u/nonogram"
+  ]
  },
  "R_kgDOSySajQ": {
-  "base": "t2ym5u/nurikabe",
-  "id": "t2ym5u/nurikabe",
-  "old": []
+  "base": "ko-toolbox/nurikabe",
+  "id": "ko-toolbox/nurikabe",
+  "old": [
+   "t2ym5u/nurikabe"
+  ]
  },
  "R_kgDOSyVCqQ": {
-  "base": "t2ym5u/sokoban",
-  "id": "t2ym5u/sokoban",
-  "old": []
+  "base": "ko-toolbox/sokoban",
+  "id": "ko-toolbox/sokoban",
+  "old": [
+   "t2ym5u/sokoban"
+  ]
  },
  "R_kgDOSyVtgg": {
-  "base": "t2ym5u/startmenu",
-  "id": "t2ym5u/startmenu",
-  "old": []
+  "base": "ko-toolbox/startmenu",
+  "id": "ko-toolbox/startmenu",
+  "old": [
+   "t2ym5u/startmenu"
+  ]
  },
  "R_kgDOSyVtqQ": {
-  "base": "t2ym5u/tents",
-  "id": "t2ym5u/tents",
-  "old": []
+  "base": "ko-toolbox/tents",
+  "id": "ko-toolbox/tents",
+  "old": [
+   "t2ym5u/tents"
+  ]
  },
  "R_kgDOSyWSTQ": {
-  "base": "t2ym5u/wordle",
-  "id": "t2ym5u/wordle",
-  "old": []
+  "base": "ko-toolbox/wordle",
+  "id": "ko-toolbox/wordle",
+  "old": [
+   "t2ym5u/wordle"
+  ]
  },
  "R_kgDOSys9tg": {
   "base": "d0nizam/kosyncthing_plus",
@@ -2179,6 +2492,11 @@
   "id": "sabristratos/seekquel-koreader-plugin",
   "old": []
  },
+ "R_kgDOT0FfZg": {
+  "base": "ohaiibuzzle/aidoku-backend-0.7",
+  "id": "ohaiibuzzle/aidoku-backend-0.7",
+  "old": []
+ },
  "R_kgDOT0IYnw": {
   "base": "ksamask123/batterymonitor",
   "id": "ksamask123/batterymonitor",
@@ -2209,6 +2527,11 @@
   "id": "exhen/epubimageenhance",
   "old": []
  },
+ "R_kgDOT1cVnA": {
+  "base": "eznas/esp-key",
+  "id": "eznas/esp-key",
+  "old": []
+ },
  "R_kgDOT1uC7g": {
   "base": "jadehawk/bookorbit",
   "id": "jadehawk/bookorbit",
@@ -2232,6 +2555,11 @@
  "R_kgDOT25FjQ": {
   "base": "4285f4/dither256",
   "id": "4285f4/dither256",
+  "old": []
+ },
+ "R_kgDOT28NwA": {
+  "base": "tianlang1997/bookshelfex",
+  "id": "tianlang1997/bookshelfex",
   "old": []
  },
  "R_kgDOT2c9zQ": {
@@ -2309,6 +2637,16 @@
   "id": "borisvl/sudokuplus",
   "old": []
  },
+ "R_kgDOT5Zpqw": {
+  "base": "jackowfish/alcovel_ui",
+  "id": "jackowfish/alcovel_ui",
+  "old": []
+ },
+ "R_kgDOT5cYTg": {
+  "base": "shreyas-acharya/cybermark",
+  "id": "shreyas-acharya/cybermark",
+  "old": []
+ },
  "R_kgDOT5f5VA": {
   "base": "usag1r/penscribe",
   "id": "usag1r/penscribe",
@@ -2354,6 +2692,11 @@
   "id": "treetrum/koreader-stable-page-count",
   "old": []
  },
+ "R_kgDOT8f79Q": {
+  "base": "ekkoti/assistant-koplugin-zh",
+  "id": "ekkoti/assistant-koplugin-zh",
+  "old": []
+ },
  "R_kgDOT8sbYA": {
   "base": "fusuyfusuy/storify",
   "id": "fusuyfusuy/storify",
@@ -2362,6 +2705,16 @@
  "R_kgDOT8zGog": {
   "base": "jln-lab90/paperless_export",
   "id": "jln-lab90/paperless_export",
+  "old": []
+ },
+ "R_kgDOT94hcQ": {
+  "base": "lines-pixel/readingcompanion.koplugin",
+  "id": "lines-pixel/readingcompanion.koplugin",
+  "old": []
+ },
+ "R_kgDOT98ksQ": {
+  "base": "kitanacode/readerquest",
+  "id": "kitanacode/readerquest",
   "old": []
  },
  "R_kgDOT9E6hQ": {
@@ -2539,9 +2892,19 @@
   "id": "rixx/koreader-scriptorium",
   "old": []
  },
+ "R_kgDOTNGCxw": {
+  "base": "virinvictus/dead-reckoning-bookend-preset",
+  "id": "virinvictus/dead-reckoning-bookend-preset",
+  "old": []
+ },
  "R_kgDOTNGfag": {
   "base": "gytwo/quickui",
   "id": "gytwo/quickui",
+  "old": []
+ },
+ "R_kgDOTNbikA": {
+  "base": "william-spongberg/kindlefetch",
+  "id": "william-spongberg/kindlefetch",
   "old": []
  },
  "R_kgDOTNxT9w": {
@@ -2585,9 +2948,11 @@
   "old": []
  },
  "R_kgDOTQrZUg": {
-  "base": "t2ym5u/dashboard",
-  "id": "t2ym5u/dashboard",
-  "old": []
+  "base": "ko-toolbox/dashboard",
+  "id": "ko-toolbox/dashboard",
+  "old": [
+   "t2ym5u/dashboard"
+  ]
  },
  "R_kgDOTQv6qw": {
   "base": "finlater/one",
@@ -2649,6 +3014,11 @@
   "id": "omer-faruq/merchant",
   "old": []
  },
+ "R_kgDOTVST4g": {
+  "base": "etxaniz100/dictionaryconverter",
+  "id": "etxaniz100/dictionaryconverter",
+  "old": []
+ },
  "R_kgDOTVlxuw": {
   "base": "helitra/koreader-remote",
   "id": "helitra/koreader-remote",
@@ -2662,6 +3032,11 @@
  "R_kgDOTWgDYA": {
   "base": "iav/taskscheduler",
   "id": "iav/taskscheduler",
+  "old": []
+ },
+ "R_kgDOTX20Gg": {
+  "base": "zhouwt/englishannot",
+  "id": "zhouwt/englishannot",
   "old": []
  },
  "R_kgDOTXn2xw": {
@@ -2689,10 +3064,17 @@
   "id": "taheralfayad/cool-koreader-plugin",
   "old": []
  },
- "R_kgDOTZRsxA": {
-  "base": "t2ym5u/binairo",
-  "id": "t2ym5u/binairo",
+ "R_kgDOTZAhPQ": {
+  "base": "maxmordon113/focuslock",
+  "id": "maxmordon113/focuslock",
   "old": []
+ },
+ "R_kgDOTZRsxA": {
+  "base": "ko-toolbox/binairo",
+  "id": "ko-toolbox/binairo",
+  "old": [
+   "t2ym5u/binairo"
+  ]
  },
  "R_kgDOTZSVCA": {
   "base": "asxelot/wordwise",
@@ -2700,9 +3082,11 @@
   "old": []
  },
  "R_kgDOTZWePw": {
-  "base": "t2ym5u/doubleornothing",
-  "id": "t2ym5u/doubleornothing",
-  "old": []
+  "base": "ko-toolbox/doubleornothing",
+  "id": "ko-toolbox/doubleornothing",
+  "old": [
+   "t2ym5u/doubleornothing"
+  ]
  },
  "R_kgDOTZp8cQ": {
   "base": "omer-faruq/inlinehints",
@@ -2740,29 +3124,39 @@
   "old": []
  },
  "R_kgDOTbaVXw": {
-  "base": "t2ym5u/wordladder",
-  "id": "t2ym5u/wordladder",
-  "old": []
+  "base": "ko-toolbox/wordladder",
+  "id": "ko-toolbox/wordladder",
+  "old": [
+   "t2ym5u/wordladder"
+  ]
  },
  "R_kgDOTbclJQ": {
-  "base": "t2ym5u/solitaire",
-  "id": "t2ym5u/solitaire",
-  "old": []
+  "base": "ko-toolbox/solitaire",
+  "id": "ko-toolbox/solitaire",
+  "old": [
+   "t2ym5u/solitaire"
+  ]
  },
  "R_kgDOTbfX3Q": {
-  "base": "t2ym5u/go",
-  "id": "t2ym5u/go",
-  "old": []
+  "base": "ko-toolbox/go",
+  "id": "ko-toolbox/go",
+  "old": [
+   "t2ym5u/go"
+  ]
  },
  "R_kgDOTbgBug": {
-  "base": "t2ym5u/backgammon",
-  "id": "t2ym5u/backgammon",
-  "old": []
+  "base": "ko-toolbox/backgammon",
+  "id": "ko-toolbox/backgammon",
+  "old": [
+   "t2ym5u/backgammon"
+  ]
  },
  "R_kgDOTbhfbA": {
-  "base": "t2ym5u/dice",
-  "id": "t2ym5u/dice",
-  "old": []
+  "base": "ko-toolbox/dice",
+  "id": "ko-toolbox/dice",
+  "old": [
+   "t2ym5u/dice"
+  ]
  },
  "R_kgDOTbkVjQ": {
   "base": "arduinodude456/square",
@@ -2964,6 +3358,11 @@
   "id": "bastonta/foliosync",
   "old": []
  },
+ "R_kgDOTmYchQ": {
+  "base": "critesjosh/marginalia",
+  "id": "critesjosh/marginalia",
+  "old": []
+ },
  "R_kgDOTmhN5g": {
   "base": "saterz/diffs",
   "id": "saterz/diffs",
@@ -2972,6 +3371,11 @@
  "R_kgDOTmwUoQ": {
   "base": "zhangweiii/wereaddesktop",
   "id": "zhangweiii/wereaddesktop",
+  "old": []
+ },
+ "R_kgDOTn1WkA": {
+  "base": "estela-zelin84/koreader_book-receipt",
+  "id": "estela-zelin84/koreader_book-receipt",
   "old": []
  },
  "R_kgDOTn2gtg": {
@@ -3009,6 +3413,11 @@
   "id": "kerivin/stylus-annotations",
   "old": []
  },
+ "R_kgDOTql8vQ": {
+  "base": "titur1406/folio-koreader",
+  "id": "titur1406/folio-koreader",
+  "old": []
+ },
  "R_kgDOTqmuRA": {
   "base": "milh0usec/touchlockbuttons",
   "id": "milh0usec/touchlockbuttons",
@@ -3039,6 +3448,11 @@
   "id": "rubyxs/koreader-menu-organizer",
   "old": []
  },
+ "R_kgDOTtcJ6g": {
+  "base": "gitbluub/koreader-opds-pull",
+  "id": "gitbluub/koreader-opds-pull",
+  "old": []
+ },
  "R_kgDOTtrMAQ": {
   "base": "dororo42/weread_k4",
   "id": "dororo42/weread_k4",
@@ -3057,6 +3471,11 @@
  "R_kgDOTulyFw": {
   "base": "wtfffffffff511/koreader-lightflow",
   "id": "wtfffffffff511/koreader-lightflow",
+  "old": []
+ },
+ "R_kgDOTuosdQ": {
+  "base": "richbeatty/burrow",
+  "id": "richbeatty/burrow",
   "old": []
  },
  "R_kgDOTuplPw": {
@@ -3112,6 +3531,11 @@
  "R_kgDOTySKHg": {
   "base": "wtfffffffff511/kindle-menu",
   "id": "wtfffffffff511/kindle-menu",
+  "old": []
+ },
+ "R_kgDOTyso8A": {
+  "base": "xzenlabs/zen-fm",
+  "id": "xzenlabs/zen-fm",
   "old": []
  },
  "R_kgDOTywPAA": {
@@ -3180,9 +3604,11 @@
   "old": []
  },
  "R_kgDOU1N-Nw": {
-  "base": "t2ym5u/opdsdir",
-  "id": "t2ym5u/opdsdir",
-  "old": []
+  "base": "ko-toolbox/opdsdir",
+  "id": "ko-toolbox/opdsdir",
+  "old": [
+   "t2ym5u/opdsdir"
+  ]
  },
  "R_kgDOU1ol_A": {
   "base": "pxlflux/solariconpack",
@@ -3329,6 +3755,11 @@
   "id": "kiiot/wordcount",
   "old": []
  },
+ "R_kgDOU7iymA": {
+  "base": "arghothe1-arch/autoscroll-bd",
+  "id": "arghothe1-arch/autoscroll-bd",
+  "old": []
+ },
  "R_kgDOU7yYCA": {
   "base": "vishnumad/minimenu",
   "id": "vishnumad/minimenu",
@@ -3367,6 +3798,11 @@
  "R_kgDOUBSqvQ": {
   "base": "arduinodude456/videoplayer",
   "id": "arduinodude456/videoplayer",
+  "old": []
+ },
+ "R_kgDOUBXKuQ": {
+  "base": "shelly-0828/weread",
+  "id": "shelly-0828/weread",
   "old": []
  },
  "R_kgDOUBaySg": {
@@ -3437,6 +3873,11 @@
  "R_kgDOUEJXVA": {
   "base": "alexferrari88/kindle-auto-brightness-bridge",
   "id": "alexferrari88/kindle-auto-brightness-bridge",
+  "old": []
+ },
+ "R_kgDOUEb-Gg": {
+  "base": "duyanhk1000-dot/vi_tts",
+  "id": "duyanhk1000-dot/vi_tts",
   "old": []
  },
  "R_kgDOUEjqxw": {
@@ -3544,6 +3985,11 @@
   "id": "zivshek/tts",
   "old": []
  },
+ "R_kgDOUHzr6w": {
+  "base": "ananyaraju/ananya",
+  "id": "ananyaraju/ananya",
+  "old": []
+ },
  "R_kgDOUI7SAw": {
   "base": "advokatb/bookcup",
   "id": "advokatb/bookcup",
@@ -3552,6 +3998,11 @@
  "R_kgDOUIJF6w": {
   "base": "new-usemame/cwngsync",
   "id": "new-usemame/cwngsync",
+  "old": []
+ },
+ "R_kgDOUISzTg": {
+  "base": "ardaklc0/notebook",
+  "id": "ardaklc0/notebook",
   "old": []
  },
  "R_kgDOUITBlQ": {
@@ -3617,6 +4068,11 @@
  "R_kgDOUKvtqQ": {
   "base": "emirertorer/backgammon",
   "id": "emirertorer/backgammon",
+  "old": []
+ },
+ "R_kgDOUKvz3w": {
+  "base": "d1-m4ss/kindle_benchmark",
+  "id": "d1-m4ss/kindle_benchmark",
   "old": []
  },
  "R_kgDOULOS6Q": {
@@ -3774,9 +4230,19 @@
   "id": "pierre-x/mdns",
   "old": []
  },
+ "R_kgDOUURJIg": {
+  "base": "lvxueqikou-ctrl/tapzones",
+  "id": "lvxueqikou-ctrl/tapzones",
+  "old": []
+ },
  "R_kgDOUVHodw": {
   "base": "chandujr/wikireader",
   "id": "chandujr/wikireader",
+  "old": []
+ },
+ "R_kgDOUVqmuQ": {
+  "base": "skywalker541/crossdrop",
+  "id": "skywalker541/crossdrop",
   "old": []
  },
  "R_kgDOUVz0bg": {
@@ -3812,6 +4278,11 @@
  "R_kgDOUXa-1g": {
   "base": "alsharifs/pomodoro",
   "id": "alsharifs/pomodoro",
+  "old": []
+ },
+ "R_kgDOUXeLYQ": {
+  "base": "moooyo/wifisend",
+  "id": "moooyo/wifisend",
   "old": []
  },
  "R_kgDOUXeiIw": {
@@ -4124,6 +4595,11 @@
   "id": "jopidovba-a11y/paperdots-for-koreader",
   "old": []
  },
+ "R_kgDOUi-EwQ": {
+  "base": "amycardoso/reading-atlas",
+  "id": "amycardoso/reading-atlas",
+  "old": []
+ },
  "R_kgDOUi051Q": {
   "base": "golgoth85/cwsync",
   "id": "golgoth85/cwsync",
@@ -4167,6 +4643,11 @@
  "R_kgDOUjyrUw": {
   "base": "equwal/subread",
   "id": "equwal/subread",
+  "old": []
+ },
+ "R_kgDOUk4NzQ": {
+  "base": "predmore/kosu",
+  "id": "predmore/kosu",
   "old": []
  },
  "R_kgDOUkPqFA": {
@@ -4269,6 +4750,11 @@
   "id": "critterforks/ennui",
   "old": []
  },
+ "R_kgDOUuOgRg": {
+  "base": "5aeidi/inkagent",
+  "id": "5aeidi/inkagent",
+  "old": []
+ },
  "R_kgDOUuZM_A": {
   "base": "chempeng/k2eudic",
   "id": "chempeng/k2eudic",
@@ -4360,9 +4846,11 @@
   "old": []
  },
  "R_kgDOV0KSpQ": {
-  "base": "t2ym5u/letterpyramid",
-  "id": "t2ym5u/letterpyramid",
-  "old": []
+  "base": "ko-toolbox/letterpyramid",
+  "id": "ko-toolbox/letterpyramid",
+  "old": [
+   "t2ym5u/letterpyramid"
+  ]
  },
  "R_kgDOV0br3w": {
   "base": "ultimatejimmy/nimbus",
@@ -4459,6 +4947,16 @@
   "id": "chriotte/squarechess",
   "old": []
  },
+ "R_kgDOV3ua0g": {
+  "base": "jopidovba-a11y/parallelreader",
+  "id": "jopidovba-a11y/parallelreader",
+  "old": []
+ },
+ "R_kgDOV4N_Cg": {
+  "base": "raywalz/t3kode",
+  "id": "raywalz/t3kode",
+  "old": []
+ },
  "R_kgDOV4YdJw": {
   "base": "glmbv-tech/homescreen",
   "id": "glmbv-tech/homescreen",
@@ -4484,9 +4982,19 @@
   "id": "syntaxsorcerer7/shelfmark",
   "old": []
  },
+ "R_kgDOV5P-pg": {
+  "base": "dylan-cairns/koreader-book-theme",
+  "id": "dylan-cairns/koreader-book-theme",
+  "old": []
+ },
  "R_kgDOV5YrYQ": {
   "base": "ironicsans/booksheet",
   "id": "ironicsans/booksheet",
+  "old": []
+ },
+ "R_kgDOV5gprA": {
+  "base": "breakneck-git/riddle-diary",
+  "id": "breakneck-git/riddle-diary",
   "old": []
  },
  "R_kgDOV66NFA": {
@@ -4502,6 +5010,21 @@
  "R_kgDOV6RUNQ": {
   "base": "biggy-spoon/goodreads-sync",
   "id": "biggy-spoon/goodreads-sync",
+  "old": []
+ },
+ "R_kgDOV6hLag": {
+  "base": "krall1q1/kindle-whatsapp-koplugin",
+  "id": "krall1q1/kindle-whatsapp-koplugin",
+  "old": []
+ },
+ "R_kgDOV6kp_A": {
+  "base": "jopidovba-a11y/simplezoom",
+  "id": "jopidovba-a11y/simplezoom",
+  "old": []
+ },
+ "R_kgDOV6l5sw": {
+  "base": "saterz/kobrowser",
+  "id": "saterz/kobrowser",
   "old": []
  },
  "R_kgDOV6odvw": {
@@ -4569,6 +5092,11 @@
   "id": "dejalavidavolar/calendario",
   "old": []
  },
+ "R_kgDOV6vonw": {
+  "base": "dejalavidavolar/rss",
+  "id": "dejalavidavolar/rss",
+  "old": []
+ },
  "R_kgDOV7KD-Q": {
   "base": "mrhrtz/focusline",
   "id": "mrhrtz/focusline",
@@ -4582,6 +5110,21 @@
  "R_kgDOV7U3eQ": {
   "base": "shxxyz/toumo",
   "id": "shxxyz/toumo",
+  "old": []
+ },
+ "R_kgDOV7rKLQ": {
+  "base": "krall1q1/kindle-whatsapp-koplugin-v2",
+  "id": "krall1q1/kindle-whatsapp-koplugin-v2",
+  "old": []
+ },
+ "R_kgDOV7soqw": {
+  "base": "krall1q1/kindle-whatsapp-koplugin-v3",
+  "id": "krall1q1/kindle-whatsapp-koplugin-v3",
+  "old": []
+ },
+ "R_kgDOV84KVw": {
+  "base": "riddmaker/kodesk",
+  "id": "riddmaker/kodesk",
   "old": []
  },
  "R_kgDOV8DZUQ": {
@@ -4672,6 +5215,11 @@
  "R_kgDOVCnPNg": {
   "base": "superespaditas/f1management",
   "id": "superespaditas/f1management",
+  "old": []
+ },
+ "R_kgDOVCotRA": {
+  "base": "ramon86/fixate",
+  "id": "ramon86/fixate",
   "old": []
  },
  "R_kgDOVCpe-g": {
@@ -4774,6 +5322,11 @@
   "id": "mcsamuel/readmargin",
   "old": []
  },
+ "R_kgDOVGZf6w": {
+  "base": "quanganhdo/amber",
+  "id": "quanganhdo/amber",
+  "old": []
+ },
  "R_kgDOVGezSg": {
   "base": "faysu/bookorbit-scopes",
   "id": "faysu/bookorbit-scopes",
@@ -4822,6 +5375,11 @@
  "R_kgDOVKEjBA": {
   "base": "1231246/kindle-clone-ui",
   "id": "1231246/kindle-clone-ui",
+  "old": []
+ },
+ "R_kgDOVKI4Fw": {
+  "base": "daniil-shumko/lexi-kindle",
+  "id": "daniil-shumko/lexi-kindle",
   "old": []
  },
  "R_kgDOVKRrdA": {
@@ -4884,6 +5442,11 @@
   "id": "apastuszak/pbpowersettings",
   "old": []
  },
+ "R_kgDOVNrQDg": {
+  "base": "wreckgitralph/kotabs",
+  "id": "wreckgitralph/kotabs",
+  "old": []
+ },
  "R_kgDOVNtyFg": {
   "base": "raymond-exe/koprinter",
   "id": "raymond-exe/koprinter",
@@ -4892,6 +5455,11 @@
  "R_kgDOVO7efQ": {
   "base": "stevenzamora1/reading-log",
   "id": "stevenzamora1/reading-log",
+  "old": []
+ },
+ "R_kgDOVOAaZg": {
+  "base": "yuki-1panda/koreader-colorflow",
+  "id": "yuki-1panda/koreader-colorflow",
   "old": []
  },
  "R_kgDOVOFYfg": {
@@ -4917,6 +5485,21 @@
  "R_kgDOVPFzPg": {
   "base": "yumanuralfath/kolibri",
   "id": "yumanuralfath/kolibri",
+  "old": []
+ },
+ "R_kgDOVPSywA": {
+  "base": "progremir/readstreak",
+  "id": "progremir/readstreak",
+  "old": []
+ },
+ "R_kgDOVPUnzQ": {
+  "base": "gangye293/dualtranslate",
+  "id": "gangye293/dualtranslate",
+  "old": []
+ },
+ "R_kgDOVPjJVA": {
+  "base": "corentingi/paperknight",
+  "id": "corentingi/paperknight",
   "old": []
  },
  "R_kgDOVQ7Wcw": {
@@ -4994,6 +5577,11 @@
   "id": "seshakiran/kindlefetch",
   "old": []
  },
+ "R_kgDOVS4bdw": {
+  "base": "siyam256/bookshelf.koplugins",
+  "id": "siyam256/bookshelf.koplugins",
+  "old": []
+ },
  "R_kgDOVSNlrA": {
   "base": "9gcity/mtglife",
   "id": "9gcity/mtglife",
@@ -5069,6 +5657,11 @@
   "id": "pad-mac/newsreader-koplugin",
   "old": []
  },
+ "R_kgDOVV_RhQ": {
+  "base": "nianqianha/lightnovel-koplugin",
+  "id": "nianqianha/lightnovel-koplugin",
+  "old": []
+ },
  "R_kgDOVVeFOQ": {
   "base": "javiclement/storykore-koplugin",
   "id": "javiclement/storykore-koplugin",
@@ -5107,6 +5700,11 @@
  "R_kgDOVWavcQ": {
   "base": "mitokm/koreader-bigmenu",
   "id": "mitokm/koreader-bigmenu",
+  "old": []
+ },
+ "R_kgDOVWts9Q": {
+  "base": "tamvcspk/gdrive",
+  "id": "tamvcspk/gdrive",
   "old": []
  },
  "R_kgDOVXC6Ow": {
@@ -5179,6 +5777,11 @@
   "id": "madskittles/airead",
   "old": []
  },
+ "R_kgDOV_Ablw": {
+  "base": "jeffreychuuu/koreader-kindle-toolkit",
+  "id": "jeffreychuuu/koreader-kindle-toolkit",
+  "old": []
+ },
  "R_kgDOV_cdXA": {
   "base": "constasj/acanthis-koplugin",
   "id": "constasj/acanthis-koplugin",
@@ -5187,6 +5790,11 @@
  "R_kgDOV_f4KA": {
   "base": "rodrickrk/kinda",
   "id": "rodrickrk/kinda",
+  "old": []
+ },
+ "R_kgDOV_lOYA": {
+  "base": "mob1k7105/kobo-anki",
+  "id": "mob1k7105/kobo-anki",
   "old": []
  },
  "R_kgDOV_uUeQ": {
@@ -5219,9 +5827,24 @@
   "id": "kmfrick/internazionale",
   "old": []
  },
+ "R_kgDOVbB0jA": {
+  "base": "r31y/esjleaf",
+  "id": "r31y/esjleaf",
+  "old": []
+ },
  "R_kgDOVbIwXQ": {
   "base": "hmcneill46/kodrop",
   "id": "hmcneill46/kodrop",
+  "old": []
+ },
+ "R_kgDOVbNa_w": {
+  "base": "angelsalinast/kobo-glohd",
+  "id": "angelsalinast/kobo-glohd",
+  "old": []
+ },
+ "R_kgDOVbOKCg": {
+  "base": "9retirement6irk/gzreader",
+  "id": "9retirement6irk/gzreader",
   "old": []
  },
  "R_kgDOVcADSg": {
@@ -5264,75 +5887,108 @@
   "id": "joey5403/mimo-tts",
   "old": []
  },
- "R_kgDOVdACwg": {
-  "base": "t2ym5u/aquarium",
-  "id": "t2ym5u/aquarium",
+ "R_kgDOVd1NBw": {
+  "base": "weibaohui/kindle-koreader-app",
+  "id": "weibaohui/kindle-koreader-app",
   "old": []
+ },
+ "R_kgDOVdACwg": {
+  "base": "ko-toolbox/aquarium",
+  "id": "ko-toolbox/aquarium",
+  "old": [
+   "t2ym5u/aquarium"
+  ]
  },
  "R_kgDOVdAEcg": {
-  "base": "t2ym5u/magnets",
-  "id": "t2ym5u/magnets",
-  "old": []
+  "base": "ko-toolbox/magnets",
+  "id": "ko-toolbox/magnets",
+  "old": [
+   "t2ym5u/magnets"
+  ]
  },
  "R_kgDOVdAF3g": {
-  "base": "t2ym5u/netwalk",
-  "id": "t2ym5u/netwalk",
-  "old": []
+  "base": "ko-toolbox/netwalk",
+  "id": "ko-toolbox/netwalk",
+  "old": [
+   "t2ym5u/netwalk"
+  ]
  },
  "R_kgDOVdAFJg": {
-  "base": "t2ym5u/dominosa",
-  "id": "t2ym5u/dominosa",
-  "old": []
+  "base": "ko-toolbox/dominosa",
+  "id": "ko-toolbox/dominosa",
+  "old": [
+   "t2ym5u/dominosa"
+  ]
  },
  "R_kgDOVdAGmg": {
-  "base": "t2ym5u/lightsout",
-  "id": "t2ym5u/lightsout",
-  "old": []
+  "base": "ko-toolbox/lightsout",
+  "id": "ko-toolbox/lightsout",
+  "old": [
+   "t2ym5u/lightsout"
+  ]
  },
  "R_kgDOVdAH5g": {
-  "base": "t2ym5u/spellingbee",
-  "id": "t2ym5u/spellingbee",
-  "old": []
+  "base": "ko-toolbox/spellingbee",
+  "id": "ko-toolbox/spellingbee",
+  "old": [
+   "t2ym5u/spellingbee"
+  ]
  },
  "R_kgDOVdAHOw": {
-  "base": "t2ym5u/signpost",
-  "id": "t2ym5u/signpost",
-  "old": []
+  "base": "ko-toolbox/signpost",
+  "id": "ko-toolbox/signpost",
+  "old": [
+   "t2ym5u/signpost"
+  ]
  },
  "R_kgDOVdAIjA": {
-  "base": "t2ym5u/tsumego",
-  "id": "t2ym5u/tsumego",
-  "old": []
+  "base": "ko-toolbox/tsumego",
+  "id": "ko-toolbox/tsumego",
+  "old": [
+   "t2ym5u/tsumego"
+  ]
  },
  "R_kgDOVdAJ5A": {
-  "base": "t2ym5u/morris",
-  "id": "t2ym5u/morris",
-  "old": []
+  "base": "ko-toolbox/morris",
+  "id": "ko-toolbox/morris",
+  "old": [
+   "t2ym5u/morris"
+  ]
  },
  "R_kgDOVdAJNw": {
-  "base": "t2ym5u/awale",
-  "id": "t2ym5u/awale",
-  "old": []
+  "base": "ko-toolbox/awale",
+  "id": "ko-toolbox/awale",
+  "old": [
+   "t2ym5u/awale"
+  ]
  },
  "R_kgDOVdAKeQ": {
-  "base": "t2ym5u/dotsandboxes",
-  "id": "t2ym5u/dotsandboxes",
-  "old": []
+  "base": "ko-toolbox/dotsandboxes",
+  "id": "ko-toolbox/dotsandboxes",
+  "old": [
+   "t2ym5u/dotsandboxes"
+  ]
  },
  "R_kgDOVdALIg": {
-  "base": "t2ym5u/hex",
-  "id": "t2ym5u/hex",
-  "old": []
+  "base": "ko-toolbox/hex",
+  "id": "ko-toolbox/hex",
+  "old": [
+   "t2ym5u/hex"
+  ]
  },
  "R_kgDOVdALxA": {
-  "base": "t2ym5u/yahtzee",
-  "id": "t2ym5u/yahtzee",
-  "old": []
+  "base": "ko-toolbox/yahtzee",
+  "id": "ko-toolbox/yahtzee",
+  "old": [
+   "t2ym5u/yahtzee"
+  ]
  },
  "R_kgDOVdAMaw": {
-  "base": "t2ym5u/farkle",
-  "id": "t2ym5u/farkle",
-  "old": []
+  "base": "ko-toolbox/farkle",
+  "id": "ko-toolbox/farkle",
+  "old": [
+   "t2ym5u/farkle"
+  ]
  },
  "R_kgDOVdD-8w": {
   "base": "theusmaoliveiras/silverfish",
@@ -5340,34 +5996,46 @@
   "old": []
  },
  "R_kgDOVdD0Og": {
-  "base": "t2ym5u/mosaic",
-  "id": "t2ym5u/mosaic",
-  "old": []
+  "base": "ko-toolbox/mosaic",
+  "id": "ko-toolbox/mosaic",
+  "old": [
+   "t2ym5u/mosaic"
+  ]
  },
  "R_kgDOVdDwwA": {
-  "base": "t2ym5u/lits",
-  "id": "t2ym5u/lits",
-  "old": []
+  "base": "ko-toolbox/lits",
+  "id": "ko-toolbox/lits",
+  "old": [
+   "t2ym5u/lits"
+  ]
  },
  "R_kgDOVdDxuw": {
-  "base": "t2ym5u/norinori",
-  "id": "t2ym5u/norinori",
-  "old": []
+  "base": "ko-toolbox/norinori",
+  "id": "ko-toolbox/norinori",
+  "old": [
+   "t2ym5u/norinori"
+  ]
  },
  "R_kgDOVdDyiQ": {
-  "base": "t2ym5u/heyawake",
-  "id": "t2ym5u/heyawake",
-  "old": []
+  "base": "ko-toolbox/heyawake",
+  "id": "ko-toolbox/heyawake",
+  "old": [
+   "t2ym5u/heyawake"
+  ]
  },
  "R_kgDOVdDzYA": {
-  "base": "t2ym5u/tracks",
-  "id": "t2ym5u/tracks",
-  "old": []
+  "base": "ko-toolbox/tracks",
+  "id": "ko-toolbox/tracks",
+  "old": [
+   "t2ym5u/tracks"
+  ]
  },
  "R_kgDOVdITRQ": {
-  "base": "t2ym5u/bookdrop",
-  "id": "t2ym5u/bookdrop",
-  "old": []
+  "base": "ko-toolbox/bookdrop",
+  "id": "ko-toolbox/bookdrop",
+  "old": [
+   "t2ym5u/bookdrop"
+  ]
  },
  "R_kgDOVdIcOQ": {
   "base": "oauei/bookshelf-hybrid",
@@ -5384,60 +6052,87 @@
   "id": "oauei/boox-cover-sync",
   "old": []
  },
- "R_kgDOVdTEtQ": {
-  "base": "t2ym5u/undercover",
-  "id": "t2ym5u/undercover",
+ "R_kgDOVdPyOQ": {
+  "base": "r31y/kovelia",
+  "id": "r31y/kovelia",
   "old": []
+ },
+ "R_kgDOVdTEtQ": {
+  "base": "ko-toolbox/undercover",
+  "id": "ko-toolbox/undercover",
+  "old": [
+   "t2ym5u/undercover"
+  ]
  },
  "R_kgDOVdTFmA": {
-  "base": "t2ym5u/werewolf",
-  "id": "t2ym5u/werewolf",
-  "old": []
+  "base": "ko-toolbox/werewolf",
+  "id": "ko-toolbox/werewolf",
+  "old": [
+   "t2ym5u/werewolf"
+  ]
  },
  "R_kgDOVdTGdg": {
-  "base": "t2ym5u/codewords",
-  "id": "t2ym5u/codewords",
-  "old": []
+  "base": "ko-toolbox/codewords",
+  "id": "ko-toolbox/codewords",
+  "old": [
+   "t2ym5u/codewords"
+  ]
  },
  "R_kgDOVdTHWA": {
-  "base": "t2ym5u/whoami",
-  "id": "t2ym5u/whoami",
-  "old": []
+  "base": "ko-toolbox/whoami",
+  "id": "ko-toolbox/whoami",
+  "old": [
+   "t2ym5u/whoami"
+  ]
  },
  "R_kgDOVdTIPA": {
-  "base": "t2ym5u/categories",
-  "id": "t2ym5u/categories",
-  "old": []
+  "base": "ko-toolbox/categories",
+  "id": "ko-toolbox/categories",
+  "old": [
+   "t2ym5u/categories"
+  ]
  },
  "R_kgDOVdTJJQ": {
-  "base": "t2ym5u/threerounds",
-  "id": "t2ym5u/threerounds",
-  "old": []
+  "base": "ko-toolbox/threerounds",
+  "id": "ko-toolbox/threerounds",
+  "old": [
+   "t2ym5u/threerounds"
+  ]
  },
  "R_kgDOVdTK1w": {
-  "base": "t2ym5u/liarsdice",
-  "id": "t2ym5u/liarsdice",
-  "old": []
+  "base": "ko-toolbox/liarsdice",
+  "id": "ko-toolbox/liarsdice",
+  "old": [
+   "t2ym5u/liarsdice"
+  ]
  },
  "R_kgDOVdTKDg": {
-  "base": "t2ym5u/estimation",
-  "id": "t2ym5u/estimation",
-  "old": []
+  "base": "ko-toolbox/estimation",
+  "id": "ko-toolbox/estimation",
+  "old": [
+   "t2ym5u/estimation"
+  ]
  },
  "R_kgDOVdTLmg": {
-  "base": "t2ym5u/partyquestions",
-  "id": "t2ym5u/partyquestions",
-  "old": []
+  "base": "ko-toolbox/partyquestions",
+  "id": "ko-toolbox/partyquestions",
+  "old": [
+   "t2ym5u/partyquestions"
+  ]
  },
  "R_kgDOVdTMjQ": {
-  "base": "t2ym5u/textadventure",
-  "id": "t2ym5u/textadventure",
-  "old": []
+  "base": "ko-toolbox/textadventure",
+  "id": "ko-toolbox/textadventure",
+  "old": [
+   "t2ym5u/textadventure"
+  ]
  },
  "R_kgDOVdTNTw": {
-  "base": "t2ym5u/gamebook",
-  "id": "t2ym5u/gamebook",
-  "old": []
+  "base": "ko-toolbox/gamebook",
+  "id": "ko-toolbox/gamebook",
+  "old": [
+   "t2ym5u/gamebook"
+  ]
  },
  "R_kgDOVdTO0A": {
   "base": "moopoint-dev/mdict",
@@ -5445,24 +6140,32 @@
   "old": []
  },
  "R_kgDOVdTOKA": {
-  "base": "t2ym5u/detective",
-  "id": "t2ym5u/detective",
-  "old": []
+  "base": "ko-toolbox/detective",
+  "id": "ko-toolbox/detective",
+  "old": [
+   "t2ym5u/detective"
+  ]
  },
  "R_kgDOVdTO_Q": {
-  "base": "t2ym5u/fireworks",
-  "id": "t2ym5u/fireworks",
-  "old": []
+  "base": "ko-toolbox/fireworks",
+  "id": "ko-toolbox/fireworks",
+  "old": [
+   "t2ym5u/fireworks"
+  ]
  },
  "R_kgDOVdU6pw": {
-  "base": "t2ym5u/passeword",
-  "id": "t2ym5u/passeword",
-  "old": []
+  "base": "ko-toolbox/passeword",
+  "id": "ko-toolbox/passeword",
+  "old": [
+   "t2ym5u/passeword"
+  ]
  },
  "R_kgDOVdWr-g": {
-  "base": "t2ym5u/wordpyramid",
-  "id": "t2ym5u/wordpyramid",
-  "old": []
+  "base": "ko-toolbox/wordpyramid",
+  "id": "ko-toolbox/wordpyramid",
+  "old": [
+   "t2ym5u/wordpyramid"
+  ]
  },
  "R_kgDOVd_w-Q": {
   "base": "mzimandl/songbook",
@@ -5479,6 +6182,11 @@
   "id": "seshakiran/pagescribe",
   "old": []
  },
+ "R_kgDOVdhKhg": {
+  "base": "lanceliude/kindle-wifi-koreader-stores",
+  "id": "lanceliude/kindle-wifi-koreader-stores",
+  "old": []
+ },
  "R_kgDOVdjXNQ": {
   "base": "seshakiran/dictionary-audio",
   "id": "seshakiran/dictionary-audio",
@@ -5492,6 +6200,11 @@
  "R_kgDOVe08UQ": {
   "base": "nnccii/suguruplus",
   "id": "nnccii/suguruplus",
+  "old": []
+ },
+ "R_kgDOVe1Mkg": {
+  "base": "mzimandl/koplugins",
+  "id": "mzimandl/koplugins",
   "old": []
  },
  "R_kgDOVe9NmQ": {
@@ -5519,15 +6232,22 @@
   "id": "finlater/tomato",
   "old": []
  },
+ "R_kgDOVecINw": {
+  "base": "apastuszak/nook-koreader-first",
+  "id": "apastuszak/nook-koreader-first",
+  "old": []
+ },
  "R_kgDOVelScg": {
   "base": "craftwork2720/mupdftwopage",
   "id": "craftwork2720/mupdftwopage",
   "old": []
  },
  "R_kgDOVf1L1w": {
-  "base": "t2ym5u/trafficjam",
-  "id": "t2ym5u/trafficjam",
-  "old": []
+  "base": "ko-toolbox/trafficjam",
+  "id": "ko-toolbox/trafficjam",
+  "old": [
+   "t2ym5u/trafficjam"
+  ]
  },
  "R_kgDOVfBx8g": {
   "base": "lana-code3/koreader-genre-filter",
@@ -5555,24 +6275,32 @@
   "old": []
  },
  "R_kgDOVgPwZA": {
-  "base": "t2ym5u/chesspuzzles",
-  "id": "t2ym5u/chesspuzzles",
-  "old": []
+  "base": "ko-toolbox/chesspuzzles",
+  "id": "ko-toolbox/chesspuzzles",
+  "old": [
+   "t2ym5u/chesspuzzles"
+  ]
  },
  "R_kgDOVgPxeQ": {
-  "base": "t2ym5u/klotski",
-  "id": "t2ym5u/klotski",
-  "old": []
+  "base": "ko-toolbox/klotski",
+  "id": "ko-toolbox/klotski",
+  "old": [
+   "t2ym5u/klotski"
+  ]
  },
  "R_kgDOVgPykw": {
-  "base": "t2ym5u/pegsolitaire",
-  "id": "t2ym5u/pegsolitaire",
-  "old": []
+  "base": "ko-toolbox/pegsolitaire",
+  "id": "ko-toolbox/pegsolitaire",
+  "old": [
+   "t2ym5u/pegsolitaire"
+  ]
  },
  "R_kgDOVgPzpg": {
-  "base": "t2ym5u/mahjong",
-  "id": "t2ym5u/mahjong",
-  "old": []
+  "base": "ko-toolbox/mahjong",
+  "id": "ko-toolbox/mahjong",
+  "old": [
+   "t2ym5u/mahjong"
+  ]
  },
  "R_kgDOVgTJDQ": {
   "base": "denmaier/netbird",
@@ -5640,39 +6368,53 @@
   "old": []
  },
  "R_kgDOVhskSg": {
-  "base": "t2ym5u/quickcalc",
-  "id": "t2ym5u/quickcalc",
-  "old": []
+  "base": "ko-toolbox/quickcalc",
+  "id": "ko-toolbox/quickcalc",
+  "old": [
+   "t2ym5u/quickcalc"
+  ]
  },
  "R_kgDOVhslTA": {
-  "base": "t2ym5u/converter",
-  "id": "t2ym5u/converter",
-  "old": []
+  "base": "ko-toolbox/converter",
+  "id": "ko-toolbox/converter",
+  "old": [
+   "t2ym5u/converter"
+  ]
  },
  "R_kgDOVhsmKQ": {
-  "base": "t2ym5u/scoresheet",
-  "id": "t2ym5u/scoresheet",
-  "old": []
+  "base": "ko-toolbox/scoresheet",
+  "id": "ko-toolbox/scoresheet",
+  "old": [
+   "t2ym5u/scoresheet"
+  ]
  },
  "R_kgDOVhsnNQ": {
-  "base": "t2ym5u/randomizer",
-  "id": "t2ym5u/randomizer",
-  "old": []
+  "base": "ko-toolbox/randomizer",
+  "id": "ko-toolbox/randomizer",
+  "old": [
+   "t2ym5u/randomizer"
+  ]
  },
  "R_kgDOVhsoEw": {
-  "base": "t2ym5u/stopwatch",
-  "id": "t2ym5u/stopwatch",
-  "old": []
+  "base": "ko-toolbox/stopwatch",
+  "id": "ko-toolbox/stopwatch",
+  "old": [
+   "t2ym5u/stopwatch"
+  ]
  },
  "R_kgDOVhso_A": {
-  "base": "t2ym5u/almanac",
-  "id": "t2ym5u/almanac",
-  "old": []
+  "base": "ko-toolbox/almanac",
+  "id": "ko-toolbox/almanac",
+  "old": [
+   "t2ym5u/almanac"
+  ]
  },
  "R_kgDOVhsp6Q": {
-  "base": "t2ym5u/reference",
-  "id": "t2ym5u/reference",
-  "old": []
+  "base": "ko-toolbox/reference",
+  "id": "ko-toolbox/reference",
+  "old": [
+   "t2ym5u/reference"
+  ]
  },
  "R_kgDOVhyLbg": {
   "base": "songbachhoang/afterword",
@@ -5762,6 +6504,11 @@
  "R_kgDOVkPMuQ": {
   "base": "theryanmc/kodevicesync",
   "id": "theryanmc/kodevicesync",
+  "old": []
+ },
+ "R_kgDOVkR8ww": {
+  "base": "critterforks/wikopedia",
+  "id": "critterforks/wikopedia",
   "old": []
  },
  "R_kgDOVkelxA": {
@@ -5934,6 +6681,11 @@
   "id": "speedgp/pluginlauncher",
   "old": []
  },
+ "R_kgDOVp5aeg": {
+  "base": "austinmiddle1/koreader-bookorbit-enhancer",
+  "id": "austinmiddle1/koreader-bookorbit-enhancer",
+  "old": []
+ },
  "R_kgDOVp81oQ": {
   "base": "taiminator-opds/shelftechui",
   "id": "taiminator-opds/shelftechui",
@@ -5952,6 +6704,11 @@
  "R_kgDOVpMPIg": {
   "base": "emirertorer/solarui",
   "id": "emirertorer/solarui",
+  "old": []
+ },
+ "R_kgDOVpckAg": {
+  "base": "aknahin/koplugin-skill",
+  "id": "aknahin/koplugin-skill",
   "old": []
  },
  "R_kgDOVpfEOA": {
@@ -6050,34 +6807,46 @@
   "old": []
  },
  "R_kgDOVrlbww": {
-  "base": "t2ym5u/navalduel",
-  "id": "t2ym5u/navalduel",
-  "old": []
+  "base": "ko-toolbox/navalduel",
+  "id": "ko-toolbox/navalduel",
+  "old": [
+   "t2ym5u/navalduel"
+  ]
  },
  "R_kgDOVrlcnA": {
-  "base": "t2ym5u/spotdiff",
-  "id": "t2ym5u/spotdiff",
-  "old": []
+  "base": "ko-toolbox/spotdiff",
+  "id": "ko-toolbox/spotdiff",
+  "old": [
+   "t2ym5u/spotdiff"
+  ]
  },
  "R_kgDOVrldUg": {
-  "base": "t2ym5u/mazeguide",
-  "id": "t2ym5u/mazeguide",
-  "old": []
+  "base": "ko-toolbox/mazeguide",
+  "id": "ko-toolbox/mazeguide",
+  "old": [
+   "t2ym5u/mazeguide"
+  ]
  },
  "R_kgDOVrld_g": {
-  "base": "t2ym5u/mysteryface",
-  "id": "t2ym5u/mysteryface",
-  "old": []
+  "base": "ko-toolbox/mysteryface",
+  "id": "ko-toolbox/mysteryface",
+  "old": [
+   "t2ym5u/mysteryface"
+  ]
  },
  "R_kgDOVrlexA": {
-  "base": "t2ym5u/stealthsubs",
-  "id": "t2ym5u/stealthsubs",
-  "old": []
+  "base": "ko-toolbox/stealthsubs",
+  "id": "ko-toolbox/stealthsubs",
+  "old": [
+   "t2ym5u/stealthsubs"
+  ]
  },
  "R_kgDOVrlfhA": {
-  "base": "t2ym5u/defuser",
-  "id": "t2ym5u/defuser",
-  "old": []
+  "base": "ko-toolbox/defuser",
+  "id": "ko-toolbox/defuser",
+  "old": [
+   "t2ym5u/defuser"
+  ]
  },
  "R_kgDOVrz3DQ": {
   "base": "tomoemami/webdav-viewer",
@@ -6169,6 +6938,11 @@
   "id": "hronek/gdriveplus",
   "old": []
  },
+ "R_kgDOVuPVJQ": {
+  "base": "yuuki-kagura/rakuyomi",
+  "id": "yuuki-kagura/rakuyomi",
+  "old": []
+ },
  "R_kgDOVuRsYg": {
   "base": "grubbyfans/pluginsync",
   "id": "grubbyfans/pluginsync",
@@ -6220,9 +6994,11 @@
   "old": []
  },
  "R_kgDOVwz6pQ": {
-  "base": "felipemarelli/chessboard",
-  "id": "felipemarelli/chessboard",
-  "old": []
+  "base": "yayoikusama314/chessboard",
+  "id": "yayoikusama314/chessboard",
+  "old": [
+   "felipemarelli/chessboard"
+  ]
  },
  "R_kgDOVxGTiQ": {
   "base": "1gqz/moon-beautify",
@@ -6242,6 +7018,11 @@
  "R_kgDOVy502A": {
   "base": "wblack79/schedulelock",
   "id": "wblack79/schedulelock",
+  "old": []
+ },
+ "R_kgDOVyER9g": {
+  "base": "tyler-void/kinda-frame",
+  "id": "tyler-void/kinda-frame",
   "old": []
  },
  "R_kgDOVyZ0QA": {
@@ -6289,6 +7070,11 @@
   "id": "anyin233/usbdebug",
   "old": []
  },
+ "R_kgDOVzMtRw": {
+  "base": "technodudex/kobokitchen",
+  "id": "technodudex/kobokitchen",
+  "old": []
+ },
  "R_kgDOVzOrTg": {
   "base": "eznas/imebar",
   "id": "eznas/imebar",
@@ -6317,6 +7103,11 @@
  "R_kgDOVzdfPA": {
   "base": "kopiascsaba/vncoxide",
   "id": "kopiascsaba/vncoxide",
+  "old": []
+ },
+ "R_kgDOVzk9KA": {
+  "base": "rmmr111/marginalia",
+  "id": "rmmr111/marginalia",
   "old": []
  },
  "R_kgDOVzobAA": {
@@ -6357,6 +7148,11 @@
  "R_kgDOWAVTOA": {
   "base": "beauxclash/bookorbitsync",
   "id": "beauxclash/bookorbitsync",
+  "old": []
+ },
+ "R_kgDOWAWufw": {
+  "base": "xsy-28/tushu-kindle",
+  "id": "xsy-28/tushu-kindle",
   "old": []
  },
  "R_kgDOWAgjOQ": {
@@ -6405,39 +7201,53 @@
   "old": []
  },
  "R_kgDOWBt8xQ": {
-  "base": "t2ym5u/jigsawsudoku",
-  "id": "t2ym5u/jigsawsudoku",
-  "old": []
+  "base": "ko-toolbox/jigsawsudoku",
+  "id": "ko-toolbox/jigsawsudoku",
+  "old": [
+   "t2ym5u/jigsawsudoku"
+  ]
  },
  "R_kgDOWBt94w": {
-  "base": "t2ym5u/oddevensudoku",
-  "id": "t2ym5u/oddevensudoku",
-  "old": []
+  "base": "ko-toolbox/oddevensudoku",
+  "id": "ko-toolbox/oddevensudoku",
+  "old": [
+   "t2ym5u/oddevensudoku"
+  ]
  },
  "R_kgDOWBt_CA": {
-  "base": "t2ym5u/dotsudoku",
-  "id": "t2ym5u/dotsudoku",
-  "old": []
+  "base": "ko-toolbox/dotsudoku",
+  "id": "ko-toolbox/dotsudoku",
+  "old": [
+   "t2ym5u/dotsudoku"
+  ]
  },
  "R_kgDOWBuAKA": {
-  "base": "t2ym5u/xvsudoku",
-  "id": "t2ym5u/xvsudoku",
-  "old": []
+  "base": "ko-toolbox/xvsudoku",
+  "id": "ko-toolbox/xvsudoku",
+  "old": [
+   "t2ym5u/xvsudoku"
+  ]
  },
  "R_kgDOWBuBNQ": {
-  "base": "t2ym5u/chinesecheckers",
-  "id": "t2ym5u/chinesecheckers",
-  "old": []
+  "base": "ko-toolbox/chinesecheckers",
+  "id": "ko-toolbox/chinesecheckers",
+  "old": [
+   "t2ym5u/chinesecheckers"
+  ]
  },
  "R_kgDOWBuCRA": {
-  "base": "t2ym5u/ygame",
-  "id": "t2ym5u/ygame",
-  "old": []
+  "base": "ko-toolbox/ygame",
+  "id": "ko-toolbox/ygame",
+  "old": [
+   "t2ym5u/ygame"
+  ]
  },
  "R_kgDOWBuDeg": {
-  "base": "t2ym5u/havannah",
-  "id": "t2ym5u/havannah",
-  "old": []
+  "base": "ko-toolbox/havannah",
+  "id": "ko-toolbox/havannah",
+  "old": [
+   "t2ym5u/havannah"
+  ]
  },
  "R_kgDOWC6FHQ": {
   "base": "eslzzyl/easytier",
@@ -6472,6 +7282,11 @@
  "R_kgDOWDByVA": {
   "base": "pepe-pl/kwordle",
   "id": "pepe-pl/kwordle",
+  "old": []
+ },
+ "R_kgDOWDHeow": {
+  "base": "avoloshko/kobrowser",
+  "id": "avoloshko/kobrowser",
   "old": []
  },
  "R_kgDOWDTD6A": {
@@ -6549,6 +7364,11 @@
   "id": "tech0001/codeshape-koreader",
   "old": []
  },
+ "R_kgDOWFK_vQ": {
+  "base": "tehkni/koassistant",
+  "id": "tehkni/koassistant",
+  "old": []
+ },
  "R_kgDOWFVXAw": {
   "base": "k4ttitude/ruledlines",
   "id": "k4ttitude/ruledlines",
@@ -6594,6 +7414,11 @@
   "id": "indicreader/kotheme",
   "old": []
  },
+ "R_kgDOWHnmYQ": {
+  "base": "gorkemkaramolla/musicplayer",
+  "id": "gorkemkaramolla/musicplayer",
+  "old": []
+ },
  "R_kgDOWHumoQ": {
   "base": "zjsycwmrbig/ai-reading-summary",
   "id": "zjsycwmrbig/ai-reading-summary",
@@ -6630,9 +7455,11 @@
   "old": []
  },
  "R_kgDOWImzoA": {
-  "base": "lis1991/author-today-pbapp",
-  "id": "lis1991/author-today-pbapp",
-  "old": []
+  "base": "lis1991/ruslibrary-pbapp",
+  "id": "lis1991/ruslibrary-pbapp",
+  "old": [
+   "lis1991/author-today-pbapp"
+  ]
  },
  "R_kgDOWJCiSg": {
   "base": "yanmu-666/zhiye",
@@ -6664,14 +7491,29 @@
   "id": "8bither0/borrowbox",
   "old": []
  },
+ "R_kgDOWJfTvw": {
+  "base": "wblack79/goodnightbook",
+  "id": "wblack79/goodnightbook",
+  "old": []
+ },
  "R_kgDOWJmP6w": {
   "base": "zahintapadar/cyrisia",
   "id": "zahintapadar/cyrisia",
   "old": []
  },
+ "R_kgDOWJuApA": {
+  "base": "papa-yoda/bombadil",
+  "id": "papa-yoda/bombadil-2",
+  "old": []
+ },
  "R_kgDOWK7eXw": {
   "base": "wbh1/readwise-books",
   "id": "wbh1/readwise-books",
+  "old": []
+ },
+ "R_kgDOWK9vlQ": {
+  "base": "drewk312/lantern",
+  "id": "drewk312/lantern",
   "old": []
  },
  "R_kgDOWKOYpQ": {
@@ -6699,6 +7541,16 @@
   "id": "ivans-11/offlinemap",
   "old": []
  },
+ "R_kgDOWKy2aw": {
+  "base": "thatonesam/koreader-simple-english-keyboard",
+  "id": "thatonesam/koreader-simple-english-keyboard",
+  "old": []
+ },
+ "R_kgDOWLAAog": {
+  "base": "bytesofjose/alfafeed",
+  "id": "bytesofjose/alfafeed",
+  "old": []
+ },
  "R_kgDOWLGkgA": {
   "base": "vrazo-2006/koreader-ui",
   "id": "vrazo-2006/koreader-ui",
@@ -6724,9 +7576,19 @@
   "id": "odmrs/koreader-wordwatch",
   "old": []
  },
+ "R_kgDOWLqcCw": {
+  "base": "hanzhongyuan/kindle-pw2-messageboard-todo",
+  "id": "hanzhongyuan/kindle-pw2-messageboard-todo",
+  "old": []
+ },
  "R_kgDOWLupqw": {
   "base": "thaiphucc/lexiread",
   "id": "thaiphucc/lexiread",
+  "old": []
+ },
+ "R_kgDOWM0BYQ": {
+  "base": "katsukibtw/bigmereadlight",
+  "id": "katsukibtw/bigmereadlight",
   "old": []
  },
  "R_kgDOWMR8zw": {
@@ -6739,14 +7601,1279 @@
   "id": "cschlicht/openingmessage",
   "old": []
  },
+ "R_kgDOWMn55w": {
+  "base": "noodle-dev08/kindle-wrapped",
+  "id": "noodle-dev08/kindle-wrapped",
+  "old": []
+ },
+ "R_kgDOWMq0AQ": {
+  "base": "krall1q1/koddit",
+  "id": "krall1q1/koddit",
+  "old": []
+ },
+ "R_kgDOWMzrpA": {
+  "base": "koplugins/koplugins",
+  "id": "koplugins/koplugins",
+  "old": []
+ },
+ "R_kgDOWN1g8A": {
+  "base": "humanbookproject/humanbook",
+  "id": "humanbookproject/humanbook",
+  "old": []
+ },
+ "R_kgDOWNEdTQ": {
+  "base": "indicreader/feedreader",
+  "id": "indicreader/feedreader",
+  "old": []
+ },
+ "R_kgDOWNFL0w": {
+  "base": "indicreader/new_webbrowser",
+  "id": "indicreader/new_webbrowser",
+  "old": []
+ },
+ "R_kgDOWNMrAw": {
+  "base": "v415hu/qol-by-vai",
+  "id": "v415hu/qol-by-vai",
+  "old": []
+ },
+ "R_kgDOWNR1DA": {
+  "base": "jperon/bigepub",
+  "id": "jperon/bigepub",
+  "old": []
+ },
+ "R_kgDOWNR1GQ": {
+  "base": "jperon/vatican",
+  "id": "jperon/vatican",
+  "old": []
+ },
+ "R_kgDOWNR1HA": {
+  "base": "jperon/corpusthomisticum",
+  "id": "jperon/corpusthomisticum",
+  "old": []
+ },
+ "R_kgDOWNR2Zg": {
+  "base": "jperon/wikisource",
+  "id": "jperon/wikisource",
+  "old": []
+ },
+ "R_kgDOWNTycg": {
+  "base": "athrvk/deskclock",
+  "id": "athrvk/deskclock",
+  "old": []
+ },
+ "R_kgDOWNZJcg": {
+  "base": "athrvk/usbtablet",
+  "id": "athrvk/usbtablet",
+  "old": []
+ },
+ "R_kgDOWNdK5g": {
+  "base": "daraul5/hearth",
+  "id": "daraul5/hearth",
+  "old": []
+ },
+ "R_kgDOWNfgKg": {
+  "base": "jperon/breviarium",
+  "id": "jperon/breviarium",
+  "old": []
+ },
+ "R_kgDOWNvTgQ": {
+  "base": "hak2c/lunarweather",
+  "id": "hak2c/lunarweather",
+  "old": []
+ },
+ "R_kgDOWNwS0g": {
+  "base": "jperon/sliderule",
+  "id": "jperon/sliderule",
+  "old": []
+ },
+ "R_kgDOWO5YNw": {
+  "base": "divelikeaphantom/irc",
+  "id": "divelikeaphantom/irc",
+  "old": []
+ },
+ "R_kgDOWOHATg": {
+  "base": "rishabhwdb/bitewing",
+  "id": "rishabhwdb/bitewing",
+  "old": []
+ },
+ "R_kgDOWOIQjQ": {
+  "base": "dyoghenes/streaksleepscreen",
+  "id": "dyoghenes/streaksleepscreen",
+  "old": []
+ },
+ "R_kgDOWOK7QQ": {
+  "base": "aa-2109/koreader-weather-screensaver",
+  "id": "aa-2109/koreader-weather-screensaver",
+  "old": []
+ },
+ "R_kgDOWOQ-cw": {
+  "base": "nijattagizada/fleuron",
+  "id": "nijattagizada/fleuron",
+  "old": []
+ },
+ "R_kgDOWOSzEw": {
+  "base": "yannickglt/kavita-browser",
+  "id": "yannickglt/kavita-browser",
+  "old": []
+ },
+ "R_kgDOWOXvMw": {
+  "base": "glitch-art/omarchy-koreader-theme",
+  "id": "glitch-art/omarchy-koreader-theme",
+  "old": []
+ },
+ "R_kgDOWOuxhw": {
+  "base": "athrvk/smartchargelimit",
+  "id": "athrvk/smartchargelimit",
+  "old": []
+ },
+ "R_kgDOWOxeBQ": {
+  "base": "milor123/koreader-quicksearch",
+  "id": "milor123/koreader-quicksearch",
+  "old": []
+ },
+ "R_kgDOWPIbbw": {
+  "base": "merritt-cloud/comicfit",
+  "id": "merritt-cloud/comicfit",
+  "old": []
+ },
+ "R_kgDOWQ3eEA": {
+  "base": "artengin/gitnotes",
+  "id": "artengin/gitnotes",
+  "old": []
+ },
+ "R_kgDOWQ5Wgg": {
+  "base": "till769/habittracker",
+  "id": "till769/habittracker",
+  "old": []
+ },
+ "R_kgDOWQGFVg": {
+  "base": "athrvk/tokindle",
+  "id": "athrvk/tokindle",
+  "old": []
+ },
+ "R_kgDOWQJcyA": {
+  "base": "veryrandomness/backgroundwifi",
+  "id": "veryrandomness/backgroundwifi",
+  "old": []
+ },
+ "R_kgDOWQQDzQ": {
+  "base": "idontknowtocodeanything/repouso",
+  "id": "idontknowtocodeanything/repouso",
+  "old": []
+ },
+ "R_kgDOWQTIFA": {
+  "base": "leskaa/dialoghighlight",
+  "id": "leskaa/dialoghighlight",
+  "old": []
+ },
+ "R_kgDOWR6hPw": {
+  "base": "so1e1/koreader-command-palette",
+  "id": "so1e1/koreader-command-palette",
+  "old": []
+ },
+ "R_kgDOWR6wng": {
+  "base": "kindle-kapps/koreader-apps",
+  "id": "kindle-kapps/koreader-apps",
+  "old": []
+ },
+ "R_kgDOWRFpgQ": {
+  "base": "daraul5/galeria",
+  "id": "daraul5/galeria",
+  "old": []
+ },
+ "R_kgDOWROK6w": {
+  "base": "joselfr/grimmory-ink",
+  "id": "joselfr/grimmory-ink",
+  "old": []
+ },
+ "R_kgDOWRPF0Q": {
+  "base": "jefik/koreader-plugins",
+  "id": "jefik/koreader-plugins",
+  "old": []
+ },
+ "R_kgDOWRj-Jw": {
+  "base": "deadlysunset/zensudoku",
+  "id": "deadlysunset/zensudoku",
+  "old": []
+ },
+ "R_kgDOWRoGog": {
+  "base": "midshipmanorg/pageturnbuttons",
+  "id": "midshipmanorg/pageturnbuttons",
+  "old": []
+ },
+ "R_kgDOWRuPxg": {
+  "base": "fjordmaage/kosaver",
+  "id": "fjordmaage/kosaver",
+  "old": []
+ },
+ "R_kgDOWSCjMg": {
+  "base": "manabuelo/nonograma",
+  "id": "manabuelo/nonograma",
+  "old": []
+ },
+ "R_kgDOWSEoKQ": {
+  "base": "leonin04/kindlepet",
+  "id": "leonin04/kindlepet",
+  "old": []
+ },
+ "R_kgDOWSJEzg": {
+  "base": "antuanetho/kindle-toolbox",
+  "id": "antuanetho/kindle-toolbox",
+  "old": []
+ },
+ "R_kgDOWSJghw": {
+  "base": "bdurrow/grimmory-pair",
+  "id": "bdurrow/grimmory-pair",
+  "old": []
+ },
+ "R_kgDOWSXyAg": {
+  "base": "inkbound-tools/librarysync",
+  "id": "inkbound-tools/librarysync",
+  "old": []
+ },
+ "R_kgDOWSfCwA": {
+  "base": "return0-29/weread-sync",
+  "id": "return0-29/weread-sync",
+  "old": []
+ },
+ "R_kgDOWT5uUg": {
+  "base": "pptinthouse/floatingpins",
+  "id": "pptinthouse/floatingpins",
+  "old": []
+ },
+ "R_kgDOWTAxSg": {
+  "base": "aa-2109/koreader-first-mention",
+  "id": "aa-2109/koreader-first-mention",
+  "old": []
+ },
+ "R_kgDOWTHCZQ": {
+  "base": "aa-2109/koreader-reading-achievements",
+  "id": "aa-2109/koreader-reading-achievements",
+  "old": []
+ },
+ "R_kgDOWTHgmg": {
+  "base": "fslanicka/clean-kindle-ui",
+  "id": "fslanicka/clean-kindle-ui",
+  "old": []
+ },
+ "R_kgDOWTLeLA": {
+  "base": "alessandrosangalli/bukvar",
+  "id": "alessandrosangalli/bukvar",
+  "old": []
+ },
+ "R_kgDOWThSmg": {
+  "base": "kar1walsh/whereabouts",
+  "id": "kar1walsh/whereabouts",
+  "old": []
+ },
+ "R_kgDOWTmuNw": {
+  "base": "veryrandomness/fontstore",
+  "id": "veryrandomness/fontstore",
+  "old": []
+ },
+ "R_kgDOWTnTWQ": {
+  "base": "so1e1/debugtools",
+  "id": "so1e1/debugtools",
+  "old": []
+ },
+ "R_kgDOWU081A": {
+  "base": "renatopatogov-debug/kairo",
+  "id": "renatopatogov-debug/kairo",
+  "old": []
+ },
+ "R_kgDOWUJpQQ": {
+  "base": "pandipanda-afk/welibgl",
+  "id": "pandipanda-afk/welibgl",
+  "old": []
+ },
+ "R_kgDOWURP9g": {
+  "base": "indicreader/inkdrill",
+  "id": "indicreader/inkdrill",
+  "old": []
+ },
+ "R_kgDOWURPfw": {
+  "base": "indicreader/nextread",
+  "id": "indicreader/nextread",
+  "old": []
+ },
+ "R_kgDOWURQew": {
+  "base": "indicreader/newsdigest",
+  "id": "indicreader/newsdigest",
+  "old": []
+ },
+ "R_kgDOWURREA": {
+  "base": "indicreader/bookreceipt",
+  "id": "indicreader/bookreceipt",
+  "old": []
+ },
+ "R_kgDOWURWAg": {
+  "base": "indicreader/autoscroll_eink",
+  "id": "indicreader/autoscroll_eink",
+  "old": []
+ },
+ "R_kgDOWURWkQ": {
+  "base": "indicreader/bookwormlinks",
+  "id": "indicreader/bookwormlinks",
+  "old": []
+ },
+ "R_kgDOWURXGw": {
+  "base": "indicreader/contextpeek",
+  "id": "indicreader/contextpeek",
+  "old": []
+ },
+ "R_kgDOWURXkw": {
+  "base": "indicreader/footnotepopup",
+  "id": "indicreader/footnotepopup",
+  "old": []
+ },
+ "R_kgDOWURYJw": {
+  "base": "indicreader/qrbeam",
+  "id": "indicreader/qrbeam",
+  "old": []
+ },
+ "R_kgDOWURYwg": {
+  "base": "indicreader/sleepanchor",
+  "id": "indicreader/sleepanchor",
+  "old": []
+ },
+ "R_kgDOWUUM-w": {
+  "base": "indicreader/sprintlock",
+  "id": "indicreader/sprintlock",
+  "old": []
+ },
+ "R_kgDOWUUNkA": {
+  "base": "indicreader/stopradar",
+  "id": "indicreader/stopradar",
+  "old": []
+ },
+ "R_kgDOWUUOLQ": {
+  "base": "indicreader/storygraph",
+  "id": "indicreader/storygraph",
+  "old": []
+ },
+ "R_kgDOWUUxdw": {
+  "base": "indicreader/recapcard",
+  "id": "indicreader/recapcard",
+  "old": []
+ },
+ "R_kgDOWUXbtA": {
+  "base": "faedyl/inkpane",
+  "id": "faedyl/inkpane",
+  "old": []
+ },
+ "R_kgDOWUY2Qw": {
+  "base": "ko-toolbox/koplugin-template",
+  "id": "ko-toolbox/koplugin-template",
+  "old": []
+ },
+ "R_kgDOWUqqHQ": {
+  "base": "kovalama/letterhive",
+  "id": "kovalama/letterhive",
+  "old": []
+ },
+ "R_kgDOWUu6mA": {
+  "base": "kbhatia1996/kindle-dashboard",
+  "id": "kbhatia1996/kindle-dashboard",
+  "old": []
+ },
+ "R_kgDOWUxFuQ": {
+  "base": "maneetpaul/koreader-readwise-books",
+  "id": "maneetpaul/koreader-readwise-books",
+  "old": []
+ },
+ "R_kgDOWVZLXw": {
+  "base": "lithalpy1010/zhuyin",
+  "id": "lithalpy1010/zhuyin",
+  "old": []
+ },
+ "R_kgDOWVcN5Q": {
+  "base": "lithalpy1010/twstock",
+  "id": "lithalpy1010/twstock",
+  "old": []
+ },
+ "R_kgDOWVyz5A": {
+  "base": "deadlysunset/zengarden",
+  "id": "deadlysunset/zengarden",
+  "old": []
+ },
+ "R_kgDOWW1nRw": {
+  "base": "imyounge/inkstack-koreader-plugin",
+  "id": "imyounge/inkstack-koreader-plugin",
+  "old": []
+ },
+ "R_kgDOWW36WQ": {
+  "base": "lionheartlann/deepread",
+  "id": "lionheartlann/deepread",
+  "old": []
+ },
+ "R_kgDOWW4V8A": {
+  "base": "ashwinexe/kindle-complications",
+  "id": "ashwinexe/kindle-complications",
+  "old": []
+ },
+ "R_kgDOWWEKuw": {
+  "base": "danielnoliveira/pokereader",
+  "id": "danielnoliveira/pokereader",
+  "old": []
+ },
+ "R_kgDOWWXYww": {
+  "base": "josiahdunn97/kindle-bluetooth-audio",
+  "id": "josiahdunn97/kindle-bluetooth-audio",
+  "old": []
+ },
+ "R_kgDOWWYs_Q": {
+  "base": "josiahdunn97/absclient",
+  "id": "josiahdunn97/absclient",
+  "old": []
+ },
+ "R_kgDOWWdR3g": {
+  "base": "rachelmgaldino/volumecovers",
+  "id": "rachelmgaldino/volumecovers",
+  "old": []
+ },
+ "R_kgDOWWv0ww": {
+  "base": "xros96905/termreplace",
+  "id": "xros96905/termreplace",
+  "old": []
+ },
+ "R_kgDOWXDsbA": {
+  "base": "sabre-coder/bookplate",
+  "id": "sabre-coder/bookplate",
+  "old": []
+ },
+ "R_kgDOWXU6Kw": {
+  "base": "aminztw/bopomofo",
+  "id": "aminztw/bopomofo",
+  "old": []
+ },
+ "R_kgDOWXaqFA": {
+  "base": "addisonhanson/nytxword",
+  "id": "addisonhanson/nytxword",
+  "old": []
+ },
+ "R_kgDOWXeveQ": {
+  "base": "seanpatrickmay/koreader-language-exposure",
+  "id": "seanpatrickmay/koreader-language-exposure",
+  "old": []
+ },
+ "R_kgDOWXvhzw": {
+  "base": "shamirandres/mangashelf",
+  "id": "shamirandres/mangashelf",
+  "old": []
+ },
+ "R_kgDOWY-Kdg": {
+  "base": "abdulrahman295/archive",
+  "id": "abdulrahman295/archive",
+  "old": []
+ },
+ "R_kgDOWYJaVw": {
+  "base": "imanubdesigner/floatdict",
+  "id": "imanubdesigner/floatdict",
+  "old": []
+ },
+ "R_kgDOWYX64Q": {
+  "base": "xros96905/prerender",
+  "id": "xros96905/prerender",
+  "old": []
+ },
+ "R_kgDOWYal9Q": {
+  "base": "pptinthouse/kfxreader",
+  "id": "pptinthouse/kfxreader",
+  "old": []
+ },
+ "R_kgDOWYwcvg": {
+  "base": "aminztw/pocketdictionary",
+  "id": "aminztw/pocketdictionary",
+  "old": []
+ },
+ "R_kgDOWZUJ0A": {
+  "base": "muntachurl/koreader-ghost-filter",
+  "id": "muntachurl/koreader-ghost-filter",
+  "old": []
+ },
+ "R_kgDOWZg9BA": {
+  "base": "fbxyz13/koweb",
+  "id": "fbxyz13/koweb",
+  "old": []
+ },
+ "R_kgDOWZh2ZQ": {
+  "base": "amanattar/koreader-substack",
+  "id": "amanattar/koreader-substack",
+  "old": []
+ },
+ "R_kgDOWZhtNg": {
+  "base": "wolfazzo/androidkeyboard",
+  "id": "wolfazzo/androidkeyboard",
+  "old": []
+ },
+ "R_kgDOWZp66g": {
+  "base": "katsukibtw/bigmereadstandby",
+  "id": "katsukibtw/bigmereadstandby",
+  "old": []
+ },
+ "R_kgDOWa-7hw": {
+  "base": "lambda3141/betweenthelines",
+  "id": "lambda3141/betweenthelines",
+  "old": []
+ },
+ "R_kgDOWa6yCA": {
+  "base": "the-h4cker/autobrightness",
+  "id": "the-h4cker/autobrightness",
+  "old": []
+ },
+ "R_kgDOWa7jHg": {
+  "base": "ngcsontrh/hidefolders",
+  "id": "ngcsontrh/hidefolders",
+  "old": []
+ },
+ "R_kgDOWaR3gQ": {
+  "base": "dreamtigers/swipetype",
+  "id": "dreamtigers/swipetype",
+  "old": []
+ },
+ "R_kgDOWaRDCw": {
+  "base": "phase123/moonsource-zongheng",
+  "id": "phase123/moonsource-zongheng",
+  "old": []
+ },
+ "R_kgDOWaRZvw": {
+  "base": "aelman/readwise",
+  "id": "aelman/readwise",
+  "old": []
+ },
+ "R_kgDOWags8g": {
+  "base": "cojinsky/bookinfoit",
+  "id": "cojinsky/bookinfoit",
+  "old": []
+ },
+ "R_kgDOWardHw": {
+  "base": "yanllsama/kopencil",
+  "id": "yanllsama/kopencil",
+  "old": []
+ },
+ "R_kgDOWatogA": {
+  "base": "lithalpy1010/kindletts",
+  "id": "lithalpy1010/kindletts",
+  "old": []
+ },
+ "R_kgDOWavFPw": {
+  "base": "chame1eon90/telegrambooks",
+  "id": "chame1eon90/telegrambooks",
+  "old": []
+ },
+ "R_kgDOWb5BUA": {
+  "base": "smartaly/paperframe-dashboard",
+  "id": "smartaly/paperframe-dashboard",
+  "old": []
+ },
+ "R_kgDOWbBE1Q": {
+  "base": "randomlegendary/murdermystery",
+  "id": "randomlegendary/murdermystery",
+  "old": []
+ },
+ "R_kgDOWbRNuQ": {
+  "base": "berkempeker/karakeep",
+  "id": "berkempeker/karakeep",
+  "old": []
+ },
+ "R_kgDOWbTKbQ": {
+  "base": "guilhermeteixo/mementomori",
+  "id": "guilhermeteixo/mementomori",
+  "old": []
+ },
+ "R_kgDOWba7Hg": {
+  "base": "oauei/boox-frontlight-sync",
+  "id": "oauei/boox-frontlight-sync",
+  "old": []
+ },
+ "R_kgDOWbyNmA": {
+  "base": "krzysztof-cislo/koreader-onedrive-sync",
+  "id": "krzysztof-cislo/koreader-onedrive-sync",
+  "old": []
+ },
+ "R_kgDOWbyTRw": {
+  "base": "mangaalpha/mangaalpha",
+  "id": "mangaalpha/mangaalpha",
+  "old": []
+ },
+ "R_kgDOWbzq8g": {
+  "base": "radeonchik/epubconverter",
+  "id": "radeonchik/epubconverter",
+  "old": []
+ },
+ "R_kgDOWc-8kQ": {
+  "base": "zaved707/koplugin",
+  "id": "zaved707/koplugin",
+  "old": []
+ },
+ "R_kgDOWcNfVg": {
+  "base": "claralimasilva/miau-estante",
+  "id": "claralimasilva/miau-estante",
+  "old": []
+ },
+ "R_kgDOWcOYiA": {
+  "base": "sanchies345-netizen/readingpath",
+  "id": "sanchies345-netizen/readingpath",
+  "old": []
+ },
+ "R_kgDOWcWkjA": {
+  "base": "cicdauto316/torah-portion-koplugin",
+  "id": "cicdauto316/torah-portion-koplugin",
+  "old": []
+ },
+ "R_kgDOWcnRYw": {
+  "base": "christ123456327/monodict",
+  "id": "christ123456327/monodict",
+  "old": []
+ },
+ "R_kgDOWcx3nw": {
+  "base": "longtrinhvn/nhanvat",
+  "id": "longtrinhvn/nhanvat",
+  "old": []
+ },
+ "R_kgDOWd2Sww": {
+  "base": "oryonatan/readaloud",
+  "id": "oryonatan/readaloud",
+  "old": []
+ },
+ "R_kgDOWd5gZg": {
+  "base": "lrkes/ink-transfer",
+  "id": "lrkes/ink-transfer",
+  "old": []
+ },
+ "R_kgDOWdOdLQ": {
+  "base": "pedromachado1/skoob",
+  "id": "pedromachado1/skoob",
+  "old": []
+ },
+ "R_kgDOWdSEXA": {
+  "base": "nileshkant/kindle-dash",
+  "id": "nileshkant/kindle-dash",
+  "old": []
+ },
+ "R_kgDOWdT3oQ": {
+  "base": "agentoprimus/wallabag-highlights",
+  "id": "agentoprimus/wallabag-highlights",
+  "old": []
+ },
+ "R_kgDOWdTHiA": {
+  "base": "kirillovdv/apl-books",
+  "id": "kirillovdv/apl-books",
+  "old": []
+ },
+ "R_kgDOWdpNnQ": {
+  "base": "craftwork2720/touchlock",
+  "id": "craftwork2720/touchlock",
+  "old": []
+ },
+ "R_kgDOWdpf0g": {
+  "base": "aig787/booksatellite",
+  "id": "aig787/booksatellite",
+  "old": []
+ },
+ "R_kgDOWe46dQ": {
+  "base": "aadityasahoo24/infodock",
+  "id": "aadityasahoo24/infodock",
+  "old": []
+ },
+ "R_kgDOWe9xTA": {
+  "base": "bdurrow/library-sync",
+  "id": "bdurrow/library-sync",
+  "old": []
+ },
+ "R_kgDOWeCaDQ": {
+  "base": "athrvk/readingprofile",
+  "id": "athrvk/readingprofile",
+  "old": []
+ },
+ "R_kgDOWeIhrg": {
+  "base": "hitliang/kindle-shizi",
+  "id": "hitliang/kindle-shizi",
+  "old": []
+ },
+ "R_kgDOWeJqDA": {
+  "base": "rosselman/orbitreader",
+  "id": "rosselman/orbitreader",
+  "old": []
+ },
+ "R_kgDOWeNS2A": {
+  "base": "dd-bug/konnotation",
+  "id": "dd-bug/konnotation",
+  "old": []
+ },
+ "R_kgDOWePYqQ": {
+  "base": "doudou-xsz/theme-suite",
+  "id": "doudou-xsz/theme-suite",
+  "old": []
+ },
+ "R_kgDOWemnFQ": {
+  "base": "doudou-xsz/kindlelikebar",
+  "id": "doudou-xsz/kindlelikebar",
+  "old": []
+ },
+ "R_kgDOWetGcg": {
+  "base": "mortenhannemose/overleaf",
+  "id": "mortenhannemose/overleaf",
+  "old": []
+ },
+ "R_kgDOWfA5Yg": {
+  "base": "rikacelery/anchoredfootnote",
+  "id": "rikacelery/anchoredfootnote",
+  "old": []
+ },
+ "R_kgDOWfGWAg": {
+  "base": "k3shavgupta/kindle-companion",
+  "id": "k3shavgupta/kindle-companion",
+  "old": []
+ },
+ "R_kgDOWfMzpA": {
+  "base": "tedin7/koreader-server-dashboard",
+  "id": "tedin7/koreader-server-dashboard",
+  "old": []
+ },
+ "R_kgDOWfPiYA": {
+  "base": "thefoolwholovestheworld/arrodes",
+  "id": "thefoolwholovestheworld/arrodes",
+  "old": []
+ },
+ "R_kgDOWfUqwg": {
+  "base": "bradsta/ask-llm-koreader",
+  "id": "bradsta/ask-llm-koreader",
+  "old": []
+ },
+ "R_kgDOWfVNYw": {
+  "base": "nox-321/elzevir-companion",
+  "id": "nox-321/elzevir-companion",
+  "old": []
+ },
+ "R_kgDOWfgvaw": {
+  "base": "beater-studios/mystery_ink",
+  "id": "beater-studios/mystery_ink",
+  "old": []
+ },
+ "R_kgDOWfqRhw": {
+  "base": "dro-sauce/ireader-kit",
+  "id": "dro-sauce/ireader-kit",
+  "old": []
+ },
+ "R_kgDOWg5-jA": {
+  "base": "maxivia/readrss",
+  "id": "maxivia/readrss",
+  "old": []
+ },
+ "R_kgDOWgCcUA": {
+  "base": "nightlydegen/kindleino",
+  "id": "nightlydegen/kindleino",
+  "old": []
+ },
+ "R_kgDOWgVzHA": {
+  "base": "bincat233/typefolio-autorotate",
+  "id": "bincat233/typefolio-autorotate",
+  "old": []
+ },
+ "R_kgDOWgbiWw": {
+  "base": "jefik/koreader-hayabiki",
+  "id": "jefik/koreader-hayabiki",
+  "old": []
+ },
+ "R_kgDOWglgow": {
+  "base": "nunofilipesantos/shelfarr_request",
+  "id": "nunofilipesantos/shelfarr_request",
+  "old": []
+ },
  "R_kgDOWgp1Iw": {
   "base": "nhoelterhoff/githubsync",
   "id": "nhoelterhoff/githubsync",
   "old": []
  },
+ "R_kgDOWgrWpg": {
+  "base": "sandyeveliz/tapadura",
+  "id": "sandyeveliz/tapadura",
+  "old": []
+ },
+ "R_kgDOWh43VQ": {
+  "base": "aminztw/tcfontman",
+  "id": "aminztw/tcfontman",
+  "old": []
+ },
+ "R_kgDOWh6aFw": {
+  "base": "honeyokie/booknuggets",
+  "id": "honeyokie/booknuggets",
+  "old": []
+ },
+ "R_kgDOWhAGWA": {
+  "base": "vyasvihaanv-cyber/kompanion",
+  "id": "vyasvihaanv-cyber/kompanion",
+  "old": []
+ },
+ "R_kgDOWhG0_Q": {
+  "base": "jorisovermeer/kobo-libra-2-charge-limit",
+  "id": "jorisovermeer/kobo-libra-2-charge-limit",
+  "old": []
+ },
+ "R_kgDOWhGcaA": {
+  "base": "aibhealta/kindle-inbox",
+  "id": "aibhealta/kindle-inbox",
+  "old": []
+ },
+ "R_kgDOWhoYYA": {
+  "base": "jperon/ygg",
+  "id": "jperon/ygg",
+  "old": []
+ },
+ "R_kgDOWhp0Tw": {
+  "base": "brinal1/moodyshelf",
+  "id": "brinal1/moodyshelf",
+  "old": []
+ },
+ "R_kgDOWhpVhQ": {
+  "base": "mtalhaqadir779/arrowpuzzle",
+  "id": "mtalhaqadir779/arrowpuzzle",
+  "old": []
+ },
+ "R_kgDOWhtkzg": {
+  "base": "vlnn/hardstuff",
+  "id": "vlnn/hardstuff",
+  "old": []
+ },
+ "R_kgDOWhzlXg": {
+  "base": "anamolia/koreader-largest-files",
+  "id": "anamolia/koreader-largest-files",
+  "old": []
+ },
+ "R_kgDOWhzxMw": {
+  "base": "tymurb-pm/pacer",
+  "id": "tymurb-pm/pacer",
+  "old": []
+ },
+ "R_kgDOWi2Sjg": {
+  "base": "brinal1/moodcharms",
+  "id": "brinal1/moodcharms",
+  "old": []
+ },
+ "R_kgDOWiHzzg": {
+  "base": "peteti-avinash/footnotes",
+  "id": "peteti-avinash/footnotes",
+  "old": []
+ },
+ "R_kgDOWiLWQg": {
+  "base": "thaitgetit/kindledashboard",
+  "id": "thaitgetit/kindledashboard",
+  "old": []
+ },
  "R_kgDOWievhA": {
   "base": "wesleysmyth/portolan",
   "id": "wesleysmyth/portolan",
+  "old": []
+ },
+ "R_kgDOWifn_A": {
+  "base": "aminztw/kaijuan",
+  "id": "aminztw/kaijuan",
+  "old": []
+ },
+ "R_kgDOWik2sQ": {
+  "base": "tymurb-pm/tandem",
+  "id": "tymurb-pm/tandem",
+  "old": []
+ },
+ "R_kgDOWitIxQ": {
+  "base": "susay/bookshelf-sync",
+  "id": "susay/bookshelf-sync",
+  "old": []
+ },
+ "R_kgDOWjAVKQ": {
+  "base": "joshua-d-marcus/focusflow",
+  "id": "joshua-d-marcus/focusflow",
+  "old": []
+ },
+ "R_kgDOWjAahg": {
+  "base": "adriankuntner/crawlerreader",
+  "id": "adriankuntner/crawlerreader",
+  "old": []
+ },
+ "R_kgDOWjCuBg": {
+  "base": "heavybool/storysofar",
+  "id": "heavybool/storysofar",
+  "old": []
+ },
+ "R_kgDOWjLEgQ": {
+  "base": "microwavegobrrrr/zenosmodified",
+  "id": "microwavegobrrrr/zenosmodified",
+  "old": []
+ },
+ "R_kgDOWjLghQ": {
+  "base": "microwavegobrrrr/simpleuimodified",
+  "id": "microwavegobrrrr/simpleuimodified",
+  "old": []
+ },
+ "R_kgDOWjaHZA": {
+  "base": "jspbach/comfort",
+  "id": "jspbach/comfort",
+  "old": []
+ },
+ "R_kgDOWjcbqg": {
+  "base": "mistersome01/folio",
+  "id": "mistersome01/folio",
+  "old": []
+ },
+ "R_kgDOWjfHxA": {
+  "base": "r13b0t/readtodraw",
+  "id": "r13b0t/readtodraw",
+  "old": []
+ },
+ "R_kgDOWjfMJg": {
+  "base": "r13b0t/readtodraw",
+  "id": "r13b0t/readtodraw-2",
+  "old": []
+ },
+ "R_kgDOWjkUXA": {
+  "base": "r13b0t/storyatlas",
+  "id": "r13b0t/storyatlas",
+  "old": []
+ },
+ "R_kgDOWjkYbg": {
+  "base": "pavel-kh/readuet",
+  "id": "pavel-kh/readuet",
+  "old": []
+ },
+ "R_kgDOWjlO-g": {
+  "base": "titaniiiic/titanicbookframes",
+  "id": "titaniiiic/titanicbookframes",
+  "old": []
+ },
+ "R_kgDOWjsogw": {
+  "base": "wanderrsont1-debug/lumina",
+  "id": "wanderrsont1-debug/lumina",
+  "old": []
+ },
+ "R_kgDOWjud6A": {
+  "base": "ericthebanana0612/bookbasket-koreader",
+  "id": "ericthebanana0612/bookbasket-koreader",
+  "old": []
+ },
+ "R_kgDOWjvhGA": {
+  "base": "bookpine/bookpine",
+  "id": "bookpine/bookpine",
+  "old": []
+ },
+ "R_kgDOWkBOpQ": {
+  "base": "tronschell/exia-koreader",
+  "id": "tronschell/exia-koreader",
+  "old": []
+ },
+ "R_kgDOWkLZrw": {
+  "base": "dianjiao1/batterylog",
+  "id": "dianjiao1/batterylog",
+  "old": []
+ },
+ "R_kgDOWkMr2g": {
+  "base": "marcelomachadoxd/randomimage",
+  "id": "marcelomachadoxd/randomimage",
+  "old": []
+ },
+ "R_kgDOWkORWg": {
+  "base": "veryrandomness/dailychurn",
+  "id": "veryrandomness/dailychurn",
+  "old": []
+ },
+ "R_kgDOWkTDyg": {
+  "base": "akshaychavan10/lookupunderline",
+  "id": "akshaychavan10/lookupunderline",
+  "old": []
+ },
+ "R_kgDOWkX6ug": {
+  "base": "getsrcpro/chapterratings",
+  "id": "getsrcpro/chapterratings",
+  "old": []
+ },
+ "R_kgDOWkZoJA": {
+  "base": "learnaiharshantigravity/mdbook2027",
+  "id": "learnaiharshantigravity/mdbook2027",
+  "old": []
+ },
+ "R_kgDOWkhrwg": {
+  "base": "jebinmatthew25/christiansongs",
+  "id": "jebinmatthew25/christiansongs",
+  "old": []
+ },
+ "R_kgDOWkiuTA": {
+  "base": "khasbilegt/kandleos",
+  "id": "khasbilegt/kandleos",
+  "old": []
+ },
+ "R_kgDOWklxrQ": {
+  "base": "luowng/clarify",
+  "id": "luowng/clarify",
+  "old": []
+ },
+ "R_kgDOWkvQ6g": {
+  "base": "ko-toolbox/tictactoe",
+  "id": "ko-toolbox/tictactoe",
+  "old": []
+ },
+ "R_kgDOWkyUmQ": {
+  "base": "evilpug/teleporter",
+  "id": "evilpug/teleporter",
+  "old": []
+ },
+ "R_kgDOWl-_bw": {
+  "base": "qiuliw/clouddrive",
+  "id": "qiuliw/clouddrive",
+  "old": []
+ },
+ "R_kgDOWl4aSQ": {
+  "base": "athrvk/pageturn",
+  "id": "athrvk/pageturn",
+  "old": []
+ },
+ "R_kgDOWl5czg": {
+  "base": "cab1cab1/bookfetch",
+  "id": "cab1cab1/bookfetch",
+  "old": []
+ },
+ "R_kgDOWl7Tqg": {
+  "base": "eznas/comicassistant",
+  "id": "eznas/comicassistant",
+  "old": []
+ },
+ "R_kgDOWl7bQg": {
+  "base": "morningstarbenedict/ponte",
+  "id": "morningstarbenedict/ponte",
+  "old": []
+ },
+ "R_kgDOWlM24A": {
+  "base": "xawen/orbitsync",
+  "id": "xawen/orbitsync",
+  "old": []
+ },
+ "R_kgDOWlYzPA": {
+  "base": "adityats2020/bookgauge",
+  "id": "adityats2020/bookgauge",
+  "old": []
+ },
+ "R_kgDOWla9kQ": {
+  "base": "echrs/koreader-github-quotes",
+  "id": "echrs/koreader-github-quotes",
+  "old": []
+ },
+ "R_kgDOWljWZQ": {
+  "base": "marcelomachadoxd/myfriendpet",
+  "id": "marcelomachadoxd/myfriendpet",
+  "old": []
+ },
+ "R_kgDOWm4Qaw": {
+  "base": "oesterreich2027/ember",
+  "id": "oesterreich2027/ember",
+  "old": []
+ },
+ "R_kgDOWm8AgQ": {
+  "base": "oesterreich2027/floridarangers",
+  "id": "oesterreich2027/floridarangers",
+  "old": []
+ },
+ "R_kgDOWmD9qg": {
+  "base": "arduinodude456/inkui",
+  "id": "arduinodude456/inkui",
+  "old": []
+ },
+ "R_kgDOWmEDeQ": {
+  "base": "amanattar/substack-kindle",
+  "id": "amanattar/substack-kindle",
+  "old": []
+ },
+ "R_kgDOWmQIMA": {
+  "base": "kile/sudoku",
+  "id": "kile/sudoku",
+  "old": []
+ },
+ "R_kgDOWmidtQ": {
+  "base": "daylight555/batteryguard",
+  "id": "daylight555/batteryguard",
+  "old": []
+ },
+ "R_kgDOWmyOOA": {
+  "base": "vishakadatta/kindle-fridge-dashboard",
+  "id": "vishakadatta/kindle-fridge-dashboard",
+  "old": []
+ },
+ "R_kgDOWmzGQA": {
+  "base": "zlobonski/simplehome",
+  "id": "zlobonski/simplehome",
+  "old": []
+ },
+ "R_kgDOWn1-lQ": {
+  "base": "9990ex/inkbridge",
+  "id": "9990ex/inkbridge-2",
+  "old": []
+ },
+ "R_kgDOWn9RFQ": {
+  "base": "zoirethl/miaudoku",
+  "id": "zoirethl/miaudoku",
+  "old": []
+ },
+ "R_kgDOWnC47g": {
+  "base": "cojinsky/kansoui",
+  "id": "cojinsky/kansoui",
+  "old": []
+ },
+ "R_kgDOWnJ-pA": {
+  "base": "kevincamacho/sleepscreencover",
+  "id": "kevincamacho/sleepscreencover",
+  "old": []
+ },
+ "R_kgDOWnkHMw": {
+  "base": "jebinmatthew25/simpleflashcards",
+  "id": "jebinmatthew25/simpleflashcards",
+  "old": []
+ },
+ "R_kgDOWnkJSw": {
+  "base": "jebinmatthew25/biblecompanion",
+  "id": "jebinmatthew25/biblecompanion",
+  "old": []
+ },
+ "R_kgDOWnkRbg": {
+  "base": "jebinmatthew25/modernkeys",
+  "id": "jebinmatthew25/modernkeys",
+  "old": []
+ },
+ "R_kgDOWntxKg": {
+  "base": "chandujr/ailookup",
+  "id": "chandujr/ailookup",
+  "old": []
+ },
+ "R_kgDOWnzBiA": {
+  "base": "xjrcode/ko-freshink",
+  "id": "xjrcode/ko-freshink",
+  "old": []
+ },
+ "R_kgDOWo3Mhw": {
+  "base": "idontknowtocodeanything/memoria",
+  "id": "idontknowtocodeanything/memoria",
+  "old": []
+ },
+ "R_kgDOWoAvMQ": {
+  "base": "polyestherrrrr/inkword",
+  "id": "polyestherrrrr/inkword",
+  "old": []
+ },
+ "R_kgDOWoDyBA": {
+  "base": "ratherdashing/bookfollow",
+  "id": "ratherdashing/bookfollow",
+  "old": []
+ },
+ "R_kgDOWoLGhQ": {
+  "base": "hundredpinbowling/focus",
+  "id": "hundredpinbowling/focus",
+  "old": []
+ },
+ "R_kgDOWoOtXw": {
+  "base": "nayash03/jadeslip",
+  "id": "nayash03/jadeslip",
+  "old": []
+ },
+ "R_kgDOWoauIQ": {
+  "base": "pqne/koreader-wikivoyage",
+  "id": "pqne/koreader-wikivoyage",
+  "old": []
+ },
+ "R_kgDOWoeN0g": {
+  "base": "jopidovba-a11y/transparent-menus-for-koreader",
+  "id": "jopidovba-a11y/transparent-menus-for-koreader",
+  "old": []
+ },
+ "R_kgDOWofACw": {
+  "base": "brendonkeo/motioncues",
+  "id": "brendonkeo/motioncues",
+  "old": []
+ },
+ "R_kgDOWoh5Uw": {
+  "base": "benchiiiiii/newsstand",
+  "id": "benchiiiiii/newsstand",
+  "old": []
+ },
+ "R_kgDOWoiNCA": {
+  "base": "tejalgoyal2/tindle-os",
+  "id": "tejalgoyal2/tindle-os",
+  "old": []
+ },
+ "R_kgDOWp2hig": {
+  "base": "agentoprimus/linkwarden",
+  "id": "agentoprimus/linkwarden",
+  "old": []
+ },
+ "R_kgDOWpO5vw": {
+  "base": "nicksenap/kobold",
+  "id": "nicksenap/kobold",
+  "old": []
+ },
+ "R_kgDOWpQnXw": {
+  "base": "pau00x/aire",
+  "id": "pau00x/aire-2",
+  "old": []
+ },
+ "R_kgDOWpV75Q": {
+  "base": "ekkoti/mopin",
+  "id": "ekkoti/mopin",
+  "old": []
+ },
+ "R_kgDOWpZWAg": {
+  "base": "ekkoti/renwuzhi",
+  "id": "ekkoti/renwuzhi",
+  "old": []
+ },
+ "R_kgDOWq1nmw": {
+  "base": "predmore/nudgewick",
+  "id": "predmore/nudgewick",
+  "old": []
+ },
+ "R_kgDOWqAExQ": {
+  "base": "musavvirahmed/protichhobi",
+  "id": "musavvirahmed/protichhobi",
+  "old": []
+ },
+ "R_kgDOWqAHPw": {
+  "base": "zaiziw/splittranslate",
+  "id": "zaiziw/splittranslate",
+  "old": []
+ },
+ "R_kgDOWqCWaA": {
+  "base": "suhasranganath/kindle-readwise",
+  "id": "suhasranganath/kindle-readwise",
+  "old": []
+ },
+ "R_kgDOWqK8RA": {
+  "base": "misioslav/suwayomi.koreader",
+  "id": "misioslav/suwayomi.koreader",
+  "old": []
+ },
+ "R_kgDOWqWFZg": {
+  "base": "someshfengde/nagi-koreader",
+  "id": "someshfengde/nagi-koreader",
+  "old": []
+ },
+ "R_kgDOWqavfw": {
+  "base": "mostafa-sala7/areascreenshot",
+  "id": "mostafa-sala7/areascreenshot",
+  "old": []
+ },
+ "R_kgDOWqhzGA": {
+  "base": "yanllsama/kostyle",
+  "id": "yanllsama/kostyle",
+  "old": []
+ },
+ "R_kgDOWqmzTA": {
+  "base": "akachiina/nekoyomi",
+  "id": "akachiina/nekoyomi",
+  "old": []
+ },
+ "R_kgDOWqroFw": {
+  "base": "benfwalla/parity",
+  "id": "benfwalla/parity",
+  "old": []
+ },
+ "R_kgDOWrHk7A": {
+  "base": "manidi7829/koanki",
+  "id": "manidi7829/koanki",
   "old": []
  }
 }
